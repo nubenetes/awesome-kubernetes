@@ -18,21 +18,6 @@
   ],
   "resources": [
     {
-      "title": "Delta Lake GitHub Repository",
-      "url": "https://github.com/delta-io/delta",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 9117,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DATA]",
-        "[DE FACTO STANDARD]",
-        "[LAKEHOUSE]"
-      ],
-      "summary": "Open-source ACID storage layer (`Apache-2.0`) powering Databricks Bronze/Silver/Gold Medallion tables with optimistic concurrency, deletion vectors, **Liquid Clustering** (replacing brittle manual partitioning and Z-ORDER), and Change Data Feed for incremental downstream processing."
-    },
-    {
       "title": "Azure Databricks Bicep and ARM Template Reference",
       "url": "https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces",
       "year": "2026",
@@ -140,6 +125,21 @@
         "[MCP]"
       ],
       "summary": "Canonical guide to Databricks' three-level namespace (`catalog.schema.table`), centralized RBAC/ABAC, row/column masking, automated column-level lineage, audit logs, External Locations, Lakehouse Federation (querying Snowflake, PostgreSQL, BigQuery, SQL Server in place), and governed Unity Ontology / Metric Views for MCP AI agents."
+    },
+    {
+      "title": "Delta Lake GitHub Repository",
+      "url": "https://github.com/delta-io/delta",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 9117,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Open-source ACID storage layer (`Apache-2.0`) powering Databricks Bronze/Silver/Gold Medallion tables with optimistic concurrency, deletion vectors, **Liquid Clustering** (replacing brittle manual partitioning and Z-ORDER), and Change Data Feed for incremental downstream processing."
     },
     {
       "title": "Databricks Terraform Provider GitHub",

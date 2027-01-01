@@ -4,18 +4,31 @@
   "title": "Public Cloud Solutions",
   "dimension": "Cloud Providers (Hyperscalers)",
   "url": "https://nubenetes.com/public-cloud-solutions/",
-  "resource_count": 37,
-  "fresh_2025_2026_count": 33,
+  "resource_count": 36,
+  "fresh_2025_2026_count": 32,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[CASE STUDY]",
-    "[DRP-RESILIENCE]",
-    "[LEGACY]",
+    "[EMERGING]",
     "[SOVEREIGN-EU]",
-    "[EMERGING]"
+    "[DRP-RESILIENCE]",
+    "[LEGACY]"
   ],
   "resources": [
+    {
+      "title": "digitalisationworld.com: Multicloud: Two truths and a lie",
+      "url": "https://digitalinfrastructure.news/blogs/4466-multicloud-two-truths-and-a-lie",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "digitalisationworld.com: Multicloud: Two truths and a lie: Curated technical resource in Public Cloud Solutions."
+    },
     {
       "title": "faun.pub: Multi-Cloud is NOT the solution to the next AWS outage",
       "url": "https://faun.pub/multi-cloud-is-not-the-solution-to-the-next-aws-outage-bb41c0b14573?gi=6446b11d8a3d",
@@ -220,21 +233,6 @@
       "summary": "A comprehensive side-by-side taxonomy mapping tool designed to translate service names across multiple major cloud providers. Extremely useful for engineering teams designing multi-cloud system architectures. Live grounding establishes its role as a quick-reference schema mapping tool."
     },
     {
-      "title": "digitalisationworld.com: Multicloud: Two truths and a lie",
-      "url": "https://digitalisationworld.com/blogs/57435/multicloud-two-truths-and-a-lie",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CASE STUDY]",
-        "[COMMUNITY-TOOL]",
-        "[DRP-RESILIENCE]"
-      ],
-      "summary": "An analytical exploration of the strategic myths versus realities of adopting a multi-cloud architecture. It warns against unnecessary engineering overhead and complex network topology while admitting its value in high-availability designs. Live grounding supports its status as a valuable corporate reality check."
-    },
-    {
       "title": "faddom.com: Cloud Computing Costs & Pricing Comparisons for 2023",
       "url": "https://faddom.com/cloud-computing-costs-and-pricing-comparison",
       "year": "2026",
@@ -386,19 +384,6 @@
       "summary": "Red Hat's official licensing, pricing, and deployment cost matrix for its enterprise-grade OpenShift container platform. It outlines bare-metal setups, hybrid pricing, and cloud integrations. Live grounding validates OpenShift as the premier choice for highly regulated, security-critical multi-cloud microservices."
     },
     {
-      "title": "Pivotal.io: Pivotal Container Service (PKS), owned by VMware",
-      "url": "https://pivotal.io/platform/pivotal-container-service",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[LEGACY]"
-      ],
-      "summary": "Originally Pivotal Container Service (PKS), this enterprise-ready Kubernetes runtime has been integrated directly into the VMware Tanzu Portfolio. It features multi-cluster management, declarative deployment, and deep integration with NSX-T networking. Live grounding labels the PKS brand as legacy, now superseded by Tanzu Kubernetes Grid."
-    },
-    {
       "title": "thenewstack.io: How to Evaluate Kubernetes Cloud Providers",
       "url": "https://thenewstack.io/how-to-evaluate-kubernetes-cloud-providers",
       "year": "2026",
@@ -482,6 +467,19 @@
       "summary": "Fully managed Kubernetes distribution that abstracts master node architecture, allowing users to rapidly deploy clusters. Features simplified persistent block storage volumes, automated node auto-scaling, and painless ingress configurations."
     },
     {
+      "title": "tanzu.vmware.com: Microservices with Spring Cloud Kubernetes Reference Architecture 🌟",
+      "url": "https://www.vmware.com/products/app-platform/tanzu",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Provides the canonical reference architecture for running high-scale Spring Cloud applications natively on Kubernetes. Evaluates Spring Cloud Kubernetes integrations for service discovery, centralized configuration via ConfigMaps, and seamless external secrets management, aligning with 2026 Tanzu application platform standards."
+    },
+    {
       "title": "Dzone: 5 Hosted Kubernetes Platforms",
       "url": "https://dzone.com/articles/5-hosted-kubernetes-platforms",
       "year": "N/A",
@@ -506,19 +504,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for Dzone: DevOps Services Pricing: AWS vs Azure vs Google Cloud 🌟🌟 covering Public Cloud Services Comparison in Public Cloud Solutions (dzone.com)."
-    },
-    {
-      "title": "Rackspace.com: Managed Kubernetes",
-      "url": "https://www.rackspace.com/cloud/kubernetes",
-      "year": "N/A",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for Rackspace.com: Managed Kubernetes covering Kubernetes as a Service in Public Cloud Solutions (rackspace.com)."
     }
   ]
 }

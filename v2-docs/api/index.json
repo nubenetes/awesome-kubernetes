@@ -12,11 +12,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 22039,
-    "v2_total_resources": 17845,
-    "v2_verified_online": 13667,
-    "v2_fresh_2025_2026": 4933,
-    "v2_deep_ai_summaries": 12744,
+    "v1_total_inventory": 22433,
+    "v2_total_resources": 18239,
+    "v2_verified_online": 14061,
+    "v2_fresh_2025_2026": 5327,
+    "v2_deep_ai_summaries": 12965,
     "v2_cncf_projects": 64,
     "v2_categories": 171,
     "v2_architecture_blueprints": 117
@@ -153,8 +153,8 @@
       "v1_url": "https://nubenetes.com/v1/ai-agents-mcp/",
       "api_url": "https://nubenetes.com/api/categories/ai-agents-mcp.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-agents-mcp.md",
-      "resource_count": 559,
-      "fresh_2025_2026_count": 557,
+      "resource_count": 547,
+      "fresh_2025_2026_count": 545,
       "freshness": "active",
       "top_tags": [
         "[MCP]",
@@ -253,13 +253,14 @@
       "api_url": "https://nubenetes.com/api/categories/ai-eng-app-frameworks.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-app-frameworks.md",
       "resource_count": 8,
-      "fresh_2025_2026_count": 8,
+      "fresh_2025_2026_count": 7,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[DE FACTO STANDARD]",
         "[MCP]",
-        "[RAG]"
+        "[RAG]",
+        "[COMMUNITY-TOOL]"
       ],
       "top_resources": [
         {
@@ -304,7 +305,7 @@
         },
         {
           "title": "LangChain and LangGraph Documentation",
-          "url": "https://python.langchain.com",
+          "url": "https://docs.langchain.com/oss/python/langchain/overview",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -317,7 +318,7 @@
         },
         {
           "title": "LlamaIndex Documentation",
-          "url": "https://docs.llamaindex.ai",
+          "url": "https://developers.llamaindex.ai/llamaparse",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -409,7 +410,7 @@
         },
         {
           "title": "Anthropic Prompt Engineering Overview",
-          "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -535,8 +536,8 @@
       "v1_url": "https://nubenetes.com/v1/ai-eng-prod-evals/",
       "api_url": "https://nubenetes.com/api/categories/ai-eng-prod-evals.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-prod-evals.md",
-      "resource_count": 31,
-      "fresh_2025_2026_count": 31,
+      "resource_count": 32,
+      "fresh_2025_2026_count": 32,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -592,7 +593,7 @@
         },
         {
           "title": "Agent Optimizer in Microsoft Foundry: From Evaluation to a Better Agent",
-          "url": "https://techcommunity.microsoft.com/blog/-/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better/4576836",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better-agent/4576836",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -606,7 +607,7 @@
         },
         {
           "title": "Anthropic: Demystifying Evals for AI Agents",
-          "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+          "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -628,8 +629,8 @@
       "v1_url": "https://nubenetes.com/v1/ai-engineering/",
       "api_url": "https://nubenetes.com/api/categories/ai-engineering.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-engineering.md",
-      "resource_count": 10,
-      "fresh_2025_2026_count": 10,
+      "resource_count": 9,
+      "fresh_2025_2026_count": 9,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -665,19 +666,6 @@
           "summary": "Definitive engineering blueprint covering the modern AI stack, RAG, fine-tuning, agentic workflows, evaluation methodologies, and latency/cost optimization."
         },
         {
-          "title": "Anthropic: Building Effective Agents",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "Essential architectural guide distinguishing deterministic workflows (prompt chaining, routing, parallelization) from autonomous tool-using agents in production."
-        },
-        {
           "title": "Enterprise AI Platforms: Cloud AI Control Planes vs Kubernetes",
           "url": "https://nubenetes.com/enterprise-ai-platforms",
           "year": "2026",
@@ -703,6 +691,19 @@
             "[EMERGING]"
           ],
           "summary": "Annual developer ecosystem report documenting the rapid rise of AI-assisted pull requests, agent workflows, and typed language adoption."
+        },
+        {
+          "title": "Latent Space: The Rise of the AI Engineer (swyx and Alessio Fanelli)",
+          "url": "https://latent.space/p/ai-engineer",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Seminal industry essay defining the AI Engineer discipline as software engineers building production products on top of foundation models."
         }
       ]
     },
@@ -715,8 +716,8 @@
       "v1_url": "https://nubenetes.com/v1/ai-rag-okf/",
       "api_url": "https://nubenetes.com/api/categories/ai-rag-okf.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-rag-okf.md",
-      "resource_count": 63,
-      "fresh_2025_2026_count": 63,
+      "resource_count": 62,
+      "fresh_2025_2026_count": 62,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -817,8 +818,8 @@
       "v1_url": "https://nubenetes.com/v1/ai/",
       "api_url": "https://nubenetes.com/api/categories/ai.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md",
-      "resource_count": 127,
-      "fresh_2025_2026_count": 84,
+      "resource_count": 129,
+      "fresh_2025_2026_count": 85,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -913,18 +914,18 @@
       "v1_url": "https://nubenetes.com/v1/chatgpt/",
       "api_url": "https://nubenetes.com/api/categories/chatgpt.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/chatgpt.md",
-      "resource_count": 34,
+      "resource_count": 33,
       "fresh_2025_2026_count": 19,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DRP-RESILIENCE]",
         "[LLM]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[CASE STUDY]",
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "top_resources": [
         {
@@ -955,6 +956,19 @@
           "summary": "A master curation of system-level prompt templates specifically optimized for Google NotebookLM. It accelerates complex source material ingestions, contextual extractions, and structured summarizing processes for..."
         },
         {
+          "title": "GitHub Copilot Now Explains Failed Actions Jobs (GA)",
+          "url": "https://blog.github.com/changelog/2025-01-15-copilot-users-can-ask-about-a-failed-actions-job-ga",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "*(Related to cicd topic)*"
+        },
+        {
           "title": "How ChatGPT adoption has expanded",
           "url": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
           "year": "2026",
@@ -979,19 +993,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Specialized custom GPT designed to translate raw Kubernetes service architectures into robust, production-ready declarative Terraform configuration files."
-        },
-        {
-          "title": "A milestone in expanding access to AI: ChatGPT Ads",
-          "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
-          "year": "2026",
-          "stars": 1,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "Technical documentation and implementation reference for A milestone in expanding access to AI: ChatGPT Ads covering ChatGPT Ads in ChatGPT (openai.com)."
         }
       ]
     },
@@ -1004,14 +1005,14 @@
       "v1_url": "https://nubenetes.com/v1/enterprise-ai-platforms/",
       "api_url": "https://nubenetes.com/api/categories/enterprise-ai-platforms.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/enterprise-ai-platforms.md",
-      "resource_count": 31,
-      "fresh_2025_2026_count": 31,
+      "resource_count": 29,
+      "fresh_2025_2026_count": 29,
       "freshness": "active",
       "top_tags": [
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[AI]",
         "[LLM]",
+        "[AI]",
         "[MCP]",
         "[GPU]",
         "[MLOPS]",
@@ -1069,6 +1070,23 @@
           "summary": "Curator Insight: Open-source multi-language SDK and runtime (Python and .NET) by Microsoft that unifies Semantic Kernel and AutoGen into a single enterprise foundation. Live Grounding: Enables multi-agent..."
         },
         {
+          "title": "Google Cloud Generative AI and Vertex AI Reference Architectures",
+          "url": "https://github.com/GoogleCloudPlatform/generative-ai",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 17847,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[AI]",
+            "[CLOUD-AI]",
+            "[DE FACTO STANDARD]",
+            "[GUIDE]",
+            "[LLM]"
+          ],
+          "summary": "Curator Insight: Official Google Cloud repository of production notebooks, sample apps, and architectural workflows for Gemini on Vertex AI. Live Grounding: Covers Vertex AI Agent Engine, RAG grounding, function..."
+        },
+        {
           "title": "Amazon Bedrock",
           "url": "https://aws.amazon.com/bedrock",
           "year": "2026",
@@ -1085,22 +1103,6 @@
             "[MCP]"
           ],
           "summary": "Curator Insight: AWS's flagship fully managed serverless platform for foundation models, enterprise RAG Knowledge Bases, Guardrails, and multi-agent collaboration. Live Grounding: Eliminates idle GPU cluster..."
-        },
-        {
-          "title": "Amazon Bedrock AgentCore",
-          "url": "https://aws.amazon.com/bedrock/agentcore",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[AI]",
-            "[CLOUD-AI]",
-            "[DE FACTO STANDARD]",
-            "[MCP]"
-          ],
-          "summary": "Curator Insight: AWS's flagship enterprise platform for deploying, governing, and scaling autonomous AI agents in production without managing cluster infrastructure. Live Grounding: Features MicroVM-isolated..."
         }
       ]
     },
@@ -1215,13 +1217,13 @@
       "v1_url": "https://nubenetes.com/v1/mlops/",
       "api_url": "https://nubenetes.com/api/categories/mlops.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/mlops.md",
-      "resource_count": 153,
-      "fresh_2025_2026_count": 81,
+      "resource_count": 154,
+      "fresh_2025_2026_count": 82,
       "freshness": "active",
       "top_tags": [
         "[ENTERPRISE-STABLE]",
-        "[GPU]",
         "[MLOPS]",
+        "[GPU]",
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[LLM]",
@@ -1403,17 +1405,17 @@
       "v1_url": "https://nubenetes.com/v1/cheatsheets/",
       "api_url": "https://nubenetes.com/api/categories/cheatsheets.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cheatsheets.md",
-      "resource_count": 190,
-      "fresh_2025_2026_count": 74,
+      "resource_count": 192,
+      "fresh_2025_2026_count": 76,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
         "[CASE STUDY]"
       ],
       "top_resources": [
@@ -1494,8 +1496,8 @@
       "v1_url": "https://nubenetes.com/v1/cloud-arch-diagrams/",
       "api_url": "https://nubenetes.com/api/categories/cloud-arch-diagrams.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cloud-arch-diagrams.md",
-      "resource_count": 46,
-      "fresh_2025_2026_count": 22,
+      "resource_count": 47,
+      "fresh_2025_2026_count": 24,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -1675,17 +1677,17 @@
       "v1_url": "https://nubenetes.com/v1/demos/",
       "api_url": "https://nubenetes.com/api/categories/demos.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/demos.md",
-      "resource_count": 370,
-      "fresh_2025_2026_count": 65,
+      "resource_count": 363,
+      "fresh_2025_2026_count": 68,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[GUIDE]",
         "[LEGACY]",
+        "[GUIDE]",
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
-        "[DRP-RESILIENCE]",
         "[EMERGING]",
+        "[DRP-RESILIENCE]",
         "[HYPERVISOR]"
       ],
       "top_resources": [
@@ -1743,19 +1745,17 @@
           "summary": "Comprehensive architectural workshops presenting verified blueprints for complex hybrid cloud systems, retail edge strategies, and AI/ML model deployment operations. It serves as a highly detailed blueprint catalog..."
         },
         {
-          "title": "towardsaws.com: How to Deploy Two-Tier AWS Architecture with Terraform?",
-          "url": "https://towardsaws.com/how-to-deploy-two-tier-aws-architecture-with-terraform-59db7b11dd47?gi=f5982b661dfc",
-          "year": "2022",
+          "title": "github.com/kelseyhightower/nocode",
+          "url": "https://github.com/kelseyhightower/nocode",
+          "year": "2020",
           "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
+          "gh_stars": 66001,
+          "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[GUIDE]",
-            "[IAC]"
+            "[DE FACTO STANDARD]"
           ],
-          "summary": "This tutorial provides a step-by-step walkthrough for deploying a resilient two-tier AWS cloud architecture using HashiCorp Terraform. It covers VPC creation, subnet segregation, security group tuning, and database..."
+          "summary": "Kelsey Hightower's legendary satirical repository highlighting that the best way to write secure, bug-free, and highly maintainable software is by writing 'no code' at all. Highly popular and philosophically beloved..."
         }
       ]
     },
@@ -1768,7 +1768,7 @@
       "v1_url": "https://nubenetes.com/v1/faq/",
       "api_url": "https://nubenetes.com/api/categories/faq.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/faq.md",
-      "resource_count": 22,
+      "resource_count": 21,
       "fresh_2025_2026_count": 0,
       "freshness": "historical",
       "top_tags": [
@@ -1854,18 +1854,18 @@
       "v1_url": "https://nubenetes.com/v1/git/",
       "api_url": "https://nubenetes.com/api/categories/git.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/git.md",
-      "resource_count": 365,
-      "fresh_2025_2026_count": 29,
+      "resource_count": 341,
+      "fresh_2025_2026_count": 57,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
-        "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
+        "[DE FACTO STANDARD]",
         "[LEGACY]",
-        "[CASE STUDY]",
         "[DRP-RESILIENCE]",
-        "[EMERGING]"
+        "[CASE STUDY]"
       ],
       "top_resources": [
         {
@@ -1921,17 +1921,18 @@
           "summary": "An agentic development environment by GitHub Next designed to orchestrate software changes using autonomous developer agents. Assists developers from specification to implementation, verification, and code generation..."
         },
         {
-          "title": "GitHub Copilot 🌟",
-          "url": "https://github.com/copilot",
-          "year": "2023",
+          "title": "levelup.gitconnected.com: GitHub may replace DockerHub",
+          "url": "https://levelup.gitconnected.com/github-may-replace-dockerhub-a5da5e547f01?gi=25c85281a862",
+          "year": "2022",
           "stars": 5,
-          "gh_stars": 0,
+          "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
+            "[ARTICLE]",
             "[DE FACTO STANDARD]"
           ],
-          "summary": "The main landing framework for GitHub Copilot's developer organization. As an AI-assisted development standard, it houses the core SDK components, extension configurations, and telemetry hooks driving modern..."
+          "summary": "Duplicate reference examining GitHub Packages versus DockerHub for container image management, emphasizing pipeline integration benefits. It highlights how unified authentication token management across source code..."
         }
       ]
     },
@@ -1944,8 +1945,8 @@
       "v1_url": "https://nubenetes.com/v1/introduction/",
       "api_url": "https://nubenetes.com/api/categories/introduction.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/introduction.md",
-      "resource_count": 229,
-      "fresh_2025_2026_count": 1,
+      "resource_count": 227,
+      "fresh_2025_2026_count": 5,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -1955,7 +1956,7 @@
         "[GUIDE]",
         "[DRP-RESILIENCE]",
         "[HYPERVISOR]",
-        "[CASE STUDY]"
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -2036,18 +2037,18 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes.md",
-      "resource_count": 668,
-      "fresh_2025_2026_count": 92,
+      "resource_count": 674,
+      "fresh_2025_2026_count": 116,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
-        "[CASE STUDY]",
-        "[HYPERVISOR]"
+        "[CASE STUDY]"
       ],
       "top_resources": [
         {
@@ -2077,6 +2078,19 @@
           "summary": "Complete directory of supported Kubernetes API client libraries (Python, Go, Java, JavaScript, etc.). Details patterns for programmatic service discovery, controller building, and custom automation direct from..."
         },
         {
+          "title": "cncf.io: Certified Kubernetes Application Developer (CKAD)",
+          "url": "https://www.cncf.io/training/certification/ckad",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Official CNCF training and certification page for the Certified Kubernetes Application Developer (CKAD) program. Validates a developer's hands-on ability to build, configure, expose, and troubleshoot cloud-native..."
+        },
+        {
           "title": "Crossplane",
           "url": "https://nubenetes.com/crossplane",
           "year": "2026",
@@ -2101,19 +2115,6 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "Deep-dive architecture portal on Helm, the package manager for Kubernetes. Focuses on structuring dry templates, lifecycle hooks, chart dependencies, release versioning, and secure variables management inside GitOps..."
-        },
-        {
-          "title": "Kubernetes Storage - Volumes",
-          "url": "https://nubenetes.com/kubernetes-storage/#kubernetes-volumes",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Detailed catalog explaining stateful execution patterns inside Kubernetes. Focuses on lifecycle dynamics of Ephemeral, Persistent (PV), and PersistentVolumeClaims (PVC), alongside container storage interfaces (CSI)..."
         }
       ]
     },
@@ -2127,14 +2128,14 @@
       "api_url": "https://nubenetes.com/api/categories/linux.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/linux.md",
       "resource_count": 202,
-      "fresh_2025_2026_count": 68,
+      "fresh_2025_2026_count": 72,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[ENTERPRISE-STABLE]",
-        "[DE FACTO STANDARD]",
         "[EMERGING]",
+        "[DE FACTO STANDARD]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
         "[SOVEREIGN-EU]"
@@ -2217,13 +2218,14 @@
       "api_url": "https://nubenetes.com/api/categories/matrix-table.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/matrix-table.md",
       "resource_count": 4,
-      "fresh_2025_2026_count": 0,
-      "freshness": "historical",
+      "fresh_2025_2026_count": 1,
+      "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[SOVEREIGN-EU]",
         "[DE FACTO STANDARD]",
-        "[MCP]"
+        "[EMERGING]",
+        "[MCP]",
+        "[SOVEREIGN-EU]"
       ],
       "top_resources": [
         {
@@ -2241,17 +2243,16 @@
         },
         {
           "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
-          "url": "https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget",
-          "year": "N/A",
-          "stars": 1,
+          "url": "https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589",
+          "year": "2026",
+          "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[COMMUNITY-TOOL]",
-            "[SOVEREIGN-EU]"
+            "[EMERGING]"
           ],
-          "summary": "Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps..."
+          "summary": "The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary..."
         },
         {
           "title": "Learnk8s: Comparison of Kubernetes Managed Services 🌟",
@@ -2382,12 +2383,13 @@
       "v1_url": "https://nubenetes.com/v1/chaos-engineering/",
       "api_url": "https://nubenetes.com/api/categories/chaos-engineering.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/chaos-engineering.md",
-      "resource_count": 34,
-      "fresh_2025_2026_count": 4,
+      "resource_count": 35,
+      "fresh_2025_2026_count": 6,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[DRP-RESILIENCE]"
       ],
       "top_resources": [
@@ -2467,7 +2469,7 @@
       "v1_url": "https://nubenetes.com/v1/developerportals/",
       "api_url": "https://nubenetes.com/api/categories/developerportals.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/developerportals.md",
-      "resource_count": 81,
+      "resource_count": 78,
       "fresh_2025_2026_count": 44,
       "freshness": "active",
       "top_tags": [
@@ -2475,10 +2477,10 @@
         "[EMERGING]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]",
         "[CASE STUDY]",
-        "[LEGACY]"
+        "[LLM]"
       ],
       "top_resources": [
         {
@@ -2558,16 +2560,16 @@
       "v1_url": "https://nubenetes.com/v1/devops-tools/",
       "api_url": "https://nubenetes.com/api/categories/devops-tools.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devops-tools.md",
-      "resource_count": 37,
+      "resource_count": 39,
       "fresh_2025_2026_count": 22,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[EMERGING]",
-        "[GUIDE]",
+        "[ENTERPRISE-STABLE]",
         "[LEGACY]",
+        "[CASE STUDY]",
         "[DRP-RESILIENCE]",
         "[GPU]"
       ],
@@ -2649,17 +2651,17 @@
       "v1_url": "https://nubenetes.com/v1/devops/",
       "api_url": "https://nubenetes.com/api/categories/devops.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devops.md",
-      "resource_count": 235,
-      "fresh_2025_2026_count": 46,
+      "resource_count": 234,
+      "fresh_2025_2026_count": 54,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
+        "[EMERGING]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[GUIDE]",
-        "[SOVEREIGN-EU]",
         "[CASE STUDY]"
       ],
       "top_resources": [
@@ -2739,7 +2741,7 @@
       "v1_url": "https://nubenetes.com/v1/grafana/",
       "api_url": "https://nubenetes.com/api/categories/grafana.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/grafana.md",
-      "resource_count": 48,
+      "resource_count": 46,
       "fresh_2025_2026_count": 8,
       "freshness": "active",
       "top_tags": [
@@ -2826,17 +2828,17 @@
       "v1_url": "https://nubenetes.com/v1/monitoring/",
       "api_url": "https://nubenetes.com/api/categories/monitoring.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/monitoring.md",
-      "resource_count": 185,
-      "fresh_2025_2026_count": 32,
+      "resource_count": 184,
+      "fresh_2025_2026_count": 39,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
-        "[LEGACY]",
-        "[GUIDE]",
-        "[ENTERPRISE-STABLE]",
-        "[EBPF]",
         "[EMERGING]",
+        "[LEGACY]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[EBPF]",
         "[LLM]"
       ],
       "top_resources": [
@@ -2916,14 +2918,15 @@
       "v1_url": "https://nubenetes.com/v1/performance-testing-with-jenkins-and-jmeter/",
       "api_url": "https://nubenetes.com/api/categories/performance-testing-with-jenkins-and-jmeter.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/performance-testing-with-jenkins-and-jmeter.md",
-      "resource_count": 45,
-      "fresh_2025_2026_count": 8,
+      "resource_count": 50,
+      "fresh_2025_2026_count": 11,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[GUIDE]",
+        "[EMERGING]",
         "[LEGACY]"
       ],
       "top_resources": [
@@ -3003,17 +3006,18 @@
       "v1_url": "https://nubenetes.com/v1/project-management-methodology/",
       "api_url": "https://nubenetes.com/api/categories/project-management-methodology.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/project-management-methodology.md",
-      "resource_count": 91,
-      "fresh_2025_2026_count": 0,
-      "freshness": "historical",
+      "resource_count": 88,
+      "fresh_2025_2026_count": 1,
+      "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
+        "[LEGACY]",
         "[SOVEREIGN-EU]",
-        "[LEGACY]"
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -3180,8 +3184,8 @@
       "v1_url": "https://nubenetes.com/v1/prometheus/",
       "api_url": "https://nubenetes.com/api/categories/prometheus.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/prometheus.md",
-      "resource_count": 140,
-      "fresh_2025_2026_count": 40,
+      "resource_count": 141,
+      "fresh_2025_2026_count": 42,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -3190,8 +3194,8 @@
         "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[CASE STUDY]",
-        "[GPU]",
-        "[GUIDE]"
+        "[DRP-RESILIENCE]",
+        "[GPU]"
       ],
       "top_resources": [
         {
@@ -3221,17 +3225,17 @@
           "summary": "The official documentation gateway to Apache Maven, the foundational software project management and comprehension tool. Standardizes Java project build lifecycles through declarative Project Object Model (POM) XML..."
         },
         {
-          "title": "OpenTelemetry Collector",
-          "url": "https://github.com/open-telemetry/opentelemetry-collector",
+          "title": "Telegraf Prometheus Output Plugin",
+          "url": "https://github.com/influxdata/telegraf/tree/master/plugins/outputs/prometheus_client",
           "year": "2026",
           "stars": 5,
-          "gh_stars": 7132,
-          "gh_license": "Apache-2.0",
+          "gh_stars": 17891,
+          "gh_license": "MIT",
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]"
           ],
-          "summary": "A high-performance processing engine capable of receiving, parsing, filtering, and routing traces, metrics, and logs across vendor-agnostic infrastructure. Serves as the central data pipeline component in modern..."
+          "summary": "Source code and implementation guide for Telegraf's Prometheus output integration. Allows standard push-based collection architectures to export telemetry data via a pull-based scraping API."
         },
         {
           "title": "blog.devops.dev: How to Monitor your Application using Prometheus 🌟",
@@ -3278,11 +3282,11 @@
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[LEGACY]",
         "[AGENTIC-QA]",
         "[AUTOMATED-TESTING]",
-        "[CASE STUDY]",
-        "[DRP-RESILIENCE]"
+        "[CASE STUDY]"
       ],
       "top_resources": [
         {
@@ -3361,13 +3365,13 @@
       "v1_url": "https://nubenetes.com/v1/scaffolding/",
       "api_url": "https://nubenetes.com/api/categories/scaffolding.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/scaffolding.md",
-      "resource_count": 9,
+      "resource_count": 10,
       "fresh_2025_2026_count": 4,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]"
+        "[ENTERPRISE-STABLE]",
+        "[DE FACTO STANDARD]"
       ],
       "top_resources": [
         {
@@ -3397,6 +3401,19 @@
           "summary": "Google's Skaffold remains an industry-leading workflow engine that orchestrates code building, artifact pushing, and target deployment steps. It features smart caching, file sync capability, and multi-profile..."
         },
         {
+          "title": "docker.com: Kubernetes in Production Environments",
+          "url": "https://www.docker.com/blog",
+          "year": "2020",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[ENTERPRISE-STABLE]"
+          ],
+          "summary": "Curator Insight outlines production orchestration methodologies. Live Grounding reviews security boundary configuration, container lifecycle tracking, and host performance balancing. Best suited for teams mapping..."
+        },
+        {
           "title": "Google Cloud Code",
           "url": "https://cloud.google.com/code",
           "year": "2025",
@@ -3421,19 +3438,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Comparative architectural overview of Maven and Gradle. Outlines declarative XML configurations versus programmatic Groovy/Kotlin Gradle DSL scripts, analyzing cache efficiency, parallel build runtimes, and..."
-        },
-        {
-          "title": "jhipster",
-          "url": "https://www.jhipster.tech",
-          "year": "2024",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "A prominent development platform used to generate, develop, and deploy full-stack web applications and microservice architectures. Combines Spring Boot with modern front-end frameworks (Angular/React/Vue) and..."
         }
       ]
     },
@@ -3446,18 +3450,18 @@
       "v1_url": "https://nubenetes.com/v1/sre/",
       "api_url": "https://nubenetes.com/api/categories/sre.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/sre.md",
-      "resource_count": 58,
+      "resource_count": 56,
       "fresh_2025_2026_count": 11,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[EMERGING]",
-        "[SRE]",
+        "[ENTERPRISE-STABLE]",
         "[AI-INFRASTRUCTURE]",
         "[AIOPS]",
-        "[AZURE]"
+        "[DIAGNOSTICS]",
+        "[GPU]"
       ],
       "top_resources": [
         {
@@ -3500,23 +3504,6 @@
           "summary": "The vendor-agnostic OpenSLO specification defines standard YAML schemas for declaring SLOs, SLIs, and error budgets. In 2026, it remains the standard for orchestrating declarative system health models inside GitOps..."
         },
         {
-          "title": "GitHub availability report: September 2026",
-          "url": "https://github.blog/news-insights/company-news/github-availability-report-september-2026",
-          "year": "2026",
-          "stars": 4,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[AZURE]",
-            "[CASE STUDY]",
-            "[ENTERPRISE-STABLE]",
-            "[INCIDENT-MANAGEMENT]",
-            "[SRE]"
-          ],
-          "summary": "This September 2026 availability report provides a transparent post-mortem of GitHub's platform incidents, heavily focusing on their ongoing architectural migration to Azure infrastructure. From an SRE perspective,..."
-        },
-        {
           "title": "How to Check and Configure NVIDIA GPUDirect Storage for Your Platform",
           "url": "https://developer.nvidia.com/blog/how-to-check-and-configure-nvidia-gpudirect-storage-for-your-platform",
           "year": "2026",
@@ -3533,6 +3520,22 @@
             "[STORAGE]"
           ],
           "summary": "The gds-diag utility provides critical Day-2 diagnostic capabilities for validating NVIDIA GPUDirect Storage (GDS) deployments, ensuring Direct Memory Access (DMA) between NVMe storage and GPU memory successfully..."
+        },
+        {
+          "title": "How Ultrafast cut incident investigation at OpenAI from hours to minutes",
+          "url": "https://openai.com/index/openai-cut-incident-investigation",
+          "year": "2026",
+          "stars": 4,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[AIOPS]",
+            "[DE FACTO STANDARD]",
+            "[INCIDENT-RESPONSE]",
+            "[SRE]"
+          ],
+          "summary": "OpenAI's Site Reliability Engineering teams have adopted a specialized high-speed 'Ultrafast' mode within Codex to drastically reduce incident resolution times. Integrated directly into Slack orchestration channels,..."
         }
       ]
     },
@@ -3546,7 +3549,7 @@
       "api_url": "https://nubenetes.com/api/categories/test-automation-frameworks.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/test-automation-frameworks.md",
       "resource_count": 47,
-      "fresh_2025_2026_count": 1,
+      "fresh_2025_2026_count": 2,
       "freshness": "active",
       "top_tags": [
         "[GUIDE]",
@@ -3554,6 +3557,7 @@
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
+        "[EMERGING]",
         "[HYPERVISOR]"
       ],
       "top_resources": [
@@ -3723,8 +3727,8 @@
       "v1_url": "https://nubenetes.com/v1/ansible/",
       "api_url": "https://nubenetes.com/api/categories/ansible.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ansible.md",
-      "resource_count": 192,
-      "fresh_2025_2026_count": 22,
+      "resource_count": 193,
+      "fresh_2025_2026_count": 24,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -3733,8 +3737,8 @@
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
-        "[CLOUD-AI]",
-        "[HYPERVISOR]"
+        "[EMERGING]",
+        "[CLOUD-AI]"
       ],
       "top_resources": [
         {
@@ -3897,8 +3901,8 @@
       "v1_url": "https://nubenetes.com/v1/devsecops/",
       "api_url": "https://nubenetes.com/api/categories/devsecops.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devsecops.md",
-      "resource_count": 365,
-      "fresh_2025_2026_count": 113,
+      "resource_count": 358,
+      "fresh_2025_2026_count": 118,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -3954,6 +3958,19 @@
           "summary": "authentik is an open-source identity infrastructure built to provide modern Single Sign-On (SSO), Multi-Factor Authentication (MFA), and fine-grained user access rules. It integrates with Kubernetes deployments using..."
         },
         {
+          "title": "sops: Simple and flexible tool for managing secrets 🌟",
+          "url": "https://github.com/getsops/sops",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 23580,
+          "gh_license": "MPL-2.0",
+          "cncf_status": "sandbox",
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "An essential open-source tool for file-level encryption inside configuration management pipelines. SOPS supports partial file encryption for formats like YAML, JSON, and ENV, integrating natively with AWS KMS, GCP..."
+        },
+        {
           "title": "argon2-cffi",
           "url": "https://argon2-cffi.readthedocs.io/en/stable",
           "year": "2026",
@@ -3966,19 +3983,6 @@
             "[GPU]"
           ],
           "summary": "The recommended CFFI Python interface for Argon2, the winner of the Password Hashing Competition. Provides extreme resistance against CPU-intensive and GPU-based parallel hardware attack mechanisms. Excellent for..."
-        },
-        {
-          "title": "cryptography.io: scrypt (cryptography)",
-          "url": "https://cryptography.io/en/latest/hazmat/primitives/key-derivation-functions",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Implements the scrypt algorithm within Python's premier cryptography package, enabling customization of CPU, memory, and parallelization parameters. Ideal for highly customized cryptographic backends requiring..."
         }
       ]
     },
@@ -3991,7 +3995,7 @@
       "v1_url": "https://nubenetes.com/v1/iac/",
       "api_url": "https://nubenetes.com/api/categories/iac.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/iac.md",
-      "resource_count": 81,
+      "resource_count": 80,
       "fresh_2025_2026_count": 40,
       "freshness": "active",
       "top_tags": [
@@ -4000,9 +4004,9 @@
         "[GUIDE]",
         "[IAC]",
         "[TERRAFORM]",
-        "[AZURE]",
         "[EMERGING]",
-        "[DRP-RESILIENCE]"
+        "[AZURE]",
+        "[LEGACY]"
       ],
       "top_resources": [
         {
@@ -4093,8 +4097,8 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-security/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-security.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-security.md",
-      "resource_count": 209,
-      "fresh_2025_2026_count": 34,
+      "resource_count": 206,
+      "fresh_2025_2026_count": 37,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -4102,8 +4106,8 @@
         "[DE FACTO STANDARD]",
         "[LEGACY]",
         "[EBPF]",
-        "[ENTERPRISE-STABLE]",
         "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
         "[CASE STUDY]"
       ],
       "top_resources": [
@@ -4121,17 +4125,17 @@
           "summary": "Consolidated record of the cert-manager repository, automating certificate lifecycles to guarantee encrypted transport paths between internal microservice runtimes."
         },
         {
-          "title": "kube-bench 🌟",
-          "url": "https://github.com/aquasecurity/kube-bench",
-          "year": "2026",
+          "title": "kubescape",
+          "url": "https://github.com/kubescape/kubescape",
+          "year": "2025",
           "stars": 5,
-          "gh_stars": 8078,
+          "gh_stars": 11847,
           "gh_license": "Apache-2.0",
-          "cncf_status": null,
+          "cncf_status": "incubating",
           "tags": [
             "[DE FACTO STANDARD]"
           ],
-          "summary": "The industry standard tool to check whether Kubernetes clusters are deployed securely according to the Center for Internet Security (CIS) benchmarks. Can be run inside container workloads or directly on node hosts,..."
+          "summary": "An active CNCF Sandbox tool providing multi-framework configuration scanning, risk analysis, and vulnerability management. It integrates into CI/CD pipelines to ensure continuous verification of compliance frameworks..."
         },
         {
           "title": "external-secrets.io 🌟",
@@ -4147,17 +4151,17 @@
           "summary": "The industry-standard operator for syncing external secrets management services (like AWS Secrets Manager, Vault, or GCP Secret Manager) into Kubernetes Secret objects. This eliminates storing sensitive configuration..."
         },
         {
-          "title": "kubescape",
-          "url": "https://github.com/kubescape/kubescape",
-          "year": "2025",
+          "title": "kube-bench 🌟",
+          "url": "https://github.com/aquasecurity/kube-bench",
+          "year": "2026",
           "stars": 5,
-          "gh_stars": 11847,
+          "gh_stars": 8078,
           "gh_license": "Apache-2.0",
-          "cncf_status": "incubating",
+          "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]"
           ],
-          "summary": "An active CNCF Sandbox tool providing multi-framework configuration scanning, risk analysis, and vulnerability management. It integrates into CI/CD pipelines to ensure continuous verification of compliance frameworks..."
+          "summary": "The industry standard tool to check whether Kubernetes clusters are deployed securely according to the Center for Internet Security (CIS) benchmarks. Can be run inside container workloads or directly on node hosts,..."
         },
         {
           "title": "blog.cloudsecque.com: How to Improve the Security of Your Applications with Kubernetes Security Scanners",
@@ -4274,11 +4278,12 @@
       "api_url": "https://nubenetes.com/api/categories/liquibase.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/liquibase.md",
       "resource_count": 11,
-      "fresh_2025_2026_count": 1,
+      "fresh_2025_2026_count": 2,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -4295,6 +4300,19 @@
           "summary": "Open-source, web-based database schema change and collaboration tool engineered for DevOps teams and DBAs. Features GitOps-driven workflow mechanics, automated visual SQL review, and centralized security compliance..."
         },
         {
+          "title": "liquibase.org: Liquibase vs. Flyway",
+          "url": "https://www.liquibase.com/resources/whitepapers/liquibase-vs-flyway-comparison-guide",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "liquibase.org: Liquibase vs. Flyway: Curated technical resource in Liquibase."
+        },
+        {
           "title": "liquibase.org",
           "url": "https://www.liquibase.com/community",
           "year": "N/A",
@@ -4306,19 +4324,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Technical documentation and architectural reference for liquibase.org in the Liquibase ecosystem (liquibase.com)."
-        },
-        {
-          "title": "liquibase.org: Liquibase vs. Flyway",
-          "url": "https://www.liquibase.com/liquibase-vs-flyway",
-          "year": "2024",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "A detailed evaluation of the architectural trade-offs between Liquibase and Flyway. This resource explores Liquibase's multi-database abstraction layers (XML, YAML, JSON) alongside Flyway's developer-focused,..."
         },
         {
           "title": "martinfowler.com",
@@ -4443,13 +4448,13 @@
       "v1_url": "https://nubenetes.com/v1/securityascode/",
       "api_url": "https://nubenetes.com/api/categories/securityascode.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/securityascode.md",
-      "resource_count": 70,
-      "fresh_2025_2026_count": 23,
+      "resource_count": 72,
+      "fresh_2025_2026_count": 29,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
         "[EMERGING]",
+        "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[GUIDE]",
@@ -4536,8 +4541,8 @@
       "v1_url": "https://nubenetes.com/v1/terraform/",
       "api_url": "https://nubenetes.com/api/categories/terraform.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/terraform.md",
-      "resource_count": 437,
-      "fresh_2025_2026_count": 116,
+      "resource_count": 436,
+      "fresh_2025_2026_count": 123,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -4582,22 +4587,6 @@
           "summary": "The Linux Foundation / CNCF-governed open-source Infrastructure as Code tool forked from Terraform, featuring native client-side state/plan encryption, early variable/locals evaluation in backend and module source..."
         },
         {
-          "title": "bridgecrewio/checkov: Policy-as-Code Static Analysis for Terraform",
-          "url": "https://github.com/bridgecrewio/checkov",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 9127,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[IAC]",
-            "[SECURITY]",
-            "[TERRAFORM]"
-          ],
-          "summary": "Graph-based static code analysis tool for Infrastructure as Code with over 1,000 built-in CIS, NIST, and cloud security policies for Terraform, Terraform Plan JSON, Bicep, and Kubernetes."
-        },
-        {
           "title": "ALZ 2026 Masterclass: Modular Architecture and AVM Rebuild",
           "url": "https://www.youtube.com/watch?v=HjLte2SGCk0",
           "year": "2026",
@@ -4629,6 +4618,22 @@
             "[TERRAFORM]"
           ],
           "summary": "Official AWS GitHub organization hosting AWS-maintained Terraform modules, EKS Blueprints, VPC/Landing Zone accelerators, and Bedrock/AI reference architectures."
+        },
+        {
+          "title": "Azure Verified Modules (AVM) Official Portal and Specification",
+          "url": "https://azure.github.io/Azure-Verified-Modules",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[AZURE]",
+            "[DE FACTO STANDARD]",
+            "[IAC]",
+            "[TERRAFORM]"
+          ],
+          "summary": "Microsofts unified initiative consolidating official, Microsoft-maintained Bicep and Terraform modules built to Well-Architected Framework (WAF) and Cloud Adoption Framework (CAF) standards. Provides standardized..."
         }
       ]
     },
@@ -4641,13 +4646,13 @@
       "v1_url": "https://nubenetes.com/v1/GoogleCloudPlatform/",
       "api_url": "https://nubenetes.com/api/categories/GoogleCloudPlatform.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/GoogleCloudPlatform.md",
-      "resource_count": 79,
-      "fresh_2025_2026_count": 42,
+      "resource_count": 76,
+      "fresh_2025_2026_count": 39,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
         "[GUIDE]",
+        "[DE FACTO STANDARD]",
         "[CLOUD-AI]",
         "[LLM]",
         "[MCP]",
@@ -4673,53 +4678,21 @@
           "summary": "Curator Insight: Code-first open-source framework by Google for engineering deterministic and LLM-driven multi-agent systems. Live Grounding: Features native support for the Model Context Protocol (MCP), the..."
         },
         {
-          "title": "Google Cloud Vertex AI Agent Builder",
-          "url": "https://cloud.google.com/products/agent-builder",
+          "title": "Google Cloud Generative AI and Vertex AI Reference Architectures",
+          "url": "https://github.com/GoogleCloudPlatform/generative-ai",
           "year": "2026",
           "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
+          "gh_stars": 17847,
+          "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[LLM]",
-            "[MCP]"
+            "[GUIDE]",
+            "[LLM]"
           ],
-          "summary": "Curator Insight: Google Cloud's unified enterprise platform for building, grounding, and orchestrating multi-agent systems powered by Gemini and over 200 foundation models. Live Grounding: Combines the managed Vertex..."
-        },
-        {
-          "title": "Google Cloud Vertex AI and Gemini Enterprise Agent Platform",
-          "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[AI]",
-            "[CLOUD-AI]",
-            "[DE FACTO STANDARD]",
-            "[LLM]",
-            "[MCP]"
-          ],
-          "summary": "Curator Insight: Google Cloud's unified enterprise AI platform featuring Model Garden, Vertex AI Agent Builder, and the managed Agent Engine runtime. Live Grounding: Combines Google Search and enterprise data..."
-        },
-        {
-          "title": "Google Cloud Vertex AI Platform",
-          "url": "https://cloud.google.com/vertex-ai",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[CLOUD-AI]",
-            "[DE FACTO STANDARD]",
-            "[DOCUMENTATION]"
-          ],
-          "summary": "Google Cloud's flagship enterprise AI platform unifying Model Garden (offering 200+ models including Gemini, Claude, and Llama), Vertex AI Agent Builder, Ray on Vertex AI, and automated evaluation guardrails...."
+          "summary": "Curator Insight: Official Google Cloud repository of production notebooks, sample apps, and architectural workflows for Gemini on Vertex AI. Live Grounding: Covers Vertex AI Agent Engine, RAG grounding, function..."
         },
         {
           "title": "Google Cloud Well-Architected Framework — Agentic AI Perspective: Reliability",
@@ -4740,6 +4713,32 @@
             "[SRE]"
           ],
           "summary": "Curator Insight: Official Google Cloud Well-Architected Framework specification for engineering fault-tolerant, production-grade autonomous AI agents and multi-agent topologies — essential reading for Cloud..."
+        },
+        {
+          "title": "Google Cloud Buildpacks",
+          "url": "https://github.com/GoogleCloudPlatform/buildpacks",
+          "year": "2020",
+          "stars": 5,
+          "gh_stars": 1177,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "An open-source implementation of Cloud Native Buildpacks optimized for GCP runtimes. It automatically transforms source code into production-ready, secured OCI container images without requiring custom, multi-stage..."
+        },
+        {
+          "title": "github.com/GoogleCloudPlatform/k8s-config-connector: GCP Config Connector",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector",
+          "year": "2020",
+          "stars": 5,
+          "gh_stars": 1073,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Config Connector is a Kubernetes Custom Resource Definition (CRD) controller that allows operators to manage Google Cloud resources natively as if they were standard Kubernetes objects. It bridges GitOps..."
         }
       ]
     },
@@ -4935,7 +4934,7 @@
       "v1_url": "https://nubenetes.com/v1/aws-networking/",
       "api_url": "https://nubenetes.com/api/categories/aws-networking.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-networking.md",
-      "resource_count": 59,
+      "resource_count": 58,
       "fresh_2025_2026_count": 17,
       "freshness": "active",
       "top_tags": [
@@ -5138,8 +5137,8 @@
       "v1_url": "https://nubenetes.com/v1/aws-security/",
       "api_url": "https://nubenetes.com/api/categories/aws-security.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-security.md",
-      "resource_count": 89,
-      "fresh_2025_2026_count": 19,
+      "resource_count": 88,
+      "fresh_2025_2026_count": 21,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -5425,13 +5424,13 @@
       "v1_url": "https://nubenetes.com/v1/aws/",
       "api_url": "https://nubenetes.com/api/categories/aws.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws.md",
-      "resource_count": 401,
-      "fresh_2025_2026_count": 173,
+      "resource_count": 402,
+      "fresh_2025_2026_count": 176,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[ENTERPRISE-STABLE]",
         "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
         "[GUIDE]",
@@ -5451,19 +5450,6 @@
             "[LEGACY]"
           ],
           "summary": "Curator Insight identifies the open-source repository for LocalStack, the premier AWS cloud emulator. Live Grounding underscores its unparalleled adoption (>65k stars), showing it as a foundational dependency for..."
-        },
-        {
-          "title": "The Open Guide to Amazon Web Services",
-          "url": "https://github.com/open-guides/og-aws",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 36426,
-          "gh_license": "CC-BY-4.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A massive, crowd-sourced encyclopedia offering highly critical, unvarnished technical reference material for AWS services. Distinct from official docs, it focuses on real-world engineering constraints, pricing..."
         },
         {
           "title": "Floci - An AWS Local Emulator Alternative",
@@ -5511,6 +5497,24 @@
             "[MCP]"
           ],
           "summary": "Curator Insight: AWS's flagship enterprise platform for deploying, governing, and scaling autonomous AI agents in production without managing cluster infrastructure. Live Grounding: Features MicroVM-isolated..."
+        },
+        {
+          "title": "Amazon SageMaker AI (HyperPod and Managed MLOps)",
+          "url": "https://aws.amazon.com/sagemaker/ai",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[CLOUD-AI]",
+            "[DE FACTO STANDARD]",
+            "[DRP-RESILIENCE]",
+            "[GPU]",
+            "[LLM]",
+            "[MLOPS]"
+          ],
+          "summary": "Curator Insight: AWS's managed machine learning and foundation model development platform featuring Amazon SageMaker HyperPod with native Amazon EKS orchestration. Live Grounding: Automates fault-tolerant distributed..."
         }
       ]
     },
@@ -5524,14 +5528,14 @@
       "api_url": "https://nubenetes.com/api/categories/azure.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/azure.md",
       "resource_count": 415,
-      "fresh_2025_2026_count": 134,
+      "fresh_2025_2026_count": 143,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[GUIDE]",
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]",
+        "[ENTERPRISE-STABLE]",
         "[EMERGING]",
         "[DRP-RESILIENCE]",
         "[CLOUD-AI]"
@@ -5567,22 +5571,6 @@
           "summary": "The official open-source repository for winget-cli, Microsoft's Windows Package Manager. Standardizes command-line app deployment, installation, dependency discovery, and workspace updates."
         },
         {
-          "title": "Azure AI Foundry Agent Service",
-          "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[AI]",
-            "[CLOUD-AI]",
-            "[DE FACTO STANDARD]",
-            "[MCP]"
-          ],
-          "summary": "Curator Insight: Fully managed enterprise runtime for building, deploying, and scaling stateful multi-agent workflows on Azure. Live Grounding: Provides server-side thread and memory persistence, native Model Context..."
-        },
-        {
           "title": "Azure AI Foundry Architecture and Documentation",
           "url": "https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry",
           "year": "2026",
@@ -5614,6 +5602,19 @@
             "[TERRAFORM]"
           ],
           "summary": "Microsofts unified initiative consolidating official, Microsoft-maintained Bicep and Terraform modules built to Well-Architected Framework (WAF) and Cloud Adoption Framework (CAF) standards. Provides standardized..."
+        },
+        {
+          "title": "azurearcjumpstart.io",
+          "url": "https://jumpstart.azure.com",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "The comprehensive Azure Arc Jumpstart portal, providing automated, hands-on sandbox scenarios for Arc-enabled infrastructure. It facilitates instant provisioning of hybrid Kubernetes, servers, and data services..."
         }
       ]
     },
@@ -5715,7 +5716,7 @@
       "v1_url": "https://nubenetes.com/v1/digitalocean/",
       "api_url": "https://nubenetes.com/api/categories/digitalocean.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/digitalocean.md",
-      "resource_count": 14,
+      "resource_count": 12,
       "fresh_2025_2026_count": 6,
       "freshness": "active",
       "top_tags": [
@@ -5922,14 +5923,14 @@
       "api_url": "https://nubenetes.com/api/categories/ibm_cloud.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ibm_cloud.md",
       "resource_count": 15,
-      "fresh_2025_2026_count": 4,
+      "fresh_2025_2026_count": 6,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[DRP-RESILIENCE]",
-        "[HYPERVISOR]",
-        "[LEGACY]"
+        "[HYPERVISOR]"
       ],
       "top_resources": [
         {
@@ -5985,18 +5986,17 @@
           "summary": "The project portal for Open Liberty, IBM's open-source, highly modular Java runtime designed for microservices and cloud-native applications. Live Grounding highlights its performance, dynamic reloading capabilities,..."
         },
         {
-          "title": "xataka.com: IBM se multiplica: la IBM de siempre mantiene el foco en la nube, pero crea una nueva empresa para los servicios de red gestionados 🌟",
-          "url": "https://www.xataka.com/pro/ibm-se-parte-dos-109-anos-despues-nube-da-dinero-que-se-creara-empresa-centrada-ella",
-          "year": "2020",
+          "title": "github.com/IBM/CP4MCM-SDK : Business Partner App Integration with IBM MCM",
+          "url": "https://github.com/IBM-Labs/CP4MCM-SDK",
+          "year": "2026",
           "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[COMMUNITY-TOOL]",
-            "[DRP-RESILIENCE]"
+            "[EMERGING]"
           ],
-          "summary": "A Spanish-language news analysis explaining IBM's historical split that spun off Kyndryl to focus IBM squarely on Hybrid Cloud and AI. Live Grounding verifies this corporate reorganization succeeded in clarifying..."
+          "summary": "Repo to hold and manage documentation and samples for the CloudPak for MCM components. Integrating business partner apps into IBM Cloud Pak for Multicloud Management (MCM) can be mutually beneficial to both parties...."
         }
       ]
     },
@@ -6009,8 +6009,8 @@
       "v1_url": "https://nubenetes.com/v1/managed-kubernetes-in-public-cloud/",
       "api_url": "https://nubenetes.com/api/categories/managed-kubernetes-in-public-cloud.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/managed-kubernetes-in-public-cloud.md",
-      "resource_count": 253,
-      "fresh_2025_2026_count": 26,
+      "resource_count": 250,
+      "fresh_2025_2026_count": 30,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -6020,7 +6020,7 @@
         "[ENTERPRISE-STABLE]",
         "[CASE STUDY]",
         "[EBPF]",
-        "[GPU]"
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -6190,19 +6190,32 @@
       "v1_url": "https://nubenetes.com/v1/public-cloud-solutions/",
       "api_url": "https://nubenetes.com/api/categories/public-cloud-solutions.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/public-cloud-solutions.md",
-      "resource_count": 37,
-      "fresh_2025_2026_count": 33,
+      "resource_count": 36,
+      "fresh_2025_2026_count": 32,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[CASE STUDY]",
-        "[DRP-RESILIENCE]",
-        "[LEGACY]",
+        "[EMERGING]",
         "[SOVEREIGN-EU]",
-        "[EMERGING]"
+        "[DRP-RESILIENCE]",
+        "[LEGACY]"
       ],
       "top_resources": [
+        {
+          "title": "digitalisationworld.com: Multicloud: Two truths and a lie",
+          "url": "https://digitalinfrastructure.news/blogs/4466-multicloud-two-truths-and-a-lie",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "digitalisationworld.com: Multicloud: Two truths and a lie: Curated technical resource in Public Cloud Solutions."
+        },
         {
           "title": "faun.pub: Multi-Cloud is NOT the solution to the next AWS outage",
           "url": "https://faun.pub/multi-cloud-is-not-the-solution-to-the-next-aws-outage-bb41c0b14573?gi=6446b11d8a3d",
@@ -6257,20 +6270,6 @@
             "[GUIDE]"
           ],
           "summary": "A detailed technical review comparing native CLI tools, IDE plugins, CI/CD runtimes, and Infrastructure as Code integrations across AWS, Azure, and GCP. It provides architects with insights into developer velocity...."
-        },
-        {
-          "title": "acloudguru.com: Cloud security comparison: AWS vs. Azure vs. GCP",
-          "url": "https://www.pluralsight.com/resources/blog/cloud/cloud-security-comparison-aws-vs-azure-vs-gcp",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]",
-            "[GUIDE]"
-          ],
-          "summary": "An analytical breakdown evaluating the native security architectures of AWS, Azure, and Google Cloud. It details default encryption mechanisms, fine-grained access management (IAM), and compliance frameworks. Live..."
         }
       ]
     },
@@ -6455,7 +6454,7 @@
         },
         {
           "title": "Bleu Trusted Cloud (Capgemini and Orange)",
-          "url": "https://www.bleucloud.fr/en",
+          "url": "https://www.bleucloud.fr/engagements-rse",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -7013,7 +7012,7 @@
         },
         {
           "title": "Alhambra IT Sovereign Cloud and Security",
-          "url": "https://alhambrait.com/en",
+          "url": "https://www.alhambrait.com/encuentro-ia-organizaciones",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -7259,8 +7258,8 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-workloads-stack/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-workloads-stack.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-workloads-stack.md",
-      "resource_count": 14,
-      "fresh_2025_2026_count": 14,
+      "resource_count": 15,
+      "fresh_2025_2026_count": 15,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -7404,7 +7403,7 @@
         },
         {
           "title": "Bleu Trusted Cloud (Capgemini and Orange)",
-          "url": "https://www.bleucloud.fr/en",
+          "url": "https://www.bleucloud.fr/engagements-rse",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -7418,7 +7417,7 @@
         },
         {
           "title": "CCN-CERT Esquema Nacional de Seguridad (ENS)",
-          "url": "https://ens.ccn.cni.es/en",
+          "url": "https://ens.ccn.cni.es/en/home",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -7431,7 +7430,7 @@
         },
         {
           "title": "CISPE: Cloud Infrastructure Services Providers in Europe",
-          "url": "https://cispe.cloud",
+          "url": "https://www.cispe.cloud",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -7498,7 +7497,7 @@
         },
         {
           "title": "GMO Internet Group: Japanese Sovereign GPU Cloud",
-          "url": "https://www.gmo.jp/en",
+          "url": "https://group.gmo/en",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -7526,7 +7525,7 @@
         },
         {
           "title": "Macquarie Data Centres Sovereign AI Campuses (Australia)",
-          "url": "https://macquariedatacentres.com",
+          "url": "https://www.macquariedatacentres.com",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -7548,8 +7547,8 @@
       "v1_url": "https://nubenetes.com/v1/neoclouds-architecture-stack/",
       "api_url": "https://nubenetes.com/api/categories/neoclouds-architecture-stack.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds-architecture-stack.md",
-      "resource_count": 25,
-      "fresh_2025_2026_count": 25,
+      "resource_count": 24,
+      "fresh_2025_2026_count": 24,
       "freshness": "active",
       "top_tags": [
         "[GPU]",
@@ -7649,8 +7648,8 @@
       "v1_url": "https://nubenetes.com/v1/neoclouds-europe/",
       "api_url": "https://nubenetes.com/api/categories/neoclouds-europe.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds-europe.md",
-      "resource_count": 30,
-      "fresh_2025_2026_count": 30,
+      "resource_count": 28,
+      "fresh_2025_2026_count": 28,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -7674,21 +7673,6 @@
             "[SOVEREIGN-EU]"
           ],
           "summary": "Italy's flagship cloud and trust-services provider operating Tier IV hyper-efficient campuses near Milan (Ponte San Pietro) and Rome with Italian ACN QC3 and AI3 sovereign qualifications for public administration and..."
-        },
-        {
-          "title": "atNorth Nordic High-Density AI Data Centers",
-          "url": "https://atnorth.com",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[NEOCLOUD]",
-            "[SOVEREIGN-EU]"
-          ],
-          "summary": "Pan-Nordic Neocloud-ready AI data center platform across Iceland, Sweden, Finland, and Denmark delivering hydroelectric liquid cooling and PUE below 1.2."
         },
         {
           "title": "BSC MareNostrum 5 and Barcelona AI Factory",
@@ -7735,6 +7719,20 @@
             "[SOVEREIGN-EU]"
           ],
           "summary": "Dresden-based German sovereign OpenStack cloud and direct hot-water liquid-cooled AI compute operator designed for ultra-low PUE heat reuse and zero hyperscaler lock-in."
+        },
+        {
+          "title": "CSCS Alps Supercomputer (Lugano Switzerland)",
+          "url": "https://www.cscs.ch/computers/alps",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[GPU]"
+          ],
+          "summary": "Swiss National Supercomputing Centre flagship NVIDIA Grace Hopper (GH200) system powering sovereign Swiss climate, biomedical, and open-weight AI research (Swiss AI Initiative)."
         }
       ]
     },
@@ -7910,7 +7908,7 @@
         },
         {
           "title": "Cirion Technologies LatAm Fiber and Cloud DCs",
-          "url": "https://www.ciriontechnologies.com",
+          "url": "https://www.ciriontechnologies.com/en",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -8124,8 +8122,8 @@
       "v1_url": "https://nubenetes.com/v1/neoclouds/",
       "api_url": "https://nubenetes.com/api/categories/neoclouds.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds.md",
-      "resource_count": 24,
-      "fresh_2025_2026_count": 24,
+      "resource_count": 23,
+      "fresh_2025_2026_count": 23,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -8224,7 +8222,7 @@
       "api_url": "https://nubenetes.com/api/categories/caching.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/caching.md",
       "resource_count": 35,
-      "fresh_2025_2026_count": 7,
+      "fresh_2025_2026_count": 8,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -8234,7 +8232,7 @@
         "[CACHING]",
         "[CDN]",
         "[EDGE-COMPUTING]",
-        "[GUIDE]"
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -8432,7 +8430,7 @@
       "v1_url": "https://nubenetes.com/v1/istio/",
       "api_url": "https://nubenetes.com/api/categories/istio.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/istio.md",
-      "resource_count": 64,
+      "resource_count": 62,
       "fresh_2025_2026_count": 11,
       "freshness": "active",
       "top_tags": [
@@ -8527,8 +8525,8 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-networking/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-networking.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-networking.md",
-      "resource_count": 146,
-      "fresh_2025_2026_count": 27,
+      "resource_count": 150,
+      "fresh_2025_2026_count": 32,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -8536,8 +8534,8 @@
         "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[EBPF]",
-        "[CASE STUDY]",
         "[EMERGING]",
+        "[CASE STUDY]",
         "[DRP-RESILIENCE]"
       ],
       "top_resources": [
@@ -8553,6 +8551,20 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "The foundational GitHub organization hosting the official CNI specification, runtime engines, and core plugin binaries that drive the cloud-native ecosystem."
+        },
+        {
+          "title": "Project Calico 🌟",
+          "url": "https://www.tigera.io/project-calico",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[EBPF]"
+          ],
+          "summary": "Curator Insight flags Calico as an industry-standard networking engine. Live Grounding reviews its implementation of eBPF and standard Linux iptables routing schemes to enforce high-performance network security. It..."
         },
         {
           "title": "Application Gateway for Containers with AKS Overlay Networking and VNet Flow Logs",
@@ -8592,20 +8604,6 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "An expansive, community-maintained comparison spreadsheet detailing the feature matrices, protocol supports, dynamic reloading behaviors, and ecosystem integrations of various Ingress Controllers. Live Grounding..."
-        },
-        {
-          "title": "home.robusta.dev: The ultimate guide to Kubernetes Services, LoadBalancers, and Ingress 🌟🌟🌟",
-          "url": "https://home.robusta.dev/blog/kubernetes-service-vs-loadbalancer-vs-ingress",
-          "year": "2022",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[GUIDE]"
-          ],
-          "summary": "A visual, high-impact guide illuminating structural boundaries and usage paradigms across ClusterIP, NodePort, LoadBalancer, and Ingress. Translates complex routing definitions into clear deployment rules of thumb to..."
         }
       ]
     },
@@ -8705,17 +8703,17 @@
       "v1_url": "https://nubenetes.com/v1/servicemesh/",
       "api_url": "https://nubenetes.com/api/categories/servicemesh.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/servicemesh.md",
-      "resource_count": 69,
-      "fresh_2025_2026_count": 11,
+      "resource_count": 68,
+      "fresh_2025_2026_count": 14,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[LEGACY]",
         "[EBPF]",
         "[GUIDE]",
-        "[EMERGING]",
         "[SERVICE-MESH]"
       ],
       "top_resources": [
@@ -8797,8 +8795,8 @@
       "v1_url": "https://nubenetes.com/v1/web-servers/",
       "api_url": "https://nubenetes.com/api/categories/web-servers.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/web-servers.md",
-      "resource_count": 21,
-      "fresh_2025_2026_count": 6,
+      "resource_count": 22,
+      "fresh_2025_2026_count": 7,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -8807,6 +8805,19 @@
         "[LEGACY]"
       ],
       "top_resources": [
+        {
+          "title": "Koa.js",
+          "url": "https://koajs.com",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "*(Related to web-servers topic)*"
+        },
         {
           "title": "Apache Reverse Proxy for Jenkins",
           "url": "https://github.com/nubenetes/apache-reverse-proxy-jenkins",
@@ -8858,19 +8869,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Official engineering handbook illustrating the deployment and configuration of the Apache HTTP Server as a reverse proxy. Details mod_proxy directives, buffer limits, and load-balancer grouping policies."
-        },
-        {
-          "title": "HAProxy",
-          "url": "https://www.haproxy.org",
-          "year": "2025",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "HAProxy is an industry-standard, high-performance TCP/HTTP load balancer and proxy. It is widely praised for its raw event-driven architecture, rich session routing mechanisms, security structures, and efficiency."
         }
       ]
     },
@@ -8884,7 +8882,7 @@
       "api_url": "https://nubenetes.com/api/categories/container-managers.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/container-managers.md",
       "resource_count": 78,
-      "fresh_2025_2026_count": 11,
+      "fresh_2025_2026_count": 12,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -8893,6 +8891,7 @@
         "[GUIDE]",
         "[HYPERVISOR]",
         "[SOVEREIGN-EU]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
@@ -8972,18 +8971,18 @@
       "v1_url": "https://nubenetes.com/v1/docker/",
       "api_url": "https://nubenetes.com/api/categories/docker.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/docker.md",
-      "resource_count": 181,
-      "fresh_2025_2026_count": 55,
+      "resource_count": 183,
+      "fresh_2025_2026_count": 65,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
-        "[LEGACY]",
+        "[EMERGING]",
         "[DRP-RESILIENCE]",
-        "[HYPERVISOR]",
-        "[EMERGING]"
+        "[LEGACY]",
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]"
       ],
       "top_resources": [
         {
@@ -9062,7 +9061,7 @@
       "v1_url": "https://nubenetes.com/v1/helm/",
       "api_url": "https://nubenetes.com/api/categories/helm.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/helm.md",
-      "resource_count": 99,
+      "resource_count": 97,
       "fresh_2025_2026_count": 27,
       "freshness": "active",
       "top_tags": [
@@ -9151,7 +9150,7 @@
       "api_url": "https://nubenetes.com/api/categories/kubectl-commands.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubectl-commands.md",
       "resource_count": 38,
-      "fresh_2025_2026_count": 14,
+      "fresh_2025_2026_count": 15,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -9159,6 +9158,7 @@
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
+        "[EMERGING]",
         "[GUIDE]",
         "[HYPERVISOR]"
       ],
@@ -9240,16 +9240,16 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-alternatives/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-alternatives.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-alternatives.md",
-      "resource_count": 39,
-      "fresh_2025_2026_count": 10,
+      "resource_count": 40,
+      "fresh_2025_2026_count": 13,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[LEGACY]",
         "[ENTERPRISE-STABLE]",
-        "[LLM]",
-        "[SOVEREIGN-EU]"
+        "[LLM]"
       ],
       "top_resources": [
         {
@@ -9329,8 +9329,8 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-autoscaling/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-autoscaling.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-autoscaling.md",
-      "resource_count": 67,
-      "fresh_2025_2026_count": 9,
+      "resource_count": 68,
+      "fresh_2025_2026_count": 11,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -9423,34 +9423,20 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-backup-migrations/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-backup-migrations.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-backup-migrations.md",
-      "resource_count": 41,
-      "fresh_2025_2026_count": 14,
+      "resource_count": 42,
+      "fresh_2025_2026_count": 15,
       "freshness": "active",
       "top_tags": [
         "[ENTERPRISE-STABLE]",
         "[COMMUNITY-TOOL]",
         "[DRP-RESILIENCE]",
-        "[DE FACTO STANDARD]",
-        "[LEGACY]",
         "[EMERGING]",
+        "[LEGACY]",
+        "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[HYPERVISOR]"
       ],
       "top_resources": [
-        {
-          "title": "Kasten",
-          "url": "https://www.veeam.com/products/cloud/kubernetes-data-protection.html",
-          "year": "2025",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[DRP-RESILIENCE]"
-          ],
-          "summary": "Kasten K10 by Veeam is the preeminent data protection and disaster recovery platform built natively for Kubernetes. Simplifies metadata protection, block-level persistent backup, and migration via direct cloud..."
-        },
         {
           "title": "github.com/vmware-tanzu/velero",
           "url": "https://github.com/velero-io/velero",
@@ -9492,6 +9478,19 @@
           "summary": "A critical technical discussion dealing with manual scheduling, evacuation, and relocation patterns for Longhorn storage replicas. Serves as an operational guide for maintaining state synchronization across..."
         },
         {
+          "title": "PX-Backup",
+          "url": "https://portworx.com/products/portworx-backup",
+          "year": "2026",
+          "stars": 4,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[ENTERPRISE-STABLE]"
+          ],
+          "summary": "Curator Insight presents a dedicated backup manager for stateful pods. Live Grounding validates PX-Backup's ability to offer application-consistent backups, multi-cloud cross-cluster migrations, and instantaneous..."
+        },
+        {
           "title": "Bacula Enterprise for OpenShift and Kubernetes 🌟",
           "url": "https://www.baculasystems.com",
           "year": "2025",
@@ -9515,16 +9514,16 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-based-devel/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-based-devel.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-based-devel.md",
-      "resource_count": 81,
-      "fresh_2025_2026_count": 23,
+      "resource_count": 80,
+      "fresh_2025_2026_count": 25,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
-        "[GUIDE]",
-        "[DE FACTO STANDARD]",
         "[EMERGING]",
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
         "[MCP]",
         "[KUBERNETES]"
       ],
@@ -9698,7 +9697,7 @@
       "api_url": "https://nubenetes.com/api/categories/kubernetes-client-libraries.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-client-libraries.md",
       "resource_count": 36,
-      "fresh_2025_2026_count": 12,
+      "fresh_2025_2026_count": 13,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -9706,22 +9705,10 @@
         "[GUIDE]",
         "[LEGACY]",
         "[ENTERPRISE-STABLE]",
-        "[CASE STUDY]"
+        "[CASE STUDY]",
+        "[EMERGING]"
       ],
       "top_resources": [
-        {
-          "title": "cdk8s",
-          "url": "https://github.com/cdk8s-team/cdk8s",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 4823,
-          "gh_license": "Apache-2.0",
-          "cncf_status": "sandbox",
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "The GitHub repository containing the core source code for CDK8s. It allows developers to model Kubernetes resources as structured code in TypeScript, Python, Java, or Go. It features full support for custom-generated..."
-        },
         {
           "title": "itnext.io: Difference between Fabric8 and Official Kubernetes Java Client 🌟",
           "url": "https://itnext.io/difference-between-fabric8-and-official-kubernetes-java-client-3e0a994fd4af?gi=a8678db6e2d6",
@@ -9748,6 +9735,19 @@
             "[GUIDE]"
           ],
           "summary": "This tutorial explores the Java Operator SDK, providing a walkthrough for building custom Kubernetes controllers and operators using Java and the Fabric8 client. It highlights event-driven reconciliation loops,..."
+        },
+        {
+          "title": "cdk8s",
+          "url": "https://github.com/cdk8s-team/cdk8s",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 4823,
+          "gh_license": "Apache-2.0",
+          "cncf_status": "sandbox",
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "The GitHub repository containing the core source code for CDK8s. It allows developers to model Kubernetes resources as structured code in TypeScript, Python, Java, or Go. It features full support for custom-generated..."
         },
         {
           "title": "kubernetes/client-go: Go client for Kubernetes 🌟",
@@ -9786,16 +9786,16 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-monitoring/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-monitoring.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-monitoring.md",
-      "resource_count": 78,
-      "fresh_2025_2026_count": 14,
+      "resource_count": 79,
+      "fresh_2025_2026_count": 16,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[EBPF]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[GPU]",
         "[METRICS]"
       ],
@@ -9855,17 +9855,18 @@
           "summary": "A detailed technical tutorial on deploying OpenTelemetry collectors for centralized cluster monitoring and distributed tracing across microservices. It highlights the architectural shift from legacy agent silos to..."
         },
         {
-          "title": "blog.devops.dev: Prometheus metrics within Kubernetes — an aerial view | Joseph Esrig",
-          "url": "https://blog.devops.dev/prometheus-metrics-within-kubernetes-an-ariel-view-d1d3b7d75418?gi=6a64384376a4",
-          "year": "2022",
+          "title": "kubeshark.co",
+          "url": "https://erp.immo-pop.com",
+          "year": "N/A",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[EBPF]"
           ],
-          "summary": "This architectural overview examines Prometheus metrics collection within Kubernetes clusters, covering ServiceMonitors, PodMonitors, and scraping topologies via the Prometheus Operator. It details how time-series..."
+          "summary": "Examines real-time API traffic visualization and packet inspection inside Kubernetes clusters using modern diagnostic tools. The tool functions as an in-cluster packet analyzer, leveraging lightweight daemon sets to..."
         }
       ]
     },
@@ -9878,16 +9879,16 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-on-premise/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-on-premise.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-on-premise.md",
-      "resource_count": 77,
-      "fresh_2025_2026_count": 25,
+      "resource_count": 80,
+      "fresh_2025_2026_count": 28,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[HYPERVISOR]",
         "[LEGACY]",
+        "[EMERGING]",
         "[GPU]",
-        "[SOVEREIGN-EU]",
         "[DRP-RESILIENCE]",
         "[EBPF]"
       ],
@@ -9970,7 +9971,7 @@
       "api_url": "https://nubenetes.com/api/categories/kubernetes-operators-controllers.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-operators-controllers.md",
       "resource_count": 140,
-      "fresh_2025_2026_count": 70,
+      "fresh_2025_2026_count": 73,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -10061,7 +10062,7 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-releases/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-releases.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-releases.md",
-      "resource_count": 71,
+      "resource_count": 70,
       "fresh_2025_2026_count": 14,
       "freshness": "active",
       "top_tags": [
@@ -10159,8 +10160,8 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-storage/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-storage.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-storage.md",
-      "resource_count": 85,
-      "fresh_2025_2026_count": 25,
+      "resource_count": 81,
+      "fresh_2025_2026_count": 26,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -10249,8 +10250,8 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-tools/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-tools.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tools.md",
-      "resource_count": 651,
-      "fresh_2025_2026_count": 345,
+      "resource_count": 649,
+      "fresh_2025_2026_count": 347,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -10340,17 +10341,17 @@
       "api_url": "https://nubenetes.com/api/categories/kubernetes-troubleshooting.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-troubleshooting.md",
       "resource_count": 80,
-      "fresh_2025_2026_count": 10,
+      "fresh_2025_2026_count": 13,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
+        "[EMERGING]",
         "[DE FACTO STANDARD]",
         "[EBPF]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
-        "[LEGACY]",
-        "[BATCH]"
+        "[BATCH]",
+        "[CASE STUDY]"
       ],
       "top_resources": [
         {
@@ -10525,7 +10526,7 @@
       "v1_url": "https://nubenetes.com/v1/noops/",
       "api_url": "https://nubenetes.com/api/categories/noops.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/noops.md",
-      "resource_count": 7,
+      "resource_count": 6,
       "fresh_2025_2026_count": 0,
       "freshness": "historical",
       "top_tags": [
@@ -10614,14 +10615,14 @@
       "fresh_2025_2026_count": 21,
       "freshness": "active",
       "top_tags": [
-        "[DE FACTO STANDARD]",
         "[HYPERVISOR]",
+        "[DE FACTO STANDARD]",
         "[NUTANIX]",
         "[VIRTUALIZATION]",
         "[IAC]",
         "[KUBERNETES]",
-        "[AI]",
-        "[CAPI]"
+        "[CAPI]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -10718,17 +10719,17 @@
       "v1_url": "https://nubenetes.com/v1/ocp3/",
       "api_url": "https://nubenetes.com/api/categories/ocp3.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ocp3.md",
-      "resource_count": 30,
-      "fresh_2025_2026_count": 2,
+      "resource_count": 32,
+      "fresh_2025_2026_count": 4,
       "freshness": "active",
       "top_tags": [
-        "[GUIDE]",
         "[COMMUNITY-TOOL]",
+        "[GUIDE]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[CASE STUDY]",
-        "[LEGACY]",
-        "[EMERGING]"
+        "[LEGACY]"
       ],
       "top_resources": [
         {
@@ -10785,17 +10786,17 @@
           "summary": "Curator Insight focuses on the role of Vertical Pod Autoscalers (VPA). Live Grounding evaluates recommendation engines, safety limits, and automatic resource reallocations on OpenShift. Important reference for..."
         },
         {
-          "title": "blog.openshift.com/: is it too late to integrate GitOps?",
-          "url": "https://www.redhat.com/en/blog/is-it-too-late-to-integrate-gitops",
-          "year": "2021",
+          "title": "**Uncontained.io**",
+          "url": "https://github.com/redhat-cop/uncontained.io",
+          "year": "2026",
           "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[LEGACY]"
+            "[EMERGING]"
           ],
-          "summary": "Curator Insight maps the path for legacy environments migrating to continuous sync models. Live Grounding reviews incremental conversion blueprints to safe declarative setups under OpenShift. It acts as an advisory..."
+          "summary": "began as a project in the Red Hat Container Community of Practice to share knowledge about OpenShift adoption with members of Red Hat’s Consulting organization."
         }
       ]
     },
@@ -10808,8 +10809,8 @@
       "v1_url": "https://nubenetes.com/v1/ocp4/",
       "api_url": "https://nubenetes.com/api/categories/ocp4.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ocp4.md",
-      "resource_count": 194,
-      "fresh_2025_2026_count": 26,
+      "resource_count": 193,
+      "fresh_2025_2026_count": 30,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -10818,8 +10819,8 @@
         "[LEGACY]",
         "[GUIDE]",
         "[HYPERVISOR]",
-        "[SOVEREIGN-EU]",
-        "[DRP-RESILIENCE]"
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
       ],
       "top_resources": [
         {
@@ -10862,6 +10863,20 @@
           "summary": "Rook acts as a production-hardened CNCF graduated storage orchestrator that natively embeds Ceph within Kubernetes. By managing disks, pools, and filesystems as declarative resources, Rook eliminates manual storage..."
         },
         {
+          "title": "github.com/vmware-tanzu/velero",
+          "url": "https://github.com/velero-io/velero",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 10366,
+          "gh_license": "Apache-2.0",
+          "cncf_status": "sandbox",
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[DRP-RESILIENCE]"
+          ],
+          "summary": "Velero is the standard open-source utility for safely backing up and restoring entire Kubernetes cluster structures and persistent volumes. Deeply integrates with both raw cloud APIs and file-level utilities like..."
+        },
+        {
           "title": "cloud.redhat.com: OpenShift Sandboxed Containers 101 🌟",
           "url": "https://www.redhat.com/en/blog/openshift-sandboxed-containers-101",
           "year": "2021",
@@ -10873,19 +10888,6 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "Introduces OpenShift Sandboxed Containers, detailing how they leverage Kata Containers and QEMU microVMs to run untrusted software. Explains how this architectural model protects the underlying Linux kernel from..."
-        },
-        {
-          "title": "developers.redhat.com: Deploying Kubernetes Operators with Operator Lifecycle Manager bundles",
-          "url": "https://developers.redhat.com/blog/2021/02/08/deploying-kubernetes-operators-with-operator-lifecycle-manager-bundles",
-          "year": "2021",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Guides engineers through packaging and deploying operational runtimes using Operator Lifecycle Manager (OLM) bundles. Details the transition from package manifests to unified metadata container images to facilitate..."
         }
       ]
     },
@@ -10990,8 +10992,8 @@
       "v1_url": "https://nubenetes.com/v1/openshift/",
       "api_url": "https://nubenetes.com/api/categories/openshift.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/openshift.md",
-      "resource_count": 75,
-      "fresh_2025_2026_count": 33,
+      "resource_count": 76,
+      "fresh_2025_2026_count": 34,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -11083,18 +11085,18 @@
       "v1_url": "https://nubenetes.com/v1/rancher/",
       "api_url": "https://nubenetes.com/api/categories/rancher.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/rancher.md",
-      "resource_count": 67,
-      "fresh_2025_2026_count": 14,
+      "resource_count": 56,
+      "fresh_2025_2026_count": 21,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[EBPF]",
         "[DRP-RESILIENCE]",
         "[HYPERVISOR]",
-        "[LEGACY]",
-        "[SOVEREIGN-EU]"
+        "[LEGACY]"
       ],
       "top_resources": [
         {
@@ -11124,6 +11126,19 @@
           "summary": "A leading enterprise Kubernetes platform facilitating multi-cluster operations across bare-metal, private, and public clouds. It centralizes cluster provisioning, authentication policies, access control (RBAC), and..."
         },
         {
+          "title": "Rancher Academy 🌟",
+          "url": "https://www.rancher.academy",
+          "year": "2025",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Official educational platform providing comprehensive training, labs, and certification programs for SUSE Rancher, K3s, and global multi-cluster enterprise deployments. Guides practitioners through structural best..."
+        },
+        {
           "title": "**k3d**",
           "url": "https://github.com/k3d-io/k3d",
           "year": "2025",
@@ -11150,19 +11165,6 @@
             "[VIRTUALIZATION]"
           ],
           "summary": "Curator Insight showcases Harvester as a modern open-source HCI built on KubeVirt and Longhorn. Live grounding in 2026 confirms Harvester has fully matured into an enterprise-stable alternative to VMware ESXi,..."
-        },
-        {
-          "title": "**k3sup (said 'ketchup')**",
-          "url": "https://github.com/alexellis/k3sup",
-          "year": "2026",
-          "stars": 4,
-          "gh_stars": 7383,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[ENTERPRISE-STABLE]"
-          ],
-          "summary": "An utility by Alex Ellis using SSH to provision K3s directly from local machines. It sets up secure, direct API configurations, bridges cluster nodes instantly, and configures target servers for operational readiness."
         }
       ]
     },
@@ -11176,7 +11178,7 @@
       "api_url": "https://nubenetes.com/api/categories/serverless.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/serverless.md",
       "resource_count": 64,
-      "fresh_2025_2026_count": 9,
+      "fresh_2025_2026_count": 10,
       "freshness": "active",
       "top_tags": [
         "[ENTERPRISE-STABLE]",
@@ -11185,8 +11187,8 @@
         "[GUIDE]",
         "[CASE STUDY]",
         "[DRP-RESILIENCE]",
-        "[LEGACY]",
-        "[LLM]"
+        "[EMERGING]",
+        "[LEGACY]"
       ],
       "top_resources": [
         {
@@ -11456,33 +11458,20 @@
       "v1_url": "https://nubenetes.com/v1/databases/",
       "api_url": "https://nubenetes.com/api/categories/databases.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/databases.md",
-      "resource_count": 147,
-      "fresh_2025_2026_count": 17,
+      "resource_count": 149,
+      "fresh_2025_2026_count": 22,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[CASE STUDY]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
         "[DB]"
       ],
       "top_resources": [
-        {
-          "title": "Patroni",
-          "url": "https://github.com/patroni/patroni",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 8523,
-          "gh_license": "MIT",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Industry-standard Python-driven template for high-availability PostgreSQL. Integrates with Distributed Consensus Stores (DCS) like etcd, Consul, or ZooKeeper to manage dynamic leader election, dynamic failover, and..."
-        },
         {
           "title": "github.com/dolthub/dolt",
           "url": "https://github.com/dolthub/dolt",
@@ -11509,6 +11498,19 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "CockroachDB documentation for Kubernetes outlines the deployment and management of a distributed SQL database utilizing cloud-native operators. It guarantees high availability, serializable ACID transactions, and..."
+        },
+        {
+          "title": "Patroni",
+          "url": "https://github.com/patroni/patroni",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 8523,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Industry-standard Python-driven template for high-availability PostgreSQL. Integrates with Distributed Consensus Stores (DCS) like etcd, Consul, or ZooKeeper to manage dynamic leader election, dynamic failover, and..."
         },
         {
           "title": "SQL Studio: A Unified SQL Database Explorer",
@@ -11561,21 +11563,6 @@
         "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
-        {
-          "title": "Delta Lake GitHub Repository",
-          "url": "https://github.com/delta-io/delta",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 9117,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DATA]",
-            "[DE FACTO STANDARD]",
-            "[LAKEHOUSE]"
-          ],
-          "summary": "Open-source ACID storage layer (`Apache-2.0`) powering Databricks Bronze/Silver/Gold Medallion tables with optimistic concurrency, deletion vectors, **Liquid Clustering** (replacing brittle manual partitioning and..."
-        },
         {
           "title": "Azure Databricks Bicep and ARM Template Reference",
           "url": "https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces",
@@ -11637,6 +11624,22 @@
             "[MCP]"
           ],
           "summary": "Official guide to Mosaic AI covering governed Model Serving, Vector Search (auto-synced to Delta tables inheriting Unity Catalog ACLs), AI Gateway rate limiting/guardrails, Agent Framework evaluations, and Managed..."
+        },
+        {
+          "title": "Databricks Official CI/CD Pipelines Guide",
+          "url": "https://docs.databricks.com/aws/en/dev-tools/ci-cd",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[CLOUD-AI]",
+            "[DE FACTO STANDARD]",
+            "[DOCUMENTATION]",
+            "[LAKEHOUSE]"
+          ],
+          "summary": "Official Databricks CI/CD documentation covering GitOps promotion of notebooks, DLT/Lakeflow pipelines, Jobs, SQL assets, and Mosaic AI models across `dev`/`staging`/`prod` using Databricks Asset Bundles (`DABs`),..."
         }
       ]
     },
@@ -11749,18 +11752,18 @@
       "v1_url": "https://nubenetes.com/v1/message-queue/",
       "api_url": "https://nubenetes.com/api/categories/message-queue.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/message-queue.md",
-      "resource_count": 226,
-      "fresh_2025_2026_count": 32,
+      "resource_count": 227,
+      "fresh_2025_2026_count": 36,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]",
+        "[ENTERPRISE-STABLE]",
         "[CASE STUDY]",
-        "[DRP-RESILIENCE]",
-        "[EMERGING]"
+        "[EMERGING]",
+        "[DRP-RESILIENCE]"
       ],
       "top_resources": [
         {
@@ -11839,18 +11842,17 @@
       "v1_url": "https://nubenetes.com/v1/nosql/",
       "api_url": "https://nubenetes.com/api/categories/nosql.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/nosql.md",
-      "resource_count": 34,
-      "fresh_2025_2026_count": 9,
+      "resource_count": 36,
+      "fresh_2025_2026_count": 12,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
-        "[LEGACY]",
-        "[DB]",
+        "[EMERGING]",
         "[GPU]",
-        "[GUIDE]",
-        "[HYPERVISOR]"
+        "[HYPERVISOR]",
+        "[LEGACY]"
       ],
       "top_resources": [
         {
@@ -11974,21 +11976,6 @@
           "summary": "Authoritative reference for implementing modular SQL analytics models, automated data-quality tests, CI slim-builds, and semantic documentation on top of Snowflake Virtual Warehouses and Dynamic Tables."
         },
         {
-          "title": "Snowflake CLI (`snow`) CI/CD, Git and SPCS Automation Guide",
-          "url": "https://docs.snowflake.com/en/developer-guide/snowflake-cli/index",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[DOCUMENTATION]",
-            "[LAKEHOUSE]"
-          ],
-          "summary": "Official documentation for the `snow` CLI covering headless CI/CD authentication (RSA key-pair/OIDC), SPCS container image builds and service deployments, Snowflake Native Apps, Snowpark functions, and automated..."
-        },
-        {
           "title": "Snowflake Cortex AISQL Search and Analyst",
           "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql",
           "year": "2026",
@@ -12018,6 +12005,21 @@
             "[LAKEHOUSE]"
           ],
           "summary": "Official guide to storing Parquet data and Iceberg metadata inside customer-owned AWS S3, Azure ADLS Gen2, or Google Cloud Storage buckets while retaining Snowflake performance, governance, and bi-directional..."
+        },
+        {
+          "title": "Snowflake Native Git Integration and Declarative CI/CD",
+          "url": "https://docs.snowflake.com/en/developer-guide/git/git-overview",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[DOCUMENTATION]",
+            "[LAKEHOUSE]"
+          ],
+          "summary": "Official guide to connecting GitHub, Azure DevOps, GitLab, and Bitbucket repositories directly inside Snowflake to version SQL, Python, Streamlit, and SPCS specs, execute declarative scripts via `EXECUTE IMMEDIATE..."
         }
       ]
     },
@@ -12030,8 +12032,8 @@
       "v1_url": "https://nubenetes.com/v1/yaml/",
       "api_url": "https://nubenetes.com/api/categories/yaml.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/yaml.md",
-      "resource_count": 74,
-      "fresh_2025_2026_count": 16,
+      "resource_count": 73,
+      "fresh_2025_2026_count": 17,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -12085,6 +12087,19 @@
           "summary": "A highly popular command-line YAML, JSON, and XML processor written in Go. yq allows operators to search, filter, update, and convert files directly within shell environments. It is a critical component for shell..."
         },
         {
+          "title": "github.com/ynqa/jnv 🌟",
+          "url": "https://github.com/ynqa/jnv",
+          "year": "2025",
+          "stars": 5,
+          "gh_stars": 6131,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "An interactive, terminal-based JSON parser and path finder built with Rust. Provides instant autocompletion of JSON pointer selectors and real-time validation feedback to accelerate complex pipeline debugging."
+        },
+        {
           "title": "Kubectl output options 🌟",
           "url": "https://gist.github.com/so0k/42313dbb3b547a0f51a547bb968696ba",
           "year": "2021",
@@ -12096,19 +12111,6 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "A curated technical guide detailing advanced kubectl formatting options. It covers jsonpath extractions, custom columns, and Go templating recipes. This cheat sheet is incredibly valuable for platform engineers..."
-        },
-        {
-          "title": "yaml.org: Anchors and Aliases",
-          "url": "https://yaml.org/spec/1.2/spec.html",
-          "year": "2021",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "The official YAML spec documentation for anchors and aliases. It details how the reference symbols & and * let you reuse data segments directly in configuration files. This is a crucial concept for keeping complex..."
         }
       ]
     },
@@ -12483,15 +12485,15 @@
       "v1_url": "https://nubenetes.com/v1/gitops/",
       "api_url": "https://nubenetes.com/api/categories/gitops.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/gitops.md",
-      "resource_count": 123,
-      "fresh_2025_2026_count": 18,
+      "resource_count": 122,
+      "fresh_2025_2026_count": 20,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[LEGACY]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[EBPF]",
         "[HYPERVISOR]"
@@ -12575,7 +12577,7 @@
       "api_url": "https://nubenetes.com/api/categories/jenkins-alternatives.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/jenkins-alternatives.md",
       "resource_count": 87,
-      "fresh_2025_2026_count": 49,
+      "fresh_2025_2026_count": 48,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -12666,8 +12668,8 @@
       "v1_url": "https://nubenetes.com/v1/jenkins/",
       "api_url": "https://nubenetes.com/api/categories/jenkins.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/jenkins.md",
-      "resource_count": 312,
-      "fresh_2025_2026_count": 85,
+      "resource_count": 313,
+      "fresh_2025_2026_count": 87,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -12675,8 +12677,8 @@
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
-        "[DRP-RESILIENCE]",
         "[EMERGING]",
+        "[DRP-RESILIENCE]",
         "[HYPERVISOR]"
       ],
       "top_resources": [
@@ -12932,7 +12934,7 @@
       "v1_url": "https://nubenetes.com/v1/registries/",
       "api_url": "https://nubenetes.com/api/categories/registries.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/registries.md",
-      "resource_count": 43,
+      "resource_count": 44,
       "fresh_2025_2026_count": 12,
       "freshness": "active",
       "top_tags": [
@@ -13192,7 +13194,7 @@
       "v1_url": "https://nubenetes.com/v1/ChromeDevTools/",
       "api_url": "https://nubenetes.com/api/categories/ChromeDevTools.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ChromeDevTools.md",
-      "resource_count": 8,
+      "resource_count": 7,
       "fresh_2025_2026_count": 2,
       "freshness": "active",
       "top_tags": [
@@ -13200,6 +13202,19 @@
         "[EMERGING]"
       ],
       "top_resources": [
+        {
+          "title": "Firefox DevTools",
+          "url": "https://source.firefox.dev/docs/devtools-user/tools_toolbox/index.html",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Firefox DevTools: Curated technical resource in Chrome DevTools."
+        },
         {
           "title": "jsontoolbox.com",
           "url": "https://www.jsontoolbox.com",
@@ -13225,19 +13240,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "The documentation hub for Google Chrome's native development utilities. Explains network packet inspection, layout rendering engines, custom profile snapshots, and live Javascript debugging capabilities."
-        },
-        {
-          "title": "Firefox DevTools",
-          "url": "https://firefox-source-docs.mozilla.org/devtools-user/tools_toolbox/index.html",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "Official source files and reference manuals documenting the Firefox Developer Tools suite. Outlines its advanced grid layout debuggers, network request visualizers, and raw telemetry profiling."
         },
         {
           "title": "Port of Firefox's JSON Viewer",
@@ -13349,8 +13351,8 @@
       "v1_url": "https://nubenetes.com/v1/api/",
       "api_url": "https://nubenetes.com/api/categories/api.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/api.md",
-      "resource_count": 116,
-      "fresh_2025_2026_count": 21,
+      "resource_count": 120,
+      "fresh_2025_2026_count": 25,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -13358,9 +13360,9 @@
         "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[LEGACY]",
+        "[EMERGING]",
         "[CASE STUDY]",
-        "[API-DESIGN]",
-        "[API]"
+        "[API-DESIGN]"
       ],
       "top_resources": [
         {
@@ -13440,12 +13442,13 @@
       "api_url": "https://nubenetes.com/api/categories/devel-sites.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devel-sites.md",
       "resource_count": 36,
-      "fresh_2025_2026_count": 9,
+      "fresh_2025_2026_count": 11,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
+        "[DE FACTO STANDARD]",
         "[LLM]"
       ],
       "top_resources": [
@@ -13461,19 +13464,6 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "An immensely popular community-driven compilation of step-by-step guides for building complex software systems (compilers, databases, operating systems, Docker) from scratch. Perfect for deep pedagogical exploration..."
-        },
-        {
-          "title": "GitHub Copilot 🌟",
-          "url": "https://github.com/copilot",
-          "year": "2023",
-          "stars": 5,
-          "gh_stars": 0,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "The main landing framework for GitHub Copilot's developer organization. As an AI-assisted development standard, it houses the core SDK components, extension configurations, and telemetry hooks driving modern..."
         },
         {
           "title": "FreeLens",
@@ -13502,18 +13492,30 @@
           "summary": "An extensive frontend development roadmap repository, detailing system tools, CSS architectures, modern frameworks (React, Vue, Angular), and build systems (Vite, Webpack) required for client engineering."
         },
         {
-          "title": "hipertextual.com: Así es Devin, la inteligencia artificial que programa software de principio a fin",
-          "url": "https://hipertextual.com/tecnologia/devin-inteligencia-artificial-programa-software",
-          "year": "2024",
+          "title": "GitHub Copilot",
+          "url": "https://github.com/features/copilot?ref=copilot_redirect",
+          "year": "2026",
           "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[COMMUNITY-TOOL]",
-            "[LLM]"
+            "[EMERGING]"
           ],
-          "summary": "Overview of Cognition's Devin AI agent, demonstrating complete software development automation. Discusses autonomous debugging, repository management, and deployment capabilities representing the cutting-edge..."
+          "summary": "GitHub Copilot: Curated technical resource in Developer Sites."
+        },
+        {
+          "title": "softwarecollections.org",
+          "url": "https://www.redhat.com/en",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Software Collections give you the power to build, install, and use multiple versions of software on the same system, without affecting system-wide installed packages."
         }
       ]
     },
@@ -13662,8 +13664,8 @@
       "v1_url": "https://nubenetes.com/v1/golang/",
       "api_url": "https://nubenetes.com/api/categories/golang.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/golang.md",
-      "resource_count": 71,
-      "fresh_2025_2026_count": 27,
+      "resource_count": 72,
+      "fresh_2025_2026_count": 29,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -13671,9 +13673,9 @@
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
+        "[EMERGING]",
         "[DRP-RESILIENCE]",
-        "[CASE STUDY]",
-        "[EMERGING]"
+        "[CASE STUDY]"
       ],
       "top_resources": [
         {
@@ -13926,8 +13928,8 @@
       "v1_url": "https://nubenetes.com/v1/java_frameworks/",
       "api_url": "https://nubenetes.com/api/categories/java_frameworks.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/java_frameworks.md",
-      "resource_count": 169,
-      "fresh_2025_2026_count": 25,
+      "resource_count": 168,
+      "fresh_2025_2026_count": 28,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -13952,19 +13954,6 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "Details Spring Boot's built-in Kubernetes-native integration features, specifically the auto-detection of container platform hosting. Once identified, it splits Spring Actuator's health check endpoint into dedicated..."
-        },
-        {
-          "title": "codecentric's Spring Boot Admin UI 🌟",
-          "url": "https://github.com/codecentric/spring-boot-admin",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 12828,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A popular community dashboard engineered to coordinate, monitor, and manage Spring Boot applications. By parsing actuator telemetry data, it displays real-time statistics including thread states, JVM metrics, memory..."
         },
         {
           "title": "cloud.spring.io: Spring Cloud Vault 🌟",
@@ -14004,6 +13993,19 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "Official landing page for Quarkus, the 'Supersonic Subatomic Java' framework designed explicitly for GraalVM and OpenJDK. Quarkus optimizes Java applications for Kubernetes by providing incredibly low memory..."
+        },
+        {
+          "title": "Spring Cloud",
+          "url": "https://spring.io/projects/spring-cloud",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "The comprehensive ecosystem orchestrating distributed systems patterns (configuration management, service discovery, circuit breakers, routing, and telemetry). It provides a high-level abstraction model for..."
         }
       ]
     },
@@ -14017,7 +14019,7 @@
       "api_url": "https://nubenetes.com/api/categories/javascript.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/javascript.md",
       "resource_count": 37,
-      "fresh_2025_2026_count": 12,
+      "fresh_2025_2026_count": 13,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -14026,8 +14028,8 @@
         "[GUIDE]",
         "[BROWSER-STORAGE]",
         "[COMPILER]",
-        "[RUST]",
-        "[TYPESCRIPT]"
+        "[EMERGING]",
+        "[RUST]"
       ],
       "top_resources": [
         {
@@ -14089,17 +14091,17 @@
           "summary": "Cloudflare, in collaboration with VoidZero and Owner.com, introduced 'tsrs', a high-performance Rust port of the TypeScript compiler incubated within the Oxc JavaScript toolchain. Early benchmarks demonstrate that..."
         },
         {
-          "title": "Next.js applications, powered by Vite: introducing Vinext 1.0",
-          "url": "https://blog.cloudflare.com/vinext-nextjs-on-vite",
+          "title": "Koa.js",
+          "url": "https://koajs.com",
           "year": "2026",
-          "stars": 1,
+          "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[COMMUNITY-TOOL]"
+            "[EMERGING]"
           ],
-          "summary": "Technical documentation and implementation reference for Next.js applications, powered by Vite: introducing Vinext 1.0 covering JavaScript Tooling in Javascript (blog.cloudflare.com)."
+          "summary": "*(Related to web-servers topic)*"
         }
       ]
     },
@@ -14376,7 +14378,7 @@
       "v1_url": "https://nubenetes.com/v1/mkdocs/",
       "api_url": "https://nubenetes.com/api/categories/mkdocs.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/mkdocs.md",
-      "resource_count": 26,
+      "resource_count": 24,
       "fresh_2025_2026_count": 12,
       "freshness": "active",
       "top_tags": [
@@ -14384,6 +14386,7 @@
         "[GUIDE]",
         "[DRP-RESILIENCE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[LEGACY]"
       ],
       "top_resources": [
@@ -14414,6 +14417,19 @@
           "summary": "A massive curated catalog of dynamic, consistent, and beautiful SVG shields and badges for GitHub repositories. It supports a wide array of languages, frameworks, cloud providers, and developer tools. Live grounding..."
         },
         {
+          "title": "Access control for GitHub Pages",
+          "url": "https://blog.github.com/changelog/2021-01-21-access-control-for-github-pages",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Access control for GitHub Pages: Curated technical resource in MkDocs."
+        },
+        {
           "title": "docs.traefik.io",
           "url": "https://doc.traefik.io/traefik",
           "year": "2026",
@@ -14438,19 +14454,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Official technical specifications for FastAPI, Python's leading ASGI-compliant framework for building low-latency endpoints. Evaluates native async execution loops, automated Pydantic schema validation, and..."
-        },
-        {
-          "title": "gitbook.com",
-          "url": "https://www.gitbook.com",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "The main portal for GitBook, a cloud SaaS platform designed for high-performance team knowledge bases and collaborative API hubs. Bridges the gap between git-based developers and non-technical document writers with..."
         }
       ]
     },
@@ -14550,8 +14553,8 @@
       "v1_url": "https://nubenetes.com/v1/python/",
       "api_url": "https://nubenetes.com/api/categories/python.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/python.md",
-      "resource_count": 250,
-      "fresh_2025_2026_count": 28,
+      "resource_count": 248,
+      "fresh_2025_2026_count": 32,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -14561,7 +14564,7 @@
         "[LEGACY]",
         "[DRP-RESILIENCE]",
         "[LLM]",
-        "[PYTHON]"
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -14605,19 +14608,6 @@
           "summary": "Curator Insight introduces Ruff as an extremely fast Python linter and formatter written in Rust. Live Grounding confirms Ruff is a de facto industry standard, dramatically lowering CI run times by replacing several..."
         },
         {
-          "title": "Click 🌟",
-          "url": "https://click.palletsprojects.com/en/stable",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Python's premier command-line interface creation kit, designed to make writing composable CLI tools quick and fun with minimal boilerplate. Leverages Python decorators to declare options, arguments, and validation..."
-        },
-        {
           "title": "pydantic/pydantic",
           "url": "https://github.com/pydantic/pydantic",
           "year": "2026",
@@ -14629,6 +14619,19 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "Curator Insight: The absolute industry standard data enforcement framework utilizing type annotation structures. Live Grounding: High-density Rust-compiled (V2) validation tool that guarantees strict configuration..."
+        },
+        {
+          "title": "Click 🌟",
+          "url": "https://click.palletsprojects.com/en/stable",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Python's premier command-line interface creation kit, designed to make writing composable CLI tools quick and fun with minimal boilerplate. Leverages Python decorators to declare options, arguments, and validation..."
         }
       ]
     },
@@ -14641,7 +14644,7 @@
       "v1_url": "https://nubenetes.com/v1/swagger-code-generator-for-rest-apis/",
       "api_url": "https://nubenetes.com/api/categories/swagger-code-generator-for-rest-apis.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/swagger-code-generator-for-rest-apis.md",
-      "resource_count": 5,
+      "resource_count": 4,
       "fresh_2025_2026_count": 2,
       "freshness": "active",
       "top_tags": [
@@ -14674,19 +14677,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Swagger.io provides advanced tools for designing, modeling, documenting, and testing RESTful APIs under the OpenAPI specification. It represents the de-facto standard for programmatic contract-first interface..."
-        },
-        {
-          "title": "jonnylangefeld.com: Kubernetes: How to View Swagger UI",
-          "url": "https://jonnylangefeld.com/blog/kubernetes-how-to-view-swagger-ui",
-          "year": "2020",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "This tutorial shows how to expose Swagger UI within a Kubernetes environment to dynamically explore and test internal cluster APIs. It covers secure proxying, namespace-level configurations, and JWT token passing."
         },
         {
           "title": "youtube.com: SwaggerHub 101 An Introduction to Getting Started with SwaggerHub",
@@ -14725,8 +14715,8 @@
       "v1_url": "https://nubenetes.com/v1/visual-studio/",
       "api_url": "https://nubenetes.com/api/categories/visual-studio.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/visual-studio.md",
-      "resource_count": 195,
-      "fresh_2025_2026_count": 61,
+      "resource_count": 194,
+      "fresh_2025_2026_count": 62,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -15058,8 +15048,8 @@
       "v1_url": "https://nubenetes.com/v1/finops/",
       "api_url": "https://nubenetes.com/api/categories/finops.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/finops.md",
-      "resource_count": 73,
-      "fresh_2025_2026_count": 33,
+      "resource_count": 71,
+      "fresh_2025_2026_count": 31,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -15148,16 +15138,30 @@
       "v1_url": "https://nubenetes.com/v1/freelancing/",
       "api_url": "https://nubenetes.com/api/categories/freelancing.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/freelancing.md",
-      "resource_count": 38,
-      "fresh_2025_2026_count": 17,
+      "resource_count": 37,
+      "fresh_2025_2026_count": 18,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DRP-RESILIENCE]",
         "[GUIDE]",
-        "[SOVEREIGN-EU]"
+        "[SOVEREIGN-EU]",
+        "[EMERGING]"
       ],
       "top_resources": [
+        {
+          "title": "autonomosyemprendedor.es: Los autónomos no sólo deben presentar el IVA en octubre, hay más obligaciones tributarias este mes",
+          "url": "https://www.autonomosyemprendedor.es/finanzas-personales/autonomos-solo-deben-presentar-iva-octubre-mas-obligaciones-tributarias-mes/20210927125637025167.html",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "autonomosyemprendedor.es: Los autónomos no sólo deben presentar el IVA en octubre, hay más obligaciones tributarias este mes: Curated technical resource in Freelancing."
+        },
         {
           "title": "adeva",
           "url": "https://adevait.com",
@@ -15210,21 +15214,6 @@
             "[DRP-RESILIENCE]"
           ],
           "summary": "A high-end freelance network (formerly Certace, now part of the wider a-connect ecosystem) matching specialized business analysts and project managers with corporate clients. Live grounding shows a rigorous vetting..."
-        },
-        {
-          "title": "contractortaxation.com/contracting-in-spain",
-          "url": "https://contractortaxation.com/contracting-in-spain",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]",
-            "[DRP-RESILIENCE]",
-            "[GUIDE]"
-          ],
-          "summary": "A tactical resource breaking down contractor taxation, social security requirements, and corporate setups in Spain. Useful for foreign engineers seeking to establish legal compliance while maximizing net income. Live..."
         }
       ]
     },
@@ -15297,16 +15286,16 @@
       "v1_url": "https://nubenetes.com/v1/interview-questions/",
       "api_url": "https://nubenetes.com/api/categories/interview-questions.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/interview-questions.md",
-      "resource_count": 53,
-      "fresh_2025_2026_count": 26,
+      "resource_count": 50,
+      "fresh_2025_2026_count": 23,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[DEVOPS]",
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -15387,37 +15376,20 @@
       "v1_url": "https://nubenetes.com/v1/newsfeeds/",
       "api_url": "https://nubenetes.com/api/categories/newsfeeds.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/newsfeeds.md",
-      "resource_count": 31,
-      "fresh_2025_2026_count": 4,
+      "resource_count": 30,
+      "fresh_2025_2026_count": 3,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[AGENTIC-READINESS]",
-        "[AI-ASSISTANCE]",
         "[AI-ECOSYSTEM]",
         "[CYBERSECURITY]",
-        "[DEVELOPER-PRODUCTIVITY]"
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[LEGACY]"
       ],
       "top_resources": [
-        {
-          "title": "Octoverse 2026: Commits and Pushes Reach New Highs as Developers Build With Agents",
-          "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents",
-          "year": "2026",
-          "stars": 4,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[AI-ASSISTANCE]",
-            "[DEVELOPER-PRODUCTIVITY]",
-            "[ENTERPRISE-STABLE]",
-            "[STATISTICS]",
-            "[STRATEGY]"
-          ],
-          "summary": "The 2026 GitHub Octoverse report delivers essential macro-level telemetry on the systemic integration of AI coding agents across global software engineering workflows. Curator Insight: While not a deployable..."
-        },
         {
           "title": "September 2026 AI Updates",
           "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026",
@@ -15438,7 +15410,7 @@
         },
         {
           "title": "Developer policy update: Transparency, state policy, and what’s ahead",
-          "url": "https://github.blog/news-insights/policy-news-and-insights/developer-policy-update-transparency-state-policy-and-whats-ahead",
+          "url": "https://blog.github.com/news-insights/policy-news-and-insights/developer-policy-update-transparency-state-policy-and-whats-ahead",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -15450,8 +15422,8 @@
           "summary": "Explore GitHub’s latest transparency data and learn more about policy updates affecting developers and open source."
         },
         {
-          "title": "Your guide to GitHub Universe 2026 is here: The schedule just launched!",
-          "url": "https://github.blog/news-insights/company-news/your-guide-to-github-universe-2026-is-here-the-schedule-just-launched",
+          "title": "Octoverse 2026: Commits and Pushes Reach New Highs as Developers Build With Agents",
+          "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -15460,7 +15432,7 @@
           "tags": [
             "[EMERGING]"
           ],
-          "summary": "The official session catalog and schedule release for GitHub Universe 2026."
+          "summary": "The 2026 Octoverse report demonstrates record-breaking platform growth and the systemic impact of AI coding agents across global software engineering."
         },
         {
           "title": "AWS Forums",
@@ -15474,6 +15446,19 @@
             "[LEGACY]"
           ],
           "summary": "A legacy discussion forum resource for AWS developers troubleshooting infrastructure configurations and billing queries. Note: The platform has largely migrated to AWS Re:Post for community support."
+        },
+        {
+          "title": "feedly.com",
+          "url": "https://feedly.com",
+          "year": "2023",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMMUNITY-TOOL]"
+          ],
+          "summary": "A widely-used content aggregator tool used by FinOps engineers to curate technology updates, track major cloud provider releases, and aggregate performance engineering best practices in a single feed."
         }
       ]
     },
@@ -15486,14 +15471,15 @@
       "v1_url": "https://nubenetes.com/v1/recruitment/",
       "api_url": "https://nubenetes.com/api/categories/recruitment.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/recruitment.md",
-      "resource_count": 65,
-      "fresh_2025_2026_count": 3,
+      "resource_count": 62,
+      "fresh_2025_2026_count": 5,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DRP-RESILIENCE]",
         "[LEGACY]",
         "[CASE STUDY]",
+        "[EMERGING]",
         "[DE FACTO STANDARD]"
       ],
       "top_resources": [
@@ -15510,6 +15496,33 @@
             "[DRP-RESILIENCE]"
           ],
           "summary": "Curator Insight: An open-source global job search manual providing metadata on visa processes and relocation budgets. Live Grounding: Continues to be a vital community asset for tech professionals traversing global..."
+        },
+        {
+          "title": "ideas.ted.com: How to find your sense of purpose at work",
+          "url": "https://www.ted.com/ideas/want-to-discover-or-re-discover-your-sense-of-purpose-at-work-heres-how",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DRP-RESILIENCE]",
+            "[EMERGING]"
+          ],
+          "summary": "ideas.ted.com: How to find your sense of purpose at work: Curated technical resource in Recruitment."
+        },
+        {
+          "title": "tigerabrodi.hashnode.dev: Interviewing software developers",
+          "url": "https://tigerabrodi.blog/interviewing-software-developers",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Tips when interviewing software developers, find the right candidate"
         },
         {
           "title": "computing.es: Retos del outsourcing de servicios IT en España",
@@ -15536,32 +15549,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Strategic insights from GitLab on navigating post-pandemic talent shifts. Highlights the critical importance of async workflows, transparent documentation, and remote-first practices to attract and retain highly..."
-        },
-        {
-          "title": "mikzuit/fair-job-offer",
-          "url": "https://github.com/mikzuit/fair-job-offer",
-          "year": "2020",
-          "stars": 1,
-          "gh_stars": 19,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[LEGACY]"
-          ],
-          "summary": "Curator Insight: A direct calculator tool created to evaluate contract offers and compensation fairness. Live Grounding: This repository is now archived and categorized as legacy due to complete commit inactivity..."
-        },
-        {
-          "title": "github.com/rakyll/fake-it-til-you-make-it",
-          "url": "https://github.com/rakyll/fake-it-til-you-make-it",
-          "year": "2015",
-          "stars": 0,
-          "gh_stars": 174,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[LEGACY]"
-          ],
-          "summary": "A shell-based contribution graphic simulation script. Evaluated as a legacy tool under Minimum Viable Quality metrics due to lack of active commits since 2015. Retained only to showcase historical Git metadata..."
         }
       ]
     },
@@ -15574,7 +15561,7 @@
       "v1_url": "https://nubenetes.com/v1/remote-tech-jobs/",
       "api_url": "https://nubenetes.com/api/categories/remote-tech-jobs.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/remote-tech-jobs.md",
-      "resource_count": 9,
+      "resource_count": 8,
       "fresh_2025_2026_count": 0,
       "freshness": "historical",
       "top_tags": [
@@ -15595,19 +15582,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Curator Insight discusses the psychological tolls of remote work, focusing on isolation and boundaries. Live Grounding highlights that engineering leadership in 2026 actively prioritized developer mental health,..."
-        },
-        {
-          "title": "sincrogo.com: Teletrabajo desde España para el extranjero: ¿dónde hay que tributar?",
-          "url": "https://sincro.es/blog/actualidad-fiscal-contable/teletrabajo-desde-espana-para-el-extranjero-donde-hay-que-tributar",
-          "year": "2023",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "Curator Insight parses the complex tax and labor legalities of working remotely from Spain for international employers. Live Grounding highlights this as a critical blueprint for digital nomads and global remote..."
         },
         {
           "title": "genbeta.com: El teletrabajo lleva a la gente a pasar más tiempo conectada y trabajando. Un experto da claves para evitar el agotamiento",
@@ -15649,6 +15623,19 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Provides end-of-year 2022 hiring telemetry. Synthesizes standard prerequisites for engineering levels, emphasizing the transformation of Kubernetes knowledge from a specialized 'plus' to a fundamental baseline..."
+        },
+        {
+          "title": "starkephillip.com: The effects of remote work on company culture",
+          "url": "https://starkephillip.com/the-effects-of-remote-work-on-company-culture",
+          "year": "2022",
+          "stars": 0,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMMUNITY-TOOL]"
+          ],
+          "summary": "Curator Insight analyzes the shifting dynamics of company culture within fully distributed teams. Live Grounding demonstrates that cultivating psychological safety, explicit async communication standards, and..."
         }
       ]
     },
@@ -15668,10 +15655,24 @@
         "[COMMUNITY-TOOL]",
         "[DRP-RESILIENCE]",
         "[CASE STUDY]",
+        "[EMERGING]",
         "[GUIDE]",
         "[LEGACY]"
       ],
       "top_resources": [
+        {
+          "title": "Rocket Chat",
+          "url": "https://rocketchat.com",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Alternative to Slack"
+        },
         {
           "title": "opensource.com: 10 tips for maintaining a DevOps mindset for distributed teams",
           "url": "https://opensource.com/article/20/6/devops-mindset",
@@ -15723,19 +15724,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Google's WebRTC-based enterprise video-conferencing software deeply integrated into the Google Workspace ecosystem. Provides low-latency, highly secure, and browser-native virtual rooms without requiring thick client..."
-        },
-        {
-          "title": "Instapaper",
-          "url": "https://www.instapaper.com",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "A pioneer bookmarking and asynchronous article reader that strips away layout clutter to provide a clean reading interface. Offers robust offline capacities, cross-platform synchronization, and straightforward..."
         }
       ]
     }

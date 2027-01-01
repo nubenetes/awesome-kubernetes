@@ -5,16 +5,16 @@
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubernetes-troubleshooting/",
   "resource_count": 80,
-  "fresh_2025_2026_count": 10,
+  "fresh_2025_2026_count": 13,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
+    "[EMERGING]",
     "[DE FACTO STANDARD]",
     "[EBPF]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
-    "[LEGACY]",
-    "[BATCH]"
+    "[BATCH]",
+    "[CASE STUDY]"
   ],
   "resources": [
     {
@@ -147,6 +147,19 @@
       "summary": "A specialized CLI tool for debugging running containers. Allows attaching ephemeral tooling environments into running, stripped-down containers (even without Kubernetes, working directly with Docker/containerd)."
     },
     {
+      "title": "iximiuz.com: Kubernetes Ephemeral Containers and kubectl debug Command 🌟",
+      "url": "https://labs.iximiuz.com/blog/kubernetes-ephemeral-containers",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Learn how to use Ephemeral Containers to debug Kubernetes workloads with and without the kubectl debug command"
+    },
+    {
       "title": "labs.snowops.net: SnowOps Labs, practise Kubernetes troubleshooting on a local cluster",
       "url": "https://labs.snowops.net",
       "year": "2026",
@@ -158,6 +171,32 @@
         "[EMERGING]"
       ],
       "summary": "An open-source lab that injects reversible faults (CrashLoopBackOff, blocked DNS egress, OOMKilled, a Helm release stuck in pending-upgrade) into a local k3d cluster and checks your fix against the live cluster."
+    },
+    {
+      "title": "palaemon.io",
+      "url": "https://palaimon.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Open-source developer tool for monitoring Kubernetes clusters and error analysis"
+    },
+    {
+      "title": "thorsten-hans.com: Debugging apps in Kubernetes with Bridge",
+      "url": "https://thorsten-hans.com/debugging-apps-in-kubernetes-with-bridge",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Bridge to Kubernetes simplifies and streamlines the process of debugging applications running in Kubernetes. Debug any language using the tools you prefer and love."
     },
     {
       "title": "github.com/replicatedhq/troubleshoot",
@@ -515,20 +554,6 @@
       "summary": "Kubernetes events are transient cluster logs that provide critical context for system state changes and errors, but their short lifespan makes persistent logging essential. This article analyzes strategies for collecting, storing, and visualizing container events to catch intermittent failures. Utilizing event streaming helps platform engineers build early-warning systems before issues escalate to outages."
     },
     {
-      "title": "iximiuz.com: Kubernetes Ephemeral Containers and kubectl debug Command 🌟",
-      "url": "https://iximiuz.com/en/posts/kubernetes-ephemeral-containers",
-      "year": "2023",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[GUIDE]"
-      ],
-      "summary": "A comprehensive deep-dive into the architectural mechanics of kubectl debug and ephemeral containers. Explains container namespaces sharing, security contexts, and step-by-step diagnostic workflows on live clusters."
-    },
-    {
       "title": "komodor.com: Kubernetes Troubleshooting: The Complete Guide 🌟",
       "url": "https://komodor.com/learn/kubernetes-troubleshooting-the-complete-guide",
       "year": "2023",
@@ -660,32 +685,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "This guide explains the utility of Kubernetes events as a real-time diagnostic feed of cluster activities. It demonstrates how to capture, filter, and stream these resource events to external observability backends using open-source collectors. Properly configured event logging ensures that platform teams maintain a historical record of pod crashes and scheduling failures."
-    },
-    {
-      "title": "freecodecamp.org: How to Simplify Kubernetes Troubleshooting",
-      "url": "https://www.freecodecamp.org/news/how-to-simplify-kubernetes-troubleshooting",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "This comprehensive troubleshooting guide reframes cluster diagnostics into a logical, step-by-step methodology rather than chaotic guesswork. It focuses on isolating issues systematically across the application layer, the container runtime, and the underlying orchestrator networking. Utilizing this structured approach significantly lowers the cognitive load of on-call engineers."
-    },
-    {
-      "title": "github.com/airwallex: k8s-pod-restart-info-collector",
-      "url": "https://github.com/airwallex/k8s-pod-restart-info-collector",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": 0,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An automated utility designed to capture and log state configuration, events, and logs instantly when a pod restarts, offering immediate post-mortem insights for ephemeral microservices."
     }
   ]
 }

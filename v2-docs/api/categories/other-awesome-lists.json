@@ -164,32 +164,6 @@
       "summary": "Awesome Compose is an official, highly curated repository of declarative multi-container topologies using Docker Compose. It showcases optimal configuration patterns for databases, caching layers, application servers, and microservices (e.g., PostgreSQL, Redis, Elasticsearch, Go, Python, React). It represents a critical, high-impact reference architecture for platform engineers standardizing local development setups."
     },
     {
-      "title": "onurakpolat/awesome-bigdata",
-      "url": "https://github.com/oxnr/awesome-bigdata",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 14440,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "A comprehensive directory for the distributed data ecosystem. Highlights streaming platforms (Kafka, Flink), compute engines (Spark), and modern distributed object stores, outlining integration paths for container-orchestrated big data structures. Indispensable for Big Data platform architects."
-    },
-    {
-      "title": "Awesome Angular",
-      "url": "https://github.com/PatrickJS/awesome-angular",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 10028,
-      "gh_license": "CC0-1.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "A comprehensive curated collection of modules, state management patterns (NgRx), and testing pipelines for the Angular framework. Primarily useful for frontend web development teams constructing large-scale enterprise administration panels and dashboard portals. Includes dynamic blueprints for client-side single page applications (SPAs)."
-    },
-    {
       "title": "Awesome Docker 🌟",
       "url": "https://github.com/veggiemonk/awesome-docker",
       "year": "2025",
@@ -201,6 +175,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "The premier community directory compiling top-tier runtimes, base images, build extensions, registries, and runtime protection systems. An indispensable reference manual for Cloud Native architects."
+    },
+    {
+      "title": "onurakpolat/awesome-bigdata",
+      "url": "https://github.com/oxnr/awesome-bigdata",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 14440,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A comprehensive directory for the distributed data ecosystem. Highlights streaming platforms (Kafka, Flink), compute engines (Spark), and modern distributed object stores, outlining integration paths for container-orchestrated big data structures. Indispensable for Big Data platform architects."
     },
     {
       "title": "Awesome Test Automation",
@@ -216,19 +203,6 @@
       "summary": "An extensive curated directory compiling top-tier testing tools, frameworks, and continuous validation resources. Features directories for end-to-end web tests, load injection suites, API contract testers, and mobile automation libraries."
     },
     {
-      "title": "Devdocs.io API Documentation 🌟",
-      "url": "https://devdocs.io",
-      "year": "2024",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "DevDocs combines multiple API documentations into a single, searchable, fast, and offline-capable user interface. By indexing documentation for dozens of languages, frameworks, and web technologies in a unified workspace, it optimizes developer workflow speed. It is widely recognized as a crucial utility tool in modern, high-velocity engineering environments."
-    },
-    {
       "title": "Awesome Visual Studio Code",
       "url": "https://github.com/viatsko/awesome-vscode",
       "year": "2026",
@@ -240,6 +214,32 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "A massive directory of extensions, themes, and configuration recipes designed to turn VS Code into a productivity powerhouse. Highly relevant for cloud-native developers seeking extensions for Kubernetes, Terraform, Docker, and remote workspace development. Serves as a daily driver resource for developer enablement teams."
+    },
+    {
+      "title": "Awesome Angular",
+      "url": "https://github.com/PatrickJS/awesome-angular",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 10028,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A comprehensive curated collection of modules, state management patterns (NgRx), and testing pipelines for the Angular framework. Primarily useful for frontend web development teams constructing large-scale enterprise administration panels and dashboard portals. Includes dynamic blueprints for client-side single page applications (SPAs)."
+    },
+    {
+      "title": "Devdocs.io API Documentation 🌟",
+      "url": "https://devdocs.io",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "DevDocs combines multiple API documentations into a single, searchable, fast, and offline-capable user interface. By indexing documentation for dozens of languages, frameworks, and web technologies in a unified workspace, it optimizes developer workflow speed. It is widely recognized as a crucial utility tool in modern, high-velocity engineering environments."
     },
     {
       "title": "@ramitsurana' Awesome Kubernetes",
@@ -255,19 +255,6 @@
       "summary": "A thoroughly organized directory of tools, books, tutorials, and libraries designed for Kubernetes users. Serves as an invaluable learning roadmap for operations engineers and developers to discover and adopt production-grade tooling in their DevOps lifecycles."
     },
     {
-      "title": "github.com/toniblyx/my-arsenal-of-aws-security-tools",
-      "url": "https://github.com/toniblyx/my-arsenal-of-aws-security-tools",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 9522,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "An exceptional collection of open-source security tools, auditing frameworks, and penetration testing scripts specifically curated for AWS environments. It includes foundational systems for IAM scanning, network path analysis, and continuous compliance. This repository is widely recognized by security teams as a must-have resource for AWS vulnerability assessments."
-    },
-    {
       "title": "sbilly/awesome-security: Awesome Security",
       "url": "https://github.com/sbilly/awesome-security",
       "year": "2026",
@@ -281,17 +268,17 @@
       "summary": "A monumental collection of software security components, pen-testing tools, cryptography resources, and threat intelligence feeds. Essential for SecOps engineers establishing modern compliance standards across application and network boundaries. Highly versatile, spanning from host security to Kubernetes runtime defenses."
     },
     {
-      "title": "Awesome Testing",
-      "url": "https://github.com/TheJambo/awesome-testing",
+      "title": "github.com/toniblyx/my-arsenal-of-aws-security-tools",
+      "url": "https://github.com/toniblyx/my-arsenal-of-aws-security-tools",
       "year": "2026",
       "stars": 5,
-      "gh_stars": 2289,
-      "gh_license": "CC0-1.0",
+      "gh_stars": 9522,
+      "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "A highly practical directory highlighting testing paradigms, dynamic scanning modules, and manual/automated testing resources. Focuses on QA educational resources as well as modern test design techniques. Helps teams build scalable integration test harnesses within cloud workflows."
+      "summary": "An exceptional collection of open-source security tools, auditing frameworks, and penetration testing scripts specifically curated for AWS environments. It includes foundational systems for IAM scanning, network path analysis, and continuous compliance. This repository is widely recognized by security teams as a must-have resource for AWS vulnerability assessments."
     },
     {
       "title": "github.com/shuaibiyy/awesome-terraform",
@@ -307,18 +294,17 @@
       "summary": "An extensive directory of modules, tools, linters, frameworks, and packages curated by the Terraform community. Acts as a core index for tracking dynamic tooling ecosystems like Terragrunt, TFLint, Terrascan, and cost optimization utilities."
     },
     {
-      "title": "anderseknert/awesome-opa 🌟",
-      "url": "https://github.com/open-policy-agent/awesome-opa",
+      "title": "Awesome Testing",
+      "url": "https://github.com/TheJambo/awesome-testing",
       "year": "2026",
       "stars": 5,
-      "gh_stars": 888,
+      "gh_stars": 2289,
       "gh_license": "CC0-1.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[DRP-RESILIENCE]"
+        "[DE FACTO STANDARD]"
       ],
-      "summary": "A curated collection of resources, testing frameworks, and integrations for Open Policy Agent (OPA). Provides engineers with practical Rego examples to enforce policy-as-code restrictions across Kubernetes admission controllers and CI/CD pipelines. Essential for implementing fine-grained corporate compliance and access control."
+      "summary": "A highly practical directory highlighting testing paradigms, dynamic scanning modules, and manual/automated testing resources. Focuses on QA educational resources as well as modern test design techniques. Helps teams build scalable integration test harnesses within cloud workflows."
     },
     {
       "title": "Awesome Git 🌟",
@@ -360,19 +346,6 @@
       "summary": "An exceptional index featuring top-tier educational materials, reference setups, architectural slides, and video tutorials on Kubernetes operations. Designed to help SREs and cloud architects gain advanced master-level understanding of orchestration internals."
     },
     {
-      "title": "Awesome JMeter",
-      "url": "https://github.com/aliesbelik/awesome-jmeter",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 790,
-      "gh_license": "CC-BY-4.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "A structured list of plugins, performance test plans, and reporting scripts designed to optimize Apache JMeter pipelines. Essential for load testing web services, gRPC endpoints, and databases under intense scale constraints. Acts as an excellent resource for performance engineering teams targeting resource bottlenecks."
-    },
-    {
       "title": "rootsongjc/awesome-cloud-native 🌟",
       "url": "https://github.com/rootsongjc/awesome-cloud-native",
       "year": "2023",
@@ -410,19 +383,6 @@
         "[LEGACY]"
       ],
       "summary": "A curated repository detailing modules, cmdlets, and automation patterns using cross-platform PowerShell. Invaluable for platform engineers managing hybrid cloud setups, Windows nodes inside container networks, or Active Directory automation. This serves as a vital tool for enterprise systems integration."
-    },
-    {
-      "title": "myugan/awesome-docker-security: Awesome Docker Security",
-      "url": "https://github.com/myugan/awesome-docker-security",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 717,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "An excellent collection of scanning tools, security benchmarks, and hardening guidelines specifically designed for Docker environments. It catalogs utilities like Trivy, Anchore, and Docker Bench for Security, which prevent container escape exploits. Indispensable for DevSecOps pipelines managing image registries."
     },
     {
       "title": "github.com/iam-veeramalla/Azure-zero-to-hero: Azure Zero to Hero Course",
@@ -465,6 +425,33 @@
       "summary": "A premier directory indexing specialized Kubernetes security packages, scanners, CVE logs, and hardening guides. It collects key scanning tools such as Falco, Trivy, and Polaris, helping cloud compliance officers map cluster defense strategies against known attack matrices."
     },
     {
+      "title": "anderseknert/awesome-opa 🌟",
+      "url": "https://github.com/open-policy-agent/awesome-opa",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 888,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "A curated collection of resources, testing frameworks, and integrations for Open Policy Agent (OPA). Provides engineers with practical Rego examples to enforce policy-as-code restrictions across Kubernetes admission controllers and CI/CD pipelines. Essential for implementing fine-grained corporate compliance and access control."
+    },
+    {
+      "title": "Awesome JMeter",
+      "url": "https://github.com/aliesbelik/awesome-jmeter",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 790,
+      "gh_license": "CC-BY-4.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A structured list of plugins, performance test plans, and reporting scripts designed to optimize Apache JMeter pipelines. Essential for load testing web services, gRPC endpoints, and databases under intense scale constraints. Acts as an excellent resource for performance engineering teams targeting resource bottlenecks."
+    },
+    {
       "title": "diegolnasc/kubernetes-best-practices 🌟",
       "url": "https://github.com/diegolnasc/kubernetes-best-practices",
       "year": "2023",
@@ -478,17 +465,17 @@
       "summary": "A curated repository consolidating industry-vetted guidelines for cluster security, deployment configurations, cost management, and reliable resource scheduling in production environments."
     },
     {
-      "title": "clusterpedia-io/clusterpedia 🌟",
-      "url": "https://github.com/clusterpedia-io/clusterpedia",
-      "year": "2023",
+      "title": "myugan/awesome-docker-security: Awesome Docker Security",
+      "url": "https://github.com/myugan/awesome-docker-security",
+      "year": "2026",
       "stars": 5,
-      "gh_stars": 873,
-      "gh_license": "Apache-2.0",
-      "cncf_status": "sandbox",
+      "gh_stars": 717,
+      "gh_license": "MIT",
+      "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "Clusterpedia is a high-performance open-source search engine for multi-cluster Kubernetes resources. It periodically synchronizes objects from countless distinct environments into a centralized database, exposing a standard Kubernetes API endpoint to enable low-latency, cross-cluster resource discovery and management."
+      "summary": "An excellent collection of scanning tools, security benchmarks, and hardening guidelines specifically designed for Docker environments. It catalogs utilities like Trivy, Anchore, and Docker Bench for Security, which prevent container escape exploits. Indispensable for DevSecOps pipelines managing image registries."
     },
     {
       "title": "Awesome Kubectl plugins",
@@ -502,6 +489,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "A highly curated repository indexing popular and helpful kubectl plugins. It is categorized by operational tasks (security, monitoring, context switching), allowing platform teams to quickly identify community-vetted tools to speed up cluster troubleshooting and engineering workflows."
+    },
+    {
+      "title": "clusterpedia-io/clusterpedia 🌟",
+      "url": "https://github.com/clusterpedia-io/clusterpedia",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 873,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Clusterpedia is a high-performance open-source search engine for multi-cluster Kubernetes resources. It periodically synchronizes objects from countless distinct environments into a centralized database, exposing a standard Kubernetes API endpoint to enable low-latency, cross-cluster resource discovery and management."
     },
     {
       "title": "Awesome Linux",

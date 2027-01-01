@@ -8,7 +8,7 @@ fresh_2025_2026_count: 15
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/workfromhome.md"
-description: "Top Work From Home resources for 2026, AI-ranked: Google docs & Sheets, Google meet and more — curated Cloud Native tools, guides and references."
+description: "Top Work From Home resources for 2026, AI-ranked: Rocket Chat, Google docs & Sheets and more — curated Cloud Native tools, guides and references."
 ---
 # Work From Home
 
@@ -29,7 +29,6 @@ description: "Top Work From Home resources for 2026, AI-ranked: Google docs & Sh
   - **(2026)** [Mattermost](https://mattermost.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A secure, open-source chat and operational workflow platform targeted at high-security engineering environments. Features self-hosted orchestration, deep Slack API compatibility, integrated incident management pipelines, and strict compliance profiles suitable for defense and finance industries.
   - **(2026)** [Microsoft Teams](https://www.microsoft.com/microsoft-365/microsoft-teams/group-chat-software)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Microsoft's enterprise-wide messaging, video conferencing, and document collaboration center. It provides end-to-end integration into Active Directory, Microsoft 365 services, and enterprise security policy engines, acting as the corporate standard for large-scale operations.
   - **(2026)** [Miro](https://miro.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A leading interactive digital whiteboard designed to streamline visual collaboration, system architecture diagramming, and agile sprint planning. It features deep third-party integrations (Jira, Slack, Confluence) and pre-built templates for complex technical modeling.
-  - **(2026)** [Rocket Chat](https://www.rocket.chat)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An open-source, highly customizable collaboration engine designed for organizations requiring strict self-hosted data residency and compliance rules. Features end-to-end encryption, extensive API endpoints, omnichannel support, and seamless integration with container runtimes.
   - **(2026)** [Slack](https://slack.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — The industry-standard instant-messaging platform built for business and engineering collaboration. Incorporates channel-based communication, extensive automation integrations, ChatOps hooks, and secure workspace partitioning to align technical teams.
   - **(2026)** [Wordpress P2](https://wordpress.com/p2)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A structured, blogging-centric asynchronous workspace tool developed by Automattic. Designed to minimize synchronous meeting overhead by providing collaborative team hubs where projects, updates, and design decisions are logged in flat, chronological, searchable discussion threads.
   - **(2026)** [Zoom](https://www.zoom.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Enterprise-grade video communications architecture providing reliable video conferencing, webinar, chat, and phone capabilities across a highly optimized globally distributed network edge.
@@ -51,6 +50,9 @@ description: "Top Work From Home resources for 2026, AI-ranked: Google docs & Sh
 ### Reliability Engineering
 
   - **(2021)** [infoq.com: How to Work Asynchronously as a Remote-First SRE](https://www.infoq.com/news/2021/12/remote-first-sre)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> — Explores operational patterns for running a globally distributed, remote-first Site Reliability Engineering (SRE) team. Focuses on adopting async communication protocols, using chatops, maintaining comprehensive postmortems, and setting up automated alert escalation systems to reduce incident response overhead.
+## Alternatives
+
+  - **(2026)** [Rocket Chat](https://rocketchat.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Alternative to Slack
 ## Collaboration Tools
 
   - **(2026)** [Google docs & Sheets](https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdocs.google.com%2F&dsh=S20332737%3A1779029801683182&emr=1&followup=https%3A%2F%2Fdocs.google.com%2F&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&ifkv=AWa2PauuoeLcrRlG9wsx3FKpxmPOwZ0aEG9g04i8ZgsTyIUOHV3UzhWURaJlrxS0xYmo_YZUJM0_Rw)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Redirect link to Google Docs and Sheets login portal, commonly utilized by operations and product teams for maintaining functional specification spreadsheets and collaborative dynamic documentation.

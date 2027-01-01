@@ -5,13 +5,13 @@
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/linux/",
   "resource_count": 202,
-  "fresh_2025_2026_count": 68,
+  "fresh_2025_2026_count": 72,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[ENTERPRISE-STABLE]",
-    "[DE FACTO STANDARD]",
     "[EMERGING]",
+    "[DE FACTO STANDARD]",
     "[LEGACY]",
     "[DRP-RESILIENCE]",
     "[SOVEREIGN-EU]"
@@ -97,6 +97,19 @@
       "summary": "Comparative analysis of netstat and the modern ss utility for tracking socket states and interface binds in real time. Essential diagnostics for validating ingress routing, firewalls, and networking on microservices."
     },
     {
+      "title": "How-To Secure A Linux Server",
+      "url": "https://github.com/imthenachoman/How-To-Secure-A-Linux-Server",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 32006,
+      "gh_license": "CC-BY-SA-4.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly comprehensive, widely reference-validated repository providing detailed, step-by-step instructions for securing enterprise Linux installations. Key configurations cover SSH daemon hardening, secure user boundaries, kernel performance optimizations, and automated intrusion monitoring. In modern 2026 operations, this guide remains a vital source for building secure base golden images inside automated IaC pipelines."
+    },
+    {
       "title": "neovim",
       "url": "https://neovim.io",
       "year": "2025",
@@ -123,17 +136,17 @@
       "summary": "Official landing portal for the Linux Foundation, the leading non-profit organization promoting open-source software, standards, and cloud-native computing development globally."
     },
     {
-      "title": "How-To Secure A Linux Server",
-      "url": "https://github.com/imthenachoman/How-To-Secure-A-Linux-Server",
-      "year": "2026",
+      "title": "github.com/zsh-users/zsh-autosuggestions 🌟",
+      "url": "https://github.com/zsh-users/zsh-autosuggestions",
+      "year": "2013",
       "stars": 5,
-      "gh_stars": 32006,
-      "gh_license": "CC-BY-SA-4.0",
+      "gh_stars": 36178,
+      "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "A highly comprehensive, widely reference-validated repository providing detailed, step-by-step instructions for securing enterprise Linux installations. Key configurations cover SSH daemon hardening, secure user boundaries, kernel performance optimizations, and automated intrusion monitoring. In modern 2026 operations, this guide remains a vital source for building secure base golden images inside automated IaC pipelines."
+      "summary": "A high-efficiency plugin that suggest terminal execution commands as you type, pulling context dynamically from local shells. It drastically reduces keystrokes and context switching. Live Grounding demonstrates that it has become an essential productivity tool across modern engineering environments."
     },
     {
       "title": "github: Safe ways to do things in bash",
@@ -148,32 +161,6 @@
         "[GUIDE]"
       ],
       "summary": "Serves as the authoritative style manual for compiling safe, error-free bash scripts. Maintained within the Shellharden project, it outlines rigorous quoting standards, expansion parameters, array handling, and variable declarations to prevent system exploits or unexpected command executions."
-    },
-    {
-      "title": "github.com/zsh-users/zsh-autosuggestions 🌟",
-      "url": "https://github.com/zsh-users/zsh-autosuggestions",
-      "year": "2013",
-      "stars": 5,
-      "gh_stars": 36178,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "A high-efficiency plugin that suggest terminal execution commands as you type, pulling context dynamically from local shells. It drastically reduces keystrokes and context switching. Live Grounding demonstrates that it has become an essential productivity tool across modern engineering environments."
-    },
-    {
-      "title": "oilshell: Alternative shells",
-      "url": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 3343,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "An exceptional evaluation wiki comparing next-generation Unix shells (Oils, Nushell, Fish, Zsh). Outlines parsing behaviors, JSON-first architectures, and language safety enhancements aimed at replacing classical POSIX bash scripts."
     },
     {
       "title": "bpftrace",
@@ -240,6 +227,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "ntop (ntopng) is a premier web-based network traffic analysis suite providing deep packet inspection, usage trends, and system bandwidth tracing. Live Grounding confirms ntopng as a foundational tool for live network analysis and anomaly detection in large datacenters."
+    },
+    {
+      "title": "oilshell: Alternative shells",
+      "url": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3343,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exceptional evaluation wiki comparing next-generation Unix shells (Oils, Nushell, Fish, Zsh). Outlines parsing behaviors, JSON-first architectures, and language safety enhancements aimed at replacing classical POSIX bash scripts."
     },
     {
       "title": "VimWiki",
@@ -608,6 +608,19 @@
       "summary": "A technical exploration of the systemic complexities and failure modes inherent to international timezones and UTC serialization. Essential reading for system designers building distributed microservices tracking strict historical audit logs."
     },
     {
+      "title": "trimstray/test-your-sysadmin-skills",
+      "url": "https://github.com/trimstray/test-your-sysadmin-skills",
+      "year": "2018",
+      "stars": 4,
+      "gh_stars": 11892,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An intensive, community-driven collection of system administration questions covering Linux kernel parameters, networking, security controls, and CI/CD pipelines. Curator Insight flags it as an essential baseline framework. Live Grounding notes that while static, it remains a fantastic benchmarking schema."
+    },
+    {
       "title": "goteleport.com: SSH Certificates Security. SSH Access Hardening 🌟",
       "url": "https://goteleport.com/blog/ssh-certificates",
       "year": "2022",
@@ -632,32 +645,6 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Deep technical reference on modern SSH architecture and key rotation practices. Explores proper configuration, disabling password authentication, managing multiple profiles, and transitioning towards certificate-based SSH access models."
-    },
-    {
-      "title": "trimstray/test-your-sysadmin-skills",
-      "url": "https://github.com/trimstray/test-your-sysadmin-skills",
-      "year": "2018",
-      "stars": 4,
-      "gh_stars": 11892,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "An intensive, community-driven collection of system administration questions covering Linux kernel parameters, networking, security controls, and CI/CD pipelines. Curator Insight flags it as an essential baseline framework. Live Grounding notes that while static, it remains a fantastic benchmarking schema."
-    },
-    {
-      "title": "iximiuz.com: A Visual Guide to SSH Tunnels: Local and Remote Port Forwarding 🌟",
-      "url": "https://iximiuz.com/en/posts/ssh-tunnels",
-      "year": "2021",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "Exceptionally clear visual exploration of SSH tunneling mechanics. Uses detailed diagrams to illustrate local forwarding, remote reverse-tunnels, and dynamic SOCKS proxying, making it an essential reference for systems engineers."
     },
     {
       "title": "opensource.com: An introduction to programming with Bash (eBook)",
@@ -685,6 +672,19 @@
         "[GUIDE]"
       ],
       "summary": "An excellent advanced guide explaining complex Vim paradigms including registers, markers, text objects, global commands, and multi-file project refactoring techniques designed to maximize developer efficiency."
+    },
+    {
+      "title": "github.com/cyberus-technology/virtualbox-kvm: KVM Backend for VirtualBox' 🌟",
+      "url": "https://github.com/cyberus-technology/virtualbox-kvm",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": 1121,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A performance-focused extension enabling Oracle VirtualBox to delegate execution directly to the native Linux Kernel-based Virtual Machine (KVM) backend. It removes proprietary kernel module requirements. Live Grounding highlights its architectural value for running clean virtualization loops inside Linux workstations."
     }
   ]
 }

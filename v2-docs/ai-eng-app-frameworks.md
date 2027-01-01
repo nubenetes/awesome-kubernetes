@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "AI App Development, Agent Frameworks and Retrieval (AI Engineering Pillar 2)"
 dimension: "AI"
 resource_count: 8
-fresh_2025_2026_count: 8
+fresh_2025_2026_count: 7
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-app-frameworks.md"
@@ -15,7 +15,7 @@ search:
 # AI App Development, Agent Frameworks and Retrieval (AI Engineering Pillar 2)
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>8</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>8</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/ai-eng-app-frameworks/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>8</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>7</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/ai-eng-app-frameworks/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -103,11 +103,13 @@ REST APIs (`16.7%`) and TypeScript (`16.6%`) form the application contract betwe
   - **(2026)** [LangGraph Runtime v1.2.25](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) <span class='md-tag md-tag--info'>⭐ 46k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-13'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence.
   - **(2026)** [Pydantic AI v2.79.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0) <span class='md-tag md-tag--info'>⭐ 22k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-13'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Major feature release introducing media size limits, file conversion, MCP lazy connections, durable CodeMode replay guards, and Pax plan/fork modes.
   - **(2026)** [Haystack by deepset](https://haystack.deepset.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Modular open-source orchestration framework for production hybrid search and customizable RAG pipelines.
-  - **(2026)** [LangChain and LangGraph Documentation](https://python.langchain.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Industry-wide Python/TypeScript framework for stateful agent graphs, tool orchestration, and RAG pipelines.
-  - **(2026)** [LlamaIndex Documentation](https://docs.llamaindex.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[RAG]</span> — Data-framework specializing in document ingestion, agentic RAG workflows, and structured knowledge indexing.
-  - **(2026)** [Model Context Protocol (MCP) Specification](https://modelcontextprotocol.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Open standard connecting AI applications and agents to external tools, APIs, and data sources.
-  - **(2026)** [PydanticAI Official Documentation](https://ai.pydantic.dev) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Model-agnostic Python agent framework built by the Pydantic team with type-safe outputs and native OTel tracing.
+  - **(2026)** [LangChain and LangGraph Documentation](https://docs.langchain.com/oss/python/langchain/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Industry-wide Python/TypeScript framework for stateful agent graphs, tool orchestration, and RAG pipelines.
+  - **(2026)** [LlamaIndex Documentation](https://developers.llamaindex.ai/llamaparse) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[RAG]</span> — Data-framework specializing in document ingestion, agentic RAG workflows, and structured knowledge indexing.
+  - **(2026)** [PydanticAI Official Documentation](https://pydantic.dev/docs/ai/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Model-agnostic Python agent framework built by the Pydantic team with type-safe outputs and native OTel tracing.
   - **(2026)** [Qdrant Vector Database Documentation](https://qdrant.tech/documentation) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[RAG]</span> — High-performance Rust vector search engine supporting hybrid dense/sparse queries and payload filtering.
+## AI Agents MCP
+
+  - [modelcontextprotocol.io: MCP Official Documentation](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Technical documentation and implementation reference for modelcontextprotocol.io: MCP Official Documentation covering Introduction in AI Agents MCP (modelcontextprotocol.io).
 
 ---
 💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [Forward Deployed Engineering (FDE)](./forward-deployed-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md)

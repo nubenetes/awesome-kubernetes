@@ -4,14 +4,14 @@
   "title": "GitOps",
   "dimension": "Engineering Pipeline",
   "url": "https://nubenetes.com/gitops/",
-  "resource_count": 123,
-  "fresh_2025_2026_count": 18,
+  "resource_count": 122,
+  "fresh_2025_2026_count": 20,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[LEGACY]",
     "[DE FACTO STANDARD]",
-    "[ENTERPRISE-STABLE]",
     "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
     "[GUIDE]",
     "[EBPF]",
     "[HYPERVISOR]"
@@ -149,19 +149,6 @@
       "summary": "Enterprise-ready Terraform submodule designed to deploy, configure, and bootstrap Argo CD onto an existing AWS EKS cluster. Standardizes complex security configurations, integrates with IAM Roles for Service Accounts (IRSA), and provisions preconfigured Helm releases."
     },
     {
-      "title": "blog.openshift.com/: Introduction to GitOps with OpenShift",
-      "url": "https://www.redhat.com/en/blog/introduction-to-gitops-with-openshift",
-      "year": "2020",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "Curator Insight defines the OpenShift declarative application delivery model. Live Grounding details the Red Hat OpenShift GitOps operator powered by Argo CD. This is the official blueprint for establishing structured continuous integration on Red Hat environments."
-    },
-    {
       "title": "Nelm: A Helm Alternative for Kubernetes Deployments",
       "url": "https://github.com/werf/nelm",
       "year": "2026",
@@ -173,6 +160,19 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A high-performance deployment engine embedded in Werf that provides a drop-in, robust alternative to standard Helm tracking. It addresses Helm's native state validation limitations by offering deep, real-time resource validation and status monitoring."
+    },
+    {
+      "title": "blog.openshift.com/: Introduction to GitOps with OpenShift",
+      "url": "https://www.redhat.com/en/blog/introduction-to-gitops-with-openshift",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight defines the OpenShift declarative application delivery model. Live Grounding details the Red Hat OpenShift GitOps operator powered by Argo CD. This is the official blueprint for establishing structured continuous integration on Red Hat environments."
     },
     {
       "title": "EntraExporter",
@@ -202,6 +202,32 @@
       "summary": "A definitive guide detailing patterns and antipatterns for structural Terraform designs. Features industry-accepted guidelines on monorepo layout, variable validation, dynamic module injection, and drift remediation within production enterprise clouds."
     },
     {
+      "title": "glasskube.dev 🌟",
+      "url": "https://glasskube.com/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "glasskube.dev 🌟: Curated technical resource in GitOps."
+    },
+    {
+      "title": "searchitoperations.techtarget.com: GitOps pros grapple with Kubernetes configuration management. GitOps users seek ideal Kubernetes config tool 🌟",
+      "url": "https://www.techtarget.com/news/GitOps-pros-grapple-with-Kubernetes-configuration-management/863267",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Configuration management challenges GitOps early adopters, especially at large enterprises with millions of lines of Kubernetes YAML to manage. Ultimately, the industry hasn't found an ideal approach to Kubernetes configuration management, especially for GitOps."
+    },
+    {
       "title": "Kubestack: Terraform GitOps Framework 🌟",
       "url": "https://www.kubestack.com",
       "year": "2024",
@@ -213,6 +239,20 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Kubestack is a specialized GitOps framework tailored for managing cloud-managed and bare-metal Kubernetes clusters using Terraform. Featuring a robust multi-tier environment structure, it guarantees absolute parity from local development platforms through to multi-zone production configurations. It helps platform engineers declare and provision compliant Kubernetes footprints."
+    },
+    {
+      "title": "portworx.com: Automating Kubernetes Data Management with GitOps & AutoPilot",
+      "url": "https://portworx.com/blog/automating-kubernetes-data-management-with-gitops-autopilot",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Explores Portworx Autopilot functionality in orchestrating automated volume capacity expansion and lifecycle data management using declarative GitOps models. Details how platform operators can automate storage provisioning dynamically based on real-time traffic demand, avoiding manual resizing overheads."
     },
     {
       "title": "blog.openshift.com/: is it too late to integrate GitOps?",
@@ -356,19 +396,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for msrishty.medium.com: Traditional CI-CD vs gitops 🌟 covering Introduction in Gitops (blog.devops.dev)."
-    },
-    {
-      "title": "searchitoperations.techtarget.com: GitOps pros grapple with Kubernetes configuration management. GitOps users seek ideal Kubernetes config tool 🌟",
-      "url": "https://www.techtarget.com/it-infrastructure/news/252492459/GitOps-pros-grapple-with-Kubernetes-configuration-management",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for searchitoperations.techtarget.com: GitOps pros grapple with Kubernetes configuration management. GitOps users seek ideal Kubernetes config tool 🌟 covering GitOps Tools in Gitops (techtarget.com)."
     },
     {
       "title": "github.com/stakater/Xposer",
@@ -528,19 +555,6 @@
       "summary": "Flagger is an industry-standard Kubernetes progressive delivery operator that automates canary rollouts, A/B testing, and blue/green patterns. By orchestrating service mesh routers (Istio, Linkerd) and ingress controllers, Flagger analyzes metrics and safely triggers rollbacks on anomalies."
     },
     {
-      "title": "glasskube.dev 🌟",
-      "url": "https://glasskube.dev",
-      "year": "2024",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Glasskube.dev represents the homepage and core operational documentation hub for Glasskube, a modern enterprise-grade package manager for Kubernetes. Designed to eliminate Helm syntax overhead, it provides an intuitive visual UI and CLI setup for streamlining complex cluster component lifecycles."
-    },
-    {
       "title": "waypointproject.io",
       "url": "https://developer.hashicorp.com/waypoint",
       "year": "2024",
@@ -656,19 +670,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Presents definitive repo workflow practices for GitOps environments. Strongly advocates separating development source repositories from declarative configuration repositories, employing trunk-based workflows, and defining clear access policies."
-    },
-    {
-      "title": "developers.redhat.com: GitOps Cookbook: Kubernetes automation in practice",
-      "url": "https://developers.redhat.com/articles/2022/12/20/gitops-cookbook-kubernetes-automation-practice",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A practical cookbook demonstrating real-world automation recipes for Red Hat OpenShift and vanilla Kubernetes. Emphasizes declarative setup patterns using ArgoCD, helm-based packages, and Kustomize patches for microservice deployments."
     }
   ]
 }

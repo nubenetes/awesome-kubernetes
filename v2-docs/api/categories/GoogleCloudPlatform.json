@@ -4,12 +4,12 @@
   "title": "Google Cloud Platform (GCP)",
   "dimension": "Cloud Providers (Hyperscalers)",
   "url": "https://nubenetes.com/GoogleCloudPlatform/",
-  "resource_count": 79,
-  "fresh_2025_2026_count": 42,
+  "resource_count": 76,
+  "fresh_2025_2026_count": 39,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[DE FACTO STANDARD]",
     "[GUIDE]",
+    "[DE FACTO STANDARD]",
     "[CLOUD-AI]",
     "[LLM]",
     "[MCP]",
@@ -35,53 +35,21 @@
       "summary": "Curator Insight: Code-first open-source framework by Google for engineering deterministic and LLM-driven multi-agent systems. Live Grounding: Features native support for the Model Context Protocol (MCP), the Agent2Agent (A2A) open interoperability standard, bidirectional audio/video streaming, and one-command deployment to either Google Cloud Vertex AI Agent Engine or containerized GKE/Cloud Run clusters."
     },
     {
-      "title": "Google Cloud Vertex AI Agent Builder",
-      "url": "https://cloud.google.com/products/agent-builder",
+      "title": "Google Cloud Generative AI and Vertex AI Reference Architectures",
+      "url": "https://github.com/GoogleCloudPlatform/generative-ai",
       "year": "2026",
       "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
+      "gh_stars": 17847,
+      "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[LLM]",
-        "[MCP]"
+        "[GUIDE]",
+        "[LLM]"
       ],
-      "summary": "Curator Insight: Google Cloud's unified enterprise platform for building, grounding, and orchestrating multi-agent systems powered by Gemini and over 200 foundation models. Live Grounding: Combines the managed Vertex AI Agent Engine runtime, Agent Development Kit (ADK), native Model Context Protocol (MCP) and Agent2Agent (A2A) interoperability, and enterprise grounding with seamless portability to Google Kubernetes Engine (GKE)."
-    },
-    {
-      "title": "Google Cloud Vertex AI and Gemini Enterprise Agent Platform",
-      "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[AI]",
-        "[CLOUD-AI]",
-        "[DE FACTO STANDARD]",
-        "[LLM]",
-        "[MCP]"
-      ],
-      "summary": "Curator Insight: Google Cloud's unified enterprise AI platform featuring Model Garden, Vertex AI Agent Builder, and the managed Agent Engine runtime. Live Grounding: Combines Google Search and enterprise data grounding, native MCP and Agent2Agent (A2A) protocols, and seamless workload portability with Google Kubernetes Engine (GKE)."
-    },
-    {
-      "title": "Google Cloud Vertex AI Platform",
-      "url": "https://cloud.google.com/vertex-ai",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CLOUD-AI]",
-        "[DE FACTO STANDARD]",
-        "[DOCUMENTATION]"
-      ],
-      "summary": "Google Cloud's flagship enterprise AI platform unifying Model Garden (offering 200+ models including Gemini, Claude, and Llama), Vertex AI Agent Builder, Ray on Vertex AI, and automated evaluation guardrails. Provides seamless portability between managed cloud runtimes and Google Kubernetes Engine (GKE)."
+      "summary": "Curator Insight: Official Google Cloud repository of production notebooks, sample apps, and architectural workflows for Gemini on Vertex AI. Live Grounding: Covers Vertex AI Agent Engine, RAG grounding, function calling, multimodal pipelines, evaluation frameworks, and hybrid GKE AI inference deployments."
     },
     {
       "title": "Google Cloud Well-Architected Framework — Agentic AI Perspective: Reliability",
@@ -102,23 +70,6 @@
         "[SRE]"
       ],
       "summary": "Curator Insight: Official Google Cloud Well-Architected Framework specification for engineering fault-tolerant, production-grade autonomous AI agents and multi-agent topologies — essential reading for Cloud Architects, AI Engineers, and SREs because traditional HTTP 200 checks and single-run unit tests miss silent hallucinations, runaway loops, TPM/RPM quota collapses at 5% CPU, and shared SNAT exhaustion. Live Grounding: Codifies five pillars across seven agent components, starting with splitting monolithic agents into DDD-bounded specialists over A2A and MCP with event-driven ambient choreography, logical/egress bulkheads, decoupled ephemeral tool sandboxes, and Saga compensating handlers, alongside externalized scoped memory (ADK app:/user:/temp:), WAL checkpointing and FSM dead-letter queues, dual cognitive and quota circuit breakers, cache-aware inference gateway failover, mandatory idempotency keys, multi-attempt statistical trajectory evaluations, OpenTelemetry semantic SLIs/SLOs, and rigid deterministic FSM, pre-/post-condition schema, truth-sync, and point-of-no-return HITL boundaries."
-    },
-    {
-      "title": "Google Cloud Generative AI and Vertex AI Reference Architectures",
-      "url": "https://github.com/GoogleCloudPlatform/generative-ai",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 17847,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[AI]",
-        "[CLOUD-AI]",
-        "[DE FACTO STANDARD]",
-        "[GUIDE]",
-        "[LLM]"
-      ],
-      "summary": "Curator Insight: Official Google Cloud repository of production notebooks, sample apps, and architectural workflows for Gemini on Vertex AI. Live Grounding: Covers Vertex AI Agent Engine, RAG grounding, function calling, multimodal pipelines, evaluation frameworks, and hybrid GKE AI inference deployments."
     },
     {
       "title": "Google Cloud Buildpacks",
@@ -216,6 +167,20 @@
         "[MLOPS]"
       ],
       "summary": "Curator Insight: Official Google Cloud repository containing production MLOps pipelines, custom distributed training jobs, and model serving examples on Vertex AI. Live Grounding: Demonstrates Kubeflow-based Vertex AI Pipelines, Ray on Vertex AI, and GPU/TPU workload portability with Google Kubernetes Engine (GKE)."
+    },
+    {
+      "title": "Google Cloud Vertex AI and Gemini Enterprise Agent Platform",
+      "url": "https://cloud.google.com/gemini/platform",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Google Cloud's unified enterprise AI platform featuring Model Garden, Vertex AI Agent Builder, managed Agent Engine runtime, Grounding with Google Search, and seamless portability to GKE."
     },
     {
       "title": "What's new with Google Cloud",
@@ -497,19 +462,6 @@
       "summary": "Detailing GCP's Certificate Authority Service (CAS) GA release, a highly scalable, fully managed PKI engine designed to simplify CA deployment and cryptographic management for secure microservice communication."
     },
     {
-      "title": "kinsta.com: Top 7 Advantages of Choosing Google Cloud Hosting",
-      "url": "https://kinsta.com/blog/cloud-platform-for-developers",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Details key structural advantages of hosting sites and microservices on GCP, highlighting performance perks, live VM migration capabilities, cost-effective pricing models, and private global networks."
-    },
-    {
       "title": "New Cloud Shell Editor: Get your first cloud-native app running in minutes",
       "url": "https://cloud.google.com/blog/products/application-development/introducing-cloud-shell-editor",
       "year": "2026",
@@ -705,6 +657,45 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Introduces Apigee Integration, combining Apigee's API management platform with native application integration engines. Facilitates low-latency connection patterns between enterprise systems, SaaS endpoints, and custom REST/gRPC microservices."
+    },
+    {
+      "title": "Cloud Functions, meet VPC functionality",
+      "url": "https://cloud.google.com/blog/products/serverless/learn-how-to-use-advanced-vpc-functionality-with-your-cloud-functions",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explains how Google Cloud Functions natively interact with VPC resources using Serverless VPC Access connectors. This integration permits secure, private database queries, internal API routing, and system execution behind private networks without public IP exposure."
+    },
+    {
+      "title": "cloud.google.com: A container story - Google Kubernetes Engine",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/container-story-google-kubernetes-engine",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Outlines the evolutionary architecture of container orchestration leading to Google Kubernetes Engine (GKE). It covers GKE's managed control plane, automated node provisioning, and deep integration with GCP networking, offering a foundational narrative on production-grade containerization."
+    },
+    {
+      "title": "cloud.google.com: Anthos makes multi-cloud easier with new API, support for Azure",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/google-cloud-anthos-multicloud-api-and-gke-on-azure-ga",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details the operational release of GKE on Microsoft Azure and the standardized Multi-cloud API. Analyzes how GKE clusters on AWS and Azure are provisioned, updated, and consolidated using unified control plane paradigms."
     }
   ]
 }

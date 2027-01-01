@@ -149,8 +149,8 @@ While 80%+ of AI applications start with prompting and [RAG](/ai-rag-okf/), **[P
   - **(2026)** [FastAPI 0.165.2](https://github.com/fastapi/fastapi/releases/tag/0.165.2) <span class='md-tag md-tag--info'>⭐ 105k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-11'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type.
 ## Curated References And Learning Resources
 
-  - **(2026)** [Anthropic Prompt Engineering Overview](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official technical guide covering XML structuring, chain-of-thought, tool schemas, and evaluation-driven prompting.
-  - **(2026)** [Pydantic Documentation and Validation Guide](https://docs.pydantic.dev) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Industry-standard Python type validation and JSON schema generation library powering modern LLM structured outputs.
+  - **(2026)** [Anthropic Prompt Engineering Overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official technical guide covering XML structuring, chain-of-thought, tool schemas, and evaluation-driven prompting.
+  - **(2026)** [Pydantic Documentation and Validation Guide](https://pydantic.dev/docs) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Industry-standard Python type validation and JSON schema generation library powering modern LLM structured outputs.
   - **(2026)** [PyTorch Official Tutorials](https://pytorch.org/tutorials) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Foundational tensor, autograd, distributed training, and model optimization tutorials.
 ## GPU Programming And CUDA Kernels
 

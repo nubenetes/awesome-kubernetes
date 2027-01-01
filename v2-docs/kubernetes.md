@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes"
 dimension: "Architectural Foundations"
-resource_count: 668
-fresh_2025_2026_count: 92
+resource_count: 674
+fresh_2025_2026_count: 116
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes.md"
@@ -15,7 +15,7 @@ search:
 # Kubernetes
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>668</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>92</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>5</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-breaking-down-kubernetes-v138-stable-the-12-core-primitives-modern-upgrades-and-when-to-skip-kubernetes">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 668 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>674</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>116</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>5</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-breaking-down-kubernetes-v138-stable-the-12-core-primitives-modern-upgrades-and-when-to-skip-kubernetes">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 674 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins (36 Eps · MS Learn)</a> · <a href="https://www.youtube.com/playlist?list=PLfL-UbeVCZqs">VMs &amp; Docker to K8s FinOps (28-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLcgcGU_pGpv8">Multi-Distro Kubernetes &amp; Ingress</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -232,14 +232,14 @@ spec:
   <p class="v2-pick-card__desc">Complete directory of supported Kubernetes API client libraries (Python, Go, Java, JavaScript, etc.). Details patterns for programmatic service...</p>
 </article>
 <article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟🌟 · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://www.cncf.io/training/certification/ckad" target="_blank" rel="noopener noreferrer">cncf.io: Certified Kubernetes Application Developer (CKAD)</a></div>
+  <p class="v2-pick-card__desc">Official CNCF training and certification page for the Certified Kubernetes Application Developer (CKAD) program. Validates a developer&#x27;s hands-on...</p>
+</article>
+<article class="v2-pick-card">
   <div class="v2-pick-card__head"><span class="v2-pick-card__badge">CNCF GRADUATED</span><span class="v2-pick-card__meta">⭐ 21k · 2026</span></div>
   <div class="v2-pick-card__title"><a href="https://github.com/containerd/containerd" target="_blank" rel="noopener noreferrer">containerd - An open and reliable container runtime</a></div>
   <p class="v2-pick-card__desc">containerd is an industry-standard container runtime designed to be embedded into larger systems like Kubernetes. Following the deprecation of...</p>
-</article>
-<article class="v2-pick-card">
-  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟🌟 · 2026</span></div>
-  <div class="v2-pick-card__title"><a href="https://nubenetes.com/crossplane" target="_blank" rel="noopener noreferrer">Crossplane</a></div>
-  <p class="v2-pick-card__desc">Comprehensive review of Crossplane, a CNCF control-plane framework transforming Kubernetes clusters into universal infrastructure schedulers....</p>
 </article>
 </div>
 
@@ -318,7 +318,6 @@ spec:
   - **(2022)** [**cloudtechtwitter.com: KubeApiServer components 🌟**](https://www.cloudtechtwitter.com/2022/04/kubeapiserver.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An operational analysis of the kube-apiserver runtime layers. Examines how requests navigate the authentication, authorization, and admission control phases before persisting to the database backend.
   - **(2022)** [opensource.com: A guide to Kubernetes architecture](https://opensource.com/article/22/2/kubernetes-architecture) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A high-level architectural walkthrough introducing components of master and worker topologies. Clearly distinguishes logical cluster planes and details container execution layers.
   - **(2023)** [aws.amazon.com: Kubernetes as a platform vs. Kubernetes as an API 🌟🌟](https://aws.amazon.com/blogs/containers/kubernetes-as-a-platform-vs-kubernetes-as-an-api-2) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural analysis contrasting the consumption of Kubernetes as a pre-packaged deployment runtime versus an extensible resource management engine. Explores how the declarative API and control loop model can be utilized via Custom Resource Definitions (CRDs) to manage non-container resources (like SaaS and physical cloud infrastructure) via Crossplane and similar controllers.
-  - **(2023)** [okteto.com: What is Kubernetes Architecture?](https://www.okteto.com/blog/kubernetes-architecture)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes the modular architecture of Kubernetes with a specific focus on cloud-native application development workflows. Discusses how control plane components and worker node runtimes influence developer environments, advocating for container-centric development workflows directly inside remote namespaces.
   - **(2023)** [spacelift.io: What Is Kubernetes Architecture? – Components Overview](https://spacelift.io/blog/kubernetes-architecture)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive breakdown of the Kubernetes Control Plane and Worker Node architecture. Details the functionalities and interactions of key system components including etcd, kube-apiserver, kube-scheduler, kube-controller-manager, and the node-level agents (kubelet, kube-proxy), illustrating how they maintain cluster state.
 
 ??? archive "Historical and Legacy References (4 pre-2022 or legacy items)"
@@ -334,9 +333,6 @@ spec:
 
   - **(2026)** [dev.to: Kubernetes Deployment Antipatterns – part 1](https://dev.to/codefreshio/kubernetes-deployment-antipatterns-part-1-2116)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A community republishing of the critical anti-pattern analysis, covering common operational pitfalls in Kubernetes deployments. Focuses on the dangers of ignoring scaling patterns, exposing sensitive APIs directly, and neglecting the declarative state.
   - **(2026)** [linkedin.com/pulse: Avoid These Kubernetes Anti-Patterns | Pavan Belagatti](https://www.linkedin.com/pulse/avoid-kubernetes-anti-patterns-pavan-belagatti)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A high-level operational guide flagging common anti-patterns that plague greenfield orchestrations. Analyzes deployment failures caused by massive container payloads, missing health probes, and bad scaling rules, proposing easy remedial paths.
-### Best Practices
-
-  - **(2022)** [****Optimize** Kubernetes cluster management with these 5 tips**](https://www.techtarget.com/it-infrastructure/feature/Optimize-Kubernetes-cluster-management-with-these-5-tips) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Outlines high-level operational strategies for optimizing Kubernetes cluster management, covering node auto-provisioning, security hardening, and cost visibility. It emphasizes automating routine lifecycle tasks to reduce administrative overhead. Adopting these operational best practices improves overall cluster reliability and resource efficiency.
 ### Container Runtime
 
   - **(2021)** [**tutorialworks.com: The differences between Docker, containerd, CRI-O and runc**](https://www.tutorialworks.com/difference-docker-containerd-runc-crio-oci) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A technical comparison of the modern containerization layer. Clarifies the historical shift from standard Docker daemons to high-performance low-level runtimes like containerd and CRI-O via the Container Runtime Interface (CRI).
@@ -385,9 +381,6 @@ spec:
 ### API Mechanics
 
   - **(2024)** [jamiehannaford/what-happens-when-k8s](https://github.com/jamiehannaford/what-happens-when-k8s) <span class='md-tag md-tag--info'>⭐ 5.1k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-10-17'>🕒 2023</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An exquisite collaborative initiative mapping the granular execution trace of Kubernetes commands. Deconstructs step-by-step what happens internally when a user executes a CLI command, detailing kubectl client parsing, TLS handshakes, etcd commits, scheduling filters, and container runtime execution.
-### Cluster Design
-
-  - **(2022)** [techtarget.com: How many Kubernetes nodes should be in a cluster? 🌟🌟🌟](https://www.techtarget.com/it-infrastructure/answer/How-many-Kubernetes-nodes-should-be-in-a-cluster) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Analyzes architectural scalability limits when determining optimal node counts for Kubernetes clusters, balancing control plane etcd performance against worker node overhead. It evaluates API server constraints and network plugin limits at scale. Designing cluster boundaries avoids premature micro-clutering while preventing monolithic scaling bottlenecks.
 ### Configuration
 
   - **(2021)** [itnext.io: Working with kubernetes configmaps, part 2: Watchers](https://itnext.io/working-with-kubernetes-configmaps-part-2-watchers-b6dd0e583d71) 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Examines advanced usage patterns for Kubernetes ConfigMaps, focusing on dynamic hot-reloading and watchers to update application configuration without container restarts. It compares volume mounts against environment variable injection methods. Architectural trade-offs involve managing memory consumption when applications poll large configuration maps frequently.
@@ -426,7 +419,7 @@ spec:
   - **(2026)** [padok.fr: Getting started with kubectl plugins](https://www.theodo.com/en-fr/blog/getting-started-with-kubectl-plugins)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A technical blog post detailing how to create a custom kubectl plugin from scratch. It explains execution requirements, CLI environment parameter handling, and distribution strategies to simplify the package setup for internal engineering teams.
   - **(2026)** [martinheinz.dev: Making Kubernetes Operations Easy with kubectl Plugins](https://martinheinz.dev/blog/58)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A reference article outlining methods for optimizing development workflows with custom kubectl plugins. Highlights the architectural patterns for packaging, distributing, and invoking terminal extensions to minimize manual CLI overhead.
   - **(2026)** [youtube: Welcome to the world of kubectl plugins](https://www.youtube.com/watch?v=_W2qZvQT6XY) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/_W2qZvQT6XY' data-yt-raw='https://www.youtube.com/watch?v=_W2qZvQT6XY' data-yt-short='0' data-yt-title='youtube: Welcome to the world of kubectl plugins'>▶ Watch</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A video presentation covering the landscape, development, and use cases of kubectl plugins. It serves as an accessible introduction to extending local terminal tooling with practical examples of custom workflows and automated command pipelines.
-### Best Practices (1)
+### Best Practices
 
 #### Production Readiness
 
@@ -438,16 +431,13 @@ spec:
 
   - **(2022)** [harness.io: Kubernetes Mistakes: A Beginner’s Guide To Avoiding Common Pitfalls](https://www.harness.io/blog/kubernetes-mistakes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Tailored for beginners, detailing typical traps: using 'latest' tags for images, lacking health endpoints, neglecting namespace isolation, and hardcoding application secrets directly into YAML.
   - **(2020)** [10 most common mistakes when using Kubernetes](https://blog.pipetail.io/posts/2020-05-04-most-common-mistakes-k8s)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores core architectural errors: missing CPU/Memory requests/limits, misconfigured liveness/readiness probes, exposing all HTTP services via individual Cloud LoadBalancers, and neglecting IAM/RBAC context integration.
-#### Enterprise Scaling
-
-  - **(2022)** [freecodecamp.org: How to Make Your Enterprise Kubernetes Environment Secure, Efficient, and Reliable](https://www.freecodecamp.org/news/make-your-kubernetes-environment-secure-efficient-reliable)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A comprehensive masterclass covering security controls (admission controllers, RBAC, network policies), resource optimization (Karpenter/Cluster-Autoscaler), and workload reliability architectures.
-  - **(2022)** [techbeacon.com: 5 Best Practices for Deploying Kubernetes](https://techbeacon.com/enterprise-it/5-best-practices-deploying-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Presents five pivotal recommendations for secure enterprise deployment: integrating dedicated vaults for secrets, enforcing IAM boundaries, keeping configurations decoupled from code, leveraging logging aggregates, and defining resource minimums.
 #### Introduction
 
   - **(2022)** [collabnix.com: 10 Kubernetes Best Practices to Get You Started](https://collabnix.com/10-kubernetes-best-practices-to-get-you-started)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on establishing safe deployment defaults. Recommends running lightweight containers, defining non-root user execution, leveraging health checks, configuring namespace RBAC boundaries, and separating configs from builds.
   - **(2022)** [fairwinds.com: An Intro to Kubernetes Best Practices: Start Your K8s Right](https://www.fairwinds.com/blog/intro-kubernetes-best-practices)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive onboarding resource for operators transition to Kubernetes. Establishes core guidelines across deployment patterns, namespace segregation, container building blocks, and monitoring.
   - **(2023)** [==diegolnasc/kubernetes-best-practices 🌟==](https://github.com/diegolnasc/kubernetes-best-practices) <span class='md-tag md-tag--info'>⭐ 1.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-04-27'>🟢 2026-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A curated repository consolidating industry-vetted guidelines for cluster security, deployment configurations, cost management, and reliable resource scheduling in production environments.
   - **(2022)** [cloud.google.com: Kubernetes Best Practices](https://cloud.google.com/blog/products/containers-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Comprehensive guides from GCP detailing container building, application exposure, cost optimization, and multi-tenant security structures using GKE-centric and general Kubernetes standards.
+  - **(2022)** [freecodecamp.org: How to Make Your Enterprise Kubernetes Environment Secure, Efficient, and Reliable](https://www.freecodecamp.org/news/make-your-kubernetes-environment-secure-efficient-reliable)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A comprehensive masterclass covering security controls (admission controllers, RBAC, network policies), resource optimization (Karpenter/Cluster-Autoscaler), and workload reliability architectures.
   - **(2022)** [geekflare.com: Diez mejores prácticas de Kubernetes para una mejor orquestación de contenedores](https://geekflare.com/es/kubernetes-best-practices) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Spanish-language article outlining 10 pivotal Kubernetes best practices. Highlights infrastructure sizing, logging integration, namespace isolation, RBAC enforcement, and secure container image building.
 
 ??? archive "Historical and Legacy References (3 pre-2022 or legacy items)"
@@ -513,7 +503,6 @@ spec:
 
   - **(2024)** [nextplatform.com: Kubernetes Clusters Have Massive Overprovisioning Of Compute And Memory 🌟](https://www.nextplatform.com/cloud/2024/03/04/kubernetes-clusters-have-massive-overprovisioning-of-compute-and-memory/1658269) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores structural data showing vast cloud expenditure waste due to over-allocated requests. Discusses methods to dynamically resize workloads using analysis algorithms and fine-tuning configurations.
   - **(2023)** [loft.sh: Kubernetes Cost Savings By Reducing The Number Of Clusters](https://website.vcluster.com/blog/a-complete-guide-to-kubernetes-cost-optimization) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Evaluates cluster consolidation as an efficient cost-reduction methodology. Recommends running lightweight virtual clusters (vclusters) on a unified control plane to maximize control loop resource utilization.
-  - **(2022)** [rancher.com: Gain Better Visibility into Kubernetes Cost Allocation](https://www.suse.com/c/rancher_blog/gain-better-visibility-into-kubernetes-cost-allocation)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Highlights operational frameworks to parse resource expenditure across distinct namespaces, applications, and organizational divisions. Promotes standardizing labeling schema to automate billing allocation.
   - **(2021)** [fairwinds.com: Never Should You Ever In Kubernetes Part 4: Three K8s Efficiency Mistakes](https://www.fairwinds.com/blog/3-kubernetes-efficiency-mistakes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Outlines critical configuration errors leading to resource waste and high cloud bills, covering oversized worker nodes, lack of horizontal/vertical autoscaling, and missing request boundaries.
 ### Application Reliability
 
@@ -533,9 +522,6 @@ spec:
 
   - **(2022)** [komodor.com: Four Best Practices to Migrate to Kubernetes (Part 1)](https://komodor.com/blog/best-practices-to-migrate-to-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides tactical advice on maintaining clean YAML manifests, migrating stateful workloads to stateless patterns, standardizing logging via stdout, segregating environments, and implementing distributed tracing.
   - **(2022)** [thenewstack.io: 5 Best Practices for Configuring Kubernetes Pods Running in Production](https://thenewstack.io/5-best-practices-for-configuring-kubernetes-pods-running-in-production)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Highlights 5 key areas for stabilizing pods in production: configuring explicit CPU/RAM requests, setting up robust probes, establishing security contexts, enabling termination grace periods, and implementing anti-affinity.
-### Adoption Strategy
-
-  - **(2022)** [techbeacon.com: Why teams fail with Kubernetes—and what to do about it](https://techbeacon.com/enterprise-it/why-teams-fail-kubernetes-what-do-about-it)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Diagnoses key organizational and architectural pitfalls that lead to failed Kubernetes implementations. Emphasizes the dangers of over-engineering, insufficient network/security policies, ignoring organizational operational models, and failing to construct abstract internal platforms for app development teams.
 ### Certificate Management
 
   - **(2021)** [usepine.com: Improving cert-manager HTTP01 self-check speed](https://www.usepine.com/blog/en/improving-cert-manager-self-check-speed-when-issuing-certificates)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Pinpoints performance issues in cert-manager HTTP01 validation loops during rapid provisioning. Demonstrates split-horizon DNS patterns and internal validation proxy setups that speed up Let's Encrypt validation and certificate generation.
@@ -622,7 +608,7 @@ spec:
 ### Authentication Protocols
 
   - **(2021)** [tremolosecurity.com: Pipelines and Kubernetes Authentication](https://www.tremolo.io/post/pipelines-and-kubernetes-authentication) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A tactical guide outlining security risks of using long-lived ServiceAccount tokens within build pipelines. Recommends implementing ephemeral OIDC federation tokens and short-lived credential models to authenticate pipelines securely.
-### Best Practices (2)
+### Best Practices (1)
 
   - **(2021)** [fairwinds.com: Never Should You Ever In Kubernetes Part 2: Kubernetes Security Mistakes](https://www.fairwinds.com/blog/never-should-you-ever-in-kubernetes-part-2-kubernetes-security-mistakes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Identifies key cluster security anti-patterns: running containers as root, neglecting NetworkPolicies, ignoring container vulnerability scanning, and hardcoding secrets in deployment manifests.
 ### Efficiency
@@ -649,32 +635,6 @@ spec:
 ### Vulnerability Management
 
   - **(2022)** [armosec.io: How to avoid Kubernetes misconfigurations](https://www.armosec.io/blog/kubernetes-misconfigurations)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Discusses the high rate of security incidents triggered by misconfigurations. Details policy engine implementation strategies to scan helm charts and live configurations against CIS benchmarks.
-## API Server
-
-### Architecture (1)
-
-  - **(2026)** [==kubernetes.io: Kubernetes API==](https://kubernetes.io/docs/reference/kubernetes-api) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official documentation reference for the Kubernetes REST API. Maps core concepts, path definitions, custom resources, authorization structures, and api resource versions across stable and beta branches.
-  - **(2021)** [==iximiuz.com: Working with Kubernetes API==](https://iximiuz.com/en/series/working-with-kubernetes-api) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A comprehensive series dissecting the internal design of the API Server. Thoroughly details etcd storage bindings, API conversion rules, and the mechanics of watch events.
-  - **(2021)** [==iximiuz.com: Working with Kubernetes API - Resources, Kinds, and Objects==](https://iximiuz.com/en/posts/kubernetes-api-structure-and-terminology) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An elegant structural analysis clarifying confusing terminology in the Kubernetes API. Explores the explicit definitions and dependencies of Kinds, Resources, and active cluster Objects.
-  - **(2021)** [==thenewstack.io: Kubernetes Is Not Just About Containers — It’s About the API 🌟==](https://thenewstack.io/kubernetes-is-not-just-about-containers-its-about-the-api) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A shift in perspective that views Kubernetes not merely as a container tool, but as an extensible universal control plane driven by its declarative API. Introduces the power of custom resources and operators.
-  - **(2021)** [**dev.to: The Kubernetes API architecture | Daniele Polencic 🌟**](https://dev.to/danielepolencic/the-kubernetes-api-architecture-1pi9) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A visual and descriptive architectural review of the API Server request pipeline. Traces client requests through authentication, authorization, and admission controller gates.
-### Debugging
-
-#### HTTP Client
-
-  - **(2021)** [==iximiuz.com: How To Call Kubernetes API using Simple HTTP Client 🌟🌟🌟==](https://iximiuz.com/en/posts/kubernetes-api-call-simple-http-client) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A highly practical walk-through illustrating how to query the Kubernetes API securely from any external script or HTTP client. Focuses on certificate manipulation and authentication headers.
-  - **(2021)** [**blog.tilt.dev: Kubernetes is so Simple You Can Explore it with Curl**](https://blog.tilt.dev/2021/03/18/kubernetes-is-so-simple.html) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A lightweight diagnostic guide for interacting with the Kubernetes API Server without using kubectl. Explores API schemas, TLS handshakes, and token-based requests using curl.
-  - **(2021)** [trstringer.com: Discover Kubernetes API Calls from kubectl](https://trstringer.com/kubernetes-api-call-from-kubectl) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A practical debugging guide to logging actual API calls made by the kubectl CLI. Demonstrates using high verbosity options (e.g. `--v=8`) to reverse-engineer client API payloads.
-### Extensibility
-
-  - **(2021)** [==iximiuz.com: How To Extend Kubernetes API - Kubernetes vs. Django==](https://iximiuz.com/en/posts/kubernetes-api-how-to-extend) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Contrasts the architectural approaches of the Kubernetes API with classical web frameworks like Django. Highlights reconciliation loops and declarative infrastructure patterns.
-  - **(2021)** [**evancordell.com: 16 things you didn't know about Kube APIs and CRDs**](https://evancordell.com/posts/kube-apis-crds) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An insider exploration of complex Kubernetes API attributes. Delves into Custom Resource Definition schemas, conversion webhooks, admission structures, and API registration behaviors.
-### Governance (2)
-
-  - **(2021)** [**thenewstack.io: Living with Kubernetes: API Lifecycles and You**](https://thenewstack.io/living-with-kubernetes-api-lifecycles-and-you) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A crucial structural review of the Kubernetes API Deprecation Policy. Advises architects on future-proofing application manifests as Kubernetes APIs transition from Alpha to Beta to GA.
-### Observability
-
-  - **(2021)** [**kubernetes.io: Alpha in Kubernetes v1.22: API Server Tracing**](https://kubernetes.io/blog/2021/09/03/api-server-tracing) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Explains OpenTelemetry tracing integrations inside the API Server starting in v1.22. Explores tracing requests through authentication, authorization, admission control, and dynamic admission webhooks.
 ## Cluster Management (1)
 
 ### Deployments
@@ -753,6 +713,83 @@ spec:
 ### Tutorials
 
   - **(2020)** [Kubernetes Tutorial: Learn the Basics](https://dev.to/scalyr/kubernetes-tutorial-learn-the-basics-and-get-started-5dgh)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A foundational guide tailored for developers new to orchestration systems, covering the core syntax and commands needed to deploy applications. It explores the relationship between Docker containers and Kubernetes Pods, explaining how Services route network traffic inside a cluster.
+## Platform Engineering
+
+### Multi-tenancy (1)
+
+#### Hierarchical Namespaces
+
+  - **(2023)** [==Hierarchical namespaces==](https://github.com/kubernetes-retired/multi-tenancy/tree/master/incubator/hnc) <span class='md-tag md-tag--info'>⭐ 939</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-05-11'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — The repository source for the Hierarchical Namespace Controller (HNC). While archived on GitHub, it remains highly informative for establishing cascading sub-namespace parameters and resource hierarchies.
+  - **(2019)** [Kubernetes Hierarchical Namespace Controller (slides from Kubernetes Multitenancy Working Group) 🌟](https://static.sched.com/hosted_files/kccncna19/f7/kubecon-us-2019-mt-wg-deep-dive.pdf) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Architectural design deck outlining parent-child relationship hierarchies in namespaces. Focuses on the cascading of access policies and automated downward replication of namespace-bound configurations.
+  - **(2022)** [redhat.com: Kubernetes architecture: How to use hierarchical namespaces for multiple tenants](https://www.redhat.com/en/blog/kubernetes-hierarchical-namespaces) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Describes managing OpenShift and standard Kubernetes architectures via hierarchical namespace inheritance. Focuses on propagating organizational structures directly onto tenant control planes.
+  - **(2021)** [blog.sighup.io: Hierarchical Namespace Controller (HNC): a look into the future of Kubernetes Multitenancy](https://blog.sighup.io/an-introduction-to-hierarchical-namespace-controller-hnc) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A detailed evaluation of policy enforcement using the Hierarchical Namespace Controller. Highlights operational scenarios for delegating namespace permissions down structural hierarchies.
+  - **(2020)** [kubernetes.io: Introducing Hierarchical Namespaces](https://kubernetes.io/blog/2020/08/14/introducing-hierarchical-namespaces) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An early design overview introducing the Hierarchical Namespace Controller (HNC). Explains how to simplify tenant administration by organizing namespaces into trees with policy inheritance.
+#### Architectural Models
+
+  - **(2021)** [kubernetes.io: Three Tenancy Models For Kubernetes](https://kubernetes.io/blog/2021/04/15/three-tenancy-models-for-kubernetes) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Defines the three standard multi-tenancy methodologies supported by Kubernetes: single-tenant environments, namespace isolation patterns, and cluster-level virtualization frameworks.
+  - **(2021)** [vamsitalkstech.com: Kubernetes Multi-tenancy Best Practices & Architecture Model..(2/2)](https://www.vamsitalkstech.com/architecture/kubernetes-multitenancy-best-practices-architecture-models-2-2) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Part two of a multi-tenancy deep dive comparing logical soft multi-tenancy to hard isolated virtualization layers. Analyzes the financial and security profiles of disparate cluster design approaches.
+#### Best Practices (2)
+
+  - **(2023)** [kubernetes.io: Multi-tenancy 🌟🌟🌟](https://kubernetes.io/docs/concepts/security/multi-tenancy) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official documentation framework outlining multi-tenancy requirements. Covers network layer segmentation, API usage guidelines, resource partitioning, and security configurations.
+  - **(2023)** [loft.sh: 10 Essentials For Kubernetes Multi-Tenancy](https://website.vcluster.com/blog/kubernetes-multi-tenancy-10-essential-considerations)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Presents ten essential parameters for configuring secure multi-tenant clusters. Emphasizes real-time billing tracking, policy controllers, and virtual control plane partitions.
+#### Core Architecture
+
+  - **(2021)** [thinksys.com: Understanding Multi-Tenancy in Kubernetes 🌟](https://thinksys.com/devops/kubernetes-multi-tenancy) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes basic multi-tenant configurations in shared clusters. Explains how namespace structures, custom RBAC permissions, and compute limits balance physical consolidation with logical separation.
+  - **(2021)** [vamsitalkstech.com: Introduction to Kubernetes Multi-tenancy..(1/2)](https://www.vamsitalkstech.com/architecture/a-deepdive-into-kubernetes-multitenancy-1-2)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Part one of a multi-tenancy deep dive introducing isolation concepts. Examines the baseline challenges of tenant workloads on shared control planes and hypervisor-driven isolation schemes.
+#### Virtual Clusters (1)
+
+  - **(2022)** [blog.joshgav.com: Clusters for all! - 16 May 2022 on Multitenancy, Clusters](https://blog.joshgav.com/posts/cluster-level-multitenancy) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Synthesizes advanced platform patterns for slice-based API multitenancy. Argues that virtualized control planes represent the most scalable approach for complex multi-user setups.
+  - **(2022)** [loft.sh: Kubernetes Multi-Tenancy: Why Virtual Clusters Are The Best Solution](https://www.vcluster.com/blog/kubernetes-multi-tenancy-why-virtual-clusters-are-the-best-solution)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Evaluates virtual clusters (vcluster) as the premier tool for hard multi-tenancy. Explains how virtualizing the control plane mitigates etcd pollution and simplifies development lifecycle structures.
+  - **(2023)** [Self-Service Kubernetes Namespaces Are A Game-Changer 🌟](https://www.vcluster.com/blog/self-service-kubernetes-namespaces-are-a-game-changer) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines developer onboarding architectures using vcluster to spawn self-service virtual namespaces. Reduces shared API control plane bottlenecks and simplifies structural governance for platform operators.
+  - **(2022)** [loft.sh: Multi-Tenant Kubernetes Clusters: Challenges and Useful Tooling](https://www.vcluster.com/blog/multi-tenant-kubernetes-clusters-challenges-and-useful-tooling)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Surveys the open-source landscape for multi-tenant cluster enablement. Compares the operational overhead and capabilities of virtual cluster runtimes, custom controllers, and admission webhooks.
+  - **(2022)** [thenewstack.io: Avoiding the Pitfalls of Multitenancy in Kubernetes](https://thenewstack.io/avoiding-the-pitfalls-of-multitenancy-in-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Addresses the architectural failure modes of poorly isolated multi-tenant clusters. Outlines mitigation paths for noisy neighbors, CPU-throttled namespaces, and leaky container workloads.
+
+??? archive "Historical and Legacy References (3 pre-2022 or legacy items)"
+
+    - **(2022)** [==loft-sh/kiosk==](https://github.com/loft-sh/kiosk) <span class='md-tag md-tag--info'>⭐ 1.1k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-04-25'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An open-source extension for managing logical multi-tenancy. Configures self-service namespace provisioning and tenant resource allocations, though now largely replaced by vcluster workflows.
+    - **(2021)** [opensource.com: Configure multi-tenancy with Kubernetes namespaces 🌟](https://opensource.com/article/21/2/kubernetes-namespaces) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Demonstrates logical multi-tenancy implementation using native Kubernetes resource primitives. Focuses on combining RBAC boundaries, NetworkPolicies, and ResourceQuotas to insulate co-located developer teams.
+    - **(2018)** [blog.jessfraz.com: Hard Multi-Tenancy in Kubernetes (2018)](https://blog.jessfraz.com/post/hard-multi-tenancy-in-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — A seminal blog post on hard multi-tenancy. Explores hypervisor-level container runtimes (such as gVisor and Kata Containers) to isolate tenants sharing a host OS kernel.
+
+### Education And Training
+
+  - **(2026)** [==cncf.io: Certified Kubernetes Application Developer (CKAD)==](https://www.cncf.io/training/certification/ckad) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Official CNCF training and certification page for the Certified Kubernetes Application Developer (CKAD) program. Validates a developer's hands-on ability to build, configure, expose, and troubleshoot cloud-native applications on standard Kubernetes engines. Globally recognized standard for application developers in modern platforms.
+### Container Orchestration
+
+  - **(2026)** [**Certified Kubernetes offerings**](https://www.cncf.io/training/certification/software-conformance) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Official CNCF conformance page for checking Certified Kubernetes distributions, installers, and hosted platforms. Guarantees interoperability and conformance with Kubernetes APIs across diverse clouds and private infrastructures. Important directory for verified enterprise-level stack selection.
+### Cloud Native
+
+  - **(2025)** [returngis.net](https://www.returngis.net) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Gisela Torres' blog covers Microsoft Azure, AKS, container architectures, and developer pipelines. The content serves as a high-quality bridge for Spanish-speaking and global engineers optimizing their cloud deployments.
+  - **(2024)** [thecloudblog.net](https://thecloudblog.net)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This blog provides architectural walkthroughs focusing on Azure Kubernetes Service (AKS), infrastructure-as-code deployments, and GitOps implementations. It is useful for platform engineers optimizing workload security and network topologies.
+### CICD and DevOps
+
+  - **(2025)** [devopscube.com](https://devopscube.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — DevOpsCube offers high-quality, practical guides for configuring and maintaining production Kubernetes environments. It is highly regarded for its detailed setup instructions for Prometheus, Grafana, ingress controllers, and cluster scaling.
+### Site Reliability
+
+  - **(2025)** [blog.palark.com](https://palark.com/blog/tag/kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Palark's technical blog delivers authoritative articles detailing production-grade Kubernetes challenges and platform engineering techniques. It emphasizes cluster security, container storage interfaces, and bare-metal cluster architectures.
+### Cloud Architecture
+
+  - **(2024)** [cloudowski.com](https://cloudowski.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Cloudowski presents hands-on technical posts on Kubernetes networking, CI/CD integrations, and public cloud infrastructure deployments. The content focuses heavily on solving real-world engineering hurdles using open-source utilities.
+### Cluster Architecture
+
+  - **(2022)** [devopscube.com: 10 Key Considerations for Kubernetes Cluster Design & Setup 🌟](https://devopscube.com/key-considerations-kubernetes-cluster-design-setup) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A critical architectural design checklist covering VPC planning, high-availability control planes, etcd backup configurations, and identity federation. Recommended reading before launching any production-grade enterprise platform.
+### Cluster Design
+
+  - **(2022)** [blog.newrelic.com: Kubernetes Fundamentals, Part 4: How to Organize Clusters](https://newrelic.com/blog/infrastructure-monitoring/how-to-organize-kubernetes-clusters)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores patterns for organizing clusters, focusing on namespace isolation, label conventions, and annotation structures to support logging, monitoring, and tracing utilities.
+### Cost Optimization (1)
+
+  - **(2022)** [cast.ai: Kubernetes Namespace: How To Use It To Organize And Optimize Costs](https://cast.ai/blog/kubernetes-namespace-how-to-use-it-to-organize-and-optimize-costs)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides strategies for tracking and limiting resource spend using namespaces. Details how to integrate granular namespace tracking with FinOps tools to reduce infrastructure waste.
+### Developer Platforms
+
+  - **(2023)** [thenewstack.io: A Platform for Kubernetes](https://thenewstack.io/a-platform-for-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores the emergence of Platform-as-a-Service layers built directly over Kubernetes. It argues that raw Kubernetes is an assembler language for infrastructure, requiring an abstraction tier to shield product developers from raw YAML files, ingress policies, and helm configuration complexities.
+### Ecosystem Tools
+
+  - **(2020)** [5 open source projects that make Kubernetes even better: Prometheus, Operator framework, Knative, Tekton, Kubeflow 🌟](https://enterprisersproject.com/article/2020/5/kubernetes-5-open-source-projects-improve)  <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Evaluates five critical open-source initiatives—Prometheus, the Operator Framework, Knative, Tekton, and Kubeflow—that expand Kubernetes capabilities. This text documents the architectural evolution of these platforms from experimental integrations to enterprise standards.
+### Namespace Isolation
+
+  - **(2022)** [engineering.salesforce.com: Project Agumbe: Share Objects Across Namespaces in Kubernetes 🌟](https://engineering.salesforce.com/project-agumbe-share-objects-across-namespaces-in-kubernetes-1fc2e1ddb3eb) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Presents Salesforce's Project Agumbe, which synchronizes and shares select Kubernetes resources across namespace boundaries safely, preserving logical security partitions while reducing etcd redundancy.
+### Paas
+
+  - **(2023)** [thenewstack.io: Don’t Pause Your Kubernetes Adoption ― PaaS It Instead!](https://thenewstack.io/dont-pause-your-kubernetes-adoption-paas-it-instead)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines the strategic pivot from raw Kubernetes orchestration to internal Developer Platforms (IDPs) and Platform-as-a-Service (PaaS) abstraction layers. It outlines how modern organizations mitigate administrative complexity and boost developer velocity by embedding platform engineering paradigms over raw manifest management, preventing 'Kubernetes fatigue' while retaining foundational orchestrator capabilities.
 ## Configuration (1)
 
 ### CDK and Dsls
@@ -776,7 +813,6 @@ spec:
 ### Runtime Configuration
 
   - **(2022)** [thenewstack.io: How to Make the Most of Kubernetes Environment Variables](https://thenewstack.io/how-to-make-the-most-of-kubernetes-environment-variables)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Investigates application bootstrap configuration via environment variables. Evaluates performance compromises, security trade-offs, and Downward API integration to export cluster and pod metadata fields dynamically.
-  - **(2022)** [thorsten-hans.com: Hot-Reload .NET Configuration in Kubernetes with ConfigMaps](https://www.thorsten-hans.com/hot-reload-net-configuration-in-kubernetes-with-configmaps) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> — Analyzes hot-reloading configurations in .NET workloads without recycling underlying pods. Uses volume-mounted ConfigMaps and file watchers to detect downstream manifest mutations in real-time.
 ### State Management
 
   - **(2023)** [k21academy.com: Kubernetes ConfigMaps and Secrets: Guide to Create and Update 🌟](https://k21academy.com/kubernetes/configmaps-secrets) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A fundamental playbook illustrating the lifecycle, generation, and updates of ConfigMaps and Secrets. Establishes the core differences in creation mechanisms and direct manifest applications.
@@ -799,7 +835,6 @@ spec:
 
 #### Comparisons
 
-  - **(2022)** [kinsta.com: Kubernetes vs Docker: The Difference Explained](https://kinsta.com/blog/kubernetes-vs-docker)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides a high-level educational roadmap comparing container isolation formats (Docker) to multi-node container schedulers (Kubernetes), explaining how they function and interlink in modern CI/CD systems.
   - **(2021)** [dynatrace.com: Kubernetes vs Docker: What’s the difference?](https://www.dynatrace.com/news/blog/kubernetes-vs-docker)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A structural overview of Docker packaging standards and Kubernetes cluster orchestration. Breaks down runtimes, images, volume abstraction, and networking architectures in cloud deployments.
   - **(2021)** [imaginarycloud.com: Docker VS Kubernetes? It should be Docker + Kubernetes](https://www.imaginarycloud.com/blog/docker-vs-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An industry perspective arguing against treating Docker and Kubernetes as mutually exclusive entities. It demonstrates how standardizing container execution formats synergizes with enterprise scaling.
   - **(2021)** [stackify.com: The Advantages of Using Kubernetes and Docker Together](https://stackify.com/kubernetes-docker-deployments)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An industry report analyzing the concrete business and performance benefits of leveraging containerized execution standards alongside automated distributed resource schedulers.
@@ -830,6 +865,9 @@ spec:
 ### Etcd
 
   - **(2021)** [blog.px.dev: How etcd works and 6 tips to keep in mind](https://blog.px.dev/etcd-6-tips) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A deep-dive analyzing etcd internals under the Raft consensus mechanism. Provides six optimization techniques covering disk partition isolating, compact tasks, db sizing, lease scaling, and defragmentation routines necessary to protect cluster health.
+### Hyperconverged Infrastructure
+
+  - **(2021)** [projectcalico.org: Using Kubernetes to orchestrate VMs](https://www.tigera.io/blog/using-kubernetes-to-orchestrate-vms) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Technical exploration of integrating Calico CNI with Kubernetes virtual machine orchestrators like KubeVirt. Demonstrates how to apply unified, declarative network security policies across legacy virtual machines and modern microservice pods. Bridges the gap for unified network topology management in hybrid environments.
 ### Kernel
 
   - **(2021)** [Controlling Process Resources with Linux Control Groups (cgroups)](https://labs.iximiuz.com/tutorials/controlling-process-resources-with-cgroups) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A system-level deep dive explaining Linux control groups (cgroups v1/v2). Demonstrates how Kubernetes translates resource limits/requests in YAML manifests to cgroup system boundaries, enforcing CPU and memory quotas.
@@ -851,6 +889,26 @@ spec:
 ### Windows Containers
 
   - **(2022)** [loft.sh: Kubernetes on Windows: 6 Life-Saving Tools & Tips](https://www.vcluster.com/blog/kubernetes-on-windows-6-life-saving-tools-and-tips) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A technical resource detailing operational best practices, troubleshooting mechanisms, and performance-tuning tricks for running Windows Server containers on hybrid Kubernetes clusters. It addresses common networking pitfalls (such as Calico or Flannel overlay differences) and resource limitation differences between Linux namespaces and Windows Job Objects. It provides engineering teams with practical tips to facilitate legacy .NET Framework containerization.
+## API Server
+
+### Architecture (1)
+
+  - **(2026)** [==kubernetes.io: Kubernetes API==](https://kubernetes.io/docs/reference/kubernetes-api) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official documentation reference for the Kubernetes REST API. Maps core concepts, path definitions, custom resources, authorization structures, and api resource versions across stable and beta branches.
+  - **(2021)** [==thenewstack.io: Kubernetes Is Not Just About Containers — It’s About the API 🌟==](https://thenewstack.io/kubernetes-is-not-just-about-containers-its-about-the-api) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A shift in perspective that views Kubernetes not merely as a container tool, but as an extensible universal control plane driven by its declarative API. Introduces the power of custom resources and operators.
+  - **(2021)** [**dev.to: The Kubernetes API architecture | Daniele Polencic 🌟**](https://dev.to/danielepolencic/the-kubernetes-api-architecture-1pi9) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A visual and descriptive architectural review of the API Server request pipeline. Traces client requests through authentication, authorization, and admission controller gates.
+### Debugging
+
+  - **(2021)** [**blog.tilt.dev: Kubernetes is so Simple You Can Explore it with Curl**](https://blog.tilt.dev/2021/03/18/kubernetes-is-so-simple.html) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A lightweight diagnostic guide for interacting with the Kubernetes API Server without using kubectl. Explores API schemas, TLS handshakes, and token-based requests using curl.
+  - **(2021)** [trstringer.com: Discover Kubernetes API Calls from kubectl](https://trstringer.com/kubernetes-api-call-from-kubectl) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A practical debugging guide to logging actual API calls made by the kubectl CLI. Demonstrates using high verbosity options (e.g. `--v=8`) to reverse-engineer client API payloads.
+### Extensibility
+
+  - **(2021)** [**evancordell.com: 16 things you didn't know about Kube APIs and CRDs**](https://evancordell.com/posts/kube-apis-crds) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An insider exploration of complex Kubernetes API attributes. Delves into Custom Resource Definition schemas, conversion webhooks, admission structures, and API registration behaviors.
+### Governance (2)
+
+  - **(2021)** [**thenewstack.io: Living with Kubernetes: API Lifecycles and You**](https://thenewstack.io/living-with-kubernetes-api-lifecycles-and-you) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A crucial structural review of the Kubernetes API Deprecation Policy. Advises architects on future-proofing application manifests as Kubernetes APIs transition from Alpha to Beta to GA.
+### Observability
+
+  - **(2021)** [**kubernetes.io: Alpha in Kubernetes v1.22: API Server Tracing**](https://kubernetes.io/blog/2021/09/03/api-server-tracing) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Explains OpenTelemetry tracing integrations inside the API Server starting in v1.22. Explores tracing requests through authentication, authorization, admission control, and dynamic admission webhooks.
 ## Observability (1)
 
 ### Debugging (1)
@@ -863,84 +921,6 @@ spec:
 ### Monitoring
 
   - **(2021)** [infoq.com: Cloud Native and Kubernetes Observability: Expert Panel](https://www.infoq.com/articles/cloud-native-observability)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — A comprehensive panel summary exploring the evolution from basic health checking to modern high-fidelity telemetry platforms. Focuses on the convergence of tracing, structural logging, metrics, and eBPF technology to capture deep telemetry with minimal agent overhead.
-## Platform Engineering
-
-### Multi-tenancy (1)
-
-#### Hierarchical Namespaces
-
-  - **(2023)** [==Hierarchical namespaces==](https://github.com/kubernetes-retired/multi-tenancy/tree/master/incubator/hnc) <span class='md-tag md-tag--info'>⭐ 939</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-05-11'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — The repository source for the Hierarchical Namespace Controller (HNC). While archived on GitHub, it remains highly informative for establishing cascading sub-namespace parameters and resource hierarchies.
-  - **(2019)** [Kubernetes Hierarchical Namespace Controller (slides from Kubernetes Multitenancy Working Group) 🌟](https://static.sched.com/hosted_files/kccncna19/f7/kubecon-us-2019-mt-wg-deep-dive.pdf) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Architectural design deck outlining parent-child relationship hierarchies in namespaces. Focuses on the cascading of access policies and automated downward replication of namespace-bound configurations.
-  - **(2022)** [redhat.com: Kubernetes architecture: How to use hierarchical namespaces for multiple tenants](https://www.redhat.com/en/blog/kubernetes-hierarchical-namespaces) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Describes managing OpenShift and standard Kubernetes architectures via hierarchical namespace inheritance. Focuses on propagating organizational structures directly onto tenant control planes.
-  - **(2021)** [blog.sighup.io: Hierarchical Namespace Controller (HNC): a look into the future of Kubernetes Multitenancy](https://blog.sighup.io/an-introduction-to-hierarchical-namespace-controller-hnc) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A detailed evaluation of policy enforcement using the Hierarchical Namespace Controller. Highlights operational scenarios for delegating namespace permissions down structural hierarchies.
-  - **(2020)** [kubernetes.io: Introducing Hierarchical Namespaces](https://kubernetes.io/blog/2020/08/14/introducing-hierarchical-namespaces) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An early design overview introducing the Hierarchical Namespace Controller (HNC). Explains how to simplify tenant administration by organizing namespaces into trees with policy inheritance.
-#### Core Architecture
-
-  - **(2021)** [thinksys.com: Understanding Multi-Tenancy in Kubernetes 🌟](https://thinksys.com/devops/kubernetes-multi-tenancy) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes basic multi-tenant configurations in shared clusters. Explains how namespace structures, custom RBAC permissions, and compute limits balance physical consolidation with logical separation.
-  - **(2022)** [infracloud.io: Introduction to Multi-Tenancy in Kubernetes](https://www.infracloud.io/blogs/multi-tenancy-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A practical platform-level guide detailing core structural steps for running multi-tenant topologies safely. Outlines container security context definitions and egress NetworkPolicies.
-  - **(2021)** [vamsitalkstech.com: Introduction to Kubernetes Multi-tenancy..(1/2)](https://www.vamsitalkstech.com/architecture/a-deepdive-into-kubernetes-multitenancy-1-2)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Part one of a multi-tenancy deep dive introducing isolation concepts. Examines the baseline challenges of tenant workloads on shared control planes and hypervisor-driven isolation schemes.
-#### Architectural Models
-
-  - **(2021)** [kubernetes.io: Three Tenancy Models For Kubernetes](https://kubernetes.io/blog/2021/04/15/three-tenancy-models-for-kubernetes) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Defines the three standard multi-tenancy methodologies supported by Kubernetes: single-tenant environments, namespace isolation patterns, and cluster-level virtualization frameworks.
-  - **(2021)** [vamsitalkstech.com: Kubernetes Multi-tenancy Best Practices & Architecture Model..(2/2)](https://www.vamsitalkstech.com/architecture/kubernetes-multitenancy-best-practices-architecture-models-2-2) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Part two of a multi-tenancy deep dive comparing logical soft multi-tenancy to hard isolated virtualization layers. Analyzes the financial and security profiles of disparate cluster design approaches.
-#### Best Practices (3)
-
-  - **(2023)** [kubernetes.io: Multi-tenancy 🌟🌟🌟](https://kubernetes.io/docs/concepts/security/multi-tenancy) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official documentation framework outlining multi-tenancy requirements. Covers network layer segmentation, API usage guidelines, resource partitioning, and security configurations.
-  - **(2023)** [loft.sh: 10 Essentials For Kubernetes Multi-Tenancy](https://website.vcluster.com/blog/kubernetes-multi-tenancy-10-essential-considerations)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Presents ten essential parameters for configuring secure multi-tenant clusters. Emphasizes real-time billing tracking, policy controllers, and virtual control plane partitions.
-#### Virtual Clusters (1)
-
-  - **(2022)** [blog.joshgav.com: Clusters for all! - 16 May 2022 on Multitenancy, Clusters](https://blog.joshgav.com/posts/cluster-level-multitenancy) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Synthesizes advanced platform patterns for slice-based API multitenancy. Argues that virtualized control planes represent the most scalable approach for complex multi-user setups.
-  - **(2022)** [loft.sh: Kubernetes Multi-Tenancy: Why Virtual Clusters Are The Best Solution](https://www.vcluster.com/blog/kubernetes-multi-tenancy-why-virtual-clusters-are-the-best-solution)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Evaluates virtual clusters (vcluster) as the premier tool for hard multi-tenancy. Explains how virtualizing the control plane mitigates etcd pollution and simplifies development lifecycle structures.
-  - **(2023)** [Self-Service Kubernetes Namespaces Are A Game-Changer 🌟](https://www.vcluster.com/blog/self-service-kubernetes-namespaces-are-a-game-changer) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines developer onboarding architectures using vcluster to spawn self-service virtual namespaces. Reduces shared API control plane bottlenecks and simplifies structural governance for platform operators.
-  - **(2022)** [loft.sh: Multi-Tenant Kubernetes Clusters: Challenges and Useful Tooling](https://www.vcluster.com/blog/multi-tenant-kubernetes-clusters-challenges-and-useful-tooling)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Surveys the open-source landscape for multi-tenant cluster enablement. Compares the operational overhead and capabilities of virtual cluster runtimes, custom controllers, and admission webhooks.
-  - **(2022)** [thenewstack.io: Avoiding the Pitfalls of Multitenancy in Kubernetes](https://thenewstack.io/avoiding-the-pitfalls-of-multitenancy-in-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Addresses the architectural failure modes of poorly isolated multi-tenant clusters. Outlines mitigation paths for noisy neighbors, CPU-throttled namespaces, and leaky container workloads.
-
-??? archive "Historical and Legacy References (3 pre-2022 or legacy items)"
-
-    - **(2022)** [==loft-sh/kiosk==](https://github.com/loft-sh/kiosk) <span class='md-tag md-tag--info'>⭐ 1.1k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-04-25'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An open-source extension for managing logical multi-tenancy. Configures self-service namespace provisioning and tenant resource allocations, though now largely replaced by vcluster workflows.
-    - **(2021)** [opensource.com: Configure multi-tenancy with Kubernetes namespaces 🌟](https://opensource.com/article/21/2/kubernetes-namespaces) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Demonstrates logical multi-tenancy implementation using native Kubernetes resource primitives. Focuses on combining RBAC boundaries, NetworkPolicies, and ResourceQuotas to insulate co-located developer teams.
-    - **(2018)** [blog.jessfraz.com: Hard Multi-Tenancy in Kubernetes (2018)](https://blog.jessfraz.com/post/hard-multi-tenancy-in-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — A seminal blog post on hard multi-tenancy. Explores hypervisor-level container runtimes (such as gVisor and Kata Containers) to isolate tenants sharing a host OS kernel.
-
-### Cloud Native
-
-  - **(2025)** [returngis.net](https://www.returngis.net) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Gisela Torres' blog covers Microsoft Azure, AKS, container architectures, and developer pipelines. The content serves as a high-quality bridge for Spanish-speaking and global engineers optimizing their cloud deployments.
-  - **(2024)** [thecloudblog.net](https://thecloudblog.net)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This blog provides architectural walkthroughs focusing on Azure Kubernetes Service (AKS), infrastructure-as-code deployments, and GitOps implementations. It is useful for platform engineers optimizing workload security and network topologies.
-### CICD and DevOps
-
-  - **(2025)** [devopscube.com](https://devopscube.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — DevOpsCube offers high-quality, practical guides for configuring and maintaining production Kubernetes environments. It is highly regarded for its detailed setup instructions for Prometheus, Grafana, ingress controllers, and cluster scaling.
-### Enterprise Kubernetes
-
-  - **(2025)** [rcarrata.com](https://rcarrata.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Roberto Carratalá's technical blog features deep architectural explorations of OpenShift and enterprise Kubernetes setups. It is packed with real-world scenarios covering OAuth integrations, ingress routing configurations, and security hardeners.
-### Site Reliability
-
-  - **(2025)** [blog.palark.com](https://palark.com/blog/tag/kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Palark's technical blog delivers authoritative articles detailing production-grade Kubernetes challenges and platform engineering techniques. It emphasizes cluster security, container storage interfaces, and bare-metal cluster architectures.
-### Cloud Architecture
-
-  - **(2024)** [cloudowski.com](https://cloudowski.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Cloudowski presents hands-on technical posts on Kubernetes networking, CI/CD integrations, and public cloud infrastructure deployments. The content focuses heavily on solving real-world engineering hurdles using open-source utilities.
-### Cluster Architecture
-
-  - **(2022)** [devopscube.com: 10 Key Considerations for Kubernetes Cluster Design & Setup 🌟](https://devopscube.com/key-considerations-kubernetes-cluster-design-setup) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A critical architectural design checklist covering VPC planning, high-availability control planes, etcd backup configurations, and identity federation. Recommended reading before launching any production-grade enterprise platform.
-### Cluster Design (1)
-
-  - **(2022)** [blog.newrelic.com: Kubernetes Fundamentals, Part 4: How to Organize Clusters](https://newrelic.com/blog/infrastructure-monitoring/how-to-organize-kubernetes-clusters)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores patterns for organizing clusters, focusing on namespace isolation, label conventions, and annotation structures to support logging, monitoring, and tracing utilities.
-### Cost Optimization (1)
-
-  - **(2022)** [cast.ai: Kubernetes Namespace: How To Use It To Organize And Optimize Costs](https://cast.ai/blog/kubernetes-namespace-how-to-use-it-to-organize-and-optimize-costs)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides strategies for tracking and limiting resource spend using namespaces. Details how to integrate granular namespace tracking with FinOps tools to reduce infrastructure waste.
-### Developer Platforms
-
-  - **(2023)** [thenewstack.io: A Platform for Kubernetes](https://thenewstack.io/a-platform-for-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores the emergence of Platform-as-a-Service layers built directly over Kubernetes. It argues that raw Kubernetes is an assembler language for infrastructure, requiring an abstraction tier to shield product developers from raw YAML files, ingress policies, and helm configuration complexities.
-### Ecosystem Tools
-
-  - **(2020)** [5 open source projects that make Kubernetes even better: Prometheus, Operator framework, Knative, Tekton, Kubeflow 🌟](https://enterprisersproject.com/article/2020/5/kubernetes-5-open-source-projects-improve)  <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Evaluates five critical open-source initiatives—Prometheus, the Operator Framework, Knative, Tekton, and Kubeflow—that expand Kubernetes capabilities. This text documents the architectural evolution of these platforms from experimental integrations to enterprise standards.
-### Infrastructure Automation
-
-  - **(2021)** [containerjournal.com: Overcoming Kubernetes Infrastructure Challenges](https://cloudnativenow.com/topics/cloudnativeplatforms/overcoming-kubernetes-infrastructure-challenges) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A technical survey of operational friction points, such as networking complexity, ingress management, and security posture in hybrid topologies. Provides concrete architectural strategies to reduce platform engineering complexity.
-### Namespace Isolation
-
-  - **(2022)** [engineering.salesforce.com: Project Agumbe: Share Objects Across Namespaces in Kubernetes 🌟](https://engineering.salesforce.com/project-agumbe-share-objects-across-namespaces-in-kubernetes-1fc2e1ddb3eb) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Presents Salesforce's Project Agumbe, which synchronizes and shares select Kubernetes resources across namespace boundaries safely, preserving logical security partitions while reducing etcd redundancy.
-### Paas
-
-  - **(2023)** [thenewstack.io: Don’t Pause Your Kubernetes Adoption ― PaaS It Instead!](https://thenewstack.io/dont-pause-your-kubernetes-adoption-paas-it-instead)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines the strategic pivot from raw Kubernetes orchestration to internal Developer Platforms (IDPs) and Platform-as-a-Service (PaaS) abstraction layers. It outlines how modern organizations mitigate administrative complexity and boost developer velocity by embedding platform engineering paradigms over raw manifest management, preventing 'Kubernetes fatigue' while retaining foundational orchestrator capabilities.
 ## Resource Management (3)
 
 ### Automation and Tools
@@ -1087,9 +1067,6 @@ spec:
 ### Problem Solving
 
   - **(2022)** [dev.to: What Problem Is Kubernetes Actually Trying To Solve? 🌟](https://dev.to/thenjdevopsguy/what-problem-is-kubernetes-actually-trying-to-solve-3g1n) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Unpacks the historical operational challenges that led to the creation of Kubernetes. Evaluates how it resolves complex issues like server resource under-utilization, environment drifts, and manual application health tracking.
-### Spanish Resources
-
-  - **(2020)** [elmanytas.es: Kubernetes para impostores III](https://elmanytas.es/?q=node/358) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly practical Spanish-language guide dissecting Kubernetes primitives and runtime structures. It demystifies the steep learning curve by explaining pods, services, and deployments with a pragmatic, developer-focused narrative.
 ## Networking
 
 ### Multi-cluster Networking
@@ -1107,9 +1084,6 @@ spec:
 ### Service Mesh and Proxy
 
   - **(2022)** [**mayankshah.dev: Demystifying kube-proxy**](https://mayankshah.dev/blog/demystifying-kube-proxy) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A comprehensive breakdown of kube-proxy, the crucial network daemon on each Kubernetes node. Explains how kube-proxy implements virtual IP mechanics, routes traffic using iptables, and translates Kubernetes Service abstractions into actual networking actions.
-### Service Discovery
-
-  - **(2026)** [iximiuz.com: Service discovery in Kubernetes - combining the best of two worlds](https://iximiuz.com/en/posts/service-discovery-in-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A deep-dive analysis mapping how network packages resolve endpoints inside Kubernetes. Contrasts environment-variable injection against internal CoreDNS discovery systems, detailing how virtual ClusterIP networks route requests to running pods via iptables rules.
 ### Core Services
 
 #### Kube-proxy
@@ -1145,7 +1119,6 @@ spec:
 
   - **(2024)** [==github.com/kubecost: kubecost-exporter - Running Kubecost as a Prometheus metric exporter==](https://github.com/opencost/opencost) <span class='md-tag md-tag--info'>⭐ 6.6k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-11'>🟢 2026-06</span> <span class='md-tag md-tag--primary'>[CNCF INCUBATING]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official repository for OpenCost, the CNCF sandbox standard defining vendor-neutral APIs for cloud-native cost allocation. Operates as an open-source real-time metrics exporter for Prometheus, serving as the industry standard benchmark across multi-cloud deployments.
   - **(2023)** [kubectl-cost](https://github.com/kubecost/kubectl-cost) <span class='md-tag md-tag--info'>⭐ 1k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-04'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A dedicated `kubectl` command-line plugin designed to interact directly with Kubecost APIs. Enables cluster administrators to quickly fetch real-time and historical financial metrics without accessing external graphical dashboards.
-  - **(2022)** [infracloud.io: Kubernetes Cost Reporting using Kubecost](https://www.infracloud.io/blogs/kubernetes-cost-reporting-using-kubecost)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An operations-focused walk-through for integrating Kubecost into enterprise environments. Covers capturing Prometheus-formatted infrastructure telemetry and leveraging internal dashboards to visualize actual cost structures.
 
 ??? archive "Historical and Legacy References (3 pre-2022 or legacy items)"
 
@@ -1189,6 +1162,28 @@ spec:
 ### Terraform
 
   - **(2025)** [Export Terraform Code from the Azure Portal](https://mattias.engineer/blog/2025/azure-portal-export-terraform)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A practical exploration of the Azure Portal's feature for exporting active cloud resource configurations directly into functional HashiCorp Terraform modules. Decreases setup friction for legacy system migrations.
+## Orchestration (1)
+
+### Kubernetes (1)
+
+  - **(2026)** [==kubernetes.io: Kubernetes Tutorials==](https://kubernetes.io/docs/tutorials) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The definitive, authoritative reference portal for Kubernetes concepts. Integrates fundamental conceptual walk-throughs with direct command-line execution, showing how to create Services, scale Deployments, and manage local volumes.
+### Scheduling (1)
+
+#### Priority Class
+
+  - **(2023)** [devopscube.com: Kubernetes Pod Priority, PriorityClass, and Preemption Explained 🌟](https://devopscube.com/pod-priorityclass-preemption) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An operations guide detailing the setup, risk mitigation, and security policies governing PriorityClasses, helping operators protect critical platform controllers from being starved of compute resources.
+  - **(2022)** [bytes.devopscube.com: Kubernetes Pod Priority & Preemption](https://bytes.devopscube.com/p/pod-priority-preemption-explained) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides a comprehensive architectural overview of Kubernetes Pod Priority and Preemption. It explains how high-priority containers can evict lower-priority workloads from fully saturated worker nodes.
+  - **(2021)** [rpadovani.com: How Kubernetes picks which pods to delete during scale-in](https://rpadovani.com/k8s-algorithm-pick-pod-scale-in) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A structural examination of the scheduling algorithm's decision tree when scaling down workloads. Details the step-by-step prioritization logic (e.g., node location, zone balance, Pod Disruption Budgets, resource usage) used to select replicas for termination.
+  - **(2020)** [returngis.net: Organizar los pods en Kubernetes usando taints y tolerations](https://www.returngis.net/2020/06/organizar-los-pods-en-kubernetes-usando-taints-y-tolerations)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes scheduling isolation strategies using Node Taints and Pod Tolerations. Outlines patterns to dedicate specific hardware pools to isolated tenant classes or heavy ML workloads (written in Spanish).
+### Concurrency
+
+  - **(2021)** [dev.to: How to make exclusive locks in Kubernetes](https://dev.to/madmaxx/how-to-make-exclusive-locks-in-kubernetes-23if) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explains how to design and execute distributed exclusive locking mechanisms inside Kubernetes. It details the structural usage of the Coordination API (Lease resources) and leader election patterns to prevent concurrent state manipulation in multi-replica microservices.
+### Pod Lifecycle
+
+  - **(2021)** [thecloudblog.net: Kubernetes Container Lifecycle Events and Hooks](https://thecloudblog.net/lab/kubernetes-container-lifecycle-events-and-hooks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A detailed technical review of PostStart and PreStop container execution hooks. Demonstrates patterns to orchestrate application initialization scripts and handle connection draining during scaling events.
+### Pod Patterns
+
+  - **(2021)** [howtoforge.com: How to create Multi-Container Pods in Kubernetes](https://www.howtoforge.com/multi-container-pods-in-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A practical hands-on guide for configuring multi-container Pod layouts in Kubernetes. Outlines core design concepts like Sidecars, Adapters, and Ambassador proxies, emphasizing network and disk sharing.
 ## Application Management
 
 ### Custom Controllers
@@ -1275,6 +1270,53 @@ spec:
 ### Networking and Edge Routing
 
   - **(2025)** [**Application Gateway for Containers: Istio Integration**](https://blog.cloudtrooper.net/2025/11/21/application-gateway-for-containers-istio-integration) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An advanced architectural post demonstrating how Azure Application Gateway for Containers (AGC) integrates with Istio Service Mesh via Kubernetes Gateway API. It details how edge traffic routing seamlessly hands off to internal mesh proxy sidecars while preserving end-to-end mTLS and header-based routing. This integration is critical for high-security microservices topologies demanding zero-trust communication.
+## Introduction (2)
+
+  - **(2026)** [elmanytas.es: Kubernetes para impostores III](https://mastrodeneniu.eu/blog/kubernetes-para-impostores-iii) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — elmanytas.es: Kubernetes para impostores III: Curated technical resource in Kubernetes.
+  - **(2026)** [searchitoperations.techtarget.com: Ensure Kubernetes high availability with master node planning](https://www.techtarget.com/news/Ensure-Kubernetes-high-availability-with-master-node-planning/864673) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Kubernetes ensures high availability in its worker nodes, but for a mission-critical workload, IT teams should take these extra steps for redundancy in the master node components.
+  - **(2026)** [techtarget.com: How many Kubernetes nodes should be in a cluster? 🌟🌟🌟](https://www.techtarget.com/news/How-many-Kubernetes-nodes-should-be-in-a-cluster/864139) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — There's no one-size-fits-all answer in terms of how many nodes should make up a Kubernetes cluster. Instead, that number varies based on specific workload requirements.
+  - [aws.plainenglish.io: $ kubectl get kubernetes -o architecture](https://aws.plainenglish.io/kubectl-get-kubernetes-o-architecture-6d4bd97dcaaf) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for aws.plainenglish.io: $ kubectl get kubernetes -o architecture covering Introduction in Kubernetes (aws.plainenglish.io).
+  - [blog.acethecloud.com: The Kubernetes Handbook: A Comprehensive guide of 100 Q&A 🌟](https://blog.acethecloud.com/the-kubernetes-handbook-a-comprehensive-guide-of-100-q-a-e680199e6e22) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.acethecloud.com: The Kubernetes Handbook: A Comprehensive guide of 100 Q&A 🌟 covering Introduction in Kubernetes (blog.acethecloud.com).
+  - [blog.devgenius.io: DevOps in K8s — Deployment Rolling Update](https://blog.devgenius.io/devops-in-k8s-deployment-rolling-update-f022285c6f90) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: DevOps in K8s — Deployment Rolling Update covering Introduction in Kubernetes (blog.devgenius.io).
+  - [blog.devgenius.io: Kubernetes(k8) High-level overview](https://blog.devgenius.io/kubernetes-k8-high-level-overview-d4e8ef59de00) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: Kubernetes(k8) High-level overview covering Introduction in Kubernetes (blog.devgenius.io).
+  - [blogs.mulesoft.com - K8s: 8 questions about Kubernetes](https://blogs.mulesoft.com/dev-guides/k8s-kubernetes) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blogs.mulesoft.com - K8s: 8 questions about Kubernetes covering Introduction in Kubernetes (blogs.mulesoft.com).
+  - [divya-mohan0209.medium.com: Getting started with K8s in 2022](https://faun.pub/getting-started-with-k8s-in-2022-1dfeb4bdc112) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for divya-mohan0209.medium.com: Getting started with K8s in 2022 covering Introduction in Kubernetes (faun.pub).
+  - [faun.pub: Kubernetes Architecture Explained — Under 5 Minutes](https://faun.pub/kubernetes-architecture-explained-under-5-minutes-e35277c4b6bc) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Kubernetes Architecture Explained — Under 5 Minutes covering Introduction in Kubernetes (faun.pub).
+  - [faun.pub: Kubernetes Nginx Deployments: Simplified Management and Increased Scalability](https://faun.pub/kubernetes-nginx-deployments-simplified-management-and-increased-scalability-8b1a32884db1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Kubernetes Nginx Deployments: Simplified Management and Increased Scalability covering Introduction in Kubernetes (faun.pub).
+  - [itnext.io: Kubernetes Essential Tools: 2021](https://itnext.io/kubernetes-essential-tools-2021-def12e84c572) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes Essential Tools: 2021 covering Introduction in Kubernetes Tools (itnext.io).
+  - [itnext.io: Kubernetes is Hard! 🌟](https://itnext.io/kubernetes-is-hard-190f1d0c6d36) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes is Hard! 🌟 covering Introduction in Kubernetes (itnext.io).
+  - [levelup.gitconnected.com: 5 Tricks to take your Kubernetes skills to the next level](https://levelup.gitconnected.com/5-tricks-to-take-your-kubernetes-skills-to-the-next-level-a5541baeb18e) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: 5 Tricks to take your Kubernetes skills to the next level covering Introduction in Kubernetes (levelup.gitconnected.com).
+  - [waltercode.medium.com: Understanding Kubernetes](https://galeyo.medium.com/understanding-kubernetes-a68bca45c9ce) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for waltercode.medium.com: Understanding Kubernetes covering Introduction in Kubernetes (galeyo.medium.com).
+  - [cncf.io: Kubernetes 101: An Introduction 🌟](https://www.cncf.io/blog/2020/12/14/kubernetes-101-an-introduction)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Kubernetes 101: An Introduction 🌟 covering Introduction in Kubernetes (cncf.io).
+  - [cncf.io: THE ILLUSTRATED CHILDREN’S GUIDE TO KUBERNETES 🌟](https://www.cncf.io/phippy/the-childrens-illustrated-guide-to-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: THE ILLUSTRATED CHILDREN’S GUIDE TO KUBERNETES 🌟 covering Introduction in Kubernetes (cncf.io).
+  - [dzone.com: Kubernetes Architecture Diagram 🌟🌟🌟](https://dzone.com/articles/kubernetes-architecture-diagram)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Kubernetes Architecture Diagram 🌟🌟🌟 covering Introduction in Kubernetes (dzone.com).
+  - [dzone: Introduction To Kubernetes 🌟](https://dzone.com/articles/introduction-to-kubernetes-part-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Introduction To Kubernetes 🌟 covering Introduction in Kubernetes (dzone.com).
+## Kubernetes Open Source Container Orchestation
+
+  - **(2026)** [4 trends for Kubernetes cloud-native teams to watch in 2020](https://www.techtarget.com/news/4-trends-for-Kubernetes-cloud-native-teams-to-watch-in-2020/864375) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — 4 trends for Kubernetes cloud-native teams to watch in 2020: Curated technical resource in Kubernetes.
+  - **(2026)** [Assess managed Kubernetes services for your workloads.](https://www.techtarget.com/news/Assess-managed-Kubernetes-services-for-your-workloads/864430) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Managed services from cloud providers can simplify Kubernetes deployment but create some snags in a multi-cloud model. Follow three steps to see if these services can benefit you.
+  - **(2026)** [datree.io: A Deep Dive Into Kubernetes Schema Validation 🌟](https://hub.datree.io/cli/schema-validation) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Great overview of different schema validation tools, incl. server-side ,dry-run“. But I think with tools like kind in CI it’s actually less of a burden to spin up K8s and do proper server-side validation (which catches all issues as mentioned in the post).
+  - **(2023)** [thenucleargeeks.com: Taints and Tolerations in Kubernetes](https://thenucleargeeks.com/2023/01/28/taints-and-tolerations-in-kubernetes) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for thenucleargeeks.com: Taints and Tolerations in Kubernetes covering Kubernetes Open Source Container Orchestation in Kubernetes (thenucleargeeks.com).
+  - [asishmm.medium.com: Discussion on Horizontal Pod Autoscaler with a demo on local k8s cluster](https://devopsforyou.com/discussion-on-horizontal-pod-autoscaler-with-a-demo-on-local-k8s-cluster-81694c09f818) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for asishmm.medium.com: Discussion on Horizontal Pod Autoscaler with a demo on local k8s cluster covering Kubernetes Open Source Container Orchestation in Kubernetes (devopsforyou.com).
+  - [blog.axiomio.com: Seven Kubernetes Trends to Watch in Upcoming Years](https://blog.axiomio.com/seven-kubernetes-trends-to-watch-in-upcoming-years-e7d48e86c614) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Using deployments RollingUpdate update strategy Spreading pods Pod disruption budgets
+  - [blog.deckhouse.io: How we enjoyed upgrading a bunch of Kubernetes clusters from v1.16 to v1.19](https://blog.deckhouse.io/how-we-enjoyed-upgrading-a-bunch-of-kubernetes-clusters-from-v1-16-to-v1-19-7d664624b2c1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.deckhouse.io: How we enjoyed upgrading a bunch of Kubernetes clusters from v1.16 to v1.19 covering Kubernetes Open Source Container Orchestation in Kubernetes (blog.deckhouse.io).
+  - [blog.devgenius.io: DevOps in K8s — Pod Cgroups](https://blog.devgenius.io/devops-in-k8s-pod-cgroups-ed05181865f9) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: DevOps in K8s — Pod Cgroups covering Kubernetes Open Source Container Orchestation in Kubernetes (blog.devgenius.io).
+  - [blog.runx.dev: 3 Things I Hate About Kubernetes](https://blog.runx.dev/3-things-i-hate-about-kubernetes-49f1656baeaa) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.runx.dev: 3 Things I Hate About Kubernetes covering Kubernetes Open Source Container Orchestation in Kubernetes (blog.runx.dev).
+  - [faun.pub: Optimize Kubernetes Resource Management with Time-To-Live (TTL) for Cleaner Cluster](https://faun.pub/optimize-kubernetes-resource-management-with-time-to-live-ttl-for-cleaner-cluster-ea1c6e0c1e73) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Optimize Kubernetes Resource Management with Time-To-Live (TTL) for Cleaner Cluster covering Kubernetes Open Source Container Orchestation in Kubernetes (faun.pub).
+  - [harness.io: Introducing Recommendations API: Find Potential Cost Savings Programmatically](https://www.harness.io/blog-sub-categories/cloud-cost-management) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for harness.io: Introducing Recommendations API: Find Potential Cost Savings Programmatically covering Kubernetes Open Source Container Orchestation in Kubernetes (harness.io).
+  - [imoisharma.medium.com: How Leader election works in Kubernetes— By M. Sharma](https://faun.pub/how-leader-election-works-in-kubernetes-by-m-sharma-635d213b3fd1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for imoisharma.medium.com: How Leader election works in Kubernetes— By M. Sharma covering Kubernetes Open Source Container Orchestation in Kubernetes (faun.pub).
+  - [itnext.io: Breaking down and fixing etcd cluster](https://blog.aenix.io/breaking-down-and-fixing-etcd-cluster-d81e35b9260d) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Breaking down and fixing etcd cluster covering Kubernetes Open Source Container Orchestation in Kubernetes (blog.aenix.io).
+  - [itnext.io: CKS Exam Series #9 RBAC v2](https://itnext.io/cks-exam-series-9-rbac-v2-23ee24dd77cd) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: CKS Exam Series #9 RBAC v2 covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
+  - [itnext.io: How to deploy a cross-cloud Kubernetes cluster with built-in disaster recovery 🌟](https://itnext.io/how-to-deploy-a-cross-cloud-kubernetes-cluster-with-built-in-disaster-recovery-bbce27fcc9d7) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: How to deploy a cross-cloud Kubernetes cluster with built-in disaster recovery 🌟 covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
+  - [itnext.io: K8s Tips: Accessing the API Server From a Pod](https://itnext.io/k8s-tips-accessing-the-api-server-from-a-pod-f6f72bc847de) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: K8s Tips: Accessing the API Server From a Pod covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
+  - [itnext.io: Kubernetes Sandbox Environments with Virtual Clusters](https://itnext.io/kubernetes-sandbox-environments-with-virtual-clusters-fb465b296777) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes Sandbox Environments with Virtual Clusters covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
+  - [itnext.io: Kubernetes: what are Endpoints](https://itnext.io/kubernetes-what-are-endpoints-3cc9e769b614) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes: what are Endpoints covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
+  - [itnext.io: Lessons learned from managing a Kubernetes cluster for side projects (GKE)](https://itnext.io/lessons-learned-from-managing-a-kubernetes-cluster-for-side-projects-780fbbacf36c) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Lessons learned from managing a Kubernetes cluster for side projects (GKE) covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
+  - [itnext.io: Successful & Short Kubernetes Stories For DevOps Architects](https://itnext.io/successful-short-kubernetes-stories-for-devops-architects-677f8bfed803) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Successful & Short Kubernetes Stories For DevOps Architects covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
+  - [shayn-71079.medium.com: Scaling Kubernetes Clusters](https://talks.cloudify.co/scaling-kubernetes-clusters-8a061321de93) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for shayn-71079.medium.com: Scaling Kubernetes Clusters covering Kubernetes Open Source Container Orchestation in Kubernetes (talks.cloudify.co).
+  - [tech.bigbasket.com: Atlas: Streamlining BigBasket’s 40+ lines of testing across 80+ Microservices in Non-Production Environments](https://tech.bigbasket.com/atlas-streamlining-bigbaskets-40-lines-of-testing-across-80-microservices-in-non-production-459040947519) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for tech.bigbasket.com: Atlas: Streamlining BigBasket’s 40+ lines of testing across 80+ Microservices in Non-Production Environments covering Kubernetes Open Source Container Orchestation in Kubernetes (tech.bigbasket.com).
+  - [cncf.io: Advanced Kubernetes pod to node scheduling](https://www.cncf.io/blog/2021/07/27/advanced-kubernetes-pod-to-node-scheduling)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Advanced Kubernetes pod to node scheduling covering Kubernetes Open Source Container Orchestation in Kubernetes (cncf.io).
+  - [containerjournal.com: The Rise of the KubeMaster 🌟](https://cloudnativenow.com/features/the-rise-of-the-kubemaster)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — It wasn’t obvious while it was happening, probably because everyone was focused on dealing with a global pandemic, but your IT environment became more complex. Cloud technology continued to evolve, and while that was happening, cloud use grew. Hybrid cloud use, already growing before the pandemic, became much more established with a year-over-year annual growth rate of 17.8%, according to Quince Market Insights. And with more distinct technology advances from each of the major cloud service providers, multi-cloud use also became more established. This more complex environment encouraged the use of containers, and Kubernetes became the preferred means of managing them. Unfortunately, the great irony of Kubernetes is that the technology created to make the management of modern cloud applications easier is, itself, incredibly difficult to manage. Just to deploy and manage a single application in your own data center requires working familiarity with a Kubernetes distribution and working integrations with a number of supporting systems and enterprise software including code registries, CI/CD, secrets management, storage management, networking, logging and monitoring, service mesh, backup and disaster recovery (DR). That’s just for one environment. In a hybrid infrastructure, perhaps using one of the leading cloud service providers such as AWS, Azure or GCP, you could double this overhead. This rapid growth combined with immense complexity means not every Kubernetes implementation has been successful, and in the worst cases, misconfigurations have led to security breaches and significant application downtime. Overwhelmed teams with insufficient training only make the problem worse, putting these implementations farther behind as Kubernetes management becomes increasingly difficult. As such, I believe **the time is now for a new role to emerge in the enterprise—Kubernetes Manager**. This is a job function that more and more companies will need to hire as operating and managing Kubernetes becomes a significantly larger part of the engineering operation than ever before. Let me explain.
 ## Core Architecture (1)
 
 ### Extensibility (2)
@@ -1293,7 +1335,7 @@ spec:
 ### Visual Resources
 
   - **(2022)** [opensource.com: A visual map of a Kubernetes deployment](https://opensource.com/article/22/3/visual-map-kubernetes-deployment) 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural guide that maps out a Kubernetes deployment lifecycle. Provides dynamic, step-by-step visual blueprints that trace an API request from its initial ingress point down through pod scheduling and dynamic IP allocation.
-## Scheduling (1)
+## Scheduling (2)
 
 ### Workload Placement
 
@@ -1326,13 +1368,18 @@ spec:
 
   - **(2023)** [geeksforgeeks.org: Kubernetes – Concept of Containers](https://www.geeksforgeeks.org/cloud-computing/kubernetes-concept-of-containers)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An educational resource decomposing container primitives within cloud computing environments. Details namespace isolation, cgroups resource enforcement, and how Kubernetes orchestrates these isolated Linux runtimes across virtual and physical bare-metal hardware.
   - **(2022)** [blogs.opentext.com: Understanding Kubernetes within containers](https://blogs.opentext.com/understanding-kubernetes-within-containers)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explains the nested relationship between containers, container runtimes (CRI), and Kubernetes orchestration. Explores how OCI-compliant container engines interface with the Kubelet daemon to implement declarative scaling, self-healing, and lifecycle management within decoupled distributed systems.
-### Introduction (2)
+### Introduction (3)
 
   - **(2023)** [serokell.io/blog/kubernetes-guide: A Guide to Kubernetes](https://serokell.io/blog/kubernetes-guide)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A detailed conceptual primer exploring the architecture, core constructs, and real-world deployment mechanisms of Kubernetes. Discusses basic cluster layout, continuous reconciliation loops, scaling commands, and the historical pivot from legacy monolithic hosts to orchestrated microservices.
   - **(2022)** [enterprisersproject.com: A 15-minute primer on Kubernetes](https://enterprisersproject.com/article/2022/11/15-minute-primer-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A concise executive and technical overview of Kubernetes architecture, discussing its role as an operating system for containerized workloads. Explains cluster topologies, the declarative state reconciliation model, and how it abstracts underlying physical infrastructure to achieve high availability and auto-scaling.
 ### Reliability (1)
 
   - **(2020)** [Kubernetes Liveness and Readiness Probes](https://theithollow.com/2020/05/18/kubernetes-liveness-and-readiness-probes) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — A thorough guide covering the purpose of Liveness and Readiness probes. Details execution modes (HTTP, TCP, Exec) to orchestrate self-healing pods.
+## Kubernetes API
+
+  - **(2026)** [iximiuz.com: How To Call Kubernetes API using Simple HTTP Client 🌟🌟🌟](https://labs.iximiuz.com/blog/kubernetes-api-call-simple-http-client) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — The new `kubectl create token` command is pretty handy! Updated the article with the simplified way to call the Kubernetes API with curl (or alike).
+  - **(2026)** [iximiuz.com: How To Extend Kubernetes API - Kubernetes vs. Django](https://labs.iximiuz.com/blog/kubernetes-api-how-to-extend) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — you'll learn how to extend Kubernetes API with:
+  - **(2026)** [iximiuz.com: Working with Kubernetes API - Resources, Kinds, and Objects](https://labs.iximiuz.com/blog/kubernetes-api-structure-and-terminology) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — iximiuz.com: Working with Kubernetes API - Resources, Kinds, and Objects: Curated technical resource in Kubernetes.
 ## AI and Orchestration
 
   - **(2025)** [**Google Agents CLI**](https://github.com/google/agents-cli) <span class='md-tag md-tag--info'>⭐ 6.3k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-27'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — An official command-line tool from Google built to design, test, and deploy agentic AI workflows. Leveraging the Model Context Protocol (MCP) and Google LLM APIs, it facilitates automated task orchestration across local filesystems and remote cloud APIs.
@@ -1354,103 +1401,15 @@ spec:
 ### Multicluster
 
   - **(2021)** [thenewstack.io: Living with Kubernetes: Multicluster Management](https://thenewstack.io/living-with-kubernetes-multicluster-management) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes the technical trade-offs of multicluster vs single large-tenant cluster architectures. Evaluates fleet replication models, global traffic ingress routing, cross-cluster service mesh networking, and GitOps-driven application delivery at scale.
-## Introduction (3)
-
-  - [aws.plainenglish.io: $ kubectl get kubernetes -o architecture](https://aws.plainenglish.io/kubectl-get-kubernetes-o-architecture-6d4bd97dcaaf) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for aws.plainenglish.io: $ kubectl get kubernetes -o architecture covering Introduction in Kubernetes (aws.plainenglish.io).
-  - [blog.acethecloud.com: The Kubernetes Handbook: A Comprehensive guide of 100 Q&A 🌟](https://blog.acethecloud.com/the-kubernetes-handbook-a-comprehensive-guide-of-100-q-a-e680199e6e22) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.acethecloud.com: The Kubernetes Handbook: A Comprehensive guide of 100 Q&A 🌟 covering Introduction in Kubernetes (blog.acethecloud.com).
-  - [blog.devgenius.io: DevOps in K8s — Deployment Rolling Update](https://blog.devgenius.io/devops-in-k8s-deployment-rolling-update-f022285c6f90) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: DevOps in K8s — Deployment Rolling Update covering Introduction in Kubernetes (blog.devgenius.io).
-  - [blog.devgenius.io: Kubernetes(k8) High-level overview](https://blog.devgenius.io/kubernetes-k8-high-level-overview-d4e8ef59de00) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: Kubernetes(k8) High-level overview covering Introduction in Kubernetes (blog.devgenius.io).
-  - [blogs.mulesoft.com - K8s: 8 questions about Kubernetes](https://blogs.mulesoft.com/dev-guides/k8s-kubernetes) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blogs.mulesoft.com - K8s: 8 questions about Kubernetes covering Introduction in Kubernetes (blogs.mulesoft.com).
-  - [divya-mohan0209.medium.com: Getting started with K8s in 2022](https://faun.pub/getting-started-with-k8s-in-2022-1dfeb4bdc112) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for divya-mohan0209.medium.com: Getting started with K8s in 2022 covering Introduction in Kubernetes (faun.pub).
-  - [faun.pub: Kubernetes Architecture Explained — Under 5 Minutes](https://faun.pub/kubernetes-architecture-explained-under-5-minutes-e35277c4b6bc) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Kubernetes Architecture Explained — Under 5 Minutes covering Introduction in Kubernetes (faun.pub).
-  - [faun.pub: Kubernetes Nginx Deployments: Simplified Management and Increased Scalability](https://faun.pub/kubernetes-nginx-deployments-simplified-management-and-increased-scalability-8b1a32884db1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Kubernetes Nginx Deployments: Simplified Management and Increased Scalability covering Introduction in Kubernetes (faun.pub).
-  - [itnext.io: Kubernetes Essential Tools: 2021](https://itnext.io/kubernetes-essential-tools-2021-def12e84c572) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes Essential Tools: 2021 covering Introduction in Kubernetes Tools (itnext.io).
-  - [itnext.io: Kubernetes is Hard! 🌟](https://itnext.io/kubernetes-is-hard-190f1d0c6d36) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes is Hard! 🌟 covering Introduction in Kubernetes (itnext.io).
-  - [levelup.gitconnected.com: 5 Tricks to take your Kubernetes skills to the next level](https://levelup.gitconnected.com/5-tricks-to-take-your-kubernetes-skills-to-the-next-level-a5541baeb18e) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: 5 Tricks to take your Kubernetes skills to the next level covering Introduction in Kubernetes (levelup.gitconnected.com).
-  - [waltercode.medium.com: Understanding Kubernetes](https://galeyo.medium.com/understanding-kubernetes-a68bca45c9ce) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for waltercode.medium.com: Understanding Kubernetes covering Introduction in Kubernetes (galeyo.medium.com).
-  - [cncf.io: Kubernetes 101: An Introduction 🌟](https://www.cncf.io/blog/2020/12/14/kubernetes-101-an-introduction)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Kubernetes 101: An Introduction 🌟 covering Introduction in Kubernetes (cncf.io).
-  - [cncf.io: THE ILLUSTRATED CHILDREN’S GUIDE TO KUBERNETES 🌟](https://www.cncf.io/phippy/the-childrens-illustrated-guide-to-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: THE ILLUSTRATED CHILDREN’S GUIDE TO KUBERNETES 🌟 covering Introduction in Kubernetes (cncf.io).
-  - [dzone.com: Kubernetes Architecture Diagram 🌟🌟🌟](https://dzone.com/articles/kubernetes-architecture-diagram)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Kubernetes Architecture Diagram 🌟🌟🌟 covering Introduction in Kubernetes (dzone.com).
-  - [dzone: Introduction To Kubernetes 🌟](https://dzone.com/articles/introduction-to-kubernetes-part-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Introduction To Kubernetes 🌟 covering Introduction in Kubernetes (dzone.com).
-## Kubernetes Open Source Container Orchestation
-
-  - **(2023)** [thenucleargeeks.com: Taints and Tolerations in Kubernetes](https://thenucleargeeks.com/2023/01/28/taints-and-tolerations-in-kubernetes) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for thenucleargeeks.com: Taints and Tolerations in Kubernetes covering Kubernetes Open Source Container Orchestation in Kubernetes (thenucleargeeks.com).
-  - [4 trends for Kubernetes cloud-native teams to watch in 2020](https://www.techtarget.com/it-infrastructure/tip/4-trends-for-Kubernetes-cloud-native-teams-to-watch-in-2020) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for 4 trends for Kubernetes cloud-native teams to watch in 2020 covering Kubernetes Open Source Container Orchestation in Kubernetes (techtarget.com).
-  - [asishmm.medium.com: Discussion on Horizontal Pod Autoscaler with a demo on local k8s cluster](https://devopsforyou.com/discussion-on-horizontal-pod-autoscaler-with-a-demo-on-local-k8s-cluster-81694c09f818) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for asishmm.medium.com: Discussion on Horizontal Pod Autoscaler with a demo on local k8s cluster covering Kubernetes Open Source Container Orchestation in Kubernetes (devopsforyou.com).
-  - [blog.axiomio.com: Seven Kubernetes Trends to Watch in Upcoming Years](https://blog.axiomio.com/seven-kubernetes-trends-to-watch-in-upcoming-years-e7d48e86c614) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Using deployments RollingUpdate update strategy Spreading pods Pod disruption budgets
-  - [blog.deckhouse.io: How we enjoyed upgrading a bunch of Kubernetes clusters from v1.16 to v1.19](https://blog.deckhouse.io/how-we-enjoyed-upgrading-a-bunch-of-kubernetes-clusters-from-v1-16-to-v1-19-7d664624b2c1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.deckhouse.io: How we enjoyed upgrading a bunch of Kubernetes clusters from v1.16 to v1.19 covering Kubernetes Open Source Container Orchestation in Kubernetes (blog.deckhouse.io).
-  - [blog.devgenius.io: DevOps in K8s — Pod Cgroups](https://blog.devgenius.io/devops-in-k8s-pod-cgroups-ed05181865f9) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: DevOps in K8s — Pod Cgroups covering Kubernetes Open Source Container Orchestation in Kubernetes (blog.devgenius.io).
-  - [blog.runx.dev: 3 Things I Hate About Kubernetes](https://blog.runx.dev/3-things-i-hate-about-kubernetes-49f1656baeaa) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.runx.dev: 3 Things I Hate About Kubernetes covering Kubernetes Open Source Container Orchestation in Kubernetes (blog.runx.dev).
-  - [faun.pub: Optimize Kubernetes Resource Management with Time-To-Live (TTL) for Cleaner Cluster](https://faun.pub/optimize-kubernetes-resource-management-with-time-to-live-ttl-for-cleaner-cluster-ea1c6e0c1e73) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Optimize Kubernetes Resource Management with Time-To-Live (TTL) for Cleaner Cluster covering Kubernetes Open Source Container Orchestation in Kubernetes (faun.pub).
-  - [harness.io: Introducing Recommendations API: Find Potential Cost Savings Programmatically](https://www.harness.io/blog-sub-categories/cloud-cost-management) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for harness.io: Introducing Recommendations API: Find Potential Cost Savings Programmatically covering Kubernetes Open Source Container Orchestation in Kubernetes (harness.io).
-  - [imoisharma.medium.com: How Leader election works in Kubernetes— By M. Sharma](https://faun.pub/how-leader-election-works-in-kubernetes-by-m-sharma-635d213b3fd1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for imoisharma.medium.com: How Leader election works in Kubernetes— By M. Sharma covering Kubernetes Open Source Container Orchestation in Kubernetes (faun.pub).
-  - [itnext.io: Breaking down and fixing etcd cluster](https://blog.aenix.io/breaking-down-and-fixing-etcd-cluster-d81e35b9260d) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Breaking down and fixing etcd cluster covering Kubernetes Open Source Container Orchestation in Kubernetes (blog.aenix.io).
-  - [itnext.io: CKS Exam Series #9 RBAC v2](https://itnext.io/cks-exam-series-9-rbac-v2-23ee24dd77cd) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: CKS Exam Series #9 RBAC v2 covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
-  - [itnext.io: How to deploy a cross-cloud Kubernetes cluster with built-in disaster recovery 🌟](https://itnext.io/how-to-deploy-a-cross-cloud-kubernetes-cluster-with-built-in-disaster-recovery-bbce27fcc9d7) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: How to deploy a cross-cloud Kubernetes cluster with built-in disaster recovery 🌟 covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
-  - [itnext.io: K8s Tips: Accessing the API Server From a Pod](https://itnext.io/k8s-tips-accessing-the-api-server-from-a-pod-f6f72bc847de) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: K8s Tips: Accessing the API Server From a Pod covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
-  - [itnext.io: Kubernetes Sandbox Environments with Virtual Clusters](https://itnext.io/kubernetes-sandbox-environments-with-virtual-clusters-fb465b296777) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes Sandbox Environments with Virtual Clusters covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
-  - [itnext.io: Kubernetes: what are Endpoints](https://itnext.io/kubernetes-what-are-endpoints-3cc9e769b614) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes: what are Endpoints covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
-  - [itnext.io: Lessons learned from managing a Kubernetes cluster for side projects (GKE)](https://itnext.io/lessons-learned-from-managing-a-kubernetes-cluster-for-side-projects-780fbbacf36c) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Lessons learned from managing a Kubernetes cluster for side projects (GKE) covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
-  - [itnext.io: Successful & Short Kubernetes Stories For DevOps Architects](https://itnext.io/successful-short-kubernetes-stories-for-devops-architects-677f8bfed803) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Successful & Short Kubernetes Stories For DevOps Architects covering Kubernetes Open Source Container Orchestation in Kubernetes (itnext.io).
-  - [shayn-71079.medium.com: Scaling Kubernetes Clusters](https://talks.cloudify.co/scaling-kubernetes-clusters-8a061321de93) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for shayn-71079.medium.com: Scaling Kubernetes Clusters covering Kubernetes Open Source Container Orchestation in Kubernetes (talks.cloudify.co).
-  - [tech.bigbasket.com: Atlas: Streamlining BigBasket’s 40+ lines of testing across 80+ Microservices in Non-Production Environments](https://tech.bigbasket.com/atlas-streamlining-bigbaskets-40-lines-of-testing-across-80-microservices-in-non-production-459040947519) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for tech.bigbasket.com: Atlas: Streamlining BigBasket’s 40+ lines of testing across 80+ Microservices in Non-Production Environments covering Kubernetes Open Source Container Orchestation in Kubernetes (tech.bigbasket.com).
-  - [cncf.io: Advanced Kubernetes pod to node scheduling](https://www.cncf.io/blog/2021/07/27/advanced-kubernetes-pod-to-node-scheduling)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Advanced Kubernetes pod to node scheduling covering Kubernetes Open Source Container Orchestation in Kubernetes (cncf.io).
-  - [containerjournal.com: The Rise of the KubeMaster 🌟](https://cloudnativenow.com/features/the-rise-of-the-kubemaster)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — It wasn’t obvious while it was happening, probably because everyone was focused on dealing with a global pandemic, but your IT environment became more complex. Cloud technology continued to evolve, and while that was happening, cloud use grew. Hybrid cloud use, already growing before the pandemic, became much more established with a year-over-year annual growth rate of 17.8%, according to Quince Market Insights. And with more distinct technology advances from each of the major cloud service providers, multi-cloud use also became more established. This more complex environment encouraged the use of containers, and Kubernetes became the preferred means of managing them. Unfortunately, the great irony of Kubernetes is that the technology created to make the management of modern cloud applications easier is, itself, incredibly difficult to manage. Just to deploy and manage a single application in your own data center requires working familiarity with a Kubernetes distribution and working integrations with a number of supporting systems and enterprise software including code registries, CI/CD, secrets management, storage management, networking, logging and monitoring, service mesh, backup and disaster recovery (DR). That’s just for one environment. In a hybrid infrastructure, perhaps using one of the leading cloud service providers such as AWS, Azure or GCP, you could double this overhead. This rapid growth combined with immense complexity means not every Kubernetes implementation has been successful, and in the worst cases, misconfigurations have led to security breaches and significant application downtime. Overwhelmed teams with insufficient training only make the problem worse, putting these implementations farther behind as Kubernetes management becomes increasingly difficult. As such, I believe **the time is now for a new role to emerge in the enterprise—Kubernetes Manager**. This is a job function that more and more companies will need to hire as operating and managing Kubernetes becomes a significantly larger part of the engineering operation than ever before. Let me explain.
-## Container Orchestration
+## Container Orchestration (1)
 
 ### Azure Kubernetes Service
 
   - **(2026)** [Architecture Best Practices for Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-kubernetes-service) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official technical guide mapping Azure Well-Architected Framework (WAF) principles to Azure Kubernetes Service (AKS). It details architectural guidance on cluster networking, high availability, node pools, security integration, and cost management. This serves as the definitive reference for engineering enterprise-grade, highly resilient Kubernetes control and data planes on Azure.
   - **(2025)** [Limitless Kubernetes Scaling for AI and Data-intensive Workloads: The AKS Fleet Strategy](https://blog.aks.azure.com/2025/04/02/Scaling-Kubernetes-for-AI-and-Data-intensive-Workloads) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on utilizing Azure Kubernetes Service (AKS) Fleet Manager to coordinate multi-cluster scaling for modern AI and data-heavy services. It details multi-cluster updates, global load balancing, and orchestration patterns that bypass single-cluster scaling bottlenecks, supporting highly distributed deep learning and large-scale analytical runtimes.
-### Kubernetes (1)
+### Kubernetes (2)
 
   - **(2024)** [twitter.com/kubernetesio](https://x.com/kubernetesio)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The main public community stream for the Kubernetes ecosystem on X/Twitter. Acts as a critical communication source for real-time security disclosures, new releases, SIG events, and system deprecation reports.
-## Workload Management (1)
-
-### Application Lifecycle
-
-#### Probes and Health Checks
-
-  - **(2022)** [datree.io: 6 Best Practices for Effective Readiness and Liveness Probes](https://www.datree.io/resources/kubernetes-readiness-and-liveness-probes-best-practices)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Presents six critical best practices for configuring Readiness and Liveness probes in high-availability environments.
-- Emphasizes decoupling internal checks from downstream components to prevent cascade failures.
-- Advises on using static validation policies to enforce probe definitions across clusters.
-  - **(2022)** [komodor.com: Kubernetes Liveness Probes: A Practical Guide](https://komodor.com/learn/kubernetes-liveness-probes-a-practical-guide)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A practical guide to implementing and troubleshooting Kubernetes Liveness probes.
-- Breaks down configuration parameters such as initialDelaySeconds, periodSeconds, and failureThreshold.
-- Analyzes the risk of continuous crash loops caused by overly aggressive or misconfigured probe thresholds.
-  - **(2022)** [thenewstack.io: Kubernetes Probes (and Why They Matter for Autoscaling) 🌟](https://thenewstack.io/kubernetes-probes-and-why-they-matter-for-autoscaling) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines the direct, technical integration of probes with the Horizontal Pod Autoscaler (HPA).
-- Shows how sluggish probe failures delay scaling actions or cause false-positive scale-downs during peak traffic.
-- Offers tuning practices to optimize overall cluster response times.
-
-??? archive "Historical and Legacy References (9 pre-2022 or legacy items)"
-
-    - **(2021)** [blog.newrelic.com: Kubernetes Fundamentals, Part 2: How to Use Health Checks](https://newrelic.com/blog/infrastructure-monitoring/kubernetes-health-checks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Discusses Kubernetes health checks as a fundamental building block of cloud-native observability.
-      - Details how to align probe configurations with telemetry and Prometheus metrics.
-      - Focuses on mitigating application downtime through precise timing configurations.
-    - **(2021)** [dev.to: Configure Kubernetes Readiness and Liveness Probes - Tutorial | Pavan Belagatti 🌟](https://dev.to/pavanbelagatti/configure-kubernetes-readiness-and-liveness-probes-tutorial-478p)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Step-by-step developer guide on implementing probe specifications in Kubernetes manifests.
-      - Covers the fundamental differences between HTTP, TCP, and Exec handlers.
-      - Ideal for application developers looking to quickly implement basic self-healing properties.
-    - **(2021)** [martinheinz.dev: Improving Application Availability with Pod Readiness Gates](https://martinheinz.dev/blog/63) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Advanced exploration of Pod Readiness Gates as an extensibility interface for validating external network state.
-      - Covers how cloud-native load balancers and service meshes interact with custom Pod conditions.
-      - Indispensable for architectures requiring external validation prior to directing production traffic to Pods.
-    - **(2021)** [thenewstack.io: Kubernetes Health Checks Using Probes](https://thenewstack.io/kubernetes-health-checks-using-probes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Highlights the operational significance of K8s probes over basic container process checks.
-      - Discusses how HTTP and TCP sockets verify actual application availability rather than simple OS-level process existence.
-      - Provides robust YAML definitions for common production workloads.
-    - **(2021)** [youtube: Kubernetes 101: Get Better Uptime with K8s Health Checks](https://www.youtube.com/watch?v=D9w3DH1zAc8) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/D9w3DH1zAc8' data-yt-raw='https://www.youtube.com/watch?v=D9w3DH1zAc8' data-yt-short='0' data-yt-title='youtube: Kubernetes 101: Get Better Uptime with K8s Health Checks'>▶ Watch</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Educational video outlining the foundational principles of Kubernetes health checks.
-      - Introduces how liveness and readiness probes directly influence ingress controller routing and Pod self-healing.
-      - Perfect for establishing baseline operational knowledge for platform engineering teams.
-    - **(2020)** [andrewlock.net: Deploying ASP.NET Core applications to Kubernetes - Part 6 - Adding health checks with Liveness, Readiness, and Startup probes](https://andrewlock.net/deploying-asp-net-core-applications-to-kubernetes-part-6-adding-health-checks-with-liveness-readiness-and-startup-probes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed technical guide on implementing Liveness, Readiness, and Startup probes for ASP.NET Core workloads on Kubernetes.
-      - Explains mapping the ASP.NET Core Health Checks middleware directly to K8s probes.
-      - Explains how to leverage Startup probes to delay subsequent Liveness checks and prevent boot loops.
-    - **(2020)** [dev.to/otomato_io: Liveness Probes: Feel the Pulse of the App](https://dev.to/otomato_io/liveness-probes-feel-the-pulse-of-the-app-133e)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An analytical guide to defining the dynamic performance 'pulse' of microservices.
-      - Highlights how to configure lightweight endpoints that report deadlock scenarios without incurring runtime resource overhead.
-      - Discusses how to trace and diagnose probe-induced container restarts.
-    - **(2020)** [returngis.net: Pruebas de vida de nuestros contenedores en Kubernetes](https://www.returngis.net/2020/02/pruebas-de-vida-de-nuestros-contenedores-en-kubernetes) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Spanish-language technical guide explaining container health and lifecycle management in Kubernetes.
-      - Demonstrates practical configurations of HTTP, TCP, and command-based probes.
-      - Outlines how these mechanisms improve self-healing and service reliability.
-    - **(2019)** [hmh.engineering: Dive into Kubernetes Healthchecks (part 1) 🌟](https://hmh.engineering/dive-into-kubernetes-healthchecks-part-1-73a900fa6dbd)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Part one of an engineering-focused health check deep dive detailing Kubelet architectural internals.
-      - Illustrates the flow of probe execution from the local kubelet agent to the CRI runtime.
-      - Establishes a framework for analyzing how and when resource utilization influences probe failures.
-
 ## Case Studies
 
 ### Large-scale Migration
@@ -1459,6 +1418,18 @@ spec:
 ### Multi-cluster Architecture
 
   - **(2020)** [srcco.de: Zalando - Many Kubernetes Clusters instead of 1 huge cluster](https://srcco.de/posts/many-kubernetes-clusters.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Zalando's landmark architectural analysis of their decision to deploy hundreds of single-tenant, purpose-built clusters instead of one giant shared cluster. This text addresses multi-tenancy, blast radius containment, and automated control-plane orchestration.
+## Demos
+
+### Argocd
+
+  - **(2026)** [infracloud.io: Multicluster GitOps with ArgoCD](https://www.improving.com/thoughts/blogs/all) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — infracloud.io: Multicluster GitOps with ArgoCD: Curated technical resource in Demos.
+### Openshift Demos
+
+  - **(2026)** [Rcarrata's blog](https://rcarrata.github.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Rcarrata's blog: Curated technical resource in Demos.
+## Kubecost
+
+  - **(2026)** [blog.kubecost.com: Kubecost raises $5.5 million to help teams monitor and reduce their Kubernetes spend](https://www.ibm.com/products/kubecost?src=kc-blog) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — blog.kubecost.com: Kubecost raises $5.5 million to help teams monitor and reduce their Kubernetes spend: Curated technical resource in Kubernetes.
+  - **(2026)** [Kubecost 🌟](https://www.ibm.com/products/kubecost?src=kc-com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Kubecost 🌟: Curated technical resource in Kubernetes.
 ## Cluster Architecture (2)
 
 ### Multi-cluster (5)
@@ -1502,9 +1473,60 @@ spec:
   - **(2022)** [github.com/jordanwilson230: kubectl-plugins](https://github.com/jordanwilson230/kubectl-plugins/tree/krew) <span class='md-tag md-tag--info'>⭐ 636</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-06-27'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A collection of highly interactive `kubectl` CLI utilities. Offers streamlined troubleshooting scripts to rapidly extract environment variables, debug network states, and audit active container definitions.
   - **(2024)** [Krew](https://krew.sigs.k8s.io)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official packaging system for `kubectl` command-line plugins. Manages discovery, secure checksum installations, and version lifecycle operations of helper tools used to simplify complex operations tasks.
   - **(2022)** [darumatic.com: Improve Kubectl Command with Krew](https://darumatic.com/blog/improve_kubectl_command_with_krew)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explains how to customize and extend terminal capabilities using Krew. Explores critical plugins for viewing namespace relationships, debugging pod issues, and auditing configurations.
+## Kubernetes Best Practices And Tips
+
+  - **(2026)** [**Optimize** Kubernetes cluster management with these 5 tips](https://www.techtarget.com/news/Optimize-Kubernetes-cluster-management-with-these-5-tips/864053) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Effective Kubernetes cluster management requires operations teams to balance pod and node deployments with performance and availability needs.
+  - [blog.runx.dev: 5 Common Kubernetes Mistakes and how to avoid them](https://blog.runx.dev/5-common-kubernetes-mistakes-and-how-to-avoid-them-150607beb475) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.runx.dev: 5 Common Kubernetes Mistakes and how to avoid them covering Kubernetes Best Practices and Tips in Kubernetes (blog.runx.dev).
+  - [itnext.io: Lifecycle of Kubernetes Network Policies and Best Practices](https://itnext.io/lifecycle-of-kubernetes-network-policies-749b5218f684) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Lifecycle of Kubernetes Network Policies and Best Practices covering Kubernetes Best Practices and Tips in Kubernetes (itnext.io).
+  - [cncf.io: Kubernetes best practice: How to (correctly) set resource requests' and limits](https://www.cncf.io/blog/2022/10/20/kubernetes-best-practice-how-to-correctly-set-resource-requests-and-limits)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [fairwinds.com: Kubernetes Best Practice: How to (Correctly) Set Resource Requests and Limits](https://www.fairwinds.com/blog/how-to-correctly-set-resource-requests-and-limits)
+  - [containerjournal.com: 10 Best Practices Worth Implementing to Adopt Kubernetes](https://cloudnativenow.com/topics/cloudnativeplatforms/10-best-practices-worth-implementing-to-adopt-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for containerjournal.com: 10 Best Practices Worth Implementing to Adopt Kubernetes covering Kubernetes Best Practices and Tips in Kubernetes (cloudnativenow.com).
+  - [dzone.com: Optimizing Kubernetes Clusters for Better Efficiency and Cost' Savings 🌟](https://dzone.com/articles/optimizing-kubernetes-clusters-for-better-efficien-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Optimizing Kubernetes Clusters for Better Efficiency and Cost' Savings 🌟 covering Kubernetes Best Practices and Tips in Kubernetes (dzone.com).
 ## Testing
 
   - **(2021)** [**microcksio**](https://x.com/microcksio) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Social and developer hub for Microcks, an open-source tool for mocking and testing APIs (REST, gRPC, GraphQL, and event-driven architectures) in Kubernetes. Accelerates microservice development and automated contract testing in CI/CD pipelines.
+## Workload Management (1)
+
+### Application Lifecycle
+
+#### Probes and Health Checks
+
+  - **(2022)** [komodor.com: Kubernetes Liveness Probes: A Practical Guide](https://komodor.com/learn/kubernetes-liveness-probes-a-practical-guide)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A practical guide to implementing and troubleshooting Kubernetes Liveness probes.
+- Breaks down configuration parameters such as initialDelaySeconds, periodSeconds, and failureThreshold.
+- Analyzes the risk of continuous crash loops caused by overly aggressive or misconfigured probe thresholds.
+  - **(2022)** [thenewstack.io: Kubernetes Probes (and Why They Matter for Autoscaling) 🌟](https://thenewstack.io/kubernetes-probes-and-why-they-matter-for-autoscaling) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines the direct, technical integration of probes with the Horizontal Pod Autoscaler (HPA).
+- Shows how sluggish probe failures delay scaling actions or cause false-positive scale-downs during peak traffic.
+- Offers tuning practices to optimize overall cluster response times.
+
+??? archive "Historical and Legacy References (9 pre-2022 or legacy items)"
+
+    - **(2021)** [blog.newrelic.com: Kubernetes Fundamentals, Part 2: How to Use Health Checks](https://newrelic.com/blog/infrastructure-monitoring/kubernetes-health-checks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Discusses Kubernetes health checks as a fundamental building block of cloud-native observability.
+      - Details how to align probe configurations with telemetry and Prometheus metrics.
+      - Focuses on mitigating application downtime through precise timing configurations.
+    - **(2021)** [dev.to: Configure Kubernetes Readiness and Liveness Probes - Tutorial | Pavan Belagatti 🌟](https://dev.to/pavanbelagatti/configure-kubernetes-readiness-and-liveness-probes-tutorial-478p)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Step-by-step developer guide on implementing probe specifications in Kubernetes manifests.
+      - Covers the fundamental differences between HTTP, TCP, and Exec handlers.
+      - Ideal for application developers looking to quickly implement basic self-healing properties.
+    - **(2021)** [martinheinz.dev: Improving Application Availability with Pod Readiness Gates](https://martinheinz.dev/blog/63) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Advanced exploration of Pod Readiness Gates as an extensibility interface for validating external network state.
+      - Covers how cloud-native load balancers and service meshes interact with custom Pod conditions.
+      - Indispensable for architectures requiring external validation prior to directing production traffic to Pods.
+    - **(2021)** [thenewstack.io: Kubernetes Health Checks Using Probes](https://thenewstack.io/kubernetes-health-checks-using-probes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Highlights the operational significance of K8s probes over basic container process checks.
+      - Discusses how HTTP and TCP sockets verify actual application availability rather than simple OS-level process existence.
+      - Provides robust YAML definitions for common production workloads.
+    - **(2021)** [youtube: Kubernetes 101: Get Better Uptime with K8s Health Checks](https://www.youtube.com/watch?v=D9w3DH1zAc8) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/D9w3DH1zAc8' data-yt-raw='https://www.youtube.com/watch?v=D9w3DH1zAc8' data-yt-short='0' data-yt-title='youtube: Kubernetes 101: Get Better Uptime with K8s Health Checks'>▶ Watch</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Educational video outlining the foundational principles of Kubernetes health checks.
+      - Introduces how liveness and readiness probes directly influence ingress controller routing and Pod self-healing.
+      - Perfect for establishing baseline operational knowledge for platform engineering teams.
+    - **(2020)** [andrewlock.net: Deploying ASP.NET Core applications to Kubernetes - Part 6 - Adding health checks with Liveness, Readiness, and Startup probes](https://andrewlock.net/deploying-asp-net-core-applications-to-kubernetes-part-6-adding-health-checks-with-liveness-readiness-and-startup-probes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed technical guide on implementing Liveness, Readiness, and Startup probes for ASP.NET Core workloads on Kubernetes.
+      - Explains mapping the ASP.NET Core Health Checks middleware directly to K8s probes.
+      - Explains how to leverage Startup probes to delay subsequent Liveness checks and prevent boot loops.
+    - **(2020)** [dev.to/otomato_io: Liveness Probes: Feel the Pulse of the App](https://dev.to/otomato_io/liveness-probes-feel-the-pulse-of-the-app-133e)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An analytical guide to defining the dynamic performance 'pulse' of microservices.
+      - Highlights how to configure lightweight endpoints that report deadlock scenarios without incurring runtime resource overhead.
+      - Discusses how to trace and diagnose probe-induced container restarts.
+    - **(2020)** [returngis.net: Pruebas de vida de nuestros contenedores en Kubernetes](https://www.returngis.net/2020/02/pruebas-de-vida-de-nuestros-contenedores-en-kubernetes) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Spanish-language technical guide explaining container health and lifecycle management in Kubernetes.
+      - Demonstrates practical configurations of HTTP, TCP, and command-based probes.
+      - Outlines how these mechanisms improve self-healing and service reliability.
+    - **(2019)** [hmh.engineering: Dive into Kubernetes Healthchecks (part 1) 🌟](https://hmh.engineering/dive-into-kubernetes-healthchecks-part-1-73a900fa6dbd)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Part one of an engineering-focused health check deep dive detailing Kubelet architectural internals.
+      - Illustrates the flow of probe execution from the local kubelet agent to the CRI runtime.
+      - Establishes a framework for analyzing how and when resource utilization influences probe failures.
+
 ## Industry Analysis (1)
 
 ### Cloud Native Ecosystem
@@ -1522,6 +1544,20 @@ spec:
 ### Orchestration Comparison
 
   - **(2021)** [lastweekinaws.com: Is ECS deprecated? Has Kubernetes won?](https://www.lastweekinaws.com/blog/reader-mailbag-is-ecs-deprecated)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A witty, incisive comparison between AWS Elastic Container Service (ECS) and Kubernetes. It contrasts the operational simplicity of AWS-native orchestration with the global flexibility and extensibility offered by the Kubernetes ecosystem.
+## Kubernetes Patterns And Antipatterns. Service Discovery
+
+  - **(2026)** [iximiuz.com: Service discovery in Kubernetes - combining the best of two worlds](https://labs.iximiuz.com/blog/service-discovery-in-kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — iximiuz.com: Service discovery in Kubernetes - combining the best of two worlds: Curated technical resource in Kubernetes.
+  - [learncloudnative.com: Sidecar Container Pattern](https://learncloudnative.com/blog/2020-09-30-sidecar-container) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for learncloudnative.com: Sidecar Container Pattern covering Kubernetes Patterns and Antipatterns. Service Discovery in Kubernetes (learncloudnative.com).
+  - [dzone.com: Performance Patterns in Microservices-Based Integrations](https://dzone.com/articles/performance-patterns-in-microservices-based-integr-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Performance Patterns in Microservices-Based Integrations covering Kubernetes Patterns and Antipatterns. Service Discovery in Kubernetes (dzone.com).
+  - [dzone: Microservices Patterns: Sidecar](https://dzone.com/articles/microservices-patterns-sidecar)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Microservices Patterns: Sidecar covering Kubernetes Patterns and Antipatterns. Service Discovery in Kubernetes (dzone.com).
+  - [dzone: Multi-Container Pod Design Patterns in Kubernetes](https://dzone.com/articles/multi-container-pod-design-patterns-in-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Multi-Container Pod Design Patterns in Kubernetes covering Kubernetes Patterns and Antipatterns. Service Discovery in Kubernetes (dzone.com).
+## Kubernetes Pods
+
+  - **(2026)** [iximiuz.com: Service proxy, pod, sidecar, oh my!](https://labs.iximiuz.com/blog/service-proxy-pod-sidecar-oh-my) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — iximiuz.com: Service proxy, pod, sidecar, oh my!: Curated technical resource in Kubernetes.
+  - [aws.plainenglish.io: Pods in Kubernetes — The Smallest Deployable Units of Computing 🌟](https://aws.plainenglish.io/pods-in-kubernetes-the-smallest-deployable-units-of-computing-dab3bf1a2762) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for aws.plainenglish.io: Pods in Kubernetes — The Smallest Deployable Units of Computing 🌟 covering Kubernetes Pods in Kubernetes (aws.plainenglish.io).
+  - [blog.devgenius.io: DevOps in K8s — Pod Downward API](https://blog.devgenius.io/devops-in-k8s-pod-downward-api-571399049013) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: DevOps in K8s — Pod Downward API covering Kubernetes Pods in Kubernetes (blog.devgenius.io).
+  - [blog.searce.com: Single Pod Access Mode for Persistent Volumes on Kubernetes](https://blog.searce.com/single-pod-access-mode-for-persistent-volumes-on-kubernetes-4cf79200aa9a) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.searce.com: Single Pod Access Mode for Persistent Volumes on Kubernetes covering Kubernetes Pods in Kubernetes (blog.searce.com).
+  - [itnext.io: K8s prevent queue worker Pod from being killed during deployment](https://itnext.io/k8s-prevent-queue-worker-pod-from-being-killed-during-deployment-4252ea7c13f6) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: K8s prevent queue worker Pod from being killed during deployment covering Kubernetes Pods in Kubernetes (itnext.io).
 ## Industry Trends (1)
 
 ### Media (1)
@@ -1547,16 +1583,7 @@ spec:
 ### Deployment Speed
 
   - **(2020)** [hackernoon.com: How To Deploy Code Faster Using Kubernetes](https://hackernoon.com/how-to-deploy-code-faster-using-kubernetes-jh1y3ul0) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on optimizing continuous integration/continuous delivery deployment velocity. Discusses container build layer caching strategies, multi-stage Dockerfiles, and fine-tuning Kubernetes deployment rolling update specifications (maxSurge and maxUnavailable) to safely execute rapid iterations.
-## Cloud Native (1)
-
-### Community
-
-  - **(2026)** [ArgoCon North America 2026 Call for Proposals](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/co-located-events/argocon)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official Call for Proposals portal for ArgoCon North America 2026. Focuses on collecting real-world architectures, case studies, and enterprise patterns utilizing Argo CD, Argo Workflows, Argo Rollouts, and Argo Events.
-  - **(2021)** [techbeacon.com: 25 Kubernetes experts you should follow on Twitter](https://techbeacon.com/enterprise-it/25-kubernetes-experts-you-should-follow-twitter)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A curated directory of 25 Kubernetes experts and thought leaders. While compiled in 2021, current 2026 analysis indicates that many highlighted figures have transitioned to wider Platform Engineering, AI infrastructure, and multi-cloud platform architectures, though their legacy core insights on orchestration remain highly foundational.
-### Kubernetes (2)
-
-  - **(2024)** [ClusterClass: Experimental Feature for Streamlined Cluster Lifecycle Management in Cluster API](https://cluster-api.sigs.k8s.io/tasks/experimental-features/cluster-class) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Outlines the ClusterClass feature inside Kubernetes Cluster API. Enables building reusable, abstract cluster topologies that simplify control-plane configuration and worker node pool management across diverse host infrastructure.
-## Community (1)
+## Community
 
 ### Communication
 
@@ -1578,26 +1605,11 @@ spec:
 ### Open Source
 
   - **(2023)** [opensource.com/tags/kubernetes](https://opensource.com/tags/kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This repository presents practical guides and conceptual overviews highlighting open-source tools within the Kubernetes ecosystem. It serves as a pedagogical gateway for system administrators transitioning to cloud-native orchestration models.
-## Orchestration (1)
+## Kubectl Plugins (1)
 
-### Scheduling (2)
-
-#### Priority Class
-
-  - **(2023)** [devopscube.com: Kubernetes Pod Priority, PriorityClass, and Preemption Explained 🌟](https://devopscube.com/pod-priorityclass-preemption) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An operations guide detailing the setup, risk mitigation, and security policies governing PriorityClasses, helping operators protect critical platform controllers from being starved of compute resources.
-  - **(2022)** [bytes.devopscube.com: Kubernetes Pod Priority & Preemption](https://bytes.devopscube.com/p/pod-priority-preemption-explained) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides a comprehensive architectural overview of Kubernetes Pod Priority and Preemption. It explains how high-priority containers can evict lower-priority workloads from fully saturated worker nodes.
-  - **(2021)** [rpadovani.com: How Kubernetes picks which pods to delete during scale-in](https://rpadovani.com/k8s-algorithm-pick-pod-scale-in) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A structural examination of the scheduling algorithm's decision tree when scaling down workloads. Details the step-by-step prioritization logic (e.g., node location, zone balance, Pod Disruption Budgets, resource usage) used to select replicas for termination.
-  - **(2020)** [returngis.net: Organizar los pods en Kubernetes usando taints y tolerations](https://www.returngis.net/2020/06/organizar-los-pods-en-kubernetes-usando-taints-y-tolerations)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes scheduling isolation strategies using Node Taints and Pod Tolerations. Outlines patterns to dedicate specific hardware pools to isolated tenant classes or heavy ML workloads (written in Spanish).
-### Pod Patterns
-
-  - **(2021)** [howtoforge.com: How to create Multi-Container Pods in Kubernetes](https://www.howtoforge.com/multi-container-pods-in-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A practical hands-on guide for configuring multi-container Pod layouts in Kubernetes. Outlines core design concepts like Sidecars, Adapters, and Ambassador proxies, emphasizing network and disk sharing.
-  - **(2021)** [iximiuz.com: Service proxy, pod, sidecar, oh my!](https://iximiuz.com/en/posts/service-proxy-pod-sidecar-oh-my) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A master-level analysis detailing network transport mechanics between proxies, sidecars, and local services in a Pod. Discusses virtual interfaces, loopback traffic routing, and proxy interception protocols.
-### Concurrency
-
-  - **(2021)** [dev.to: How to make exclusive locks in Kubernetes](https://dev.to/madmaxx/how-to-make-exclusive-locks-in-kubernetes-23if) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explains how to design and execute distributed exclusive locking mechanisms inside Kubernetes. It details the structural usage of the Coordination API (Lease resources) and leader election patterns to prevent concurrent state manipulation in multi-replica microservices.
-### Pod Lifecycle
-
-  - **(2021)** [thecloudblog.net: Kubernetes Container Lifecycle Events and Hooks](https://thecloudblog.net/lab/kubernetes-container-lifecycle-events-and-hooks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A detailed technical review of PostStart and PreStop container execution hooks. Demonstrates patterns to orchestrate application initialization scripts and handle connection draining during scaling events.
+  - **(2026)** [pixelstech.net: Build a Kubectl Plugin from Scratch](https://www.pixelstech.net/article/1606901393-build-a-kubectl-plugin-from-scratch) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — pixelstech.net: Build a Kubectl Plugin from Scratch: Curated technical resource in Kubernetes.
+  - [faun.pub: Spying on Kubernetes Pods with kubespy](https://faun.pub/spying-on-kubernetes-pods-with-kubespy-3043a3ed044b) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Spying on Kubernetes Pods with kubespy covering Kubectl Plugins in Kubernetes (faun.pub).
+  - [itnext.io: 6 kubectl plugins you must try](https://itnext.io/6-kubectl-plugins-you-must-try-1411dcbcf950) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: 6 kubectl plugins you must try covering Kubectl Plugins in Kubernetes (itnext.io).
 ## Application Delivery
 
 ### Core Mechanics
@@ -1613,6 +1625,18 @@ spec:
   - **(2023)** [k21academy.com: Kubernetes Deployment and Step-by-Step Guide to Deployment: Update, Rollback, Scale & Delete](https://k21academy.com/kubernetes/kubernetes-deployment)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A complete operational guide to managing deployment configurations. Details step-by-step commands to update containers, trigger rolling restarts, revert deployment revisions, and scale replica limits.
   - **(2023)** [mirantis.com: Introduction to YAML: Creating a Kubernetes deployment](https://www.mirantis.com/blog/introduction-to-yaml-creating-a-kubernetes-deployment)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An introduction to writing YAML specifications for Kubernetes deployments. Demystifies manifest keys, selector configurations, resource allocations, and replica parameters.
   - **(2022)** [deepsource.io: Breaking down zero downtime deployments in Kubernetes](https://deepsource.com/blog/zero-downtime-deployment)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A deep dive into zero-downtime updates using liveness and readiness probes. Reviews how readiness state propagation prevents traffic from hitting newly spun containers before they are ready.
+## Cloud Native (1)
+
+### Community (1)
+
+  - **(2026)** [ArgoCon North America 2026 Call for Proposals](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/co-located-events/argocon)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official Call for Proposals portal for ArgoCon North America 2026. Focuses on collecting real-world architectures, case studies, and enterprise patterns utilizing Argo CD, Argo Workflows, Argo Rollouts, and Argo Events.
+### Kubernetes (3)
+
+  - **(2024)** [ClusterClass: Experimental Feature for Streamlined Cluster Lifecycle Management in Cluster API](https://cluster-api.sigs.k8s.io/tasks/experimental-features/cluster-class) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Outlines the ClusterClass feature inside Kubernetes Cluster API. Enables building reusable, abstract cluster topologies that simplify control-plane configuration and worker node pool management across diverse host infrastructure.
+## Kubernetes Configmaps
+
+  - **(2026)** [thorsten-hans.com: Hot-Reload .NET Configuration in Kubernetes with ConfigMaps](https://thorsten-hans.com/hot-reload-net-configuration-in-kubernetes-with-configmaps) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — thorsten-hans.com: Hot-Reload .NET Configuration in Kubernetes with ConfigMaps: Curated technical resource in Kubernetes.
+  - [itnext.io: Working with kubernetes configmaps, part 1: volume mounts](https://itnext.io/working-with-kubernetes-configmaps-part-1-volume-mounts-f0ace283f5aa) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [itnext.io: Working with kubernetes configmaps, part 2: Watchers](https://itnext.io/working-with-kubernetes-configmaps-part-2-watchers-b6dd0e583d71?gi=847a56e4469b)
 ## Core Kubernetes
 
 ### Basics
@@ -1644,9 +1668,12 @@ spec:
 ## Artificial Intelligence and Machine Learning
 
   - **(2025)** [How to run Deepseek R1 LLMs on GPU Droplets](https://www.digitalocean.com/community/tutorials/deepseek-r1-gpu-droplets) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag v2-tag-hidden' hidden>[LLM]</span> — A cutting-edge deployment guide illustrating execution profiles of the revolutionary DeepSeek R1 reasoning models inside newly provisioned high-performance DigitalOcean GPU Droplets. Addresses architectural configurations for model weights and CUDA drivers.
+## AWS Cloud Development Kit AWS CDK
+
+  - **(2026)** [Pulumi](https://www.pulumi.com/up/?cloud=kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Pulumi: Curated technical resource in Kubernetes.
 ## Azure Kubernetes Service AKS
 
-  - **(2026)** [Introducing new experiences in Kubernetes Center at Microsoft Ignite 2026](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/introducing-new-experiences-in-kubernetes-center-at-microsoft/ba-p/4569688) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Enhancements to Azure Kubernetes Center introducing unified multi-cluster fleet updates and Kubernetes Gateway API lifecycle visibility.
+  - **(2026)** [Introducing new experiences in Kubernetes Center at Microsoft Ignite 2026](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/introducing-new-experiences-in-kubernetes-center-at-microsoft-ignite-2026/4569688) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Enhancements to Azure Kubernetes Center introducing unified multi-cluster fleet updates and Kubernetes Gateway API lifecycle visibility.
 ## CICD and DevOps (1)
 
   - **(2026)** [The DevOps Bottleneck: Why IaC Orchestration is the Missing Piece](https://devops.com/the-devops-bottleneck-why-iac-orchestration-is-the-missing-piece)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Addresses operational scale limits when managing state files and workflow dependencies manually. Argues for unified infrastructure orchestration planes that handle secrets distribution and pipeline synchronization systematically.
@@ -1656,9 +1683,21 @@ spec:
 ## Data Architecture
 
   - **(2025)** [Jsonnet](https://jsonnet.org)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A powerful, Turing-complete data templating language that extends JSON with variables, functions, conditionals, and object inheritance. Eliminates configuration duplication by generating clean JSON configurations programmatically.
+## Kubernetes Patterns Ebooks
+
+  - **(2026)** [k8spatterns.io: Free Kubernetes Patterns e-book](https://k8spatterns.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — , [ref](https://www.redhat.com/en/engage/kubernetes-containers-architecture-s-201910240918)
 ## Kubernetes Platform Engine
 
   - **(2025)** [OOMKilled in Kubernetes: Understanding and Preventing Hidden Memory Leaks](https://unixarena.com/2025/04/oomkilled-in-kubernetes-the-hidden-memory-leaks-youre-missing.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Diagnoses Kubernetes `OOMKilled` (Exit Code 137) events caused by memory leaks, misconfigured resource limits, and JVM heap management issues. Explains how to set appropriate limits/requests while implementing profiling tools to prevent container churn.
+## Kubernetes Sidecars
+
+  - **(2026)** [bsucaciu.com: What is a Sidecar?](https://kubernetes.io/docs/concepts/workloads/pods/#how-pods-use-pods) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — bsucaciu.com: What is a Sidecar?: Curated technical resource in Kubernetes.
+## Kubernetes Slack Channel
+
+  - **(2026)** [slack.kubernetes.io](https://inviter.co/kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — is the way to get yourself invited.
+## Kubernetes Vs Docker
+
+  - **(2026)** [kinsta.com: Kubernetes vs Docker: The Difference Explained](https://sevalla.com/blog/kubernetes-vs-docker) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — If you’re trying to decide between Docker and #Kubernetes, you’re unlikely to reach a definitive answer. These two technologies are so fundamentally different that you can’t compare them directly.
 ## Service Mesh
 
   - **(2026)** [Istio.io](https://istio.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Home of the de facto standard open-source service mesh. Implements a uniform plane for managing, securing, and routing microservices traffic across hybrid cloud container clusters.
@@ -1677,13 +1716,6 @@ spec:
 ### Reference Guides
 
   - **(2023)** [Kubernetes README: kubernetesreadme.com](https://kubernetesreadme.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A curated interactive reference directory compiling foundational Kubernetes conceptual structures in an easy-to-read format. Facilitates rapid onboarding of developers by simplifying complex orchestration mechanics, deployment structures, and standard YAML configurations.
-## Kubernetes Best Practices And Tips
-
-  - [blog.runx.dev: 5 Common Kubernetes Mistakes and how to avoid them](https://blog.runx.dev/5-common-kubernetes-mistakes-and-how-to-avoid-them-150607beb475) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.runx.dev: 5 Common Kubernetes Mistakes and how to avoid them covering Kubernetes Best Practices and Tips in Kubernetes (blog.runx.dev).
-  - [itnext.io: Lifecycle of Kubernetes Network Policies and Best Practices](https://itnext.io/lifecycle-of-kubernetes-network-policies-749b5218f684) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Lifecycle of Kubernetes Network Policies and Best Practices covering Kubernetes Best Practices and Tips in Kubernetes (itnext.io).
-  - [cncf.io: Kubernetes best practice: How to (correctly) set resource requests' and limits](https://www.cncf.io/blog/2022/10/20/kubernetes-best-practice-how-to-correctly-set-resource-requests-and-limits)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [fairwinds.com: Kubernetes Best Practice: How to (Correctly) Set Resource Requests and Limits](https://www.fairwinds.com/blog/how-to-correctly-set-resource-requests-and-limits)
-  - [containerjournal.com: 10 Best Practices Worth Implementing to Adopt Kubernetes](https://cloudnativenow.com/topics/cloudnativeplatforms/10-best-practices-worth-implementing-to-adopt-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for containerjournal.com: 10 Best Practices Worth Implementing to Adopt Kubernetes covering Kubernetes Best Practices and Tips in Kubernetes (cloudnativenow.com).
-  - [dzone.com: Optimizing Kubernetes Clusters for Better Efficiency and Cost' Savings 🌟](https://dzone.com/articles/optimizing-kubernetes-clusters-for-better-efficien-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Optimizing Kubernetes Clusters for Better Efficiency and Cost' Savings 🌟 covering Kubernetes Best Practices and Tips in Kubernetes (dzone.com).
 ## Kubernetes Quality Of Service QOS. Kubernetes Resource And Capacity Management. Capacity Planning. Resource Quotas Per Namespace Limitranges Per Namespace Limits And Requests Per POD
 
   - [faun.pub: Kubernetes Chronicles:(K8s#04)|K8s Series | POD Resource Request & Limits](https://faun.pub/kubernetes-chronicles-k8s-04-k8s-series-pod-resource-request-limits-49ac0cf67ae6) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Kubernetes Chronicles:(K8s#04)|K8s Series | POD Resource Request & Limits covering Kubernetes Quality of Service QOS. Kubernetes Resource and Capacity Management. Capacity Planning. Resource Quotas per namespace LimitRanges per namespace Limits and Requests per POD in Kubernetes (faun.pub).
@@ -1705,18 +1737,6 @@ spec:
 ### Validation Protocols
 
   - **(2021)** [dev.to: A Deep Dive Into Kubernetes Schema Validation](https://dev.to/datreeio/a-deep-dive-into-kubernetes-schema-validation-39ll)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Breaks down how the API server processes client submissions through OpenAPI schema validators. Details how developers can use automated validation frameworks in CI/CD chains to catch bad resource specs before applying manifests to clusters.
-## Kubernetes Patterns And Antipatterns. Service Discovery
-
-  - [learncloudnative.com: Sidecar Container Pattern](https://learncloudnative.com/blog/2020-09-30-sidecar-container) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for learncloudnative.com: Sidecar Container Pattern covering Kubernetes Patterns and Antipatterns. Service Discovery in Kubernetes (learncloudnative.com).
-  - [dzone.com: Performance Patterns in Microservices-Based Integrations](https://dzone.com/articles/performance-patterns-in-microservices-based-integr-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Performance Patterns in Microservices-Based Integrations covering Kubernetes Patterns and Antipatterns. Service Discovery in Kubernetes (dzone.com).
-  - [dzone: Microservices Patterns: Sidecar](https://dzone.com/articles/microservices-patterns-sidecar)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Microservices Patterns: Sidecar covering Kubernetes Patterns and Antipatterns. Service Discovery in Kubernetes (dzone.com).
-  - [dzone: Multi-Container Pod Design Patterns in Kubernetes](https://dzone.com/articles/multi-container-pod-design-patterns-in-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Multi-Container Pod Design Patterns in Kubernetes covering Kubernetes Patterns and Antipatterns. Service Discovery in Kubernetes (dzone.com).
-## Kubernetes Pods
-
-  - [aws.plainenglish.io: Pods in Kubernetes — The Smallest Deployable Units of Computing 🌟](https://aws.plainenglish.io/pods-in-kubernetes-the-smallest-deployable-units-of-computing-dab3bf1a2762) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for aws.plainenglish.io: Pods in Kubernetes — The Smallest Deployable Units of Computing 🌟 covering Kubernetes Pods in Kubernetes (aws.plainenglish.io).
-  - [blog.devgenius.io: DevOps in K8s — Pod Downward API](https://blog.devgenius.io/devops-in-k8s-pod-downward-api-571399049013) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: DevOps in K8s — Pod Downward API covering Kubernetes Pods in Kubernetes (blog.devgenius.io).
-  - [blog.searce.com: Single Pod Access Mode for Persistent Volumes on Kubernetes](https://blog.searce.com/single-pod-access-mode-for-persistent-volumes-on-kubernetes-4cf79200aa9a) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.searce.com: Single Pod Access Mode for Persistent Volumes on Kubernetes covering Kubernetes Pods in Kubernetes (blog.searce.com).
-  - [itnext.io: K8s prevent queue worker Pod from being killed during deployment](https://itnext.io/k8s-prevent-queue-worker-pod-from-being-killed-during-deployment-4252ea7c13f6) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: K8s prevent queue worker Pod from being killed during deployment covering Kubernetes Pods in Kubernetes (itnext.io).
 ## Scheduling and Orchestration
 
 ### Scheduler Internals
@@ -1767,11 +1787,6 @@ spec:
 ### Pods
 
   - **(2023)** [devopscube.com/kubernetes-pod](https://devopscube.com/kubernetes-pod)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A foundational, end-to-end technical reference manual mapping the Pod lifecycle, container initialization vectors, probe configurations, and common workload operational runbooks.
-## Kubectl Plugins (1)
-
-  - [faun.pub: Spying on Kubernetes Pods with kubespy](https://faun.pub/spying-on-kubernetes-pods-with-kubespy-3043a3ed044b) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Spying on Kubernetes Pods with kubespy covering Kubectl Plugins in Kubernetes (faun.pub).
-  - [itnext.io: 6 kubectl plugins you must try](https://itnext.io/6-kubectl-plugins-you-must-try-1411dcbcf950) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: 6 kubectl plugins you must try covering Kubectl Plugins in Kubernetes (itnext.io).
-  - [pixelstech.net: Build a Kubectl Plugin from Scratch](https://www.pixelstech.net/article/1606901393-Build-a-Kubectl-Plugin-from-Scratch)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for pixelstech.net: Build a Kubectl Plugin from Scratch covering Kubectl Plugins in Kubernetes (pixelstech.net).
 ## Kubernetes Certifications. CKA CKAD And CKS
 
   - [blog.devgenius.io: Passing the 2023 Certified Kubernetes Administrator (CKA) Exam](https://blog.devgenius.io/passing-the-2023-certified-kubernetes-administrator-cka-exam-693d8f9bc711) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: Passing the 2023 Certified Kubernetes Administrator (CKA) Exam covering Kubernetes Certifications. CKA CKAD and CKS in Kubernetes (blog.devgenius.io).
@@ -1807,6 +1822,14 @@ spec:
 ### Skill Alignment
 
   - **(2023)** [dev.to: Why Developers Should Learn Docker and Kubernetes in 2023 🌟](https://dev.to/javinpaul/why-developers-should-learn-docker-and-kubernetes-in-2023-4hof)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An industry-focused piece advocating for developer mastery of containerization and orchestration. Highlights the paradigm shift toward cloud-native microservices, demonstrating why containerization and declarative API competency have become standard prerequisites for modern backend engineering positions.
+## Configuration Management (1)
+
+### Declarative Deployments
+
+  - **(2023)** [blog.kubecost.com: The Guide to Kubernetes Labels](https://www.apptio.com/topics/kubernetes/labels/?src=kc-blog) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Practical engineering guide reviewing how Kubernetes labels, annotations, and selectors form the foundation of service discovery, deployment organization, and network routing. Provides optimal tagging schemas for microservice deployments, cost allocation, and multi-tenant filtering.
+### Declarative Templates
+
+  - **(2023)** [Templating YAML in Kubernetes with real code](https://learnkube.com/templating-yaml-with-code) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Advocates for programmatic Kubernetes resource generation in real-world programming languages (Go, Python, Java) over raw text-interpolated tools like Helm. Details static typing validation advantages, testing, and GitOps orchestration scale benefits.
 ## Docker And Kubernetes
 
   - [itnexst.io: Docker and Kubernetes — root vs. privileged](https://itnext.io/docker-and-kubernetes-root-vs-privileged-9d2a37453dec) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnexst.io: Docker and Kubernetes — root vs. privileged covering Docker and Kubernetes in Kubernetes (itnext.io).
@@ -1854,9 +1877,6 @@ spec:
 ## Cloud Native Platforms
 
   - **(2024)** [Automated Let's Encrypt Certificates in Azure Key Vault with ACME Bot](https://cloudbuild.co.uk/free-automated-lets-encrypt-certificates-in-azure-key-vault-with-acme-bot-a-step-by-step-guide)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Step-by-step instructional resource on deploying ACME Bot inside Azure. Automates key lifecycles of Let's Encrypt certificates directly into secure Key Vaults.
-## Configuration Management (1)
-
-  - **(2023)** [Templating YAML in Kubernetes with real code](https://learnkube.com/templating-yaml-with-code) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Advocates for programmatic Kubernetes resource generation in real-world programming languages (Go, Python, Java) over raw text-interpolated tools like Helm. Details static typing validation advantages, testing, and GitOps orchestration scale benefits.
 ## Container Runtimes
 
   - **(2023)** [labs.iximiuz.com: How to work with container images using ctr](https://labs.iximiuz.com/courses/containerd-cli/ctr/image-management) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Deep technical laboratory exercise focused on managing low-level container images using the containerd 'ctr' CLI. Vital for operations engineers debugging nodes directly where high-level runtimes like docker are not installed.
@@ -1869,6 +1889,9 @@ spec:
 ## DevOps
 
   - **(2022)** [github.com/metaleapca: metaleap-devops-in-k8s.pdf](https://github.com/metaleapca/metaleap-devops-in-k8s/blob/main/metaleap-devops-in-k8s.pdf) <span class='md-tag md-tag--info'>⭐ 30</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-08-17'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> — A cohesive architectural reference document detailing modern DevOps automation workflows within Kubernetes. It covers pipeline construction, automated manifest validation, and GitOps-driven application lifecycle patterns.
+## Financial Operations
+
+  - **(2023)** [blog.kubecost.com: AKS Cost Monitoring and Governance With Kubecost](https://www.apptio.com/topics/kubernetes/aks-cost/?src=kc-blog) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Integration handbook addressing architectural steps to run Kubecost on Azure Kubernetes Service (AKS). Guides administrators through Azure account credentials integration, spot instance cost estimation, and corporate cost-governance reporting within Azure environments.
 ## Gitops and Delivery
 
   - **(2023)** [platform9.com: Kubernetes CI/CD Pipelines at Scale](https://platform9.com/blog/kubernetes-ci-cd-pipelines-at-scale) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Discusses architectural blueprints for implementing scalable CI/CD pipelines across enterprise Kubernetes deployments. It reviews toolchains like Jenkins, GitLab CI, and ArgoCD, analyzing bottlenecks in scaling automated delivery.
@@ -1878,18 +1901,15 @@ spec:
 ## Introductory
 
   - **(2021)** [qwinix.io: What Is Kubernetes? K8s Uses, Benefits, & More](https://www.qwinix.io/blog-what-is-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — High-level review detailing containerization benefits, resource allocation, self-healing architectures, and declarative desired states. Aimed at introducing product leads and junior engineers to the core patterns of K8s orchestration.
-## Kubernetes Admission Controllers
-
-  - **(2020)** [blog.nillsf.com: How to run your own admission controller on Kubernetes](https://blog.nillsf.com/2020/12/03/how-to-run-your-own-admission-controller-on-kubernetes) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.nillsf.com: How to run your own admission controller on Kubernetes covering Kubernetes Admission Controllers in Kubernetes (blog.nillsf.com).
 ## Kubernetes And Ansible
 
   - [itnext.io: Automating System Updates for Kubernetes Clusters using Ansible](https://itnext.io/automating-system-updates-for-kubernetes-clusters-using-ansible-94a70f4e1972) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Automating System Updates for Kubernetes Clusters using Ansible covering Kubernetes and Ansible in Kubernetes (itnext.io).
 ## Kubernetes Blogs
 
   - [itnext.io/tagged/kubernetes](https://itnext.io/all?topic=kubernetes) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io/tagged/kubernetes covering Kubernetes Blogs in Kubernetes (itnext.io).
-## Kubernetes Configmaps
+## Kubernetes Developer Experience
 
-  - [itnext.io: Working with kubernetes configmaps, part 1: volume mounts](https://itnext.io/working-with-kubernetes-configmaps-part-1-volume-mounts-f0ace283f5aa) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [itnext.io: Working with kubernetes configmaps, part 2: Watchers](https://itnext.io/working-with-kubernetes-configmaps-part-2-watchers-b6dd0e583d71?gi=847a56e4469b)
+  - **(2021)** [okteto.com: Kubernetes for Developers Blog Series by Okteto](https://www.okteto.com/blog/kubernetes-basics)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A guide series covering Okteto's Cloud Development Environment (CDE) paradigm. Demonstrates how developers can synchronize code in real-time straight to remote container runtimes without local compiler requirements.
 ## Kubernetes Installation Methods
 
   - [itnext.io: Kubernetes Installation Methods The Complete Guide](https://itnext.io/kubernetes-installation-methods-the-complete-guide-1036c860a2b3) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes Installation Methods The Complete Guide covering Kubernetes Installation Methods in Kubernetes (itnext.io).
@@ -1914,9 +1934,6 @@ spec:
 ## Kubernetes Scheduling And Scheduling Profiles
 
   - [Scheduling Profiles](https://kubernetes.io/docs/reference/scheduling/config)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Scheduling Profiles covering Kubernetes Scheduling and Scheduling Profiles in Kubernetes (kubernetes.io).
-## Kubernetes Slack Channel
-
-  - [slack.kubernetes.io](https://communityinviter.com/apps/kubernetes/community) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for slack.kubernetes.io covering Kubernetes Slack Channel in Kubernetes (communityinviter.com).
 ## Kubernetes Taints And Tolerations
 
   - [faun.pub: Taints And Toleration Basics In Kubernetes](https://faun.pub/taints-and-toleration-basics-in-kubernetes-c0538c3f6deb) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Taints And Toleration Basics In Kubernetes covering Kubernetes Taints and Tolerations in Kubernetes (faun.pub).
@@ -1932,6 +1949,9 @@ spec:
 ## Scaling
 
   - **(2020)** [dustinspecker.com: Scaling Kubernetes Pods using Prometheus Metrics 🌟](https://dustinspecker.com/posts/scaling-kubernetes-pods-prometheus-metrics) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Hands-on implementation guide detailing how to deploy and configure the Prometheus Adapter. Explains how to expose custom and external business metrics to drive Horizontal Pod Autoscaler loops beyond standard memory/CPU limits.
+## Scheduling And Eviction
+
+  - **(2023)** [blog.kubecost.com: Kubernetes node affinity: examples & instructions](https://www.apptio.com/topics/kubernetes/node-affinity/?src=kc-blog) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Deep dive tutorial exploring Kubernetes scheduling constraints, with special focus on node affinity, node anti-affinity, and node selectors. Explains soft vs hard constraints (preferredDuringScheduling and requiredDuringScheduling) with concrete, production-grade YAML snippets.
 ## Security and Compliance
 
   - **(2021)** [snyk.io: Shipping Kubernetes-native applications with confidence](https://snyk.io/blog/shipping-kubernetes-native-applications-with-confidence)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> — Explores secure deployment strategies for containerized architectures. The guide emphasizes continuous vulnerability scanning, secure base images, and enforcement of Kubernetes security policies within active CI/CD delivery pipelines.

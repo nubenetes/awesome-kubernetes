@@ -4,7 +4,7 @@
   "title": "Remote Tech Jobs",
   "dimension": "Career & Industry",
   "url": "https://nubenetes.com/remote-tech-jobs/",
-  "resource_count": 9,
+  "resource_count": 8,
   "fresh_2025_2026_count": 0,
   "top_tags": [
     "[COMMUNITY-TOOL]",
@@ -24,19 +24,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Curator Insight discusses the psychological tolls of remote work, focusing on isolation and boundaries. Live Grounding highlights that engineering leadership in 2026 actively prioritized developer mental health, implementing async-first communication strategies and supporting local workspace stipends to counter remote burnout."
-    },
-    {
-      "title": "sincrogo.com: Teletrabajo desde España para el extranjero: ¿dónde hay que tributar?",
-      "url": "https://sincro.es/blog/actualidad-fiscal-contable/teletrabajo-desde-espana-para-el-extranjero-donde-hay-que-tributar",
-      "year": "2023",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Curator Insight parses the complex tax and labor legalities of working remotely from Spain for international employers. Live Grounding highlights this as a critical blueprint for digital nomads and global remote contractors navigating dual-taxation, local social security, and Spanish Beckham Law regulations."
     },
     {
       "title": "genbeta.com: El teletrabajo lleva a la gente a pasar más tiempo conectada y trabajando. Un experto da claves para evitar el agotamiento",

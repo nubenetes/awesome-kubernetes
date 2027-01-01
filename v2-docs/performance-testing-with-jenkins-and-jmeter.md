@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Performance testing with jenkins and JMeter or Gatling"
 dimension: "Platform & Site Reliability"
-resource_count: 45
-fresh_2025_2026_count: 8
+resource_count: 50
+fresh_2025_2026_count: 11
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/performance-testing-with-jenkins-and-jmeter.md"
@@ -13,7 +13,7 @@ description: "Top Performance Testing (Jenkins & JMeter) resources for 2026, AI-
 # Performance testing with jenkins and JMeter or Gatling
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>45</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>8</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 45 Links ↓</a><a class="v2-intel-v1" href="/v1/performance-testing-with-jenkins-and-jmeter/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>50</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>11</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 50 Links ↓</a><a class="v2-intel-v1" href="/v1/performance-testing-with-jenkins-and-jmeter/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -126,9 +126,6 @@ description: "Top Performance Testing (Jenkins & JMeter) resources for 2026, AI-
 ### Jenkins And Jmeter
 
   - [DZone.com: 2 ways to integrate jmeter tests into jenkins](https://dzone.com/articles/2-ways-to-integrate-jmeter-tests-into-jenkins)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for DZone.com: 2 ways to integrate jmeter tests into jenkins covering Jenkins and JMeter in Performance Testing With Jenkins And Jmeter (dzone.com).
-## Cloud Native
-
-  - **(2024)** [**Iter8**](https://iter8.tools) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A Kubernetes-native release validation and progressive delivery tool. Iter8 enables automated canary testing, A/B testing, and SLO evaluation. It coordinates traffic shifting using Service Meshes or Gateways, evaluating metrics from Prometheus and metrics-server to automate rollbacks or promote stable microservice builds.
 ## CICD
 
 ### Jenkins
@@ -137,9 +134,20 @@ description: "Top Performance Testing (Jenkins & JMeter) resources for 2026, AI-
 
   - **(2024)** [performance-plugin](https://github.com/jenkinsci/performance-plugin) <span class='md-tag md-tag--info'>⭐ 193</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-01'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This Jenkins CI plugin compiles, parses, and visualizes execution metrics from load testing utilities like JMeter, Taurus, and JUnit directly within build workflows. Architecturally, it helps teams enforce automated quality gates by failing pipelines based on strict metric thresholds (e.g., error percentages or response time limits).
   - **(2023)** [plugins.jenkins.io: gatling](https://plugins.jenkins.io/gatling)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official Jenkins integration for Gatling, enabling automated parsing of Gatling simulation results inside CI workflows. It charts performance trends over time, facilitating rapid visual regression tracking and immediate identification of microservice performance degradation in downstream builds.
+  - **(2022)** [**Blazemeter.com: Continuous Integration 101 - How to run Jmeter with jenkins 🌟**](https://www.blazemeter.com/blog/continuous-integration-jenkins) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Step-by-step technical guide for integrating Apache JMeter load tests within Jenkins CI/CD pipelines. Explains performance threshold configuration, dynamic build promotion, and reporting plugins. Highly valuable for establishing automated performance regression gates in automated delivery cycles.
 ### Github Actions
 
   - **(2022)** [thenewstack.io: Simple Load Testing with GitHub Actions](https://thenewstack.io/simple-load-testing-with-github-actions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Practical engineering guide detailing how to build an automated, zero-infrastructure load testing flow using GitHub Actions. It highlights how integrating lightweight load generators (like k6 or Vegeta) into standard YAML workflows establishes early performance baselines and guards against performance regressions.
+## Jenkins And Jmeter (1)
+
+  - **(2026)** [baeldung.com: Configure Jenkins to Run and Show JMeter Tests](https://www.baeldung.com/ops/jenkins-and-jmeter) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — baeldung.com: Configure Jenkins to Run and Show JMeter Tests: Curated technical resource in Performance Testing (Jenkins & JMeter).
+  - **(2026)** [Guru99.com: Jmeter and BlazeMeter Integration with Jenkins](https://www.guru99.com/jmeter-tutorials.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Guru99.com: Jmeter and BlazeMeter Integration with Jenkins: Curated technical resource in Performance Testing (Jenkins & JMeter).
+## Cloud Native
+
+  - **(2024)** [**Iter8**](https://iter8.tools) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A Kubernetes-native release validation and progressive delivery tool. Iter8 enables automated canary testing, A/B testing, and SLO evaluation. It coordinates traffic shifting using Service Meshes or Gateways, evaluating metrics from Prometheus and metrics-server to automate rollbacks or promote stable microservice builds.
+## Jenkins And Gatling
+
+  - **(2026)** [baeldung.com: Run Gatling Tests From Jenkins](https://www.baeldung.com/ops/jenkins-run-gatling-tests) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — baeldung.com: Run Gatling Tests From Jenkins: Curated technical resource in Performance Testing (Jenkins & JMeter).
 ## Cloud Infrastructure
 
 ### Azure
@@ -159,6 +167,9 @@ description: "Top Performance Testing (Jenkins & JMeter) resources for 2026, AI-
 ## Architectural Foundations
 
   - [Dzone: 14 Best Performance Testing Tools and APM Solutions](https://dzone.com/articles/14-best-performance-testing-tools-and-apm-solution)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: 14 Best Performance Testing Tools and APM Solutions covering Application Performance Management APM in Monitoring (dzone.com).
+## Quality Engineering
+
+  - **(2023)** [blazemeter.com: Open Source Load Testing Tools: Which One Should You Use?](https://www.blazemeter.com/blog/open-source-load-testing-tools) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive comparison of open-source load testing utilities including JMeter, Locust, and k6. The guide evaluates key selection criteria such as protocol support, scripting language, and distributed execution capabilities. It assists infrastructure and quality engineers in selecting the optimal performance verification framework.
 ## Systems
 
   - **(2022)** [blog.desdelinux.net: Microsoft Performance-Tools, una serie de herramientas open source para analizar el rendimiento del sistema](https://blog.desdelinux.net/microsoft-performance-tools-una-serie-de-herramientas-open-source-para-analizar-el-rendimiento-del-sistema) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Overview of Microsoft's Performance-Tools suite, which provides cross-platform command-line tools for analyzing trace logs, Windows/Linux system resource usage, and overall system performance. It details how architects can inspect CPU, disk, and networking bottlenecks at a low kernel-level, enhancing system-level optimization.
@@ -166,5 +177,5 @@ description: "Top Performance Testing (Jenkins & JMeter) resources for 2026, AI-
 ---
 💡 **Explore Related:** [SRE](./sre.md) | [DevOps](./devops.md) | [Monitoring](./monitoring.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Ansible](./ansible.md)
 

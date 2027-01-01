@@ -4,16 +4,16 @@ okf_version: "0.3"
 name: "JavaScript"
 dimension: "Developer Ecosystem"
 resource_count: 37
-fresh_2025_2026_count: 12
+fresh_2025_2026_count: 13
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/javascript.md"
-description: "Top JavaScript resources for 2026, AI-ranked: dev.to: JavaScript Objects, dev.to: Username Validator and more — curated Cloud Native tools, guides and references."
+description: "Top JavaScript resources for 2026, AI-ranked: Koa.js, dev.to: JavaScript Objects and more — curated Cloud Native tools, guides and references."
 ---
 # JavaScript
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>37</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>12</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 37 Links ↓</a><a class="v2-intel-v1" href="/v1/javascript/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>37</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>13</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 37 Links ↓</a><a class="v2-intel-v1" href="/v1/javascript/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -106,6 +106,9 @@ description: "Top JavaScript resources for 2026, AI-ranked: dev.to: JavaScript O
 ### General Reference
 
   - [Getting Started with the DOM](https://edidiongasikpo.com/getting-started-with-the-dom) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Getting Started with the DOM in the Javascript ecosystem (edidiongasikpo.com).
+## Golang
+
+  - **(2026)** [Koa.js](https://koajs.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *(Related to web-servers topic)*
 ## Developer Productivity
 
 ### UIUX Design
@@ -116,9 +119,6 @@ description: "Top JavaScript resources for 2026, AI-ranked: dev.to: JavaScript O
 ### Integrated Development Environments
 
   - **(2022)** [IntelliJ vs. VSCode for Rust Development](https://users.rust-lang.org/t/anyone-here-go-intellij-vscode/84499)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Comparative review evaluating IntelliJ Rust versus VSCode + rust-analyzer. Analyzes memory footprint, compilation speed feedback loops, macro expansion accuracy, and integrated debugger performance.
-### Package Management
-
-  - **(2020)** [npm has joined GitHub](https://github.blog/news-insights/company-news/npm-has-joined-github)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official announcement details the strategic acquisition of npm by GitHub, paving the way for integrated supply chain security, advanced registry caching, and unified CI/CD workflow security features.
 ### Workspace Optimization
 
   - **(2020)** [npkill.js.org](https://npkill.js.org)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Light and fast CLI utility to find and eliminate heavy `node_modules` folders, optimizing local disk space and build pipeline footprints during modern development.

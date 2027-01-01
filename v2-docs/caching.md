@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Caching Solutions"
 dimension: "Networking & Service Mesh"
 resource_count: 35
-fresh_2025_2026_count: 7
+fresh_2025_2026_count: 8
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/caching.md"
@@ -13,7 +13,7 @@ description: "Top Caching resources for 2026, AI-ranked: HAProxy, Varnish Cache 
 # Caching Solutions
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Networking%20%26%20Service%20Mesh" title="Explore all Networking &amp; Service Mesh categories">Networking &amp; Service Mesh</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>35</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>7</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 35 Links ↓</a><a class="v2-intel-v1" href="/v1/caching/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Networking%20%26%20Service%20Mesh" title="Explore all Networking &amp; Service Mesh categories">Networking &amp; Service Mesh</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>35</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>8</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 35 Links ↓</a><a class="v2-intel-v1" href="/v1/caching/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -69,9 +69,6 @@ description: "Top Caching resources for 2026, AI-ranked: HAProxy, Varnish Cache 
 
   - **(2015)** [Nginx: a caching, thumbnailing, reverse proxying image server? 🌟](https://charlesleifer.com/blog/nginx-a-caching-thumbnailing-reverse-proxying-image-server-)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A structural configuration showcase demonstrating Nginx's ability to act as a real-time, lightweight image resizing proxy using its native image filter module. Illustrates the power of Nginx as an all-in-one low-footprint media engine.
   - **(2014)** [Nginxconf 2014. When Dynamic Becomes Static:The Next Step in Web Caching Techniques: Wim Godden](https://www.youtube.com/watch?v=OssIuHbgzJY) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/OssIuHbgzJY' data-yt-raw='https://www.youtube.com/watch?v=OssIuHbgzJY' data-yt-short='0' data-yt-title='Nginxconf 2014. When Dynamic Becomes Static:The Next Step in Web Caching Techniques: Wim Godden'>▶ Watch</button> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A progressive conference talk detailing advanced architectural patterns to transform dynamic responses into static cache structures. Explores proxy caching, microcaching, and purge mechanics on the Nginx reverse proxy layer to survive heavy traffic spikes.
-### Database and Storage
-
-  - **(2016)** [highscalability.com: Building nginx and Tarantool based services 🌟](https://highscalability.com/blog/2016/2/17/building-nginx-and-tarantool-based-services.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural breakdown of low-latency services combining Nginx and the Tarantool in-memory database. Highlights how custom application routing directly bypassing intermediate application runtimes yields astronomical throughput with sub-millisecond delays.
 ### Kubernetes Operators
 
   - **(2023)** [github.com/IBM/varnish-operator](https://github.com/IBM/varnish-operator) <span class='md-tag md-tag--info'>⭐ 69</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-09-16'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A specialized Kubernetes Operator developed by IBM to deploy, manage, and scale Varnish Cache setups natively within container orchestrators. Although useful for cloud-native setups, in 2026 it faces stiff competition from service meshes offering in-built caching proxies.
@@ -128,6 +125,9 @@ description: "Top Caching resources for 2026, AI-ranked: HAProxy, Varnish Cache 
 ### Security
 
   - **(2023)** [haproxy.com: The HAProxy Enterprise WAF 🌟](https://www.haproxy.com/blog/the-haproxy-enterprise-waf) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Product portal for HAProxy's Enterprise Web Application Firewall (WAF). It reviews native layer 7 filtering options, custom protection rule sets, and performance profiles designed to mitigate OWASP risks at high traffic volume.
+## Nginx High-performance Caching
+
+  - **(2026)** [highscalability.com: Building nginx and Tarantool based services 🌟](https://highscalability.com/building-nginx-and-tarantool-based-services) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — highscalability.com: Building nginx and Tarantool based services 🌟: Curated technical resource in Caching.
 ## Infrastructure
 
   - **(2023)** [Redis](https://redis.io) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The documentation portal for Redis, an in-memory data store used as a cache, database, and message broker. It highlights key features like replication, clustering, and data structures (such as Streams and Sorted Sets) that power real-time apps.

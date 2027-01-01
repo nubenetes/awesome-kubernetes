@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "APIs with SOAP, REST and gRPC"
 dimension: "Developer Ecosystem"
-resource_count: 116
-fresh_2025_2026_count: 21
+resource_count: 120
+fresh_2025_2026_count: 25
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/api.md"
@@ -15,7 +15,7 @@ search:
 # APIs with SOAP, REST and gRPC
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>116</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>21</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 116 Links ↓</a><a class="v2-intel-v1" href="/v1/api/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>120</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>25</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 120 Links ↓</a><a class="v2-intel-v1" href="/v1/api/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy
@@ -378,32 +378,40 @@ Before decoupling workflows across message brokers or event buses, engineer thes
   - **(2021)** [youtube: API Testing Part 1- API Core Concepts](https://www.youtube.com/watch?v=b0D_bkcT4a4) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/b0D_bkcT4a4' data-yt-raw='https://www.youtube.com/watch?v=b0D_bkcT4a4' data-yt-short='0' data-yt-title='youtube: API Testing Part 1- API Core Concepts'>▶ Watch</button> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Video guide introducing core API testing ideas, highlighting payload verification, contract checks, header evaluation, and fundamental client-server assertion steps.
   - **(2020)** [softwaretestingportal.com: API Testing, Key Terminologies and more...](https://www.softwaretestingportal.com/2020/03/31/api-testing) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An entry-level guide to testing terminologies. Covers verification patterns, HTTP return code checks, payload matching, and mock assertions for backend integration cycles.
   - [dzone.com: 10 API Testing Tips for Beginners (SOAP and REST)](https://dzone.com/articles/10-api-testing-tips-for-beginners-soap-amp-rest)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: 10 API Testing Tips for Beginners (SOAP and REST) covering API Testing in API (dzone.com).
-## Engineering
-
-### Architecture
-
-  - **(2026)** [**From 2,500 requests to 24: Rebuilding star history without the stargazers**](https://github.blog/engineering/architecture-optimization/from-2500-requests-to-24-rebuilding-star-history-without-the-stargazers) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[API-DESIGN]</span> <span class='md-tag v2-tag-hidden' hidden>[DATABASE]</span> <span class='md-tag v2-tag-hidden' hidden>[PERFORMANCE-OPTIMIZATION]</span> — By transitioning from querying individual identities to aggregating trends, GitHub successfully rebuilt its repository star history API to eliminate unbounded database queries. This architectural optimization resolved persistent pagination bugs and mitigated severe rate-limit constraints, reducing the required API calls for massive repositories from thousands to just a few dozen. It serves as a prime example of how decoupling data dependencies can dramatically improve API scalability and system resilience.
-### Platform
-
-  - **(2026)** [**Beyond API Compatibility: Building a Tool to Measure the Blast Radius of Library Changes**](https://netflixtechblog.com/beyond-api-compatibility-building-a-tool-to-measure-the-blast-radius-of-library-changes-9474f2fd4f90) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[API-DESIGN]</span> <span class='md-tag md-tag--primary'>[PLATFORM-ENGINEERING]</span> <span class='md-tag v2-tag-hidden' hidden>[STATIC-ANALYSIS]</span> — Quasar introduces a proactive approach to platform engineering by measuring the blast radius of library modifications prior to release. Built upon the SCIP (Semantic Code Information Protocol), the tool connects proposed API changes with observed code references across disparate consumer repositories. This capability empowers producers to assess consumer impact and resolve breaking changes before they degrade production environments.
 ## API and Integration Testing
 
   - **(2026)** [**microcks.io**](https://microcks.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Microcks is a cloud-native platform for mocking and virtualization of APIs (REST, gRPC, GraphQL, AsyncAPI). It speeds up microservices testing by generating mock endpoints and testing compliance directly against enterprise schemas.
+## Engineering
+
+  - **(2026)** [**Beyond API Compatibility: Building a Tool to Measure the Blast Radius of Library Changes**](https://netflixtechblog.com/beyond-api-compatibility-building-a-tool-to-measure-the-blast-radius-of-library-changes-9474f2fd4f90) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[API-DESIGN]</span> <span class='md-tag md-tag--primary'>[PLATFORM-ENGINEERING]</span> <span class='md-tag v2-tag-hidden' hidden>[STATIC-ANALYSIS]</span> — Quasar introduces a proactive approach to platform engineering by measuring the blast radius of library modifications prior to release. Built upon the SCIP (Semantic Code Information Protocol), the tool connects proposed API changes with observed code references across disparate consumer repositories. This capability empowers producers to assess consumer impact and resolve breaking changes before they degrade production environments.
+## API Design (2)
+
+  - **(2026)** [From 2,500 requests to 24: Rebuilding star history without the stargazers](https://blog.github.com/engineering/architecture-optimization/from-2500-requests-to-24-rebuilding-star-history-without-the-stargazers) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — How GitHub redesigned its repository star history API to provide trends without requiring unbounded database queries.
+  - **(2026)** [Idempotency when you don’t control the other end](https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Practical distributed-integration patterns for enforcing caller-side idempotency and duplicate prevention when calling third-party ERP and accounting APIs that lack Idempotency-Key support.
+## Openapi Specification Originally Known As The Swagger Specification
+
+  - **(2026)** [OpenAPI](https://openapis.org) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — evolved from the [Swagger](https://swagger.io) project. Swagger started out as a specification for documenting RESTful APIs. Later on, tools to generate client and server code and generating of test cases were added. While the original Swagger Specification was donated to the Linux Foundation and renamed the OpenAPI, Swagger remains one of the most widely used open-source toolsets for developing OpenAPIs.
+  - **(2026)** [OpenAPI FAQ. What is OpenAPI Specification (OAS)? OpenAPI Specification](https://openapis.org/faq) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — The OAS defines a standard, programming language-agnostic interface description for REST APIs, which allows both humans and computers to discover and understand the capabilities of a service without requiring access to source code, additional documentation, or inspection of network traffic.
 ## Cloud Native Infrastructure
 
   - **(2020)** [**softwareengineeringdaily.com: Kubernetes vs. Serverless with Matt Ward (podcast) 🌟**](https://softwareengineeringdaily.com/2020/12/29/kubernetes-vs-serverless-with-matt-ward-repeat) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A deep-dive podcast discussion analyzing the philosophical and technical tradeoffs between Kubernetes-orchestrated long-running containers and serverless functions. Explores developer velocity, cold starts, operational complexity, and total cost of ownership (TCO) at scale.
+## Related
+
+  - **(2026)** [portal.dev](https://dev.epicgames.com/documentation) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Build beautiful API documentation. Portal lets you create, publish, and maintain your API docs with ease.
+  - [Dzone: How to Create a REST API With Spring Boot](https://dzone.com/articles/how-to-create-rest-api-with-spring-boot)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: How to Create a REST API With Spring Boot covering Related in API (dzone.com).
+  - [Dzone: Step-By-Step Spring Boot RESTful Web Service Complete Example](https://dzone.com/articles/spring-boot-restful-web-service-complete-example)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: Step-By-Step Spring Boot RESTful Web Service Complete Example covering Related in API (dzone.com).
 ## AI Apis
 
   - **(2026)** [Introducing GPT-Live in the API](https://openai.com/index/introducing-gpt-live-1-in-the-api) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Introducing GPT-Live in the API covering AI APIs in API (openai.com).
-## API Design (2)
-
-  - **(2026)** [Idempotency when you don’t control the other end](https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Practical distributed-integration patterns for enforcing caller-side idempotency and duplicate prevention when calling third-party ERP and accounting APIs that lack Idempotency-Key support.
-## Architecture (1)
+## Architecture
 
   - **(2026)** [Rapid API:](https://rapidapi.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A leading enterprise Hub and Gateway solution for API discovery, testing, and monetization. Provides uniform control planes to aggregate heterogeneous upstream microservice APIs, enforce consolidated security policies, and manage global tenant billing workflows.
 ## Cloud Services
 
   - **(2025)** [Mux: The API to Video](https://www.mux.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly-optimized API-first platform for video ingestion, encoding, and delivery. Abstracts the immense complexity of transcribing, hosting, and streaming live and on-demand video formats globally with low latency.
+## Free Web Services Public Apis
+
+  - **(2026)** [programmableweb.com](https://www.apiscene.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — programmableweb.com: Curated technical resource in API.
 ## Infrastructure
 
   - **(2025)** [Cerebras AI](https://www.cerebras.ai) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Dedicated AI computer systems utilizing Wafer-Scale Engine (WSE) technology. Delivers unprecedented compute density and memory bandwidth to train large-scale neural networks without the distributed communication overhead of traditional GPU clusters.
@@ -431,18 +439,14 @@ Before decoupling workflows across message brokers or event buses, engineer thes
 ### Platform Engineering
 
   - **(2022)** [thenewstack.io: How Platform Ops Teams Should Think About API Strategy](https://thenewstack.io/how-platform-ops-teams-should-think-about-api-strategy) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Offers a strategic framework for Platform Operations teams to treat APIs as internal products. Emphasizes standardizing API gateways, establishing governance via declarative gitops policies, and improving developer experience through portal automation.
+## Application Architecture
+
+  - **(2021)** [apifriends.com: What are the different types of APIs? 🌟](https://blog.axway.com/learning-center/apis/basics/different-types-apis) 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight identifies this as a categorization guide. Live Grounding reveals a deep breakdown of open, partner, and internal APIs, along with architectural styles like REST, GraphQL, and gRPC. It is a key reference for establishing service-to-service governance rules.
+  - **(2022)** [axway.com: What is API Management?](https://blog.axway.com/learning-center/apis/api-management/what-is-api-management) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight focuses on the operational oversight of APIs. Live Grounding confirms the resource details the full lifecycle of API management, including policy enforcement, rate limiting, and analytics. It provides architects with foundational criteria for evaluating enterprise-grade API gateways.
 ## Graphql (1)
 
   - [blog.dream11engineering.com: Lessons learned from running GraphQL at scale](https://blog.dream11engineering.com/lessons-learned-from-running-graphql-at-scale-2ad60b3cefeb) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.dream11engineering.com: Lessons learned from running GraphQL at scale covering GraphQL in API (blog.dream11engineering.com).
   - [medium.datadriveninvestor.com: Everything You Wanted to Know About GraphQL (But Were Afraid to Ask)](https://medium.datadriveninvestor.com/everything-you-wanted-to-know-about-graphql-but-were-afraid-to-ask-ad66980116cb) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for medium.datadriveninvestor.com: Everything You Wanted to Know About GraphQL (But Were Afraid to Ask) covering GraphQL in API (medium.datadriveninvestor.com).
-## Openapi Specification Originally Known As The Swagger Specification
-
-  - [OpenAPI](https://www.openapis.org)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for OpenAPI covering OpenAPI Specification originally known as the Swagger Specification in API (openapis.org).
-  - [OpenAPI FAQ. What is OpenAPI Specification (OAS)? OpenAPI Specification](https://www.openapis.org/faq)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for OpenAPI FAQ. What is OpenAPI Specification (OAS)? OpenAPI Specification covering OpenAPI Specification originally known as the Swagger Specification in API (openapis.org).
-## Related
-
-  - [Dzone: How to Create a REST API With Spring Boot](https://dzone.com/articles/how-to-create-rest-api-with-spring-boot)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: How to Create a REST API With Spring Boot covering Related in API (dzone.com).
-  - [Dzone: Step-By-Step Spring Boot RESTful Web Service Complete Example](https://dzone.com/articles/spring-boot-restful-web-service-complete-example)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: Step-By-Step Spring Boot RESTful Web Service Complete Example covering Related in API (dzone.com).
 ## REST API Protocol Representational State Transfer
 
   - [Dzone: REST API tutorials](https://dzone.com/articles/rest-api-tutorials)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: REST API tutorials covering REST API Protocol Representational State Transfer in API (dzone.com).
@@ -486,5 +490,5 @@ Before decoupling workflows across message brokers or event buses, engineer thes
 ---
 💡 **Explore Related:** [Visual Studio](./visual-studio.md) | [JavaScript](./javascript.md) | [Golang](./golang.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [DevOps](./devops.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AWS](./aws.md)
 

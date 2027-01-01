@@ -4,8 +4,8 @@
   "title": "AI Engineering: Evals & Observability",
   "dimension": "AI",
   "url": "https://nubenetes.com/ai-eng-prod-evals/",
-  "resource_count": 31,
-  "fresh_2025_2026_count": 31,
+  "resource_count": 32,
+  "fresh_2025_2026_count": 32,
   "top_tags": [
     "[EMERGING]",
     "[LLM]",
@@ -60,7 +60,7 @@
     },
     {
       "title": "Agent Optimizer in Microsoft Foundry: From Evaluation to a Better Agent",
-      "url": "https://techcommunity.microsoft.com/blog/-/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better/4576836",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better-agent/4576836",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -74,7 +74,7 @@
     },
     {
       "title": "Anthropic: Demystifying Evals for AI Agents",
-      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -84,6 +84,19 @@
         "[EMERGING]"
       ],
       "summary": "Engineering patterns for designing deterministic graders, model-based judges, and agent test suites."
+    },
+    {
+      "title": "Arize Phoenix Documentation",
+      "url": "https://arize.com/docs/phoenix",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Open-source AI observability, OpenTelemetry tracing, and evaluation platform for debugging multi-step tool calls and retrieval drift in customer environments."
     },
     {
       "title": "AutoFA: Towards Targeted AI Improvement",
@@ -140,7 +153,7 @@
     },
     {
       "title": "DeepEval Documentation",
-      "url": "https://docs.confident-ai.com",
+      "url": "https://deepeval.com",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -207,7 +220,7 @@
     },
     {
       "title": "How to Choose Open Models for Coding Agents",
-      "url": "https://wf.coreweave.com/blog/how-to-choose-open-models-for-coding-agents",
+      "url": "https://builders.coreweave.com/blog/how-to-choose-open-models-for-coding-agents",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -277,7 +290,7 @@
     },
     {
       "title": "Let the LLM Judge, Let Code Do the Math: Using a Rubric to Size Work Consistently",
-      "url": "https://techcommunity.microsoft.com/blog/-/let-the-llm-judge-let-code-do-the-math-using-a-rubric-to-size/4575343",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/let-the-llm-judge-let-code-do-the-math-using-a-rubric-to-size-work-consistently/4575343",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -305,7 +318,7 @@
     },
     {
       "title": "Observe and improve agents built outside Foundry",
-      "url": "https://techcommunity.microsoft.com/blog/-/observe-and-improve-agents-built-outside-foundry/4574508",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/observe-and-improve-agents-built-outside-foundry/4574508",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -347,7 +360,7 @@
     },
     {
       "title": "Ragas Documentation",
-      "url": "https://docs.ragas.io",
+      "url": "https://docs.ragas.io/en/stable",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -361,7 +374,7 @@
     },
     {
       "title": "Same harness, new model: how Microsoft-Decision-1.1 improved our agent's decisions",
-      "url": "https://techcommunity.microsoft.com/blog/-/same-harness-new-model-how-microsoft-decision-1-1-improved-our/4577926",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/same-harness-new-model-how-microsoft-decision-1-1-improved-our-agent%E2%80%99s-decisions/4577926",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -374,7 +387,7 @@
     },
     {
       "title": "Turn Agent Insights into Improvements",
-      "url": "https://techcommunity.microsoft.com/blog/-/turn-agent-insights-into-improvements/4575204",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/turn-agent-insights-into-improvements/4575204",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -388,7 +401,7 @@
     },
     {
       "title": "Turn Human Feedback into a Reusable Quality Bar for AI Agents",
-      "url": "https://techcommunity.microsoft.com/blog/-/turn-human-feedback-into-a-reusable-quality-bar-for-ai-agents/4574554",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/turn-human-feedback-into-a-reusable-quality-bar-for-ai-agents/4574554",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,

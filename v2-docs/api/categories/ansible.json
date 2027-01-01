@@ -4,8 +4,8 @@
   "title": "Ansible",
   "dimension": "Hardened Infrastructure",
   "url": "https://nubenetes.com/ansible/",
-  "resource_count": 192,
-  "fresh_2025_2026_count": 22,
+  "resource_count": 193,
+  "fresh_2025_2026_count": 24,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[LEGACY]",
@@ -13,8 +13,8 @@
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
     "[DRP-RESILIENCE]",
-    "[CLOUD-AI]",
-    "[HYPERVISOR]"
+    "[EMERGING]",
+    "[CLOUD-AI]"
   ],
   "resources": [
     {
@@ -96,32 +96,6 @@
       "summary": "The premier community-standard GitHub repository containing configuration blueprints for Jeff Geerling's 'Ansible for DevOps'. Serves as a primary reference for deploying Kubernetes clusters and microservices."
     },
     {
-      "title": "ansible-community/awesome-ansible: Awesome Ansible 🌟🌟🌟",
-      "url": "https://github.com/ansible-community/awesome-ansible",
-      "year": "2026",
-      "stars": 4,
-      "gh_stars": 1892,
-      "gh_license": "CC0-1.0",
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "The authoritative, community-managed repository of recommended Ansible tools, tutorials, extensions, and integration ecosystems. This acts as the premier catalog for discovery in modern automation workflows."
-    },
-    {
-      "title": "AWX Operator",
-      "url": "https://github.com/ansible/awx-operator",
-      "year": "2026",
-      "stars": 4,
-      "gh_stars": 1487,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "The AWX Operator is a cloud-native Kubernetes Operator designed to automate the deployment, lifecycle management, scaling, and upgrades of AWX. By leveraging Custom Resource Definitions (CRDs), it simplifies complex Postgres and web-app state management inside K8s."
-    },
-    {
       "title": "docs.ansible.com: kubernetes.core.k8s – Manage Kubernetes objects",
       "url": "https://docs.ansible.com/projects/ansible/latest/collections/kubernetes/core/k8s_module.html",
       "year": "2024",
@@ -146,6 +120,32 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The production-standard repository for automating K3s lightweight Kubernetes cluster deployments using Ansible. Fully covers control plane initialization, high availability setups, and agent cluster joins."
+    },
+    {
+      "title": "ansible-community/awesome-ansible: Awesome Ansible 🌟🌟🌟",
+      "url": "https://github.com/ansible-community/awesome-ansible",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 1892,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The authoritative, community-managed repository of recommended Ansible tools, tutorials, extensions, and integration ecosystems. This acts as the premier catalog for discovery in modern automation workflows."
+    },
+    {
+      "title": "AWX Operator",
+      "url": "https://github.com/ansible/awx-operator",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 1487,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The AWX Operator is a cloud-native Kubernetes Operator designed to automate the deployment, lifecycle management, scaling, and upgrades of AWX. By leveraging Custom Resource Definitions (CRDs), it simplifies complex Postgres and web-app state management inside K8s."
     },
     {
       "title": "Capistrano",
@@ -224,6 +224,32 @@
         "[LEGACY]"
       ],
       "summary": "A curated repository listing valuable Ansible tools, libraries, playbooks, roles, and learning materials. Ideal for discovering community extensions, monitoring integrations, and operational best-practices."
+    },
+    {
+      "title": "List of Red Hat Supported Maintained Ansible Collections 🌟",
+      "url": "https://access.redhat.com/kb/4993781",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "List of Red Hat Supported Maintained Ansible Collections 🌟: Curated technical resource in Ansible."
+    },
+    {
+      "title": "wraltechwire.com: Red Hat expands hybrid cloud efforts in Ansible deal with Microsoft Azure",
+      "url": "https://www.wral.com/business/technology",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "wraltechwire.com: Red Hat expands hybrid cloud efforts in Ansible deal with Microsoft Azure: Curated technical resource in Ansible."
     },
     {
       "title": "github.com/PyratLabs/ansible-role-k3s 🌟",
@@ -643,32 +669,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "The definitive technical documentation portal for Ansible. It includes playbooks, modules, inventories, and advanced execution patterns. Engineers refer to this manual for building scalable configuration management and infrastructure-as-code deployments."
-    },
-    {
-      "title": "artifacthub.io: Helm Charts - AWX",
-      "url": "https://artifacthub.io/packages/search?ts_query_web=awx&sort=relevance&page=1",
-      "year": "2024",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[LEGACY]"
-      ],
-      "summary": "Helm Charts indexing service for AWX deployments on Kubernetes. While the AWX Operator is the official, Red Hat-endorsed packaging system, third-party and legacy Helm Charts exist to satisfy custom, manifest-driven deployment architectures."
-    },
-    {
-      "title": "AWS Marketplace (AMIs): AWX/Tower",
-      "url": "https://aws.amazon.com/marketplace/search/results?searchTerms=tower",
-      "year": "2024",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A curated catalog of Amazon Machine Images (AMIs) featuring pre-configured deployments of Ansible Tower and AWX. This enables fast, turn-key deployment of configuration management control centers within VPC structures on AWS."
     }
   ]
 }

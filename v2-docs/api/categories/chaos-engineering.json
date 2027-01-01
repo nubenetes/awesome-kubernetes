@@ -4,11 +4,12 @@
   "title": "Chaos Engineering",
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/chaos-engineering/",
-  "resource_count": 34,
-  "fresh_2025_2026_count": 4,
+  "resource_count": 35,
+  "fresh_2025_2026_count": 6,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
+    "[EMERGING]",
     "[DRP-RESILIENCE]"
   ],
   "resources": [
@@ -89,6 +90,32 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "A Python-based chaos engine designed for Kubernetes. PowerfulSeal operates interactively or via declarative policy configurations to systematically delete pods, shut down infrastructure nodes, and disrupt networking to reveal platform design flaws."
+    },
+    {
+      "title": "BuggyApp: Simulate performance problems",
+      "url": "https://ycrash.io/bg-index.jsp",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "BuggyApp can simulate various performance problems like Memory Leak, OutOfMemoryError, CPU spike, thread leak StackOverflowError, deadlock, unresponsiveness and so on. [youtube: BuggyApp Demo](https://www.youtube.com/watch?v=exsv-RUrUFY&ab_channel=yCrash)"
+    },
+    {
+      "title": "GitHub: monkey-ops, Openshift compliant, no cluster-admin required",
+      "url": "https://github.com/joshmsmith/monkey-ops",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "GitHub: monkey-ops, Openshift compliant, no cluster-admin required: Curated technical resource in Chaos Engineering."
     },
     {
       "title": "Lights Out, Systems On: Validating Instant Power Loss Readiness",
@@ -258,19 +285,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "An implementation guide for designing complex chaos schedules with Chaos Mesh. Explains how to chain multiple fault injections—such as serial, parallel, and cyclical experiments—to rigorously test system self-healing behaviors."
-    },
-    {
-      "title": "BuggyApp: Simulate performance problems",
-      "url": "https://buggyapp.ycrash.io",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An application suite designed to simulate real-world system errors within test environments. Enables deliberate injection of CPU spikes, memory leaks, thread locks, and database blockages, providing a safe practice space for telemetry alerts and diagnostic playbooks."
     },
     {
       "title": "Chaos engineering on Amazon EKS using AWS Fault Injection Simulator",

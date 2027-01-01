@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Configuration Management. Ansible"
 dimension: "Hardened Infrastructure"
-resource_count: 192
-fresh_2025_2026_count: 22
+resource_count: 193
+fresh_2025_2026_count: 24
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ansible.md"
@@ -15,7 +15,7 @@ search:
 # Configuration Management. Ansible
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Hardened%20Infrastructure" title="Explore all Hardened Infrastructure categories">Hardened Infrastructure</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>192</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>22</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-ansible-playbook-vs-role-vs-collection">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 192 Links ↓</a><a class="v2-intel-v1" href="/v1/ansible/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Hardened%20Infrastructure" title="Explore all Hardened Infrastructure categories">Hardened Infrastructure</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>193</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>24</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-ansible-playbook-vs-role-vs-collection">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 193 Links ↓</a><a class="v2-intel-v1" href="/v1/ansible/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Architectural Blueprint: Ansible Playbook vs. Role vs. Collection
@@ -190,7 +190,6 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
   - **(2026)** [galaxy.ansible.com](https://galaxy.ansible.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Ansible Galaxy serves as the central hub and public registry for finding, downloading, and sharing community-driven or certified Ansible collections, roles, and modules, serving as the core package ecosystem for modern IaC.
   - **(2026)** [galaxy.ansible.com/geerlingguy](https://galaxy.ansible.com/geerlingguy)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official Ansible Galaxy repository page for Jeff Geerling (geerlingguy), the most prominent community contributor in the Ansible landscape. Host to dozens of highly maintained roles covering PHP, Docker, Jenkins, and Kubernetes.
   - **(2024)** [AWX Ansible Collection: galaxy.ansible.com/awx/awx](https://galaxy.ansible.com/awx/awx)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official `awx.awx` Ansible Collection, which provides dedicated modules to interact programmatically with AWX/Tower API endpoints. This enables GitOps-style management of AWX configurations, job templates, credentials, and organizational schemas.
-  - **(2023)** [List of Red Hat Supported Maintained Ansible Collections 🌟](https://access.redhat.com/articles/4993781) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive directory of officially supported Ansible Collections maintained by Red Hat and its certified partners. This registry ensures enterprise compliance, stability, and security by providing thoroughly tested modules for operating systems, networks, and cloud providers.
 
 ??? archive "Historical and Legacy References (27 pre-2022 or legacy items)"
 
@@ -441,6 +440,12 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
 ## Continuous Integration
 
   - **(2026)** [Jenkins](https://www.jenkins.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Jenkins remains the foundational open-source automation server supporting highly extensible CI/CD pipelines. Its exhaustive plugin ecosystem allows seamless orchestration of Ansible runs, Git operations, and target-system provisioning as part of delivery loops.
+## Red Hat Ansible Automation Platform
+
+  - **(2026)** [wraltechwire.com: Red Hat expands hybrid cloud efforts in Ansible deal with Microsoft Azure](https://www.wral.com/business/technology) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — wraltechwire.com: Red Hat expands hybrid cloud efforts in Ansible deal with Microsoft Azure: Curated technical resource in Ansible.
+## Red Hat Certified Ansible Content Collections
+
+  - **(2026)** [List of Red Hat Supported Maintained Ansible Collections 🌟](https://access.redhat.com/kb/4993781) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — List of Red Hat Supported Maintained Ansible Collections 🌟: Curated technical resource in Ansible.
 ## Configuration Management With Ansible DevOps Tool
 
   - [analyticsindiamag.com: Ansible vs Docker: A Detailed Comparison Of DevOps Tools](https://analyticsindiamag.com/ai-trends/ansible-vs-docker-a-detailed-comparison-of-devops-tools) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for analyticsindiamag.com: Ansible vs Docker: A Detailed Comparison Of DevOps Tools covering Configuration Management with Ansible DevOps Tool in Ansible (analyticsindiamag.com).

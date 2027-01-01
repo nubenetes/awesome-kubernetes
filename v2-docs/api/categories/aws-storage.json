@@ -314,20 +314,6 @@
       "summary": "A practical step-by-step guide on dynamically attaching and mounting an Elastic Block Store (EBS) volume to an active Linux EC2 instance. Covers the CLI/Console orchestration, filesystem creation, and mounting adjustments (via fstab) required to safely expand storage capacity without inducing instance downtime."
     },
     {
-      "title": "How to Build Sparse EBS Volumes for Fun and Easy Snapshotting",
-      "url": "https://aws.amazon.com/blogs/apn/how-to-build-sparse-ebs-volumes-for-fun-and-easy-snapshotting",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[GUIDE]"
-      ],
-      "summary": "An advanced AWS storage engineering tutorial explaining how to design sparse EBS volumes to facilitate fast, economical block-level backup snapshot loops. This architecture minimizes data transfer overhead and significantly lowers cloud backup costs."
-    },
-    {
       "title": "infoq.com: AWS Transfer Family Introduces Support for EFS",
       "url": "https://www.infoq.com/news/2021/01/aws-transfer-ftp-efs",
       "year": "2021",
@@ -365,6 +351,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Highlights the initial production availability of Amazon Elastic File System (EFS), delivering a fully-managed, highly available NFSv4-compliant file system. By decoupling capacity planning from provisioning, EFS dynamically scales storage up or down as files are written or deleted, presenting a highly scalable shared filesystem interface suitable for distributed application architectures."
+    },
+    {
+      "title": "Storagegateway",
+      "url": "https://docs.aws.amazon.com/storagegateway",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for Storagegateway in the AWS Storage ecosystem (docs.aws.amazon.com)."
     }
   ]
 }

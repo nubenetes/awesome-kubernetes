@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Monitoring and Logging"
 dimension: "The Container Stack"
-resource_count: 78
-fresh_2025_2026_count: 14
+resource_count: 79
+fresh_2025_2026_count: 16
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-monitoring.md"
@@ -13,7 +13,7 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 # Kubernetes Monitoring and Logging
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>78</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>14</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 78 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-monitoring/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>79</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>16</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 79 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-monitoring/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -81,7 +81,6 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 ### Logging
 
   - **(2026)** [kube-logging/logging-operator](https://github.com/kube-logging/logging-operator) <span class='md-tag md-tag--info'>⭐ 1.7k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-05'>🟢 2026-11</span> <span class='md-tag md-tag--info'>[CNCF SANDBOX]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — An enterprise-grade Kubernetes operator engineered to automate the lifecycle of Fluentd and Fluent Bit collectors. Simplifies logging pipelines through declarative CRDs, featuring dynamic multi-tenant log isolation, secure buffer management, and reliable downstream routing rules.
-  - **(2022)** [elastic.co: How to configure Elastic Cloud on Kubernetes with SAML and hot-warm-cold architecture](https://www.elastic.co/es/blog/how-to-configure-elastic-cloud-on-kubernetes-with-saml-and-hot-warm-cold-architecture) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive reference guide for deploying Elastic Cloud on Kubernetes (ECK) implementing robust SAML authentication alongside an efficient hot-warm-cold storage topology. Designed to achieve secure, cost-optimized, and high-performance log retention structures.
   - **(2022)** [kubelog.de](https://kubelog.de)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A simplified, community-driven logging helper tool and playground for streaming container logs and tracing events inside localized Kubernetes development sandboxes.
   - **(2021)** [dev.to: Kubernetes Practice — Logging with Logstash and FluentD by Sidecar Container](https://dev.to/devopsvn/kubernetes-practice-logging-with-logstash-and-fluentd-by-sidecar-container-16oi)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed technical analysis of localized cluster logging using Logstash and Fluentd configured within Kubernetes sidecar containers. Focuses on isolating log streams per pod, implementing resource limits to prevent sidecar starvation, and decoupling application logging pipelines from the local node file system.
 ### Metrics
@@ -141,19 +140,9 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 ### Cloud-native Observability
 
   - **(2022)** [youtube.com: Cloud Quick POCs - Kubernetes monitoring metrics using Grafana Cloud on AWS EKS | Observability | Grafana](https://www.youtube.com/watch?v=FVDHWPxK5nU) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/FVDHWPxK5nU' data-yt-raw='https://www.youtube.com/watch?v=FVDHWPxK5nU' data-yt-short='0' data-yt-title='youtube.com: Cloud Quick POCs - Kubernetes monitoring metrics using Grafana Cloud on AWS EKS | Observability | Grafana'>▶ Watch</button> <span class='md-tag md-tag--primary'>[🎓 OFFICIAL VIDEO]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A practical video walk-through demonstrating rapid prototyping of observability loops on AWS EKS using Grafana Cloud. Showcases agents configuration, telemetry ingestion endpoints, and deploying curated visual layouts with minimal local monitoring footprint.
-### Security and Certificates
-
-  - **(2021)** [infracloud.io: Monitoring Kubernetes cert-manager Certificates with BotKube](https://www.infracloud.io/blogs/monitoring-kubernetes-cert-manager-certificates)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Details an elegant ChatOps pattern that integrates BotKube with cert-manager to actively push real-time TLS certificate expiration warnings and validation failures to Slack or Microsoft Teams, streamlining automated certificate lifecycle operations in production clusters.
-## Kubernetes Metrics
-
-  - **(2026)** [NVIDIA DCGM Exporter 4.10.0](https://github.com/NVIDIA/dcgm-exporter/releases/tag/4.10.0) <span class='md-tag md-tag--info'>⭐ 2k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-01'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Prometheus exporter release built on DCGM 4.8.0 with DRA ResourceSlice label refresh, mixed-GPU node profiling resilience, and offline configuration validation CLI commands.
-  - **(2026)** [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official Kubernetes Blog guide demonstrating how Linux Pressure Stall Information (PSI) metrics expose hidden CPU contention and CFS throttling in latency-sensitive workloads.
-## Opentelemetry
-
-  - **(2026)** [Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead](https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — STCLab SRE Team shares production fixes for OpenTelemetry Collector gateway counter skew and empirical CPU overhead benchmarks for Inspektor Gadget eBPF tracers feeding HolmesGPT.
-  - **(2026)** [OpenTelemetry-Powered Distributed Tracing and Kubernetes Events in OpenChoreo](https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Architectural deep dive on how OpenChoreo's hexagonal Observer plane uses OpenTelemetry Collector for distributed tracing and persistent, enriched Kubernetes events.
 ## Introduction
 
+  - **(2026)** [arabitnetwork.com: K8S – Enabling Auditing Logs | Step-by-Step](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — arabitnetwork.com: K8S – Enabling Auditing Logs | Step-by-Step: Curated technical resource in Kubernetes Monitoring.
   - [awstip.com: Monitoring Your EKS Cluster with the Power of Prometheus and Grafana through Helm](https://awstip.com/monitoring-your-eks-cluster-with-the-power-of-prometheus-and-grafana-through-helm-%EF%B8%8F-1e8dc1ad5620) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for awstip.com: Monitoring Your EKS Cluster with the Power of Prometheus and Grafana through Helm covering Introduction in Kubernetes Monitoring (awstip.com).
   - [faun.pub: Becoming DevOps — Observability](https://faun.pub/becoming-devops-observability-152b292c05b9) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Becoming DevOps — Observability covering Introduction in Kubernetes Monitoring (faun.pub).
   - [itnext.io: How to tackle Kubernetes observability challenges with Pixie](https://itnext.io/how-to-tackle-kubernetes-observability-challenges-with-pixie-4c6414ca913) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: How to tackle Kubernetes observability challenges with Pixie covering Introduction in Kubernetes Monitoring (itnext.io).
@@ -162,6 +151,14 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
   - [Kubernetes Monitoring 101 — Core pipeline & Services Pipeline](https://levelup.gitconnected.com/kubernetes-monitoring-101-core-pipeline-services-pipeline-a34cd4cc9627) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Kubernetes Monitoring 101 — Core pipeline & Services Pipeline covering Introduction in Kubernetes Monitoring (levelup.gitconnected.com).
   - [levelup.gitconnected.com: Installing & Exploring the Kube-Prometheus Project](https://levelup.gitconnected.com/installing-exploring-the-kube-prometheus-project-eef375d49f6b) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Installing & Exploring the Kube-Prometheus Project covering Introduction in Kubernetes Monitoring (levelup.gitconnected.com).
   - [cncf.io: Avoiding Kubernetes cluster outages with synthetic monitoring](https://www.cncf.io/blog/2021/08/10/avoiding-kubernetes-cluster-outages-with-synthetic-monitoring)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Avoiding Kubernetes cluster outages with synthetic monitoring covering Introduction in Kubernetes Monitoring (cncf.io).
+## Kubernetes Metrics
+
+  - **(2026)** [NVIDIA DCGM Exporter 4.10.0](https://github.com/NVIDIA/dcgm-exporter/releases/tag/4.10.0) <span class='md-tag md-tag--info'>⭐ 2k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-01'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Prometheus exporter release built on DCGM 4.8.0 with DRA ResourceSlice label refresh, mixed-GPU node profiling resilience, and offline configuration validation CLI commands.
+  - **(2026)** [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official Kubernetes Blog guide demonstrating how Linux Pressure Stall Information (PSI) metrics expose hidden CPU contention and CFS throttling in latency-sensitive workloads.
+## Opentelemetry
+
+  - **(2026)** [Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead](https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — STCLab SRE Team shares production fixes for OpenTelemetry Collector gateway counter skew and empirical CPU overhead benchmarks for Inspektor Gadget eBPF tracers feeding HolmesGPT.
+  - **(2026)** [OpenTelemetry-Powered Distributed Tracing and Kubernetes Events in OpenChoreo](https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Architectural deep dive on how OpenChoreo's hexagonal Observer plane uses OpenTelemetry Collector for distributed tracing and persistent, enriched Kubernetes events.
 ## Log Management and Diagnostics
 
 ### Log Aggregation
@@ -200,6 +197,9 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 ### Telemetry Protocols (1)
 
   - **(2023)** [opentelemetry.io: Creating a Kubernetes Cluster with Runtime Observability](https://opentelemetry.io/blog/2023/k8s-runtime-observability) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed technical blueprint for configuring modern OpenTelemetry collectors and instrumentation operators directly within a cluster. Demonstrates standard practices for unifying tracing, logs, and metrics pipelines into a scalable, open-source standard observability ecosystem.
+## ECK Elastic Cloud On Kubernetes
+
+  - **(2026)** [elastic.co: How to configure Elastic Cloud on Kubernetes with SAML and hot-warm-cold architecture](https://www.elastic.co/blog/how-to-configure-elastic-cloud-on-kubernetes-with-saml-and-hot-warm-cold-architecture) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Elastic Cloud on Kubernetes (ECK) is an easy way to get the Elastic Stack up and running on top of Kubernetes. That’s because ECK automates the deployment, provisioning, management, and setup of Elasticsearch, Kibana, Beats, and more.
 ## Runtime AI Inventory And Validation
 
   - **(2026)** [Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory](https://developer.nvidia.com/blog/validating-gpu-platforms-with-runtime-ai-inventory-via-the-nvidia-dsx-ai-factory) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Integrates NVIDIA AI Cluster Runtime (AICR) with Google's open-source k8s-aibom to generate CycloneDX 1.6 runtime AI inventories for GPU-accelerated Kubernetes clusters.
@@ -256,6 +256,9 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 ## Infrastructure As Code
 
   - **(2023)** [Setup Prometheus Using Helm Chart on Kubernetes](https://devopscube.com/setup-prometheus-helm-chart)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical guide on installing a production-ready Prometheus instance into Kubernetes using Helm. Explains configuring persistent storage claims, setting retention policies, and overriding default ingress objects.
+## Kubernetes Storage
+
+  - **(2021)** [portworx.com: How to backup and restore Elasticsearch on Kubernetes](https://portworx.com/blog/how-to-backup-and-restore-elasticsearch-on-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight explores distributed database safety. Live Grounding demonstrates how to snapshot stateful Elasticsearch clusters running inside Kubernetes without causing data loss or node downtime. A concrete manual for database administrators.
 ## Monitoring Certificates Expiration
 
   - [itnext.io: Monitoring Certificates Expiration in Kubernetes with X.509 Exporter](https://itnext.io/monitoring-certificates-expiration-in-kubernetes-with-x-509-exporter-8030b69f611d) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Monitoring Certificates Expiration in Kubernetes with X.509 Exporter covering Monitoring Certificates Expiration in Kubernetes Monitoring (itnext.io).

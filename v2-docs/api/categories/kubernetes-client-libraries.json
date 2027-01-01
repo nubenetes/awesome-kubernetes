@@ -5,29 +5,17 @@
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubernetes-client-libraries/",
   "resource_count": 36,
-  "fresh_2025_2026_count": 12,
+  "fresh_2025_2026_count": 13,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[GUIDE]",
     "[LEGACY]",
     "[ENTERPRISE-STABLE]",
-    "[CASE STUDY]"
+    "[CASE STUDY]",
+    "[EMERGING]"
   ],
   "resources": [
-    {
-      "title": "cdk8s",
-      "url": "https://github.com/cdk8s-team/cdk8s",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 4823,
-      "gh_license": "Apache-2.0",
-      "cncf_status": "sandbox",
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "The GitHub repository containing the core source code for CDK8s. It allows developers to model Kubernetes resources as structured code in TypeScript, Python, Java, or Go. It features full support for custom-generated CRDs, letting platform teams build clean, reusable configuration libraries."
-    },
     {
       "title": "itnext.io: Difference between Fabric8 and Official Kubernetes Java Client 🌟",
       "url": "https://itnext.io/difference-between-fabric8-and-official-kubernetes-java-client-3e0a994fd4af?gi=a8678db6e2d6",
@@ -54,6 +42,19 @@
         "[GUIDE]"
       ],
       "summary": "This tutorial explores the Java Operator SDK, providing a walkthrough for building custom Kubernetes controllers and operators using Java and the Fabric8 client. It highlights event-driven reconciliation loops, dependency injection, and CRD status management. The architectural advantage allows enterprise Java teams to author custom controllers without mastering Go. It expands the accessibility of the Kubernetes Operator pattern across language ecosystems."
+    },
+    {
+      "title": "cdk8s",
+      "url": "https://github.com/cdk8s-team/cdk8s",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 4823,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The GitHub repository containing the core source code for CDK8s. It allows developers to model Kubernetes resources as structured code in TypeScript, Python, Java, or Go. It features full support for custom-generated CRDs, letting platform teams build clean, reusable configuration libraries."
     },
     {
       "title": "kubernetes/client-go: Go client for Kubernetes 🌟",
@@ -199,6 +200,19 @@
       "summary": "Pre-release Go SDK and machine configuration schema module (`pkg/machinery`) for Talos Linux v1.15.0-beta.1."
     },
     {
+      "title": "iximiuz.com: How To Develop Kubernetes CLIs Like a Pro",
+      "url": "https://labs.iximiuz.com/blog/kubernetes-api-go-cli",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Build You Own kubectl The Simple Way. Learn how to use the http://k8s.io/cli-runtime library to develop Kubernetes CLI tools that behave like and are as potent as the mighty kubectl."
+    },
+    {
       "title": "YouTube: Deploying a Quarkus application into Kubernetes using JKube | Cloud Tool Time | Marc Nuri 🌟",
       "url": "https://www.youtube.com/watch?v=HDDfdZqwM1E&ab_channel=EclipseFoundation",
       "year": "2021",
@@ -327,20 +341,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "The official API documentation hub for client-go, detailing method designs, resource structs, client authentication configurations, and context-aware request flows."
-    },
-    {
-      "title": "iximiuz.com: How To Develop Kubernetes CLIs Like a Pro",
-      "url": "https://iximiuz.com/en/posts/kubernetes-api-go-cli",
-      "year": "2024",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[GUIDE]"
-      ],
-      "summary": "A master tutorial on constructing professional CLI integrations for Kubernetes. Highlights terminal output formats, localized API discovery caches, custom schema validations, and concurrency strategies."
     },
     {
       "title": "blog.marcnuri.com: Build Kubernetes controllers with Fabric8 Kubernetes Client, Quarkus, and JKube",

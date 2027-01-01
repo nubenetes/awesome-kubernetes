@@ -4,7 +4,7 @@
   "title": "AWS Networking",
   "dimension": "Cloud Providers (Hyperscalers)",
   "url": "https://nubenetes.com/aws-networking/",
-  "resource_count": 59,
+  "resource_count": 58,
   "fresh_2025_2026_count": 17,
   "top_tags": [
     "[COMMUNITY-TOOL]",
@@ -558,19 +558,6 @@
       "summary": "The authoritative landing page for AWS ALB, highlighting its Layer 7 request routing capabilities, HTTP/2 support, and WAF integrations. Modern microservices rely on ALB's path-based and host-based routing to expose APIs dynamically."
     },
     {
-      "title": "AWS Cloud Networking – Zero to Hero",
-      "url": "https://www.netdesignarena.com/index.php/2020/04/15/new-blog-series-aws-cloud-networking-zero-to-hero",
-      "year": "2020",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[LEGACY]"
-      ],
-      "summary": "Provides a step-by-step pathway from basic networking to comprehensive AWS network design. Contrasts entry-level topologies with complex multi-region enterprise structures. Essential reading for operations personnel migrating legacy on-prem networks to standard AWS subnets and VPC peers."
-    },
-    {
       "title": "AWS Networking for Developers",
       "url": "https://aws.amazon.com/es/blogs/apn/aws-networking-for-developers",
       "year": "2020",
@@ -699,6 +686,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Evaluates AWS Client VPN as a fully managed client-to-site VPN service. Contrasts self-managed OpenVPN boxes with AWS's elastic scale, highlighting directory service integrations, routing configurations, and target network associations."
+    },
+    {
+      "title": "cloudonaut.io: What Architects Need to Know About Networking on AWS",
+      "url": "https://cloudonaut.io/what-architects-need-to-know-about-networking-on-aws",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A rigorous exploration of architectural decision-making within AWS networking. Focuses on the trade-offs of VPC endpoints, routing tables, and peering limits. Grounded in 2026 engineering truths, this piece highlights the shift from complex transit VPCs to Transit Gateway standards."
     }
   ]
 }

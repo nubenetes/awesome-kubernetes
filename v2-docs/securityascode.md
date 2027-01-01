@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Security Policy as Code"
 dimension: "Hardened Infrastructure"
-resource_count: 70
-fresh_2025_2026_count: 23
+resource_count: 72
+fresh_2025_2026_count: 29
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/securityascode.md"
@@ -13,7 +13,7 @@ description: "Top Security as Code resources for 2026, AI-ranked: Cloud Custodia
 # Security Policy as Code
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Hardened%20Infrastructure" title="Explore all Hardened Infrastructure categories">Hardened Infrastructure</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>70</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>23</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 70 Links ↓</a><a class="v2-intel-v1" href="/v1/securityascode/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Hardened%20Infrastructure" title="Explore all Hardened Infrastructure categories">Hardened Infrastructure</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>72</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>29</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 72 Links ↓</a><a class="v2-intel-v1" href="/v1/securityascode/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLIft90MRSSsI">Entra Resource Policy &amp; Terraform</a> · <a href="https://www.youtube.com/playlist?list=PLcCUAwooFb6s">OAuth2, OIDC &amp; Entra ID Zero-Trust</a> · <a href="https://www.youtube.com/playlist?list=PLUt4PJvFTysY">Keycloak &amp; RHBK Enterprise IAM</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -93,7 +93,6 @@ description: "Top Security as Code resources for 2026, AI-ranked: Cloud Custodia
   - **(2021)** [sesin.at: Securing Kubernetes with Kyverno: How to Protect Your Users From' Themselves by Ritesh Patel](https://www.sesin.at/2021/08/28/securing-kubernetes-with-kyverno-how-to-protect-your-users-from-themselves-by-ritesh-patel)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores security policy implementation using Kyverno to proactively safeguard users against unsafe configuration actions. Discusses deployment of best-practice guardrails, preventing privilege escalation, insecure mount paths, and other critical risks without impeding agile deployment workflows.
 #### Kyverno
 
-  - **(2026)** [kyverno.io: Auto-Gen Rules for Pod Controllers](https://kyverno.io/docs/writing-policies/autogen) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Illustrates how Kyverno automatically propagates policies applied to raw Pod specs to downstream controllers (Deployments, DaemonSets, StatefulSets). Simplifies security operations by validating configurations at high-level workloads rather than only catching errors at low-level pod schedulers.
   - **(2020)** [neonmirrors.net: Exploring Kyverno: Introduction 🌟](https://neonmirrors.net/post/2020-11/exploring-kyverno-intro)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A foundational introductory article dissecting the architecture and operational benefits of adopting Kyverno. Contrasts it with custom-coded validating webhooks and details its direct design philosophy of aligning container policy administration with idiomatic Kubernetes constructs.
   - **(2020)** [neonmirrors.net: Exploring Kyverno: Part 3, Generation](https://neonmirrors.net/post/2020-12/exploring-kyverno-part3) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Deep-dive technical exploration into Kyverno's generation rules, demonstrating how the policy engine can automatically provision ancillary resources, like NetworkPolicies or ConfigMaps, whenever a new namespace is initialized. Optimizes cluster bootstrapping without custom operators.
   - **(2022)** [dev.to: Using Kyverno Policies for Kubernetes Governance](https://dev.to/mda590/using-kyverno-policies-for-kubernetes-governance-3e17)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explains how organizations can use Kyverno to establish governance guardrails across shared development environments. Covers automating labels, validating ownership configurations, and managing resource consumption rules to ensure multi-tenant hygiene.
@@ -152,9 +151,6 @@ description: "Top Security as Code resources for 2026, AI-ranked: Cloud Custodia
   - **(2022)** [curity.io: OAuth 2.0 Overview](https://curity.io/resources/learn/oauth-overview)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An industrial-grade review of the OAuth 2.0 protocol specifications, flows, and grant types. Provides system architects with core design criteria to safely establish authorization states between microservice deployments. Underlines secure handling of access, refresh, and id tokens.
   - **(2022)** [curity.io: OpenID Connect Overview](https://curity.io/resources/learn/openid-connect-overview)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides a comprehensive architecture overview of OpenID Connect (OIDC) acting as the authentication layer on top of OAuth 2.0. Analyzes ID token syntax, discovery endpoints, and flows for multi-tenant systems. Essential background knowledge for implementing cloud-native federated identities.
   - **(2022)** [curity.io: OpenID Connect Overview](https://curity.io/resources/learn/openid-connect-overview)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides a comprehensive architecture overview of OpenID Connect (OIDC) acting as the authentication layer on top of OAuth 2.0. Analyzes ID token syntax, discovery endpoints, and flows for multi-tenant systems. Essential background knowledge for implementing cloud-native federated identities.
-### Devsecops
-
-  - **(2022)** [GitHub Code Security Risk Assessment: Free Vulnerability Scanning](https://github.blog/security/application-security/how-exposed-is-your-code-find-out-in-minutes-for-free)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Guides users in configuring GitHub's integrated developer security capabilities to find vulnerabilities, scan code dependencies, and detect exposed tokens. Highlights configuring automated pipelines to safeguard repository secrets prior to creating deployment packages. Speeds up software supply-chain validation workflows.
 ### Kubernetes Security (1)
 
   - **(2021)** [infracloud.io: Kubernetes Pod Security Policies with Open Policy Agent](https://www.infracloud.io/blogs/kubernetes-pod-security-policies-opa) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Evaluates using Open Policy Agent (OPA) and Gatekeeper to enforce pod security. Live grounding alerts: Native Kubernetes Pod Security Policies (PSPs) are fully deprecated. This article remains valuable for migration projects transitioning from legacy PSPs to modern OPA/Gatekeeper policy-as-code equivalents.
@@ -197,11 +193,13 @@ description: "Top Security as Code resources for 2026, AI-ranked: Cloud Custodia
 ### Kyverno (1)
 
   - [kyverno.io: Check deprecated APIs 🌟](https://kyverno.io/policies/best-practices/check-deprecated-apis/check-deprecated-apis) 🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Technical documentation and implementation reference for kyverno.io: Check deprecated APIs 🌟 covering Kyverno in Securityascode (kyverno.io).
-  - [searchitoperations.techtarget.com: CNCF policy-as-code project bridges Kubernetes security gaps](https://www.techtarget.com/it-infrastructure/news/252505548/CNCF-policy-as-code-project-bridges-Kubernetes-security-gaps) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for searchitoperations.techtarget.com: CNCF policy-as-code project bridges Kubernetes security gaps covering Kyverno in Securityascode (techtarget.com).
   - [squadcast.com: Kyverno - Policy Management in Kubernetes 🌟](https://www.solarwinds.com/blog/category/incident-response) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for squadcast.com: Kyverno - Policy Management in Kubernetes 🌟 covering Kyverno in Securityascode (solarwinds.com).
-### Introduction
+## Kyverno (2)
 
-  - [searchitoperations.techtarget.com: Kubernetes policy project takes enterprise IT by storm](https://www.techtarget.com/it-infrastructure/news/252467102/Kubernetes-policy-project-takes-enterprise-IT-by-storm) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for searchitoperations.techtarget.com: Kubernetes policy project takes enterprise IT by storm covering Introduction in Securityascode (techtarget.com).
+  - **(2026)** [kyverno.io: Auto-Gen Rules for Pod Controllers](https://release-1-18-0.kyverno.io/docs/policy-types/cluster-policy/autogen) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Automatically generate rules for Pod controllers.
+  - **(2026)** [kyverno.io: Generating resources into existing namespaces](https://release-1-18-0.kyverno.io/docs/policy-types/cluster-policy/generate) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — kyverno.io: Generating resources into existing namespaces: Curated technical resource in Security as Code.
+  - **(2026)** [kyverno.io: Mutating Resources](https://release-1-18-0.kyverno.io/docs/policy-types/cluster-policy/mutate) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Modify resources during admission control (Kyverno supports mutating resources).
+  - **(2026)** [searchitoperations.techtarget.com: CNCF policy-as-code project bridges Kubernetes security gaps](https://www.techtarget.com/news/CNCF-policy-as-code-project-bridges-Kubernetes-security-gaps/862240) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Kyverno, a CNCF policy-as-code sandbox project, can help platform engineers navigate the transition toward the successor to Kubernetes pod security policies.
 ## Public Cloud
 
   - **(2026)** [**Azure Policy**](https://nubenetes.com/azure) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Specialized gateway and reference documentation for enforcing structural compliance, resource auditing, and governance across Azure resource environments. Explains custom definition policies, policy initiatives, and automated remediation workflows. Critical reference for maintaining operational guardrails in enterprise cloud architectures.
@@ -213,13 +211,19 @@ description: "Top Security as Code resources for 2026, AI-ranked: Cloud Custodia
 ### Security and Compliance (1)
 
   - **(2021)** [aws.amazon.com: Easy as one-two-three policy management with Kyverno on Amazon EKS 🌟](https://aws.amazon.com/blogs/containers/easy-as-one-two-three-policy-management-with-kyverno-on-amazon-eks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes the deployment of Kyverno on Amazon EKS to enforce policy as code using native Kubernetes resources. It demonstrates how to write policies to restrict root privileges, mutate incoming resources, and audit cluster compliance directly without writing complex Rego code.
+## Devsecops
+
+  - **(2026)** [GitHub Code Security Risk Assessment: Free Vulnerability Scanning](https://blog.github.com/security/application-security/how-exposed-is-your-code-find-out-in-minutes-for-free) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — This blog post from GitHub introduces the Code Security Risk Assessment, a free, one-click tool that scans up to 20 active repositories for vulnerabilities using CodeQL. It provides a dashboard summarizing findings by severity, language, detected rules, and vulnerable repositories, aiming to help organizations quickly identify and prioritize code security risks.
+## Introduction
+
+  - **(2026)** [searchitoperations.techtarget.com: Kubernetes policy project takes enterprise IT by storm](https://www.techtarget.com/news/Kubernetes-policy-project-takes-enterprise-IT-by-storm/865792) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — A Kubernetes-friendly compliance as code project hosted by the CNCF has caught on among large enterprises in the first half of 2019, largely through word of mouth.
+## Platform and Site Reliability
+
+  - **(2026)** [itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps](https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary 1](https://devops.com/google-dora-report-shows-modest-devops-gains) - [dzone: summary 2](https://dzone.com/articles/googles-state-of-devops-2021-report-what-sres-need)
 ## Kubernetes Security (2)
 
   - **(2020)** [kyverno.io 🌟](https://kyverno.io)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Kyverno is a declarative Kubernetes-native policy engine. Designed specifically for Kubernetes, it simplifies policy management by allowing administrators to validate, mutate, and generate resources without writing complex Rego code.
   - **(2020)** [kyverno.io/policies 🌟](https://kyverno.io/policies)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official catalog of Kyverno policies, providing ready-to-deploy manifests for Pod Security standards, multi-tenant workspace isolation, label validation, and compliance auto-generation.
-## Platform and Site Reliability
-
-  - [itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps](https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com).
 ## The Container Stack
 
   - [Docker Hardened Images for Every Developer](https://www.docker.com/blog/docker-hardened-images-for-every-developer)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Docker Hardened Images for Every Developer covering Docker Security in Docker (docker.com).
@@ -227,5 +231,5 @@ description: "Top Security as Code resources for 2026, AI-ranked: Cloud Custodia
 ---
 💡 **Explore Related:** [IaC](./iac.md) | [Terraform](./terraform.md) | [Pulumi](./pulumi.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Cloudflare](./cloudflare.md)
+🔗 **See Also:** [Cloudflare](./cloudflare.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 

@@ -10,10 +10,24 @@
     "[COMMUNITY-TOOL]",
     "[DRP-RESILIENCE]",
     "[CASE STUDY]",
+    "[EMERGING]",
     "[GUIDE]",
     "[LEGACY]"
   ],
   "resources": [
+    {
+      "title": "Rocket Chat",
+      "url": "https://rocketchat.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Alternative to Slack"
+    },
     {
       "title": "opensource.com: 10 tips for maintaining a DevOps mindset for distributed teams",
       "url": "https://opensource.com/article/20/6/devops-mindset",
@@ -170,19 +184,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A knowledge aggregation and active recall service designed to collect highlights, annotations, and notes from diverse e-reading platforms. Supports bidirectional syncing into professional note-taking ecosystems (such as Obsidian, Notion, and Logseq) to build personal knowledge networks."
-    },
-    {
-      "title": "Rocket Chat",
-      "url": "https://www.rocket.chat",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An open-source, highly customizable collaboration engine designed for organizations requiring strict self-hosted data residency and compliance rules. Features end-to-end encryption, extensive API endpoints, omnichannel support, and seamless integration with container runtimes."
     },
     {
       "title": "Slack",

@@ -4,17 +4,17 @@
   "title": "API",
   "dimension": "Developer Ecosystem",
   "url": "https://nubenetes.com/api/",
-  "resource_count": 116,
-  "fresh_2025_2026_count": 21,
+  "resource_count": 120,
+  "fresh_2025_2026_count": 25,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
     "[GUIDE]",
     "[LEGACY]",
+    "[EMERGING]",
     "[CASE STUDY]",
-    "[API-DESIGN]",
-    "[API]"
+    "[API-DESIGN]"
   ],
   "resources": [
     {
@@ -357,23 +357,6 @@
       "summary": "Curator Insight: Latency in agentic decision-making is a primary bottleneck for real-time applications. Live Grounding evidence confirms the GA release of OpenAI's Decisions API, which delivers typed answers up to 10x faster than standard generation by evaluating text, images, and JSON directly. This represents a foundational shift toward deterministic, high-speed LLM routing and semantic classification at scale."
     },
     {
-      "title": "From 2,500 requests to 24: Rebuilding star history without the stargazers",
-      "url": "https://github.blog/engineering/architecture-optimization/from-2500-requests-to-24-rebuilding-star-history-without-the-stargazers",
-      "year": "2026",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[API-DESIGN]",
-        "[CASE STUDY]",
-        "[DATABASE]",
-        "[ENTERPRISE-STABLE]",
-        "[PERFORMANCE-OPTIMIZATION]"
-      ],
-      "summary": "By transitioning from querying individual identities to aggregating trends, GitHub successfully rebuilt its repository star history API to eliminate unbounded database queries. This architectural optimization resolved persistent pagination bugs and mitigated severe rate-limit constraints, reducing the required API calls for massive repositories from thousands to just a few dozen. It serves as a prime example of how decoupling data dependencies can dramatically improve API scalability and system resilience."
-    },
-    {
       "title": "microcks.io",
       "url": "https://microcks.io",
       "year": "2026",
@@ -687,6 +670,19 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An enterprise guide to integrating continuous automated performance and load testing frameworks inside CI pipelines, catching backend scaling and resource-allocation bugs early."
+    },
+    {
+      "title": "Youtube Playlist: Introduction to APIs",
+      "url": "https://www.youtube.com/playlist?list=PLM-7VG-sgbtBBnWb2Jc5kufgtWYEmiMAw",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A comprehensive video playlist introducing the structural components of modern APIs. Topics covered include REST design principles, authentication mechanisms (OAuth2, API Keys), request headers, and standard response codes. This visual guide is optimal for engineers looking for an intuitive walk-through of API mechanics."
     }
   ]
 }

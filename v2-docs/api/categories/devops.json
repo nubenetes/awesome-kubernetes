@@ -4,16 +4,16 @@
   "title": "DevOps",
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/devops/",
-  "resource_count": 235,
-  "fresh_2025_2026_count": 46,
+  "resource_count": 234,
+  "fresh_2025_2026_count": 54,
   "top_tags": [
     "[COMMUNITY-TOOL]",
+    "[EMERGING]",
     "[DE FACTO STANDARD]",
     "[DRP-RESILIENCE]",
     "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[GUIDE]",
-    "[SOVEREIGN-EU]",
     "[CASE STUDY]"
   ],
   "resources": [
@@ -295,6 +295,20 @@
       "summary": "Introduces Cloudburn, an open-source command-line tool designed to audit AWS resource groups. By using declarative policies, it alerts teams to idle resources, non-standard instance types, and unassigned Elastic IPs to keep real-world deployments within budget limits."
     },
     {
+      "title": "puppet.com: The 2021 State of DevOps Report is here! 🌟",
+      "url": "https://www.puppet.com/resources/state-of-devops-report",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Landmark research report outlining DevOps adoption phases, focusing on the critical role of platform engineering and self-service capabilities in accelerating organizational maturity. Delivers quantifiable performance metrics comparing elite, high, and low performing technical teams worldwide. Highly valuable resource for strategic cloud planning."
+    },
+    {
       "title": "EntraExporter",
       "url": "https://github.com/microsoft/entraexporter",
       "year": "2025",
@@ -332,6 +346,110 @@
         "[EMERGING]"
       ],
       "summary": "Kusion is an open-source intent-driven declarative configuration engine. Uses structured schema architectures (KCL) to compile application delivery models into multi-cloud platform resources, helping developers manage infrastructure and application lifecycles natively."
+    },
+    {
+      "title": "bmc.com: DevOps Metrics for Optimizing CI/CD Pipelines",
+      "url": "https://www.bmc.com/resources/topics/devops-ci-cd-metrics.html",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "bmc.com: DevOps Metrics for Optimizing CI/CD Pipelines: Curated technical resource in DevOps."
+    },
+    {
+      "title": "From pledge to practice: Building a more inclusive open source ecosystem",
+      "url": "https://blog.github.com/open-source/from-pledge-to-practice-building-a-more-inclusive-open-source-ecosystem",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "GitHub reviews its progress on open-source accessibility goals, introducing practical tools like the AI-powered GitHub Accessibility Scanner and the Figma Accessibility Annotation Toolkit."
+    },
+    {
+      "title": "github.blog: 5 DevOps tips to speed up your developer workflow 🌟",
+      "url": "https://blog.github.com/developer-skills/5-devops-tips-to-speed-up-your-developer-workflow",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "From learning YAML to scripting with Bash, here are a few simple tips for developers who want to speed up their workflows."
+    },
+    {
+      "title": "github.blog: What is DevOps? A guide to common methods and misconceptions 🌟",
+      "url": "https://blog.github.com/enterprise-software/devops/devops-definition",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "github.blog: What is DevOps? A guide to common methods and misconceptions 🌟: Curated technical resource in DevOps."
+    },
+    {
+      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
+      "url": "https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary 1](https://devops.com/google-dora-report-shows-modest-devops-gains) - [dzone: summary 2](https://dzone.com/articles/googles-state-of-devops-2021-report-what-sres-need)"
+    },
+    {
+      "title": "searchitoperations.techtarget.com: Tips and tools to achieve a serverless DevOps workflow",
+      "url": "https://www.techtarget.com/news/Tips-and-tools-to-achieve-a-serverless-DevOps-workflow/865418",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Serverless functions bring the benefits of event-driven computing to a CI/CD pipeline -- but to get there, DevOps teams might need to lean heavily on services and tools from the major cloud computing providers."
+    },
+    {
+      "title": "Top 15 DevOps blogs to read and follow",
+      "url": "https://www.techtarget.com/news/Top-15-DevOps-blogs-to-read-and-follow/863574",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Top 15 DevOps blogs to read and follow: Curated technical resource in DevOps."
+    },
+    {
+      "title": "valuecoders.com: Why Should You Adopt DevOps To Deliver Business Value Rapidly?",
+      "url": "https://www.valuecoders.com/blog/devops-for-enterprise-growth",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "valuecoders.com: Why Should You Adopt DevOps To Deliver Business Value Rapidly?: Curated technical resource in DevOps."
     },
     {
       "title": "informationweek.com: What's Holding DevOps Back?",
@@ -467,19 +585,6 @@
       "summary": "Explains how legacy organizational divisions obstruct Kubernetes deployments. Points out the importance of breaking down departmental silos to exploit container multi-tenancy correctly."
     },
     {
-      "title": "github.blog: What is DevOps? A guide to common methods and misconceptions 🌟",
-      "url": "https://github.blog/enterprise-software/devops/devops-definition",
-      "year": "2020",
-      "stars": 2,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A baseline GitHub handbook defining core system release terminology. Discusses the transition to GitOps, continuous build validations, and post-deployment observability loops."
-    },
-    {
       "title": "infoq.com: Puppet Releases Its 2020 State of DevOps Report 🌟",
       "url": "https://www.infoq.com/news/2020/11/2020-devops-report",
       "year": "2020",
@@ -585,110 +690,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Torii is an open-source developer portal construction kit designed by Qovery. It provides customizable building blocks to easily curate, expose, and manage developer-facing interfaces, bridging complex infrastructure with human-readable operational catalogs."
-    },
-    {
-      "title": "bikeshed.fm: The Bike Shed",
-      "url": "https://bikeshed.thoughtbot.com",
-      "year": "2024",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A developer-focused podcast analyzing code health, automated testing frameworks, and dependency updates. Offers practical strategies on handling deployment scaling issues and code design patterns."
-    },
-    {
-      "title": "Techworld with Nana: Learn DevOps topics easily",
-      "url": "https://www.techworld-with-nana.com",
-      "year": "2023",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A premier technical curriculum focused on infrastructure automation, container mechanics, and deployment pipelines. Successfully bridges the gap between raw system administration and cloud native deployment methodologies."
-    },
-    {
-      "title": "thenewstack.io: How Drift Detection and IaC Help Maintain a Secure Infrastructure",
-      "url": "https://thenewstack.io/how-drift-detection-and-iac-help-maintain-a-secure-infrastructure",
-      "year": "2023",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Details how continuous drift monitoring acts as a primary security perimeter control. Validating resource declarations against cloud runtimes prevents bad actors from executing persistence actions via untracked configuration edits."
-    },
-    {
-      "title": "thenewstack.io: Cloud Drift Detection: How to Resolve Out-of-State Changes",
-      "url": "https://thenewstack.io/cloud-drift-detection-how-to-resolve-out-of-state-changes",
-      "year": "2022",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An analytical guide on auditing actual cloud environment states against declarative IaC templates. Details the recovery mechanics necessary to align divergent environments programmatically."
-    },
-    {
-      "title": "What is Configuration Drift?",
-      "url": "https://www.continuitysoftware.com/blog/it-resilience/what-is-configuration-drift",
-      "year": "2022",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A structural examination of configuration drift in production ecosystems. Addresses how out-of-band manual alterations violate security baselines and introduce operational uncertainty into enterprise deployments."
-    },
-    {
-      "title": "Applying Netflix DevOps Patterns to Windows",
-      "url": "https://netflixtechblog.com/applying-netflix-devops-patterns-to-windows-2a57f2dbbf79?gi=2d33f6ea25bc",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for Applying Netflix DevOps Patterns to Windows covering Netflix and DevOps in DevOps (netflixtechblog.com)."
-    },
-    {
-      "title": "blog.devops.dev: Devops Best Practices for Continuous Delivery 🌟",
-      "url": "https://blog.devops.dev/devops-best-practices-for-continuous-delivery-2f0ebbae65c6?gi=b78aeb5c758b",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for blog.devops.dev: Devops Best Practices for Continuous Delivery 🌟 covering DevOps Docs in DevOps (blog.devops.dev)."
-    },
-    {
-      "title": "cloudbees.com: How to Nail DevOps Governance and Compliance in a Highly Regulated Industry 🌟",
-      "url": "https://www.cloudbees.com/blog/devops-methodology-understanding-the-approach-and-philosophy",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for cloudbees.com: How to Nail DevOps Governance and Compliance in a Highly Regulated Industry 🌟 covering DevOps Docs in DevOps (cloudbees.com)."
     }
   ]
 }

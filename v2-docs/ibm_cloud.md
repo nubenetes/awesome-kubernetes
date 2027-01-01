@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "IBM"
 dimension: "Cloud Providers (Hyperscalers)"
 resource_count: 15
-fresh_2025_2026_count: 4
+fresh_2025_2026_count: 6
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ibm_cloud.md"
@@ -13,7 +13,7 @@ description: "Top IBM Cloud resources for 2026, AI-ranked: IBM Cloud, Download W
 # IBM
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>15</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>4</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/ibm_cloud/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>15</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>6</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/ibm_cloud/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Architectural Blueprint: IBM Cloud Landing Zones (Core vs. Platform)
@@ -120,15 +120,13 @@ Ultimately, an IBM Cloud landing zone is not merely a VPC topology—it is the e
 ### Microservices
 
   - **(2020)** [developers.redhat.com: Support for GraphQL with Open Liberty 20.0.0.6](https://developers.redhat.com/blog/2020/06/17/support-for-graphql-with-open-liberty-20-0-0-6)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Open Liberty 20.0.0.6 introduces first-class support for Eclipse MicroProfile GraphQL, enabling enterprise Java developers to build type-safe, efficient, and schema-first microservice APIs. By mitigating over-fetching and under-fetching, this integration optimizes network overhead in cloud-native deployments while aligning with OpenShift ecosystem norms.
-### Multi-cluster Management
+## IBM Cloud Pak For Multicloud Management CP4MCM
 
-  - **(2020)** [github.com/IBM/CP4MCM-SDK : Business Partner App Integration with IBM MCM](https://github.com/IBM/CP4MCM-SDK) <span class='md-tag md-tag--info'>⭐ 2</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An integration SDK for registering and packaging third-party application services within the IBM Cloud Pak for Multicloud Management (CP4MCM) ecosystem. Live Grounding Note: CP4MCM and this SDK are largely archived or superseded by newer Red Hat Advanced Cluster Management (RHACM) methodologies, making this mostly historical for legacy integrations.
+  - **(2026)** [github.com/IBM/CP4MCM-SDK : Business Partner App Integration with IBM MCM](https://github.com/IBM-Labs/CP4MCM-SDK) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Repo to hold and manage documentation and samples for the CloudPak for MCM components. Integrating business partner apps into IBM Cloud Pak for Multicloud Management (MCM) can be mutually beneficial to both parties. Depending on the business partner’s app, there may be different scenarios and requirements for the integration. This repository provides documentations and samples for various scenarios to help business partners integrate their app into IBM MCM.
+## IBM Cloud Paks And Openshift
+
+  - **(2026)** [IBM Cloud Pak Playbook: cloudpak8s.io](https://www.ibm.com/products/cloud-paks) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — IBM Cloud Pak Playbook: cloudpak8s.io: Curated technical resource in IBM Cloud.
 ## Ibm_cloud
-
-### IBM Cloud Pak For Multicloud Management CP4MCM
-
-  - [IBM Cloud Pak for Multicloud Management](https://www.ibm.com/solutions/cloud/cloud-pak-for-management) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for IBM Cloud Pak for Multicloud Management covering IBM Cloud Pak for Multicloud Management CP4MCM in Ibm_Cloud (ibm.com).
-### Websphere Liberty With Support Of Java Microservices And Cloud Native Apps
 
   - [Download WAS Liberty](https://openliberty.io/downloads) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Download WAS Liberty covering WebSphere Liberty with support of Java Microservices and Cloud Native Apps in Ibm_Cloud (openliberty.io).
 

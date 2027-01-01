@@ -4,12 +4,12 @@
   "title": "AWS",
   "dimension": "Cloud Providers (Hyperscalers)",
   "url": "https://nubenetes.com/aws/",
-  "resource_count": 401,
-  "fresh_2025_2026_count": 173,
+  "resource_count": 402,
+  "fresh_2025_2026_count": 176,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[ENTERPRISE-STABLE]",
     "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
     "[GUIDE]",
@@ -29,19 +29,6 @@
         "[LEGACY]"
       ],
       "summary": "Curator Insight identifies the open-source repository for LocalStack, the premier AWS cloud emulator. Live Grounding underscores its unparalleled adoption (>65k stars), showing it as a foundational dependency for developer productivity, enabling local execution of Lambdas, S3, DynamoDB, and CloudFormation stacks."
-    },
-    {
-      "title": "The Open Guide to Amazon Web Services",
-      "url": "https://github.com/open-guides/og-aws",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 36426,
-      "gh_license": "CC-BY-4.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "A massive, crowd-sourced encyclopedia offering highly critical, unvarnished technical reference material for AWS services. Distinct from official docs, it focuses on real-world engineering constraints, pricing trade-offs, and operational gotchas across storage, compute, and networking layers."
     },
     {
       "title": "Floci - An AWS Local Emulator Alternative",
@@ -135,19 +122,6 @@
       "summary": "Exhaustive official guide detailing the design, limits, and monitoring of read-replicas for open-source engines in AWS RDS. Covers cross-region replication strategies and promoting a replica to master during failovers."
     },
     {
-      "title": "AWS Data Pipeline",
-      "url": "https://aws.amazon.com/glue",
-      "year": "2025",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Official page of AWS Glue, a fully managed serverless data integration service. Identifies structural discovery using AWS Glue Data Catalog, PySpark ETL execution, and schema registry controls."
-    },
-    {
       "title": "Strands Agents SDK",
       "url": "https://github.com/strands-agents/harness-sdk",
       "year": "2026",
@@ -162,6 +136,32 @@
         "[MCP]"
       ],
       "summary": "Curator Insight: Open-source, model-driven agent framework created by AWS for building production AI agents with minimal boilerplate. Live Grounding: Supports native Model Context Protocol (MCP) tools, OpenTelemetry observability, and portable execution across Amazon Bedrock AgentCore, AWS Lambda, and Amazon EKS."
+    },
+    {
+      "title": "AWS Data Pipeline",
+      "url": "https://aws.amazon.com/glue",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official page of AWS Glue, a fully managed serverless data integration service. Identifies structural discovery using AWS Glue Data Catalog, PySpark ETL execution, and schema registry controls."
+    },
+    {
+      "title": "The Open Guide to Amazon Web Services",
+      "url": "https://github.com/open-guides/og-aws",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 36426,
+      "gh_license": "CC-BY-4.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A massive, crowd-sourced encyclopedia offering highly critical, unvarnished technical reference material for AWS services. Distinct from official docs, it focuses on real-world engineering constraints, pricing trade-offs, and operational gotchas across storage, compute, and networking layers."
     },
     {
       "title": "awstip.com: Increase Security and Efficiency with a 3-Tier Cloud Architecture",
@@ -332,19 +332,6 @@
       "summary": "Curator Insight: Official AWS Labs infrastructure-as-code blueprints for running high-scale GenAI and ML workloads on Amazon EKS. Live Grounding: Provides production-tested Terraform and Argo CD templates for vLLM, Ray (KubeRay), Kueue, NVIDIA GPU/AWS Trainium/Inferentia scheduling, and hybrid integration with Amazon SageMaker HyperPod and Bedrock."
     },
     {
-      "title": "github.com/one2nc/cloudlens 🌟",
-      "url": "https://github.com/one2nc/cloudlens",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 590,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Cloudlens is an open-source, interactive terminal UI built to monitor and navigate various cloud infrastructure components. It acts as an easy-to-use 'k9s' equivalent for AWS resources, allowing administrators to inspect S3, EC2, and VPC metrics directly in their shell. A must-have for terminal-first systems engineers seeking immediate cloud diagnostics."
-    },
-    {
       "title": "github.com/awslabs/assisted-log-enabler-for-aws: Assisted Log Enabler -' Find resources that are not logging, and turn them on",
       "url": "https://github.com/awslabs/assisted-log-enabler-for-aws",
       "year": "2025",
@@ -369,6 +356,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "An AWS Labs utility designed to parallelize the creation of TAR archives directly from S3 bucket structures. It prevents the network egress bottle-necks associated with downloading S3 objects locally before compression. Extremely valuable for big data analytics architectures and data lifecycle archival procedures."
+    },
+    {
+      "title": "github.com/one2nc/cloudlens 🌟",
+      "url": "https://github.com/one2nc/cloudlens",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 590,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Cloudlens is an open-source, interactive terminal UI built to monitor and navigate various cloud infrastructure components. It acts as an easy-to-use 'k9s' equivalent for AWS resources, allowing administrators to inspect S3, EC2, and VPC metrics directly in their shell. A must-have for terminal-first systems engineers seeking immediate cloud diagnostics."
     },
     {
       "title": "github.com/welldone-cloud/aws-list-resources",

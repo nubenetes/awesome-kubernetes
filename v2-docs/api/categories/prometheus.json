@@ -4,8 +4,8 @@
   "title": "Prometheus",
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/prometheus/",
-  "resource_count": 140,
-  "fresh_2025_2026_count": 40,
+  "resource_count": 141,
+  "fresh_2025_2026_count": 42,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
@@ -13,8 +13,8 @@
     "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[CASE STUDY]",
-    "[GPU]",
-    "[GUIDE]"
+    "[DRP-RESILIENCE]",
+    "[GPU]"
   ],
   "resources": [
     {
@@ -44,17 +44,17 @@
       "summary": "The official documentation gateway to Apache Maven, the foundational software project management and comprehension tool. Standardizes Java project build lifecycles through declarative Project Object Model (POM) XML configurations."
     },
     {
-      "title": "OpenTelemetry Collector",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "title": "Telegraf Prometheus Output Plugin",
+      "url": "https://github.com/influxdata/telegraf/tree/master/plugins/outputs/prometheus_client",
       "year": "2026",
       "stars": 5,
-      "gh_stars": 7132,
-      "gh_license": "Apache-2.0",
+      "gh_stars": 17891,
+      "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "A high-performance processing engine capable of receiving, parsing, filtering, and routing traces, metrics, and logs across vendor-agnostic infrastructure. Serves as the central data pipeline component in modern cloud-native observability stacks."
+      "summary": "Source code and implementation guide for Telegraf's Prometheus output integration. Allows standard push-based collection architectures to export telemetry data via a pull-based scraping API."
     },
     {
       "title": "blog.devops.dev: How to Monitor your Application using Prometheus 🌟",
@@ -84,17 +84,17 @@
       "summary": "An implementation reference for scraping Micrometer metrics exposed by Spring Boot applications deployed inside Kubernetes clusters using Prometheus. It demonstrates Custom Resource configurations and ServiceMonitor definitions to automate dynamic target discovery. Production architectures benefit from its standardized approach to JVM telemetry and health aggregation."
     },
     {
-      "title": "Telegraf Prometheus Output Plugin",
-      "url": "https://github.com/influxdata/telegraf/tree/master/plugins/outputs/prometheus_client",
+      "title": "OpenTelemetry Collector",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
       "year": "2026",
       "stars": 5,
-      "gh_stars": 17891,
-      "gh_license": "MIT",
+      "gh_stars": 7132,
+      "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "Source code and implementation guide for Telegraf's Prometheus output integration. Allows standard push-based collection architectures to export telemetry data via a pull-based scraping API."
+      "summary": "A high-performance processing engine capable of receiving, parsing, filtering, and routing traces, metrics, and logs across vendor-agnostic infrastructure. Serves as the central data pipeline component in modern cloud-native observability stacks."
     },
     {
       "title": "github.com/cortexproject/cortex",
@@ -396,6 +396,19 @@
       "summary": "Official architectural overview of PROM-116 and Distributed Prometheus.rs, exploring modular Rust crates and Apache Arrow/DataFusion/Parquet columnar storage for horizontally scalable metrics."
     },
     {
+      "title": "exporterhub.io 🌟",
+      "url": "https://xoilacvae.cc",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Exporterhub is a curated List of Prometheus Exporters"
+    },
+    {
       "title": "Managed Prometheus in AWS",
       "url": "https://nubenetes.com/aws-monitoring/#aws-managed-services-for-prometheus-and-grafana",
       "year": "2026",
@@ -409,6 +422,19 @@
       "summary": "Managed Prometheus in AWS: Curated technical resource in Prometheus."
     },
     {
+      "title": "Prometheus Demo: prometheus.demo.do.prometheus.io 🌟",
+      "url": "https://prometheus.io/community",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Prometheus Demo: prometheus.demo.do.prometheus.io 🌟: Curated technical resource in Prometheus."
+    },
+    {
       "title": "Apache ActiveMQ Artemis Metrics",
       "url": "https://artemis.apache.org/components/artemis/documentation/latest/metrics.html",
       "year": "2024",
@@ -420,6 +446,20 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Official documentation detailing the metrics exposure mechanisms for Apache ActiveMQ Artemis brokers. It outlines telemetry integration points compatible with Prometheus and JMX endpoints for queue depth and throughput tracking. Architects use this reference to enforce robust messaging SLOs in high-concurrency event-driven systems."
+    },
+    {
+      "title": "portworx.com: Monitoring Kubernetes Backup with Prometheus and Grafana",
+      "url": "https://portworx.com/blog/kubernetes-backup-monitoring",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Technical overview of configuring Prometheus and Grafana to monitor stateful backup operations within Kubernetes. Evaluates critical operational metrics such as recovery point objective (RPO) compliance, storage utilization, and backup job failures. Crucial for operations teams managing enterprise-grade database persistence on Kubernetes."
     },
     {
       "title": "influxdb-templates",
@@ -498,19 +538,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for blog.zelarsoft.com: Website Monitoring By Using Prometheus Blackbox Exporter with Grafana covering Introduction in Prometheus (blog.zelarsoft.com)."
-    },
-    {
-      "title": "exporterhub.io 🌟",
-      "url": "https://zedible.io",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for exporterhub.io 🌟 covering Prometheus Exporters. Plug-in architecture and extensibility with Prometheus Exporters collectors in Prometheus (zedible.io)."
     },
     {
       "title": "faun.pub: Production grade Kubernetes Monitoring using Prometheus 🌟",
@@ -641,32 +668,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "The definitive dimensional metrics instrumentation facade for JVM-based programs. Acts as an abstraction layer resembling SLF4J, allowing seamless target conversions to Prometheus, Datadog, or Wavefront formats."
-    },
-    {
-      "title": "**prometheus.io**",
-      "url": "https://prometheus.io",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "The official homepage for Prometheus, the graduated CNCF monitoring system. Prometheus utilizes a pull model over HTTP, a multi-dimensional data model with time-series metrics identified by key-value pairs, dynamic target discovery (Kubernetes API integration), and the specialized query language PromQL."
-    },
-    {
-      "title": "activemq.apache.org/components/classic/documentation",
-      "url": "https://activemq.apache.org/components/classic/documentation",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Official operational guidelines for ActiveMQ Classic. Walks developers through configuring JMX performance statistics, thread monitoring, and telemetry collection with tools like Telegraf."
     }
   ]
 }

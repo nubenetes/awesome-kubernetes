@@ -4,15 +4,15 @@
   "title": "Interview Questions",
   "dimension": "Career & Industry",
   "url": "https://nubenetes.com/interview-questions/",
-  "resource_count": 53,
-  "fresh_2025_2026_count": 26,
+  "resource_count": 50,
+  "fresh_2025_2026_count": 23,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
+    "[EMERGING]",
     "[DEVOPS]",
     "[DRP-RESILIENCE]",
-    "[EMERGING]",
     "[GUIDE]",
     "[LEGACY]"
   ],
@@ -135,6 +135,19 @@
         "[GUIDE]"
       ],
       "summary": "Curated bank of 100+ practical DevOps, Linux, CI/CD, and Kubernetes interview questions paired with architectural explanations and hands-on lab environments. - **Practical Assessment**: Moves beyond static theory flashcards by enabling engineers to validate troubleshooting and automation skills inside interactive scenarios."
+    },
+    {
+      "title": "Python mini-quiz",
+      "url": "https://utsuwafd.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Python mini-quiz: Curated technical resource in Interview Questions."
     },
     {
       "title": "automationreinvented.blogspot.com: kubernetes posts",
@@ -489,32 +502,6 @@
       "summary": "Analyzes advanced interview scenarios tailored for Terraform Cloud installations. Explains workspace management, run triggers, policy-as-code evaluations (Sentinel/OPA), and integration with version control portals."
     },
     {
-      "title": "Frequently Asked AWS Interview Questions",
-      "url": "https://www.interviewbit.com/aws-interview-questions",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A detailed compilation of standard AWS architecture interview scenarios. Evaluates candidate capabilities in configuring VPCs, routing tables, cloud storage levels, and application orchestration structures."
-    },
-    {
-      "title": "gcreddy.com: SQL Interview Questions and Answers",
-      "url": "https://www.gcreddy.com/2022/02/sql-interview-questions-and-answers.html",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Provides fundamental SQL database query interview questions. Teaches logical query execution paths, normalization theories, basic syntax structure, and joining mechanisms across tabular databases."
-    },
-    {
       "title": "grow.google: interview warmup",
       "url": "https://grow.google/grow-your-career/articles/interview-tips",
       "year": "2026",
@@ -580,32 +567,6 @@
       "summary": "Explores Git architecture and workflow interview standards. Details differences between merge and rebase commands, conflict resolution strategies, index states, and local commit tracking features."
     },
     {
-      "title": "interviewbit.com: Ansible Interview Questions",
-      "url": "https://www.interviewbit.com/ansible-interview-questions",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A study guide containing high-frequency Ansible interview queries. Outlines execution properties of playbooks, configuration roles, variables management, and execution modules used in platform operations."
-    },
-    {
-      "title": "interviewbit.com: Terraform Interview Questions",
-      "url": "https://www.interviewbit.com/terraform-interview-questions",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Prepares developers for technical reviews focusing on Terraform mechanics. Breaks down execution plans, backend lock management, module dynamics, and troubleshooting methodologies when state corruptions arise."
-    },
-    {
       "title": "java-success.com: 01: 9 Java low latency interview questions & answers",
       "url": "https://www.java-success.com/writing-low-latency-applications-in-java",
       "year": "2026",
@@ -669,6 +630,45 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Reviews scaling methodologies for massive enterprise continuous delivery systems. Addresses parallel task routing, build agent autoscaling, caching mechanisms, and automatic rollbacks upon deployment errors."
+    },
+    {
+      "title": "learnsteps.com: DevOps Interview Questions: What do you know about proc filesystem in Linux.",
+      "url": "https://www.learnsteps.com/devops-interview-questions-what-do-you-know-about-proc-filesystem-in-linux",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A deep dive assessing candidate knowledge of the virtual Linux proc filesystem. Outlines how the OS kernel maps system memory, active CPU task logs, and hardware parameters dynamically to virtual directory trees."
+    },
+    {
+      "title": "vitalflux.com: 15 Tricky DevOps Architect Interview Questions & Answers",
+      "url": "https://vitalflux.com/devops-architect-interview-questions",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A curated technical questionnaire dissecting complex architectural design patterns, microservices deployment paradigms, and high-availability setups. The resource targets senior DevOps and Platform Architects, focusing on continuous delivery bottlenecks, disaster recovery topologies, and infrastructure optimization. This guide provides structural frameworks to articulate complex cloud decisions during design panels."
+    },
+    {
+      "title": "guru99.com: Top 19 Ansible Interview Questions and Answers for 2022",
+      "url": "https://www.guru99.com/ansible-interview-questions.html",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for guru99.com: Top 19 Ansible Interview Questions and Answers for 2022 covering Ansible Interview Questions in Interview Questions (guru99.com)."
     }
   ]
 }

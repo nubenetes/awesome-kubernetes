@@ -4,8 +4,8 @@
   "title": "FinOps",
   "dimension": "Career & Industry",
   "url": "https://nubenetes.com/finops/",
-  "resource_count": 73,
-  "fresh_2025_2026_count": 33,
+  "resource_count": 71,
+  "fresh_2025_2026_count": 31,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
@@ -448,6 +448,19 @@
       "summary": "Signal65 economic and throughput analysis of a 5,000-GPU NVIDIA Blackwell deployment comparing CoreWeave against traditional hyperscalers."
     },
     {
+      "title": "Developers want more efficient software. Here’s what over 1,000 GitHub users told us they need.",
+      "url": "https://blog.github.com/news-insights/research/developers-want-more-efficient-software-heres-what-over-1000-github-users-told-us-they-need",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "New research from GitHub and Yale Program on Climate Change Communication finds strong demand for guidance that can help developers reduce wasted compute."
+    },
+    {
       "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
       "url": "https://blog.cloudflare.com/spend-management",
       "year": "2026",
@@ -514,19 +527,6 @@
       "summary": "A FinOps Foundation practitioner case study on monetizing and scheduling idle CPU and memory on reserved GPU nodes for secondary internal workloads without distorting team billing."
     },
     {
-      "title": "Terraform Provider for Vultr v2.34.0",
-      "url": "https://github.com/vultr/terraform-provider-vultr/releases/tag/v2.34.0",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": 224,
-      "gh_license": "MPL-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Official Terraform provider v2.34.0 for Vultr, introducing new VPN resources, bare metal server status attributes, and VPC-only Kubernetes node pool fixes."
-    },
-    {
       "title": "techcommunity.microsoft.com: Azure Pricing: How to estimate Azure project costs 🌟",
       "url": "https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/azure-pricing-how-to-estimate-azure-project-costs/4166297",
       "year": "2024",
@@ -566,6 +566,19 @@
       "summary": "Investigates the rise of 'cloudflation' driven by hyper-scalers raising subscription costs and baseline infrastructure fees to match inflation. Evaluates enterprise risk mitigation practices, such as shifting workloads to multi-cloud topologies and renegotiating committed-use discounts."
     },
     {
+      "title": "Terraform Provider for Vultr v2.34.0",
+      "url": "https://github.com/vultr/terraform-provider-vultr/releases/tag/v2.34.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 224,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official Terraform provider v2.34.0 for Vultr, introducing new VPN resources, bare metal server status attributes, and VPC-only Kubernetes node pool fixes."
+    },
+    {
       "title": "replex.io: An Introduction to Kubernetes FinOps",
       "url": "https://www.splunk.com/en_us/appdynamics-joins-splunk.html?301=appdynamics",
       "year": "2022",
@@ -577,6 +590,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "An introductory resource explaining how to divide shared Kubernetes costs across teams. Describes using namespace resource limits and pod metadata tags to set up fair chargeback structures."
+    },
+    {
+      "title": "learnk8s/xlskubectl",
+      "url": "https://github.com/learnk8s/xlskubectl",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": 2005,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An open-source spreadsheet integration that translates raw kubectl command outputs into clean cost estimation worksheets. Helps engineers understand how container limits, requests, and node sizing translate into monthly cloud charges."
     },
     {
       "title": "Terraform Provider for Crusoe Cloud v1.9.1",
@@ -592,19 +618,6 @@
         "[NEOCLOUD]"
       ],
       "summary": "Patch release v1.9.1 for the Crusoe Cloud Terraform provider, delivering bug fixes for GPU VM management and API communication reliability."
-    },
-    {
-      "title": "learnk8s/xlskubectl",
-      "url": "https://github.com/learnk8s/xlskubectl",
-      "year": "2023",
-      "stars": 3,
-      "gh_stars": 2005,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An open-source spreadsheet integration that translates raw kubectl command outputs into clean cost estimation worksheets. Helps engineers understand how container limits, requests, and node sizing translate into monthly cloud charges."
     },
     {
       "title": "Terraform Provider for Nscale v1.8.0",
@@ -634,45 +647,6 @@
       "summary": "Technical documentation and implementation reference for A scorecard for the AI age covering Articles in Finops (openai.com)."
     },
     {
-      "title": "Developers want more efficient software. Here’s what over 1,000 GitHub users told us they need.",
-      "url": "https://github.blog/news-insights/research/developers-want-more-efficient-software-heres-what-over-1000-github-users-told-us-they-need",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for Developers want more efficient software. Here’s what over 1,000 GitHub users told us they need. covering Articles in Finops (github.blog)."
-    },
-    {
-      "title": "Highlights from Git 2.55",
-      "url": "https://github.blog/open-source/git/highlights-from-git-2-55",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for Highlights from Git 2.55 covering English Videos in Finops (github.blog)."
-    },
-    {
-      "title": "Highlights from Git 2.55",
-      "url": "https://github.blog/open-source/git/highlights-from-git-2-55",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for Highlights from Git 2.55 covering English Videos in Finops (github.blog)."
-    },
-    {
       "title": "How to connect AI usage to business value",
       "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
       "year": "2026",
@@ -697,6 +671,32 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for How to manage AI investments in the agentic era covering Articles in Finops (openai.com)."
+    },
+    {
+      "title": "What building an AI-native finance function taught me",
+      "url": "https://openai.com/index/building-an-ai-native-finance-function",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for What building an AI-native finance function taught me covering Articles in Finops (openai.com)."
+    },
+    {
+      "title": "engineering.razorpay.com: The Culture of Cost Optimization — Reducing Kubernetes cost by $300,000",
+      "url": "https://engineering.razorpay.com/the-culture-of-cost-optimization-reducing-kubernetes-cost-by-300-000-32611cdd19d9?gi=9d9ff792e945",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for engineering.razorpay.com: The Culture of Cost Optimization — Reducing Kubernetes cost by $300,000 covering Kubernetes Cost Optimization in Finops (engineering.razorpay.com)."
     }
   ]
 }

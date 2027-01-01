@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Python"
 dimension: "Developer Ecosystem"
-resource_count: 250
-fresh_2025_2026_count: 28
+resource_count: 248
+fresh_2025_2026_count: 32
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/python.md"
@@ -15,7 +15,7 @@ search:
 # Python
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>250</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>28</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 250 Links ↓</a><a class="v2-intel-v1" href="/v1/python/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>248</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>32</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 248 Links ↓</a><a class="v2-intel-v1" href="/v1/python/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -115,13 +115,12 @@ search:
   - **(2023)** [realpython.com: Development and Deployment of Cookiecutter-Django via Docker](https://realpython.com/learning-paths/django-web-development)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explains the deployment of standard, industry-grade templates using Cookiecutter-Django and Docker. Integrates external elements like Celery queues, Redis caches, Sentry reporting, and automated multi-stage build systems out of the box.
   - **(2022)** [dev.to: Building a REST API with Django REST Framework 🌟](https://dev.to/nagatodev/how-to-connect-django-to-reactjs-part-2-2oje)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Teaches developers to link a Django REST Framework API backend to a React.js client frontend. Investigates handling CORS rules, configuring unified JSON communications, and setting up token-based session workflows.
 
-??? archive "Historical and Legacy References (5 pre-2022 or legacy items)"
+??? archive "Historical and Legacy References (4 pre-2022 or legacy items)"
 
     - **(2021)** [The Flask Mega-Tutorial: Now with Python 3 Support](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-now-with-python-3-support)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Miguel Grinberg's definitive masterclass in Flask application development. Guides developers from initial setup through databases migrations with SQLAlchemy, user authorization pipelines, background tasks, and containerized cloud setups.
     - **(2020)** [CodingEntrepreneurs youtube channel](https://www.youtube.com/user/CodingEntrepreneurs)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Popular educational platform playlist for rapid Django backend generation. Demonstrates common model relations, CRUD templates design, system forms validation, and basic server operations for application builders.
     - **(2018)** [webcodegeeks.com: Python Django Tutorial](https://www.webcodegeeks.com/python/python-django-tutorial)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A foundational primer reviewing core MVC patterns inside Django. Details structure setups, standard templates design, model configurations, and administrative dashboard customization.
     - **(2015)** [TaskBuster Django Tutorial, made with Django 1.8 and Python 3](https://www.marinamele.com/taskbuster-django-tutorial)  <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A historic development walkthrough using Django 1.8 and early Python 3 patterns. Useful for understanding project layout history, legacy Django testing setups, and migration paths of older enterprise monolithic applications.
-    - **(2015)** [TDD with Django, from scratch: a beginner's intro to testing and web development](https://www.pyvideo.org/video/3509/tdd-with-django-from-scratch-a-beginners-intro)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Historical tutorial introducing Test-Driven Development (TDD) concepts in Django. Evaluates assertion workflows, testing isolated model components, and unit test integrations within early Python CI environments.
 
 ### API Integration
 
@@ -172,8 +171,6 @@ Live Grounding: Highlights internal performance optimizations, tuple hashing mec
 Live Grounding: Focuses on performance benefits of generator-driven range sequences over standard index increments within high-iteration pathways.
   - **(2021)** [freecodecamp.org: Else-If in Python – Python If Statement Example Syntax](https://www.freecodecamp.org/news/else-if-in-python-python-if-statement-example-syntax)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator Insight: Foundational review of binary and multi-way branch conditional evaluations.
 Live Grounding: Demonstrates PEP standards for nested conditional hierarchies, proper clean syntax configurations for `elif` patterns, and introduces structural pattern matching.
-  - **(2022)** [aigents.co: Pro Python Tips for Data Analysts](https://aigents.co/data-science-blog/coding-tutorial/pro-python-tips-for-data-analysts)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight: A practical collection of efficient Python routines designed specifically for optimization of data workloads.
-Live Grounding: Analyzes vectorization tricks, performance improvements during heavy pandas and numpy usage, and memory preservation tricks when manipulating complex analytical data structures.
   - **(2022)** [freecodecamp.org: How to Use *args and **kwargs in Python](https://www.freecodecamp.org/news/args-and-kwargs-in-python)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator Insight: Covers unpacking structures and flexible argument assignments in Python.
 Live Grounding: Details unpacking variable arguments (`*args`) and keyword configurations (`**kwargs`), explaining parameter routing in modular design patterns and wrappers.
   - **(2022)** [makeuseof.com: 11 Useful Python One-Liners You Must Know](https://www.makeuseof.com/useful-python-one-liners-you-must-know)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator Insight: Spotlights expressive and powerful single-statement patterns in Python to achieve cleaner execution.
@@ -213,12 +210,6 @@ Live Grounding: Details actionable rules of PEP-8 compliance, context manager de
 
   - **(2019)** [Python Multi-Process Execution Pool](https://github.com/eXascaleInfolab/PyExPool) <span class='md-tag md-tag--info'>⭐ 169</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight presents PyExPool as an execution tool addressing the high memory overheads associated with Python's multiprocessing pools. Live Grounding demonstrates its efficiency in long-running pipelines where task queue persistence and custom process pooling prevent the continuous cost of worker spawns.
   - **(2020)** [realpython.com: An Intro to Threading in Python](https://realpython.com/intro-to-python-threading) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explores safe concurrent execution in Python using the native 'threading' library. Confronts structural boundaries of the Global Interpreter Lock (GIL) and provides architectural decision criteria for selecting between threading, multiprocessing, and async-based event loop designs.
-### General Engineering
-
-  - **(2022)** [github.blog: Why Python keeps growing, explained](https://github.blog/developer-skills/programming-languages-and-frameworks/why-python-keeps-growing-explained)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight: Details GitHub's analysis of the global scale and persistent enterprise adoption of Python.
-Live Grounding: Identifies trends in cloud automation, microservice scripting, dynamic scaling, and deep data integration that drive global Python adoption.
-  - **(2022)** [javarevisited.blogspot.com: Java vs Python - Which Programming Language beginners should learn in 2022?](https://javarevisited.blogspot.com/2018/06/java-vs-python-which-programming-language-to-learn-first.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight: A technical comparison of static type execution in Java versus dynamic runtimes in Python.
-Live Grounding: Reviews execution overhead profiles, virtual machine performance, learning paths, and application design parameters across enterprise development landscapes.
 ### Object-oriented Programming
 
   - **(2022)** [freecodecamp.org: Python Attributes – Class and Instance Attribute Examples](https://www.freecodecamp.org/news/python-attributes-class-and-instance-attribute-examples)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator Insight: Examines class attributes versus unique object instance states in Python OOP designs.
@@ -255,6 +246,10 @@ Live Grounding: Outlines standard hashing algorithms (SHA-256), cryptographic bl
 
   - **(2022)** [realpython.com/pdf-python](https://realpython.com/pdf-python)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator Insight: Surveys technical methods to extract, modify, and build complex PDF documentation within Python runtimes.
 Live Grounding: Compares programmatic utility suites (PyPDF2, pdfplumber, ReportLab) on criteria of parsing fidelity, speed, vector calculations, and structural layouts.
+### General Engineering
+
+  - **(2022)** [javarevisited.blogspot.com: Java vs Python - Which Programming Language beginners should learn in 2022?](https://javarevisited.blogspot.com/2018/06/java-vs-python-which-programming-language-to-learn-first.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight: A technical comparison of static type execution in Java versus dynamic runtimes in Python.
+Live Grounding: Reviews execution overhead profiles, virtual machine performance, learning paths, and application design parameters across enterprise development landscapes.
 ### Ides and Editors
 
   - **(2016)** [opensource.com: How to use Python to hack your Eclipse IDE](https://opensource.com/life/16/2/how-use-python-hack-your-ide)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explains how to extend and automate the Eclipse IDE using Python scripting through Jython and the Eclipse Scripting Engine (EASE). Outlines how to write lightweight automation scripts to modify files, generate boilerplate, and interact with Eclipse UI controls directly, circumventing complex Java-heavy plugin development.
@@ -422,10 +417,6 @@ Live Grounding: Explains object-relational abstraction mechanisms, parameterized
   - **(2015)** [**tqdm: Instantly make your python loops show a progress meter - just wrap' any iterator with "tqdm(iterator)", and you're done!**](https://github.com/noamraph/tqdm) <span class='md-tag md-tag--info'>⭐ 2.8k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-11-30'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A fast, extensible progress bar library for Python loops and iterables. By wrapping any iterable with `tqdm(iterable)`, it outputs an overhead-minimal, smart-updating CLI progress meter with predictive ETA calculations. Live grounding confirms its ubiquity across modern ML training loops and data ingestion tasks.
   - **(2021)** [opensource.com: Parse command-line arguments with argparse in Python](https://opensource.com/article/21/8/python-argparse)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explains how to construct secure and modular command-line interface parameters utilizing standard library `argparse`. Covers handling positional variables, flags, sub-command branches, and custom input validations.
   - **(2021)** [sureshdsk.dev: Check diff between two files in Python](https://sureshdsk.dev/check-diff-between-two-files-in-python)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explores standard library integration of the `difflib` module. Demonstrates programmatically comparing two text documents, parsing line differences, and generating HTML output formatting.
-### Python Ecosystem (1)
-
-  - **(2021)** [genbeta.com: Python se convierte en el lenguaje de programación más popular según el índice TIOBE: adiós al largo reinado de C](https://www.genbeta.com/actualidad/python-se-convierte-lista-tiobe-lenguaje-popular-red-superando-incluso-a-c) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Article in Spanish covering Python's rise to the number one spot on the TIOBE Index. Discusses trends across data science, web development, and educational adoption driving Python's ecosystem dominance.
-  - **(2020)** [tryolabs.com: Top 10 Python libraries of 2020](https://tryolabs.com/blog/2020/12/21/top-10-python-libraries-of-2020)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator synthesis highlighting the most innovative and rapidly growing Python libraries released or consolidated in 2020, focusing on data science, API development (like FastAPI), performance, and utility tooling.
 ### Python Web
 
   - **(2021)** [oxylabs.io: Python Web Scraping Tutorial: Step-By-Step](https://oxylabs.io/blog/python-web-scraping)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Comprehensive walkthrough detailing automated data collection strategies from HTML targets. Focuses on orchestrating HTTP/S sessions with `requests` and executing fast node traversal via `BeautifulSoup`.
@@ -433,6 +424,9 @@ Live Grounding: Explains object-relational abstraction mechanisms, parameterized
 ### Python Database
 
   - **(2021)** [kdnuggets.com: How To Build A Database Using Python](https://www.kdnuggets.com/2021/09/build-database-using-python.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Guides backend engineers on instantiating relational databases using standard library `sqlite3`. Covers schema definitions, transactional execution loops, mapping queries, and processing raw record payloads securely.
+### Python Ecosystem (1)
+
+  - **(2021)** [genbeta.com: Python se convierte en el lenguaje de programación más popular según el índice TIOBE: adiós al largo reinado de C](https://www.genbeta.com/actualidad/python-se-convierte-lista-tiobe-lenguaje-popular-red-superando-incluso-a-c) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Article in Spanish covering Python's rise to the number one spot on the TIOBE Index. Discusses trends across data science, web development, and educational adoption driving Python's ecosystem dominance.
 ### Python GUI
 
   - **(2016)** [Create a GUI Application Using Qt and Python in Minutes: Example Web Browser](https://www.digitalpeer.com/blog/create-a-gui-application-using-qt-and-python-in-minutes-example-web-browser)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Step-by-step tutorial on building desktop graphical user interfaces using PyQt and QtWebEngine. Explains MVC architecture in Python GUI frameworks and quickly instantiates a minimal web browser interface, detailing event loop integrations.
@@ -469,14 +463,10 @@ Live Grounding: Explains object-relational abstraction mechanisms, parameterized
 ## Languages
 
   - **(2023)** [==python.plainenglish.io: How to Perform Read and Write Operations on JSON Files in Python==](https://python.plainenglish.io/how-to-perform-read-and-write-operations-on-json-files-in-python-a5bac724320d) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A structured implementation reference for serializing and deserializing JSON data structures using native Python libraries. It covers exception handling during I/O bottlenecks and memory optimization for large payload streams. Developers leverage these patterns for configuration parsing and data interchange scripts.
-## Programming
-
-  - **(2026)** [**How to Read Data Into GPU Memory in Python with NVIDIA GPUDirect Storage**](https://developer.nvidia.com/blog/how-to-read-data-into-gpu-memory-in-python-with-nvidia-gpudirect-storage) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag v2-tag-hidden' hidden>[DATA-ENGINEERING]</span> <span class='md-tag v2-tag-hidden' hidden>[GPUDIRECT-STORAGE]</span> <span class='md-tag v2-tag-hidden' hidden>[MEMORY-MANAGEMENT]</span> <span class='md-tag v2-tag-hidden' hidden>[PYTHON]</span> — This tutorial provides a practical implementation guide for utilizing NVIDIA GPUDirect Storage (GDS) directly within Python applications to accelerate data ingestion for AI workloads. By creating a direct, efficient data path between local or cloud storage and GPU memory, GDS bypasses the CPU bounce buffer, dramatically increasing I/O bandwidth and reducing latency. The guide details the necessary APIs and configuration steps required to optimize storage access for massive datasets in modern deep learning pipelines.
-## Pytorch
-
-  - **(2026)** [**Profiling in PyTorch (Part 2): From nn.Linear to a Fused MLP**](https://huggingface.co/blog/torch-mlp-fusion) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag v2-tag-hidden' hidden>[PROFILING]</span> <span class='md-tag v2-tag-hidden' hidden>[PYTHON]</span> <span class='md-tag v2-tag-hidden' hidden>[PYTORCH]</span> — **Curator Insight:** The second installment in the 'Profiling in PyTorch' series delivers a hands-on methodology for identifying and resolving compute bottlenecks. **Live Grounding:** By transitioning from naive matmul-add operations to `nn.Linear` and ultimately to a fused Triton kernel, the guide demonstrates how to compress layer execution into highly optimized Multi-Layer Perceptrons (MLPs). It is an essential read for machine learning engineers focusing on hardware-level throughput optimization.
 ## Python Docs
 
+  - **(2026)** [adicode.ml: Take your web development to next level with these python libraries](https://github.com/adi-code) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — adicode.ml: Take your web development to next level with these python libraries: Curated technical resource in Python.
+  - **(2026)** [tryolabs.com: Top 10 Python libraries of 2020](https://tryolabs.com/blog/top-10-python-libraries-of-2020) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — tryolabs.com: Top 10 Python libraries of 2020: Curated technical resource in Python.
   - [analyticsindiamag.com: Object-Oriented Programming with Python](https://analyticsindiamag.com/ai-trends/object-oriented-programming-python) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for analyticsindiamag.com: Object-Oriented Programming with Python covering Python docs in Python (analyticsindiamag.com).
   - [blog.devgenius.io: Introduction to python dictionaries](https://blog.devgenius.io/introduction-to-python-dictionaries-89045c9bf315) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: Introduction to python dictionaries covering Python docs in Python (blog.devgenius.io).
   - [blog.devgenius.io: Logging in Python](https://blog.devgenius.io/logging-in-python-adec94519755) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: Logging in Python covering Python docs in Python (blog.devgenius.io).
@@ -510,19 +500,24 @@ Live Grounding: Explains object-relational abstraction mechanisms, parameterized
     - **(2015)** [If you don't like exceptions, you don't like Python](https://stupidpythonideas.blogspot.com/2015/05/if-you-dont-like-exceptions-you-dont.html) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for If you don't like exceptions, you don't like Python covering Python docs in Python (stupidpythonideas.blogspot.com).
     - [reddit.com: Multiprocessing vs Threading?](https://www.reddit.com/r/learnpython/comments/418z8b/multiprocessing_vs_threading)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — [Python Threads and the Global Interpreter Lock [ARCHIVED]](http://web.archive.org/web/20220504020411/http://jessenoller.com/blog/2009/02/01/python-threads-and-the-global-interpreter-lock)
 
+## Programming
+
+  - **(2026)** [**How to Read Data Into GPU Memory in Python with NVIDIA GPUDirect Storage**](https://developer.nvidia.com/blog/how-to-read-data-into-gpu-memory-in-python-with-nvidia-gpudirect-storage) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag v2-tag-hidden' hidden>[DATA-ENGINEERING]</span> <span class='md-tag v2-tag-hidden' hidden>[GPUDIRECT-STORAGE]</span> <span class='md-tag v2-tag-hidden' hidden>[MEMORY-MANAGEMENT]</span> <span class='md-tag v2-tag-hidden' hidden>[PYTHON]</span> — This tutorial provides a practical implementation guide for utilizing NVIDIA GPUDirect Storage (GDS) directly within Python applications to accelerate data ingestion for AI workloads. By creating a direct, efficient data path between local or cloud storage and GPU memory, GDS bypasses the CPU bounce buffer, dramatically increasing I/O bandwidth and reducing latency. The guide details the necessary APIs and configuration steps required to optimize storage access for massive datasets in modern deep learning pipelines.
+## Pytorch
+
+  - **(2026)** [**Profiling in PyTorch (Part 2): From nn.Linear to a Fused MLP**](https://huggingface.co/blog/torch-mlp-fusion) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag v2-tag-hidden' hidden>[PROFILING]</span> <span class='md-tag v2-tag-hidden' hidden>[PYTHON]</span> <span class='md-tag v2-tag-hidden' hidden>[PYTORCH]</span> — **Curator Insight:** The second installment in the 'Profiling in PyTorch' series delivers a hands-on methodology for identifying and resolving compute bottlenecks. **Live Grounding:** By transitioning from naive matmul-add operations to `nn.Linear` and ultimately to a fused Triton kernel, the guide demonstrates how to compress layer execution into highly optimized Multi-Layer Perceptrons (MLPs). It is an essential read for machine learning engineers focusing on hardware-level throughput optimization.
 ## Infrastructure and DevOps
 
 ### Container Orchestration
 
   - **(2021)** [kdnuggets.com: How to Deploy a Flask API in Kubernetes and Connect it with Other Micro-services](https://www.kdnuggets.com/2021/02/deploy-flask-api-kubernetes-connect-micro-services.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Outlines best practices for packaging and launching Flask API services into multi-container Kubernetes pods. Discusses internal service DNS mapping, secure configuration secrets management, and health/liveness probes setups.
   - **(2021)** [mherman.org: Scaling Flask with Kubernetes 🌟](https://mherman.org/presentations/flask-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Architectural case study detailing horizontal scaling of Python Flask APIs inside Kubernetes clusters. Reviews setup of ingress layers, resource requests/limits, Horizontal Pod Autoscalers, and persistent data layers.
-### Dependency Management
-
-  - **(2023)** [Project Thoth](https://thoth-station.ninja) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Project Thoth is Red Hat's AI-driven build engine providing automated recommendations on Python packaging setups. Recommends target-optimized, secure package versions by tracking execution metrics, compatibility bugs, and vulnerability profiles in container runtimes.
-  - **(2021)** [developers.redhat.com: Thoth prescriptions for resolving Python dependencies](https://developers.redhat.com/articles/2021/09/22/thoth-prescriptions-resolving-python-dependencies) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Details 'prescriptions'—declarative rules used by Project Thoth to solve complex Python dependency lockups. Demonstrates automated strategies to avoid platform-specific bugs, secure transitive packages, and optimize base system configurations in container builds.
 ### Automation (1)
 
   - **(2022)** [devopscube.com: Python For DevOps: Guide for DevOps Engineers](https://devopscube.com/python-for-devops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Evaluates Python's application in infrastructure orchestration, continuous integration, and systems configuration. Identifies high-value uses of built-in libraries like subprocess alongside industry tools like boto3 for automated AWS infrastructure pipelines. Crucial for platform reliability operations.
+### Dependency Management
+
+  - **(2021)** [developers.redhat.com: Thoth prescriptions for resolving Python dependencies](https://developers.redhat.com/articles/2021/09/22/thoth-prescriptions-resolving-python-dependencies) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Details 'prescriptions'—declarative rules used by Project Thoth to solve complex Python dependency lockups. Demonstrates automated strategies to avoid platform-specific bugs, secure transitive packages, and optimize base system configurations in container builds.
 ### Network Automation
 
   - **(2023)** [rogerperkin.co.uk: pyATS Tutorial for Beginners](https://www.rogerperkin.co.uk/network-automation/pyats/pyats-genie-tutorial)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Comprehensive architectural introduction to Cisco's Python Automated Test System (pyATS) and Genie. Explains validation of multi-vendor network operations, automated schema-based log parsing, and state validation scripts. Standard reference for network testing.
@@ -566,9 +561,15 @@ Live Grounding: Explores system-level database hooks, mock execution paradigms, 
 ## Python Community
 
   - **(2026)** [10 Years of Meta's Commitment to Python](https://engineering.fb.com/2026/06/30/open-source/10-years-of-metas-commitment-to-python) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for 10 Years of Meta's Commitment to Python covering Python Community in Python (engineering.fb.com).
+## Python Django Framework
+
+  - **(2026)** [TDD with Django, from scratch: a beginner's intro to testing and web development](https://www.youtube.com/watch?v=ZT4v9w2q57A) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/ZT4v9w2q57A' data-yt-raw='https://www.youtube.com/watch?v=ZT4v9w2q57A' data-yt-short='0' data-yt-title='TDD with Django, from scratch: a beginner&#x27;s intro to testing and web development'>▶ Watch</button> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — TDD with Django, from scratch: a beginner's intro to testing and web development: Curated technical resource in Python.
 ## Python Typing
 
   - **(2026)** [ty 1.0](https://simonwillison.net/2026/Dec/1/ty) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Production 1.0 release of Astral's Rust-based Python type checker and language server delivering massive speedups at scale.
+## Thoth
+
+  - **(2026)** [Project Thoth](https://github.com/thoth-station) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Using Artificial Intelligence to analyse and recommend software stacks for Python applications.
 ## DevOps (1)
 
 ### Python Cloud
@@ -584,13 +585,12 @@ Live Grounding: Explores system-level database hooks, mock execution paradigms, 
   - **(2021)** [developers.redhat.com: micropipenv: Installing Python dependencies in containerized applications 🌟](https://developers.redhat.com/articles/2021/05/19/micropipenv-installing-python-dependencies-containerized-applications)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Introduces `micropipenv`, a lightweight CLI tool designed to run within container engines. It efficiently resolves and installs locked dependencies from Pipfile, poetry.lock, or requirements.txt files without installing bulky build wrappers, optimizing image sizes.
 ## Developer Productivity
 
-### Package Management
-
-  - **(2015)** [commandlinefu.com: pip install into current directory without virtualenv](https://www.commandlinefu.com/commands/view/17656/pip-install-into-current-directory-without-virtualenv)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Practical command-line snippet illustrating local directory package installations via pip flags. Useful for minimal sandbox debugging but superseded by standard containerized deployment mounts.
-  - **(2015)** [Don't Make Us Say We Told You So: virtualenv for New Pythonistas](https://pyvideo.org/video/3460/dont-make-us-say-we-told-you-so-virtualenv-for)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Practical video guide showing dependency isolation patterns with `virtualenv`. Discusses global library pollution issues and modern environment alternatives.
 ### Integrated Development Environments
 
   - **(2015)** [Talk Python To Me Podcast. Episode #36: Python IDEs with the PyCharm team](https://talkpython.fm/episodes/show/36/python-ides-with-the-pycharm-team)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Historic podcast episode exploring the engineering challenges behind parsing, index optimization, and refactoring engines in modern IDE platforms like PyCharm.
+### Package Management
+
+  - **(2015)** [Don't Make Us Say We Told You So: virtualenv for New Pythonistas](https://pyvideo.org/video/3460/dont-make-us-say-we-told-you-so-virtualenv-for)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Practical video guide showing dependency isolation patterns with `virtualenv`. Discusses global library pollution issues and modern environment alternatives.
 ### Workspace Optimization
 
   - **(2014)** [Setting up Python on OSX: UPDATED](https://staticnat.com/setting-up-python-on-osx)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — System administration guide documenting Homebrew integration, pyenv setups, and environment path configurations on macOS. (Note: Primarily historical compared to modern 2026 container-based local architectures).

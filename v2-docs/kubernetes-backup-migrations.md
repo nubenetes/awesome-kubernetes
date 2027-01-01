@@ -3,19 +3,19 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Backup and Migrations"
 dimension: "The Container Stack"
-resource_count: 41
-fresh_2025_2026_count: 14
+resource_count: 42
+fresh_2025_2026_count: 15
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-backup-migrations.md"
-description: "Top Kubernetes Backup & Migrations resources for 2026, AI-ranked: Kasten, PX-Backup: docs and more — curated Cloud Native tools, guides and references."
+description: "Top Kubernetes Backup & Migrations resources for 2026, AI-ranked: PX-Backup, PX-Backup: docs and more — curated Cloud Native tools, guides and references."
 search:
   boost: 2
 ---
 # Kubernetes Backup and Migrations
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>41</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>14</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 41 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-backup-migrations/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>42</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>15</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 42 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-backup-migrations/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Architectural Blueprint: Kubernetes Backup, Disaster Recovery and Multi-Region Resilience
@@ -96,14 +96,14 @@ spec:
   <p class="v2-pick-card__desc">Velero is the standard open-source utility for safely backing up and restoring entire Kubernetes cluster structures and persistent volumes. Deeply...</p>
 </article>
 <article class="v2-pick-card">
-  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟🌟 · 2025</span></div>
-  <div class="v2-pick-card__title"><a href="https://www.veeam.com/products/cloud/kubernetes-data-protection.html" target="_blank" rel="noopener noreferrer">Kasten</a></div>
-  <p class="v2-pick-card__desc">Kasten K10 by Veeam is the preeminent data protection and disaster recovery platform built natively for Kubernetes. Simplifies metadata...</p>
-</article>
-<article class="v2-pick-card">
   <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟🌟 · 2020</span></div>
   <div class="v2-pick-card__title"><a href="https://kubernetes.io/blog/2020/12/10/kubernetes-1.20-volume-snapshot-moves-to-ga" target="_blank" rel="noopener noreferrer">kubernetes.io: Kubernetes 1.20: Kubernetes Volume Snapshot Moves to GA</a></div>
   <p class="v2-pick-card__desc">Official release notes from the Kubernetes maintainers marking the promotion of CSI Volume Snapshots to General Availability in v1.20....</p>
+</article>
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">ENTERPRISE-STABLE</span><span class="v2-pick-card__meta">🌟🌟🌟🌟 · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://portworx.com/products/portworx-backup" target="_blank" rel="noopener noreferrer">PX-Backup</a></div>
+  <p class="v2-pick-card__desc">Curator Insight presents a dedicated backup manager for stateful pods. Live Grounding validates PX-Backup&#x27;s ability to offer...</p>
 </article>
 <article class="v2-pick-card">
   <div class="v2-pick-card__head"><span class="v2-pick-card__badge">ENTERPRISE-STABLE</span><span class="v2-pick-card__meta">🌟🌟🌟🌟 · 2025</span></div>
@@ -172,7 +172,6 @@ spec:
 
 #### Proprietary Platforms
 
-  - **(2025)** [==Kasten==](https://www.veeam.com/products/cloud/kubernetes-data-protection.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Kasten K10 by Veeam is the preeminent data protection and disaster recovery platform built natively for Kubernetes. Simplifies metadata protection, block-level persistent backup, and migration via direct cloud storage drivers.
   - **(2025)** [**Bacula Enterprise for OpenShift and Kubernetes 🌟**](https://www.baculasystems.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Bacula Enterprise provides high-volume, multi-tenant physical and cloud-native backup architectures for OpenShift and Kubernetes. Implements specialized volume snapshotting modules with security-hardened air-gapped target integrations.
   - **(2025)** [**PX-Backup: docs**](https://docs.portworx.com/portworx-backup-on-prem) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Official operational documentation for Portworx Backup (PX-Backup). Walks through multi-tenant metadata backups, scheduling pipelines, and application-consistent target snapshots.
   - **(2025)** [**Trillio**](https://trilio.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Trilio offers a Kubernetes-native data protection software suite. Facilitates high-speed, programmatic volume and metadata replication, multi-cloud migration, and ransomware mitigation across large clusters.
@@ -213,6 +212,12 @@ spec:
 ### Cluster Management
 
   - **(2024)** [RKE2 Standalone Disaster Recovery Guide](https://support.tools/post/rke2-standalone-disaster-recovery) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Critical disaster recovery operational manual targeting RKE2 standalone clusters. Focuses on backup restoration, etcd snapshot recovery, and certificate rotation when cluster management planes fail.
+## Kubernetes Storage
+
+  - **(2026)** [**PX-Backup**](https://portworx.com/products/portworx-backup) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Curator Insight presents a dedicated backup manager for stateful pods. Live Grounding validates PX-Backup's ability to offer application-consistent backups, multi-cloud cross-cluster migrations, and instantaneous disaster recovery schedules. It is a premium product for compliance-driven stateful setups.
+## Backup With Kasten K10
+
+  - **(2026)** [Kasten](https://www.veeam.com/environments/containers/kubernetes-backup) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Kasten: Curated technical resource in Kubernetes Backup & Migrations.
 ## Databases
 
   - **(2025)** [Automate SQL Server Backups with PowerShell](https://datacrazyworld.com/index.php/2025/03/16/automatiza-backups-de-sql-server-con-powershell) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Demonstrates native PowerShell script templates to automate Microsoft SQL Server backups. Offers a valuable guide for planning traditional database state transitions into hybrid Kubernetes clusters.
@@ -222,7 +227,7 @@ spec:
   - **(2021)** [thenewstack.io: 5 Best Practices to Back up Kubernetes](https://thenewstack.io/5-best-practices-to-back-up-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Ensuring disaster recovery capability in Kubernetes requires robust backup strategies for both cluster state (etcd) and persistent volume data. This reference highlights best practices including scheduling automated snapshot intervals, isolating backup storage, and regularly testing recovery procedures. Adhering to these patterns safeguards enterprise workloads against data corruption and ransomware.
 ## Kubernetes Backup Migrations
 
-### Backup With Kasten K10
+### Backup With Kasten K10 (1)
 
   - [faun.pub: Kasten K10 on KubeSphere to Ensure Kubernetes Backup and Restore](https://faun.pub/kasten-k10-on-kubesphere-to-ensure-kubernetes-backup-and-restore-1bc59a0b91aa) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Kasten K10 on KubeSphere to Ensure Kubernetes Backup and Restore covering Backup with Kasten K10 in Kubernetes Backup Migrations (faun.pub).
 ### Backup With Velero

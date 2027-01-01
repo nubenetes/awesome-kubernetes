@@ -4,16 +4,16 @@
   "title": "Kubernetes Security",
   "dimension": "Hardened Infrastructure",
   "url": "https://nubenetes.com/kubernetes-security/",
-  "resource_count": 209,
-  "fresh_2025_2026_count": 34,
+  "resource_count": 206,
+  "fresh_2025_2026_count": 37,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
     "[EBPF]",
-    "[ENTERPRISE-STABLE]",
     "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
     "[CASE STUDY]"
   ],
   "resources": [
@@ -31,17 +31,17 @@
       "summary": "Consolidated record of the cert-manager repository, automating certificate lifecycles to guarantee encrypted transport paths between internal microservice runtimes."
     },
     {
-      "title": "kube-bench 🌟",
-      "url": "https://github.com/aquasecurity/kube-bench",
-      "year": "2026",
+      "title": "kubescape",
+      "url": "https://github.com/kubescape/kubescape",
+      "year": "2025",
       "stars": 5,
-      "gh_stars": 8078,
+      "gh_stars": 11847,
       "gh_license": "Apache-2.0",
-      "cncf_status": null,
+      "cncf_status": "incubating",
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "The industry standard tool to check whether Kubernetes clusters are deployed securely according to the Center for Internet Security (CIS) benchmarks. Can be run inside container workloads or directly on node hosts, outputting detailed reports identifying API, TLS, and permissions vulnerabilities."
+      "summary": "An active CNCF Sandbox tool providing multi-framework configuration scanning, risk analysis, and vulnerability management. It integrates into CI/CD pipelines to ensure continuous verification of compliance frameworks (like CIS and NSA-CISA). Essential for enterprise teams seeking unified security visibility."
     },
     {
       "title": "external-secrets.io 🌟",
@@ -57,17 +57,17 @@
       "summary": "The industry-standard operator for syncing external secrets management services (like AWS Secrets Manager, Vault, or GCP Secret Manager) into Kubernetes Secret objects. This eliminates storing sensitive configuration inside git repositories, supporting true GitOps workflows. Decoupled and secure, it is a critical security-centric component."
     },
     {
-      "title": "kubescape",
-      "url": "https://github.com/kubescape/kubescape",
-      "year": "2025",
+      "title": "kube-bench 🌟",
+      "url": "https://github.com/aquasecurity/kube-bench",
+      "year": "2026",
       "stars": 5,
-      "gh_stars": 11847,
+      "gh_stars": 8078,
       "gh_license": "Apache-2.0",
-      "cncf_status": "incubating",
+      "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "An active CNCF Sandbox tool providing multi-framework configuration scanning, risk analysis, and vulnerability management. It integrates into CI/CD pipelines to ensure continuous verification of compliance frameworks (like CIS and NSA-CISA). Essential for enterprise teams seeking unified security visibility."
+      "summary": "The industry standard tool to check whether Kubernetes clusters are deployed securely according to the Center for Internet Security (CIS) benchmarks. Can be run inside container workloads or directly on node hosts, outputting detailed reports identifying API, TLS, and permissions vulnerabilities."
     },
     {
       "title": "blog.cloudsecque.com: How to Improve the Security of Your Applications with Kubernetes Security Scanners",
@@ -456,6 +456,19 @@
       "summary": "Major milestone release making CEL-based policy types the primary standard, adding private Sigstore/GitHub attestations, JSON/Terraform mutation, and CVE-2026-50163 remediation."
     },
     {
+      "title": "anaisurl.com: RBAC Explained with Examples 🌟",
+      "url": "https://www.youtube.com/watch?v=PSDVanXZ0a4",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Kubernetes RBAC tutorial with two examples, using ServiceAccounts and openssl to create separate contexts for users"
+    },
+    {
       "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
       "url": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault",
       "year": "2026",
@@ -496,6 +509,19 @@
       "summary": "Reference GitOps security workflow connecting Falco runtime detections, deterministic noise filters, and a read-only AI agent to generate Kyverno policies via GitLab merge requests."
     },
     {
+      "title": "GitHub Code Security Risk Assessment: Free Vulnerability Scanning",
+      "url": "https://blog.github.com/security/application-security/how-exposed-is-your-code-find-out-in-minutes-for-free",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "This blog post from GitHub introduces the Code Security Risk Assessment, a free, one-click tool that scans up to 20 active repositories for vulnerabilities using CodeQL. It provides a dashboard summarizing findings by severity, language, detected rules, and vulnerable repositories, aiming to help organizations quickly identify and prioritize code security risks."
+    },
+    {
       "title": "Optimizing Kubernetes Admission Control: Where Kyverno's CEL Admission Cost Actually Goes",
       "url": "https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes",
       "year": "2026",
@@ -507,6 +533,19 @@
         "[EMERGING]"
       ],
       "summary": "Engineering deep-dive into profiling Kyverno's CEL-based admission engines and eliminating redundant per-policy object marshaling in Kyverno 1.19.2."
+    },
+    {
+      "title": "probityai/agent-evidence-admission",
+      "url": "https://github.com/probityai-archive/agent-evidence-admission",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Admission policies for OPA/Rego, Kyverno and sigstore policy-controller that admit or refuse a workload on the in-toto agent execution evidence attached to its image"
     },
     {
       "title": "Security Engineered by Design",
@@ -666,45 +705,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for faun.pub: Assign permissions to an user in Kubernetes. An overview of RBAC-based AuthZ in k8s 🌟 covering RBAC and Access Control in Kubernetes Security (faun.pub)."
-    },
-    {
-      "title": "faun.pub: Automate Certificate Management In Kubernetes Using Cert-Manager",
-      "url": "https://faun.pub/automate-certificate-management-in-kubernetes-using-cert-manager-d0745e5c7757?gi=49f59e67b787",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for faun.pub: Automate Certificate Management In Kubernetes Using Cert-Manager covering Kubernetes Cert-Manager. Encrypting the certificate for Kubernetes. SSL certificates with Lets Encrypt in Kubernetes Ingress via cert-manager in Kubernetes Security (faun.pub)."
-    },
-    {
-      "title": "faun.pub: External Secret Operator on AKS (with Terraform) for Azure Key Vault Integration (with Workload Identity)",
-      "url": "https://faun.pub/external-secret-operator-on-aks-with-terraform-for-azure-key-vault-integration-with-workload-1d0c31082373?gi=d826aa3197b2",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for faun.pub: External Secret Operator on AKS (with Terraform) for Azure Key Vault Integration (with Workload Identity) covering External Secrets Operator in Kubernetes Security (faun.pub)."
-    },
-    {
-      "title": "faun.pub: From dev to admin: an easy Kubernetes privilege escalation you should be aware of — the attack",
-      "url": "https://faun.pub/from-dev-to-admin-an-easy-kubernetes-privilege-escalation-you-should-be-aware-of-the-attack-950e6cf76cac?gi=2fb8572a4dee",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for faun.pub: From dev to admin: an easy Kubernetes privilege escalation you should be aware of — the attack covering Introduction in Kubernetes Security (faun.pub)."
     }
   ]
 }

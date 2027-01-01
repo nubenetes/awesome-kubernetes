@@ -4,33 +4,19 @@
   "title": "Kubernetes Backup & Migrations",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubernetes-backup-migrations/",
-  "resource_count": 41,
-  "fresh_2025_2026_count": 14,
+  "resource_count": 42,
+  "fresh_2025_2026_count": 15,
   "top_tags": [
     "[ENTERPRISE-STABLE]",
     "[COMMUNITY-TOOL]",
     "[DRP-RESILIENCE]",
-    "[DE FACTO STANDARD]",
-    "[LEGACY]",
     "[EMERGING]",
+    "[LEGACY]",
+    "[DE FACTO STANDARD]",
     "[GUIDE]",
     "[HYPERVISOR]"
   ],
   "resources": [
-    {
-      "title": "Kasten",
-      "url": "https://www.veeam.com/products/cloud/kubernetes-data-protection.html",
-      "year": "2025",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]",
-        "[DRP-RESILIENCE]"
-      ],
-      "summary": "Kasten K10 by Veeam is the preeminent data protection and disaster recovery platform built natively for Kubernetes. Simplifies metadata protection, block-level persistent backup, and migration via direct cloud storage drivers."
-    },
     {
       "title": "github.com/vmware-tanzu/velero",
       "url": "https://github.com/velero-io/velero",
@@ -70,6 +56,19 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A critical technical discussion dealing with manual scheduling, evacuation, and relocation patterns for Longhorn storage replicas. Serves as an operational guide for maintaining state synchronization across multi-node topologies."
+    },
+    {
+      "title": "PX-Backup",
+      "url": "https://portworx.com/products/portworx-backup",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight presents a dedicated backup manager for stateful pods. Live Grounding validates PX-Backup's ability to offer application-consistent backups, multi-cloud cross-cluster migrations, and instantaneous disaster recovery schedules. It is a premium product for compliance-driven stateful setups."
     },
     {
       "title": "Bacula Enterprise for OpenShift and Kubernetes 🌟",
@@ -321,6 +320,20 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Crane 2.0 provides continuous state synchronization, target resource modifications, and mock-run configurations to assist operators with real-time Kubernetes cluster replatforming campaigns."
+    },
+    {
+      "title": "Kasten",
+      "url": "https://www.veeam.com/environments/containers/kubernetes-backup",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
+      ],
+      "summary": "Kasten: Curated technical resource in Kubernetes Backup & Migrations."
     },
     {
       "title": "Automate SQL Server Backups with PowerShell",

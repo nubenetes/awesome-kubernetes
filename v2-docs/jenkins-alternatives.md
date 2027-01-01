@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Jenkins Alternatives for Continuous Integration and Continuous Deployment"
 dimension: "Engineering Pipeline"
 resource_count: 87
-fresh_2025_2026_count: 49
+fresh_2025_2026_count: 48
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/jenkins-alternatives.md"
@@ -13,7 +13,7 @@ description: "Top Jenkins Alternatives resources for 2026, AI-ranked: kubeflow, 
 # Jenkins Alternatives for Continuous Integration and Continuous Deployment
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>87</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>49</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 87 Links ↓</a><a class="v2-intel-v1" href="/v1/jenkins-alternatives/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>87</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>48</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 87 Links ↓</a><a class="v2-intel-v1" href="/v1/jenkins-alternatives/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -111,11 +111,8 @@ description: "Top Jenkins Alternatives resources for 2026, AI-ranked: kubeflow, 
   - **(2026)** [registry.terraform.io: octopusdeploy Provider](https://registry.terraform.io/providers/OctopusDeployLabs/octopusdeploylatest/docs)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official Terraform provider for managing Octopus Deploy resources. Enables infrastructure teams to programmatically construct projects, target deployment environments, tenants, and target resources.
 ### Github Ecosystem
 
-#### Github Actions
-
-  - **(2026)** [docs.github.com: Learn GitHub Actions](https://docs.github.com/en/actions/how-tos/write-workflows) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official documentation hub for constructing GitHub Actions pipelines. It outlines syntax conventions for workflows, custom runner setup, enterprise secrets isolation, matrix compilation strategies, and native target routing configurations.
-  - **(2026)** [GitHub Actions CI/CD](https://github.blog/news-insights/product-news/github-actions-now-supports-ci-cd)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The de facto standard enterprise platform for CI/CD, integrated natively directly within the GitHub ecosystem. Offering matrix builds, multi-platform environments, and an extensive repository of marketplace actions, it has redefined modern platform engineering.
   - **(2026)** [==yokawasa/action-setup-kube-tools==](https://github.com/yokawasa/action-setup-kube-tools) <span class='md-tag md-tag--info'>⭐ 95</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-21'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A dedicated GitHub Action designed to dynamically download and configure vital Kubernetes operational binaries (such as kubectl, helm, kustomize, and minikube) across runner agents, ensuring strict parity between tool states.
+  - **(2026)** [docs.github.com: Learn GitHub Actions](https://docs.github.com/en/actions/how-tos/write-workflows) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official documentation hub for constructing GitHub Actions pipelines. It outlines syntax conventions for workflows, custom runner setup, enterprise secrets isolation, matrix compilation strategies, and native target routing configurations.
 ### Self-hosted Git
 
   - **(2026)** [==onedev==](https://github.com/theonedev/onedev) <span class='md-tag md-tag--info'>⭐ 15k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An all-in-one, highly scalable self-hosted Git service and CI/CD platform. Features visual pipeline construction, interactive code navigation, and issue-tracking, optimized to run as a single-node setup or distributed across Kubernetes environments.
@@ -222,7 +219,7 @@ description: "Top Jenkins Alternatives resources for 2026, AI-ranked: kubeflow, 
 
   - **(2026)** [harness.io: AutoStopping Rules For Kubernetes Clusters](https://www.harness.io/blog/cloud-autostopping-complements-kubernetes-cluster-autoscaling-cost-savings) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Harness Intelligent Cloud AutoStopping Rules help manage your resources automatically to make sure that they run only when used, never when idle.
   - [GitLab CI](https://dzone.com/articles/gitlab-ci-with-docker-environment-variable-quirks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for GitLab CI covering Alternatives in Jenkins Alternatives (dzone.com).
-## Github Actions (1)
+## Github Actions
 
   - **(2026)** [Zipline](https://zipline.fast) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Managed Linux x86-64 runners for GitHub Actions (commercial). Each job gets a new virtual machine with its own kernel, deleted when the job ends, and the `runs-on` label sets its size from 2 to 64 vCPU. `actions/cache`, service containers, container jobs and OIDC tokens work without changes to the workflow. Billed by the millisecond of job time at $0.001 per vCPU-minute, so a job costs about 1/5 of what it does on GitHub-hosted runners.
   - [proandroiddev.com: Improving CI/CD pipeline for Android via Fastlane and GitHub Actions](https://proandroiddev.com/improving-ci-cd-pipeline-for-android-via-fastlane-and-github-actions-a635162d2c53) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for proandroiddev.com: Improving CI/CD pipeline for Android via Fastlane and GitHub Actions covering GitHub Actions in Jenkins Alternatives (proandroiddev.com).
@@ -258,6 +255,9 @@ description: "Top Jenkins Alternatives resources for 2026, AI-ranked: kubeflow, 
 ## Jenkins X
 
   - [cloudbees.com: what is jenkins-x](https://www.cloudbees.com/guides/building-cloud-native-apps-painlessly) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cloudbees.com: what is jenkins-x covering Jenkins X in Jenkins Alternatives (cloudbees.com).
+## General Reference
+
+  - [Spinnaker Alternatives](https://www.harness.io/blog/spinnaker-alternatives)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Spinnaker Alternatives in the Jenkins Alternatives ecosystem (harness.io).
 
 ---
 💡 **Explore Related:** [CI/CD](./cicd.md) | [GitOps](./gitops.md) | [Argo](./argo.md)

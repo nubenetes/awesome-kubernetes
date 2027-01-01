@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Forums and Communities"
 dimension: "Career & Industry"
-resource_count: 31
-fresh_2025_2026_count: 4
+resource_count: 30
+fresh_2025_2026_count: 3
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/newsfeeds.md"
@@ -13,7 +13,7 @@ description: "Top Newsfeeds resources for 2026, AI-ranked: September 2026 AI Upd
 # Forums and Communities
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Career%20%26%20Industry" title="Explore all Career &amp; Industry categories">Career &amp; Industry</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>31</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>4</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 31 Links ↓</a><a class="v2-intel-v1" href="/v1/newsfeeds/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Career%20%26%20Industry" title="Explore all Career &amp; Industry categories">Career &amp; Industry</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>30</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>3</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 30 Links ↓</a><a class="v2-intel-v1" href="/v1/newsfeeds/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>
@@ -21,9 +21,6 @@ description: "Top Newsfeeds resources for 2026, AI-ranked: September 2026 AI Upd
 ## Artificial Intelligence
 
   - **(2026)** [**September 2026 AI Updates**](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[AGENTIC-READINESS]</span> <span class='md-tag v2-tag-hidden' hidden>[AI-ECOSYSTEM]</span> <span class='md-tag v2-tag-hidden' hidden>[CYBERSECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[PLATFORM-UPDATES]</span> — This platform update details the rollout of Google's Gemini 4 Argon model, introducing advanced reasoning capabilities and a 1-million-token context window tailored for complex cybersecurity defense. While operating as a proprietary managed service outside traditional Kubernetes bounds, it significantly accelerates agentic readiness by enabling massive-scale context processing for automated threat analysis. Furthermore, the introduction of specialized variants like Gemini 3.8 Flash Cyber solidifies the ecosystem's shift towards AI-driven security engineering, empowering architects to integrate high-density reasoning directly into their operational pipelines.
-## Industry Trends
-
-  - **(2026)** [**Octoverse 2026: Commits and Pushes Reach New Highs as Developers Build With Agents**](https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[AI-ASSISTANCE]</span> <span class='md-tag md-tag--primary'>[DEVELOPER-PRODUCTIVITY]</span> <span class='md-tag v2-tag-hidden' hidden>[STATISTICS]</span> <span class='md-tag v2-tag-hidden' hidden>[STRATEGY]</span> — The 2026 GitHub Octoverse report delivers essential macro-level telemetry on the systemic integration of AI coding agents across global software engineering workflows. Curator Insight: While not a deployable Kubernetes asset, this data serves as a foundational strategic resource for platform architects evaluating the ROI and structural impact of agentic workflows on enterprise CI/CD pipelines. Live Grounding indicates a verifiable industry-wide shift where record-breaking commit volumes are directly correlated with native AI-assistance, fundamentally altering baseline expectations for developer velocity and infrastructure-as-code scale.
 ## Subreddits
 
   - [reddit.com/r/ansible](https://www.reddit.com/r/ansible)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for reddit.com/r/ansible covering Subreddits in Newsfeeds (reddit.com).
@@ -46,7 +43,8 @@ description: "Top Newsfeeds resources for 2026, AI-ranked: September 2026 AI Upd
   - [reddit.com/r/Traefik](https://www.reddit.com/r/Traefik)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for reddit.com/r/Traefik covering Subreddits in Newsfeeds (reddit.com).
 ## Stack Overflow Collectives
 
-  - **(2026)** [Developer policy update: Transparency, state policy, and what’s ahead](https://github.blog/news-insights/policy-news-and-insights/developer-policy-update-transparency-state-policy-and-whats-ahead) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Explore GitHub’s latest transparency data and learn more about policy updates affecting developers and open source.
+  - **(2026)** [Developer policy update: Transparency, state policy, and what’s ahead](https://blog.github.com/news-insights/policy-news-and-insights/developer-policy-update-transparency-state-policy-and-whats-ahead) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Explore GitHub’s latest transparency data and learn more about policy updates affecting developers and open source.
+  - **(2026)** [Octoverse 2026: Commits and Pushes Reach New Highs as Developers Build With Agents](https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — The 2026 Octoverse report demonstrates record-breaking platform growth and the systemic impact of AI coding agents across global software engineering.
   - [Go Collective](https://stackoverflow.com/collectives/go)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [GitLab Collective](https://stackoverflow.com/collectives/gitlab) [Google Cloud Collective](https://stackoverflow.com/collectives/google-cloud) etc **(2026)** [Developer policy update: Transparency, state policy, and what’s ahead](https://github.blog/news-insights/policy-news-and-insights/developer-policy-update-transparency-state-policy-and-whats-ahead) 🌟 - Explore GitHub’s latest transparency data and learn more about policy updates affecting developers and open source.
   - [Stack Overflow Collectives 🌟](https://stackoverflow.com/collectives)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Stack Overflow Collectives 🌟 covering Stack Overflow Collectives in Newsfeeds (stackoverflow.com).
 ## Finops and Cloud Cost
@@ -70,9 +68,6 @@ description: "Top Newsfeeds resources for 2026, AI-ranked: September 2026 AI Upd
 ## Engineering Pipeline
 
   - [reddit.com/r/jenkinsci](https://www.reddit.com/r/jenkinsci)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for reddit.com/r/jenkinsci in the Jenkins ecosystem (reddit.com).
-## Standard Reference
-
-  - **(2026)** [Your guide to GitHub Universe 2026 is here: The schedule just launched!](https://github.blog/news-insights/company-news/your-guide-to-github-universe-2026-is-here-the-schedule-just-launched) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — The official session catalog and schedule release for GitHub Universe 2026.
 
 ---
 💡 **Explore Related:** [Recruitment](./recruitment.md) | [HR](./hr.md) | [FinOps](./finops.md)

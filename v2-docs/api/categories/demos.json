@@ -4,16 +4,16 @@
   "title": "Demos",
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/demos/",
-  "resource_count": 370,
-  "fresh_2025_2026_count": 65,
+  "resource_count": 363,
+  "fresh_2025_2026_count": 68,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[GUIDE]",
     "[LEGACY]",
+    "[GUIDE]",
     "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
-    "[DRP-RESILIENCE]",
     "[EMERGING]",
+    "[DRP-RESILIENCE]",
     "[HYPERVISOR]"
   ],
   "resources": [
@@ -71,6 +71,19 @@
       "summary": "Comprehensive architectural workshops presenting verified blueprints for complex hybrid cloud systems, retail edge strategies, and AI/ML model deployment operations. It serves as a highly detailed blueprint catalog for modern enterprise architects."
     },
     {
+      "title": "github.com/kelseyhightower/nocode",
+      "url": "https://github.com/kelseyhightower/nocode",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 66001,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Kelsey Hightower's legendary satirical repository highlighting that the best way to write secure, bug-free, and highly maintainable software is by writing 'no code' at all. Highly popular and philosophically beloved in the cloud-native ecosystem."
+    },
+    {
       "title": "towardsaws.com: How to Deploy Two-Tier AWS Architecture with Terraform?",
       "url": "https://towardsaws.com/how-to-deploy-two-tier-aws-architecture-with-terraform-59db7b11dd47?gi=f5982b661dfc",
       "year": "2022",
@@ -84,19 +97,6 @@
         "[IAC]"
       ],
       "summary": "This tutorial provides a step-by-step walkthrough for deploying a resilient two-tier AWS cloud architecture using HashiCorp Terraform. It covers VPC creation, subnet segregation, security group tuning, and database instance provisioning as code. Architectural advantages include reproducible infrastructure states and simplified environment promotion workflows. It serves as a practical baseline for cloud automation and infrastructure version control."
-    },
-    {
-      "title": "github.com/kelseyhightower/nocode",
-      "url": "https://github.com/kelseyhightower/nocode",
-      "year": "2020",
-      "stars": 5,
-      "gh_stars": 66001,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Kelsey Hightower's legendary satirical repository highlighting that the best way to write secure, bug-free, and highly maintainable software is by writing 'no code' at all. Highly popular and philosophically beloved in the cloud-native ecosystem."
     },
     {
       "title": "github - using jenkins pipelines with OKD",
@@ -281,19 +281,6 @@
       "summary": "Automated cloud governance solution leveraging AWS Lambda to automatically append standardized metadata tags onto AWS resources. Simplifies enterprise cost allocation and compliance enforcement operations."
     },
     {
-      "title": "aws-samples/serverless-java-frameworks-samples: Lambda demo with common' Java application frameworks 🌟",
-      "url": "https://github.com/aws-samples/serverless-java-frameworks-samples",
-      "year": "2024",
-      "stars": 5,
-      "gh_stars": 159,
-      "gh_license": "MIT-0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Provides deep-dive comparison and code samples for building serverless workloads with Java on AWS Lambda. Evaluates cold-start strategies, optimization techniques, and framework comparisons like Spring Cloud Function, Micronaut, and Quarkus."
-    },
-    {
       "title": "github.com/microsoft: Contoso Traders - Cloud testing tools demo app",
       "url": "https://github.com/microsoft/contosotraders-cloudtesting",
       "year": "2024",
@@ -305,6 +292,19 @@
         "[LEGACY]"
       ],
       "summary": "A comprehensive, multi-platform microservices demonstration application showcasing Azure cloud testing solutions. Features Playwright end-to-end tests, load testing scenarios, and automated regression validations."
+    },
+    {
+      "title": "aws-samples/serverless-java-frameworks-samples: Lambda demo with common' Java application frameworks 🌟",
+      "url": "https://github.com/aws-samples/serverless-java-frameworks-samples",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 159,
+      "gh_license": "MIT-0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Provides deep-dive comparison and code samples for building serverless workloads with Java on AWS Lambda. Evaluates cold-start strategies, optimization techniques, and framework comparisons like Spring Cloud Function, Micronaut, and Quarkus."
     },
     {
       "title": "github.com/spring-petclinic/spring-petclinic-kubernetes 🌟",
@@ -452,6 +452,19 @@
       "summary": "A master curation of system-level prompt templates specifically optimized for Google NotebookLM. It accelerates complex source material ingestions, contextual extractions, and structured summarizing processes for technical architects. (Live Grounding: Highlights the 2026 intersection of AI workflow orchestration and engineering documentation maintenance)."
     },
     {
+      "title": "stefanprodan/podinfo",
+      "url": "https://github.com/stefanprodan/podinfo",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 6031,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A premium go-to microservice web application written in Go, specifically designed to showcase best practices in Kubernetes deployment, health checking, instrumentation (Prometheus/Jaeger), and progressive delivery validation (such as Flagger/Istio canary releases)."
+    },
+    {
       "title": "Catch up on 12 major I/O 2026 moments",
       "url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-keynote-moment-videos",
       "year": "2026",
@@ -506,17 +519,17 @@
       "summary": "Curator Insight: These benchmark videos establish reference performance capabilities for Google's latest multimodal models in complex real-time environments.  Live Grounding: The 9 distinct demos present low-latency, real-world execution of Gemini Omni and 3.5 Flash, emphasizing rapid voice-to-video reasoning, contextual search, and high-density API call efficiency."
     },
     {
-      "title": "stefanprodan/podinfo",
-      "url": "https://github.com/stefanprodan/podinfo",
+      "title": "The Kubernetes Goat",
+      "url": "https://github.com/madhuakula/kubernetes-goat",
       "year": "2024",
       "stars": 4,
-      "gh_stars": 6031,
-      "gh_license": "Apache-2.0",
+      "gh_stars": 5935,
+      "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
         "[ENTERPRISE-STABLE]"
       ],
-      "summary": "A premium go-to microservice web application written in Go, specifically designed to showcase best practices in Kubernetes deployment, health checking, instrumentation (Prometheus/Jaeger), and progressive delivery validation (such as Flagger/Istio canary releases)."
+      "summary": "The premier interactive security training platform containing an intentionally vulnerable Kubernetes cluster. Designed as an educational sandbox to demonstrate real-world cluster vulnerabilities, RBAC privilege escalations, metadata exposure, and container breakout exploits."
     },
     {
       "title": "gitlab.com: Portfolio Architecture Examples",
@@ -558,19 +571,6 @@
       "summary": "A technical toolset and mapping library designed to programmatically generate clean, unified, and compliant architectural diagrams for hybrid cloud deployments. Enables platform teams to model complex networking, storage, and cluster connections cleanly."
     },
     {
-      "title": "The Kubernetes Goat",
-      "url": "https://github.com/madhuakula/kubernetes-goat",
-      "year": "2024",
-      "stars": 4,
-      "gh_stars": 5935,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "The premier interactive security training platform containing an intentionally vulnerable Kubernetes cluster. Designed as an educational sandbox to demonstrate real-world cluster vulnerabilities, RBAC privilege escalations, metadata exposure, and container breakout exploits."
-    },
-    {
       "title": "Declarative Pipeline Migration Assistant 🌟",
       "url": "https://plugins.jenkins.io/declarative-pipeline-migration-assistant",
       "year": "2024",
@@ -597,6 +597,19 @@
       "summary": "Curator Insight outlines VS Code's visual data preparation extension. Live Grounding shows that Data Wrangler bridges the visual gap in exploratory data analysis (EDA), generating reproducible Python code in Pandas and Polars dialects directly inside Jupyter environments."
     },
     {
+      "title": "How to create initial \"seed\" job",
+      "url": "https://github.com/jenkinsci/configuration-as-code-plugin",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 2795,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An operational setup manual detailing how to bootstrap a primary seed job inside configuration-as-code files. This enables the controller to dynamically generate all subsequent projects automatically on initial server launch."
+    },
+    {
       "title": "trstringer.com: Deploy to AKS Using a Managed Identity from a GitHub Actions' Self-Hosted Runner 🌟",
       "url": "https://trstringer.com/deploy-to-aks-from-github-actions-self-hosted",
       "year": "2022",
@@ -615,19 +628,6 @@
         "[SECURITY]"
       ],
       "summary": "This guide details the configuration of a self-hosted GitHub Actions runner operating on an Azure Virtual Machine, leveraging system-assigned Managed Identities for passwordless authentication to Azure Kubernetes Service (AKS). By eliminating the need for long-lived static credentials, this architectural pattern significantly hardens the CI/CD pipeline's security posture and aligns with zero-trust principles. Platform engineers can utilize this approach to streamline deployment workflows while ensuring fine-grained, identity-based access control via Azure RBAC."
-    },
-    {
-      "title": "How to create initial \"seed\" job",
-      "url": "https://github.com/jenkinsci/configuration-as-code-plugin",
-      "year": "2025",
-      "stars": 4,
-      "gh_stars": 2795,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "An operational setup manual detailing how to bootstrap a primary seed job inside configuration-as-code files. This enables the controller to dynamically generate all subsequent projects automatically on initial server launch."
     },
     {
       "title": "Using SDKMAN! as a docker image for Jenkins Pipeline - a step by step guide 🌟",

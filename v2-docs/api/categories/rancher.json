@@ -4,17 +4,17 @@
   "title": "Rancher",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/rancher/",
-  "resource_count": 67,
-  "fresh_2025_2026_count": 14,
+  "resource_count": 56,
+  "fresh_2025_2026_count": 21,
   "top_tags": [
     "[COMMUNITY-TOOL]",
+    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
     "[EBPF]",
     "[DRP-RESILIENCE]",
     "[HYPERVISOR]",
-    "[LEGACY]",
-    "[SOVEREIGN-EU]"
+    "[LEGACY]"
   ],
   "resources": [
     {
@@ -42,6 +42,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "A leading enterprise Kubernetes platform facilitating multi-cluster operations across bare-metal, private, and public clouds. It centralizes cluster provisioning, authentication policies, access control (RBAC), and observability under a unified interface."
+    },
+    {
+      "title": "Rancher Academy 🌟",
+      "url": "https://www.rancher.academy",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official educational platform providing comprehensive training, labs, and certification programs for SUSE Rancher, K3s, and global multi-cluster enterprise deployments. Guides practitioners through structural best practices for platform engineering, security, and edge operations. Recommended for engineers targeting certified Rancher competencies."
     },
     {
       "title": "**k3d**",
@@ -151,6 +164,84 @@
       "summary": "Curator Insight highlights k3OS as a purpose-built operating system designed for K3s. Live engineering truth in 2026 confirms k3OS has been officially archived by Rancher. Platform engineers seeking an active declarative OS for container workloads have transitioned to alternatives like Talos Linux or MicroOS."
     },
     {
+      "title": "Announcing **Hosted Rancher** with Rancher 2.4 🌟",
+      "url": "https://www.suse.com/blog/announcing-hosted-rancher-with-rancher-2-4",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Announcing **Hosted Rancher** with Rancher 2.4 🌟: Curated technical resource in Rancher."
+    },
+    {
+      "title": "blog.kubecost.com: Rancher vs Kubernetes: It’s not either or",
+      "url": "https://community.ibm.com/community/user/blogs/dee-zeis/2022/01/20/rancher-vs-kubernetes?src=kc-blog",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Kubernetes (K8s) and Rancher are both open source projects focused on container management with enormous communities of contributors and users."
+    },
+    {
+      "title": "digitalis.io: Kubernetes GitOps Continuous Integration and Delivery with Fleet and Rancher",
+      "url": "https://digitalis.io/kubernetes-services",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "digitalis.io: Kubernetes GitOps Continuous Integration and Delivery with Fleet and Rancher: Curated technical resource in Rancher."
+    },
+    {
+      "title": "Kubernautic",
+      "url": "https://github.com/kubernauts",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Kubernetes For Everyone, Free Forever! Start your CloudLess Journey and get free access to Rancher Shared as a Service (RSaaS) or apply to get access to your own Dedicated Rancher Dashboard (RDaaS) and save up-to 90% of your cloud costs with Auto Scaling of Spot Instances and Kubernauts Kubernetes Services KKS!"
+    },
+    {
+      "title": "rancher.com: Driving Kubernetes Adoption in Finance with Rancher",
+      "url": "https://www.suse.com/blog/driving-kubernetes-adoption-in-finance-with-rancher",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "rancher.com: Driving Kubernetes Adoption in Finance with Rancher: Curated technical resource in Rancher."
+    },
+    {
+      "title": "suse.com: SUSE Rancher 2.6 delivers interoperability across multi-cloud environments with redesigned user experience, hosted cluster support, and improved security posture",
+      "url": "https://www.suse.com/blog/intro-rancher-2-6-features",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "suse.com: SUSE Rancher 2.6 delivers interoperability across multi-cloud environments with redesigned user experience, hosted cluster support, and improved security posture: Curated technical resource in Rancher."
+    },
+    {
       "title": "Rancher CNI Providers 🌟",
       "url": "https://www.rancher.com/docs/rancher/v2.x/en/faq/networking/cni-providers",
       "year": "2025",
@@ -246,45 +337,6 @@
       "summary": "An architectural breakdown comparing upstream K8s clusters to lightweight K3s deployments. Evaluates memory overhead, structural dependency removals, and optimal use cases for edge architectures."
     },
     {
-      "title": "Monitor Etcd with Prometheus and Grafana using Rancher",
-      "url": "https://www.suse.com/c/rancher_blog/monitor-etcd-with-prometheus-and-grafana-using-rancher",
-      "year": "2023",
-      "stars": 2,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An operational runbook explaining how to configure Prometheus and Grafana within SUSE Rancher to audit and visualize etcd status. Evaluates critical etcd parameters including database size, disk synchronization latency, and peer communication health."
-    },
-    {
-      "title": "rancher.com: Custom alerts using Prometheus queries",
-      "url": "https://www.suse.com/c/rancher_blog/custom-alerts-using-prometheus-queries",
-      "year": "2023",
-      "stars": 2,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An operational guide focusing on formulating custom alert conditions using PromQL queries in Rancher. Shows how to integrate metrics with alert systems and route notifications to modern receivers like Slack or PagerDuty."
-    },
-    {
-      "title": "suse.com: My First Impressions with SUSE Rancher Kubernetes Projects",
-      "url": "https://www.suse.com/c/rancher_blog/my-first-impressions-with-suse-rancher-kubernetes-projects",
-      "year": "2023",
-      "stars": 2,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An exploration of SUSE Rancher's 'Projects' abstraction layer. It explains how Projects group namespaces together, enabling administrative actions, security compliance, and centralized RBAC limits across microservices."
-    },
-    {
       "title": "blog.getambassador.io: Best Tools for Kubernetes Local Development: A Comprehensive Guide",
       "url": "https://blog.getambassador.io/best-tools-for-kubernetes-local-development-a-comprehensive-guide-3577d351d31e",
       "year": "2022",
@@ -296,32 +348,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A comparative market review assessing local Kubernetes developer pipelines including Minikube, Kind, and K3s. Highlights developer speed, local resources consumption, and production parity."
-    },
-    {
-      "title": "rancher.com: Driving Kubernetes Adoption in Finance with Rancher",
-      "url": "https://www.suse.com/c/rancher_blog/driving-kubernetes-adoption-in-finance-with-rancher",
-      "year": "2022",
-      "stars": 2,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A deep dive case study exploring how banking and financial institutions adopt Rancher to support strict compliance requirements, air-gapped security deployments, and centralized multi-tenant access control."
-    },
-    {
-      "title": "suse.com: Rancher Desktop 1.0.0 Has Arrived",
-      "url": "https://www.suse.com/c/rancher_blog/rancher-desktop-1-0-0-has-arrived",
-      "year": "2022",
-      "stars": 2,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "The official product launch overview of Rancher Desktop 1.0.0. Explains its technical ability to dynamically toggle Kubernetes API versions and switch runtimes easily between containerd and dockerd."
     },
     {
       "title": "devclass.com: Rancher presents first big release after SUSE acquisition, ups game on hosted cluster provisioning",
@@ -361,19 +387,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A technical tutorial demonstrating how to install high-availability K3s clusters by leveraging external SQL databases (like PostgreSQL) to store states as an alternative to etcd."
-    },
-    {
-      "title": "suse.com: SUSE Rancher 2.6 delivers interoperability across multi-cloud environments with redesigned user experience, hosted cluster support, and improved security posture",
-      "url": "https://www.suse.com/c/intro-rancher-2-6-features",
-      "year": "2021",
-      "stars": 2,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "The official SUSE release summary detailing Rancher 2.6's new features. Focuses on improved multi-cloud interoperability, centralized security scanning, and simplified provisioning loops for EKS and GKE engines."
     },
     {
       "title": "sysdig.com: K3s + Sysdig: Deploying and securing your cluster… in less than 8 minutes! 🌟",
@@ -663,19 +676,6 @@
         "[GUIDE]"
       ],
       "summary": "Critical disaster recovery operational manual targeting RKE2 standalone clusters. Focuses on backup restoration, etcd snapshot recovery, and certificate rotation when cluster management planes fail."
-    },
-    {
-      "title": "aws-quickstart.github.io: Rancher on the AWS Cloud. Quick Start Reference Deployment",
-      "url": "https://aws-quickstart.github.io/quickstart-eks-rancher",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Official AWS Quick Start reference guide for standing up Rancher on AWS. This architecture installs Rancher on an Amazon EKS cluster, giving enterprise operations teams a unified interface to govern multiple downstream clusters, enforce unified RBAC models, and manage complex multi-tenant environments."
     }
   ]
 }

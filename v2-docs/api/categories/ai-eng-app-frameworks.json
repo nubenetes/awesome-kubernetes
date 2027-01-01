@@ -5,12 +5,13 @@
   "dimension": "AI",
   "url": "https://nubenetes.com/ai-eng-app-frameworks/",
   "resource_count": 8,
-  "fresh_2025_2026_count": 8,
+  "fresh_2025_2026_count": 7,
   "top_tags": [
     "[EMERGING]",
     "[DE FACTO STANDARD]",
     "[MCP]",
-    "[RAG]"
+    "[RAG]",
+    "[COMMUNITY-TOOL]"
   ],
   "resources": [
     {
@@ -55,7 +56,7 @@
     },
     {
       "title": "LangChain and LangGraph Documentation",
-      "url": "https://python.langchain.com",
+      "url": "https://docs.langchain.com/oss/python/langchain/overview",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -68,7 +69,7 @@
     },
     {
       "title": "LlamaIndex Documentation",
-      "url": "https://docs.llamaindex.ai",
+      "url": "https://developers.llamaindex.ai/llamaparse",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -81,22 +82,8 @@
       "summary": "Data-framework specializing in document ingestion, agentic RAG workflows, and structured knowledge indexing."
     },
     {
-      "title": "Model Context Protocol (MCP) Specification",
-      "url": "https://modelcontextprotocol.io",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[MCP]"
-      ],
-      "summary": "Open standard connecting AI applications and agents to external tools, APIs, and data sources."
-    },
-    {
       "title": "PydanticAI Official Documentation",
-      "url": "https://ai.pydantic.dev",
+      "url": "https://pydantic.dev/docs/ai/overview",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -120,6 +107,20 @@
         "[RAG]"
       ],
       "summary": "High-performance Rust vector search engine supporting hybrid dense/sparse queries and payload filtering."
+    },
+    {
+      "title": "modelcontextprotocol.io: MCP Official Documentation",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[MCP]"
+      ],
+      "summary": "Technical documentation and implementation reference for modelcontextprotocol.io: MCP Official Documentation covering Introduction in AI Agents MCP (modelcontextprotocol.io)."
     }
   ]
 }

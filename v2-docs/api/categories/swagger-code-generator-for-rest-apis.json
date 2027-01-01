@@ -4,7 +4,7 @@
   "title": "Swagger / OpenAPI Codegen",
   "dimension": "Developer Ecosystem",
   "url": "https://nubenetes.com/swagger-code-generator-for-rest-apis/",
-  "resource_count": 5,
+  "resource_count": 4,
   "fresh_2025_2026_count": 2,
   "top_tags": [
     "[COMMUNITY-TOOL]",
@@ -36,19 +36,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Swagger.io provides advanced tools for designing, modeling, documenting, and testing RESTful APIs under the OpenAPI specification. It represents the de-facto standard for programmatic contract-first interface engineering."
-    },
-    {
-      "title": "jonnylangefeld.com: Kubernetes: How to View Swagger UI",
-      "url": "https://jonnylangefeld.com/blog/kubernetes-how-to-view-swagger-ui",
-      "year": "2020",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "This tutorial shows how to expose Swagger UI within a Kubernetes environment to dynamically explore and test internal cluster APIs. It covers secure proxying, namespace-level configurations, and JWT token passing."
     },
     {
       "title": "youtube.com: SwaggerHub 101 An Introduction to Getting Started with SwaggerHub",

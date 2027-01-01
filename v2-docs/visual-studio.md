@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Visual Studio Code"
 dimension: "Developer Ecosystem"
-resource_count: 195
-fresh_2025_2026_count: 61
+resource_count: 194
+fresh_2025_2026_count: 62
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/visual-studio.md"
@@ -15,7 +15,7 @@ search:
 # Visual Studio Code
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>195</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>61</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 195 Links ↓</a><a class="v2-intel-v1" href="/v1/visual-studio/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>194</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>62</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 194 Links ↓</a><a class="v2-intel-v1" href="/v1/visual-studio/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -130,18 +130,15 @@ search:
   - **(2021)** [GitFlow 4 Code](https://marketplace.visualstudio.com/items?itemName=GreatMinds.gitflow4code)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An alternative wrapper for GitFlow commands within the Visual Studio Code environment. It automates common tasks such as prefixing branches and formatting merge requests. Best suited for teams maintaining strict GitFlow topologies who want to reduce terminal context-switching.
   - **(2020)** [gitflow by vector-of-bool](https://marketplace.visualstudio.com/items?itemName=vector-of-bool.gitflow)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Integrates the GitFlow branching model into the VS Code status bar. Designed for local branch lifecycle management, it allows developers to execute flow starts and finishes. Live Grounding notes it remains an active community convenience tool, though many teams have migrated to unified trunk-based development or native git extensions.
   - **(2021)** [JirAux (Jira integration)](https://marketplace.visualstudio.com/items?itemName=SemihOnay.jiraux)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A Jira integration extension designed to embed issue tracking directly into VS Code workspaces. It surfaces task lists, changesets, and assignees. This keeps software engineers aligned with project management pipelines without leaving their code canvas.
-### Next-gen IDE
-
-#### Jetbrains
-
-  - **(2024)** [Fleet](https://www.jetbrains.com/fleet)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — JetBrains' polyglot, lightweight development editor designed with a distributed, collaborative architecture. Supports local file editing or remote backend offloading, providing competition to VS Code's remote development extensions.
-  - **(2022)** [softzone.es: Conoce Fleet, el nuevo IDE ultraligero de la mano de JetBrains](https://www.softzone.es/noticias/programas/conoce-fleet-ide-ultraligero-mano-jetbrains)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An early assessment of JetBrains Fleet, detailing its modular UI and hybrid mode. Focuses on the IDE's rapid start times, remote engine execution, and embedded collaboration features.
 ### Release Updates
 
 #### Microsoft
 
   - **(2023)** [April 2023 Release Highlights - Profile Templates](https://www.youtube.com/shorts/ToGRhGvo62k) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/ToGRhGvo62k' data-yt-raw='https://www.youtube.com/shorts/ToGRhGvo62k' data-yt-short='1' data-yt-title='April 2023 Release Highlights - Profile Templates'>▶ Short</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Showcases the release of profile templates, providing predefined setups for Python, Java, Node, and Web developers in VS Code.
   - **(2023)** [VS Code February 2023 Release Highlights (v1.76)](https://www.youtube.com/shorts/hdmaP4ibJ4I) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/hdmaP4ibJ4I' data-yt-raw='https://www.youtube.com/shorts/hdmaP4ibJ4I' data-yt-short='1' data-yt-title='VS Code February 2023 Release Highlights (v1.76)'>▶ Short</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Overview of features added in VS Code v1.76, including improvements to active terminal profiles, visual profile configurations, and keybinding adjustments.
+### Next-gen IDE
+
+  - **(2022)** [softzone.es: Conoce Fleet, el nuevo IDE ultraligero de la mano de JetBrains](https://www.softzone.es/noticias/programas/conoce-fleet-ide-ultraligero-mano-jetbrains)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An early assessment of JetBrains Fleet, detailing its modular UI and hybrid mode. Focuses on the IDE's rapid start times, remote engine execution, and embedded collaboration features.
 ### Operating Systems
 
   - **(2023)** [Linux on Chrome OS, sometimes called Crostini 🌟](https://chromeos.dev/en/linux)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Documentation on Crostini, the native Linux container ecosystem on ChromeOS. Enables execution of heavy developer tooling, full-scale IDEs, compilers, and container runtimes (Docker) on lightweight Chrome hardware.
@@ -226,12 +223,11 @@ search:
   - **(2023)** [File Icon Theme](https://www.youtube.com/shorts/i0V1bHybv5w?si=y42F3QjNFVouu3s8) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/i0V1bHybv5w' data-yt-raw='https://www.youtube.com/shorts/i0V1bHybv5w?si=y42F3QjNFVouu3s8' data-yt-short='1' data-yt-title='File Icon Theme'>▶ Short</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A quick video tutorial showcasing customization of file icon themes in VS Code to enhance visual identification of complex microservice structures and directory components.
   - **(2022)** [dev.to: Video: Visualize the architecture of your Java app, in VS Code, in 2 ¹/₂ minutes](https://dev.to/appmap/video-visualize-the-architecture-of-your-java-app-in-vs-code-in-2-minutes-568j)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An introduction to AppMap for VS Code, illustrating how to automatically record and render execution paths, database queries, and architectural layouts of Java applications in real time.
 
-??? archive "Historical and Legacy References (5 pre-2022 or legacy items)"
+??? archive "Historical and Legacy References (4 pre-2022 or legacy items)"
 
     - **(2021)** [A multi-step tutorial that covers the basics of working with Docker with Visual Studio Code and deploy on Azure](https://learn.microsoft.com/en-us/visualstudio/docker/tutorials/docker-tutorial) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive learning pathway walking developers through building, debugging, and running Dockerized applications inside VS Code, followed by direct container deployment to Azure App Service or Azure Container Apps.
     - **(2021)** [blog.golang.org: Gopls on by default in the VS Code Go extension](https://go.dev/blog/gopls-vscode-go)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Announces the standard integration of Gopls, the official Go language server, into the VS Code Go extension, ensuring native refactoring, precise definition hopping, and autocompletion for Go developers.
     - **(2021)** [serverless-stack.com: How to debug Lambda functions with Visual Studio Code](https://guide.sst.dev/examples/how-to-debug-lambda-functions-with-visual-studio-code.html) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This guide explains how to leverage the SST (Serverless Stack) framework in VS Code to live-debug AWS Lambda functions locally. It enables breakpoints and live state evaluation against real AWS services without redeploying.
-    - **(2018)** [github.blog: VS Code: Now creating pull requests 🌟](https://github.blog/news-insights/product-news/create-pull-requests-in-vscode)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Highlights the native evolution of the GitHub Pull Requests and Issues extension, allowing developers to create, review, comment, and merge pull requests directly within the editor workspace to minimize context switching.
     - **(2015)** [Using Version Control in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official guide detailing VS Code's native source control integration, enabling developers to execute Git workflows directly within the editor. It covers staging, committing, branching, and resolving merge conflicts without switching to an external terminal.
 
 ### AI Assistance
@@ -419,7 +415,7 @@ search:
   - **(2023)** [**Getting Started with Data Wrangler in VS Code**](https://code.visualstudio.com/docs/datascience/data-wrangler) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Curator Insight outlines VS Code's visual data preparation extension. Live Grounding shows that Data Wrangler bridges the visual gap in exploratory data analysis (EDA), generating reproducible Python code in Pandas and Polars dialects directly inside Jupyter environments.
 ## Vscode
 
-  - [VScode run from WSL in Linux: Cannot activate the 'Atlassian for VSCode (Official)' extension because 'git' extension is not loaded](https://github.com/atlassian/atlascode/issues/112) <span class='md-tag md-tag--info'>⭐ 135</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-29'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for VScode run from WSL in Linux: Cannot activate the 'Atlassian for VSCode (Official)' extension because 'git' extension is not loaded covering VSCode in Visual Studio (github.com).
+  - **(2026)** [VScode run from WSL in Linux: Cannot activate the 'Atlassian for VSCode (Official)' extension because 'git' extension is not loaded](https://github.com/atlassian/atlascode/pull/112) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — VScode run from WSL in Linux: Cannot activate the 'Atlassian for VSCode (Official)' extension because 'git' extension is not loaded: Curated technical resource in Visual Studio.
   - [levelup.gitconnected.com: 12 Visual Studio Code Shortcuts That Every Developer Must Know](https://levelup.gitconnected.com/12-visual-studio-code-shortcuts-that-every-developer-must-know-8d6ce5fc3631) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: 12 Visual Studio Code Shortcuts That Every Developer Must Know covering VSCode in Visual Studio (levelup.gitconnected.com).
   - [docker.com: How to Develop Inside a Container Using Visual Studio Code Remote' Containers 🌟](https://www.docker.com/blog/how-to-develop-inside-a-container-using-visual-studio-code-remote-containers)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docker.com: How to Develop Inside a Container Using Visual Studio Code Remote' Containers 🌟 covering VSCode in Visual Studio (docker.com).
 ## CICD (1)
@@ -438,6 +434,9 @@ search:
 ### Configuration As Code
 
   - **(2024)** [Visual Studio Code JCasC-Plugin 🌟](https://marketplace.visualstudio.com/items?itemName=jcasc-developers.jcasc-plugin)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A high-performance developer editor tool designed to provide autocompletion, real-time schema linting, and context-aware validation syntax checks specifically for managing complex Jenkins Configuration as Code declarations.
+## Alternatives
+
+  - **(2026)** [Fleet](https://www.jetbrains.com/air/ides) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Next-generation IDE by JetBrains
 ## Learning Resources
 
   - **(2026)** [devblogs.microsoft.com: Need an Intro to VS Code? Let Tech with Tim Help!](https://devblogs.microsoft.com/python/need-an-intro-to-vs-code-let-tech-with-tim-help) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This introductory tutorial provides developers with a step-by-step onboarding guide to master the VS Code environment, emphasizing performance tuning and shortcut configurations. It simplifies the setup of extension ecosystems, debugging configurations, and integrated terminal sessions. The resource acts as an essential bootstrapper for engineers preparing for complex, cloud-native development.

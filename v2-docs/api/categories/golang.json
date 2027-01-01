@@ -4,17 +4,17 @@
   "title": "Golang",
   "dimension": "Developer Ecosystem",
   "url": "https://nubenetes.com/golang/",
-  "resource_count": 71,
-  "fresh_2025_2026_count": 27,
+  "resource_count": 72,
+  "fresh_2025_2026_count": 29,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
+    "[EMERGING]",
     "[DRP-RESILIENCE]",
-    "[CASE STUDY]",
-    "[EMERGING]"
+    "[CASE STUDY]"
   ],
   "resources": [
     {
@@ -95,6 +95,32 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Demonstrates utilizing Go and client-go libraries to build programmatically driven operations inside Kubernetes clusters. Guides devs through standard CRUD commands to lay foundational blocks for building customized operators."
+    },
+    {
+      "title": "iximiuz.com: How To Call Kubernetes API using Go - Types and Common Machinery",
+      "url": "https://labs.iximiuz.com/blog/kubernetes-api-go-types-and-common-machinery",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "iximiuz.com: How To Call Kubernetes API using Go - Types and Common Machinery: Curated technical resource in Golang."
+    },
+    {
+      "title": "Koa.js",
+      "url": "https://koajs.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "*(Related to web-servers topic)*"
     },
     {
       "title": "github.com/paliimx: Data Structures and Algorithms implementation in Go",
@@ -256,19 +282,6 @@
       "summary": "Comprehensive handbook detailing memory layout, profiling, and concurrency semantics of Go. Features visual diagrams and deep-dives into mechanical sympathy concepts for high-performance engineering."
     },
     {
-      "title": "github.com: golang-cheat-sheet",
-      "url": "https://github.com/a8m/golang-cheat-sheet",
-      "year": "2025",
-      "stars": 0,
-      "gh_stars": 8800,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "A high-density Go reference database. It details Go core syntaxes, standard library definitions, channels, interface rules, and concurrency patterns to accelerate systems-level software development."
-    },
-    {
       "title": "GoogleCloudPlatform/golang-samples: Sample apps and code written for Google' Cloud in the Go programming language.",
       "url": "https://github.com/GoogleCloudPlatform/golang-samples",
       "year": "N/A",
@@ -280,6 +293,19 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Curator Insight outlines a large collection of idiomatic examples for utilizing Google Cloud APIs within Go applications. Live Grounding proves its importance for production engineering teams using services like BigQuery, Cloud Run, and GKE."
+    },
+    {
+      "title": "github.com: golang-cheat-sheet",
+      "url": "https://github.com/a8m/golang-cheat-sheet",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": 8800,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A high-density Go reference database. It details Go core syntaxes, standard library definitions, channels, interface rules, and concurrency patterns to accelerate systems-level software development."
     },
     {
       "title": "kkdai/youtube",
@@ -649,33 +675,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Comparative review evaluating IntelliJ Rust versus VSCode + rust-analyzer. Analyzes memory footprint, compilation speed feedback loops, macro expansion accuracy, and integrated debugger performance."
-    },
-    {
-      "title": "ahmet.im: Building container images in Go",
-      "url": "https://ahmet.im/blog/building-container-images-in-go",
-      "year": "N/A",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "Curator Insight explores programmatically constructing container images inside Go applications without relying on a local Docker daemon. Live Grounding verifies that tools like Google's `go-containerregistry` allow direct manipulation of OCI image layers. This approach is highly relevant for building on-demand container builders or serverless runners."
-    },
-    {
-      "title": "An example of using dynamic client of k8s.io/client-go",
-      "url": "https://ymmt2005.hatenablog.com/entry/2020/04/14/An_example_of_using_dynamic_client_of_k8s.io/client-go",
-      "year": "N/A",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[GUIDE]"
-      ],
-      "summary": "Provides a practical, concrete code blueprint demonstrating how to query Kubernetes resources dynamically without pre-compiled SDK structures. Simplifies integration with custom CRDs."
     }
   ]
 }

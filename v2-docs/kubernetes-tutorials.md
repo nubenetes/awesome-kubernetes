@@ -135,7 +135,7 @@ description: "Top Kubernetes Tutorials resources for 2026, AI-ranked: Build Your
 ## Architectural Foundations
 
   - **(2026)** [itplaybook.org: Kubernetes Deep Dive](https://itplaybook.org/courses/kubernetes-deep-dive/index.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Text course with audio narration in 14 chapters, from cluster architecture and workloads to security, operators, observability and managed Kubernetes. Chapter 1 is free; the rest needs a membership.
-  - [educative.io/courses/the-kubernetes-course: Pods](https://www.educative.io/courses/learn-kubernetes/RMmq5M6Gp8R) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for educative.io/courses/the-kubernetes-course: Pods covering Introduction in Kubernetes Tutorials (educative.io).
+  - [Pods](https://www.educative.io/courses/learn-kubernetes/pods)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Pods in the Kubernetes Tutorials ecosystem (educative.io).
 ## Platform Engineering
 
 ### Kubernetes Gitops and Packaging

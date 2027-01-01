@@ -317,5 +317,5 @@ stringData:
 ---
 💡 **Explore Related:** [CI/CD](./cicd.md) | [GitOps](./gitops.md) | [Flux](./flux.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Ansible](./ansible.md)
 

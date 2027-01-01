@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "AWS Security"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 89
-fresh_2025_2026_count: 19
+resource_count: 88
+fresh_2025_2026_count: 21
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-security.md"
@@ -13,7 +13,7 @@ description: "Top AWS Security resources for 2026, AI-ranked: AWS WAF sample rul
 # AWS Security
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>89</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>19</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 89 Links ↓</a><a class="v2-intel-v1" href="/v1/aws-security/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>88</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>21</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 88 Links ↓</a><a class="v2-intel-v1" href="/v1/aws-security/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -57,11 +57,11 @@ description: "Top AWS Security resources for 2026, AI-ranked: AWS WAF sample rul
     | [How-To Secure A Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) | De Facto Standard | 32k | 2026-09 | CC-BY-SA-4.0 | A highly comprehensive, widely reference-validated repository providing detailed,... |
     | [AWS Vault](https://github.com/99designs/aws-vault) | De Facto Standard | 9k | 2025-12 | MIT | The industry-standard CLI utility for securely storing and accessing AWS credentials in... |
     | [iann0036/iamlive](https://github.com/iann0036/iamlive) | Enterprise-Stable | 3.4k | 2026-04 | MIT | An open-source utility that monitors local AWS CLI or SDK actions via a proxy engine to... |
+    | [Aws Waf Security Automations](https://github.com/aws-solutions/aws-waf-security-automations) | Community-Tool | 922 | 2026-05 | Apache-2.0 | Technical documentation and architectural reference for Aws Waf Security Automations in the... |
     | [AWS WAF sample rules](https://github.com/amazon-archives/aws-waf-sample) | Legacy | 511 | 2020-01 | MIT-0 | A historical repository containing sample AWS WAF rule sets and templates. Note: This... |
     | [awslabs/terraform-iam-policy-validator](https://github.com/awslabs/terraform-iam-policy-validator) | De Facto Standard | 347 | 2025-06 | MIT-0 | A command-line tool designed to parse Terraform plans and validate IAM policies against AWS... |
     | [github.com/aws-samples: Service Control Policy examples](https://github.com/aws-samples/service-control-policy-examples) | Community-Tool | 305 | 2026-06 | MIT-0 | A curated directory of structural AWS Service Control Policies (SCPs) utilized within AWS... |
     | [github.com/aws-samples: Visualize AWS IAM Access Analyzer Policy Validation' Findings](https://github.com/aws-samples/visualize-iam-access-analyzer-policy-validation-findings) | De Facto Standard | 21 | 2023-02 | MIT-0 | A reference implementation that automates the visualization of AWS IAM Access Analyzer... |
-    | [willdady/cdk-iam-credentials-rotator: IAM Credentials Rotator](https://github.com/willdady/cdk-iam-credentials-rotator) | De Facto Standard | 17 | 2022-08 | Apache-2.0 | An AWS CDK construct designed to automatically rotate IAM credentials using AWS Lambda.... |
 
 <div id="curated-resources" class="v2-resources-start"></div>
 
@@ -177,6 +177,13 @@ description: "Top AWS Security resources for 2026, AI-ranked: AWS WAF sample rul
 ## Cloud Providers
 
   - **(2026)** [**AWS Continuum for code vulnerabilities is now generally available**](https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[CI-CD]</span> <span class='md-tag md-tag--primary'>[DEVSECOPS]</span> <span class='md-tag v2-tag-hidden' hidden>[SECURITY-SCANNING]</span> <span class='md-tag v2-tag-hidden' hidden>[VULNERABILITY-MANAGEMENT]</span> — Curator Insight: Integrating vulnerability scanning directly into the developer workflow is critical for DevSecOps maturity. Live Grounding: AWS Continuum transitions to General Availability, providing automated, continuous code vulnerability analysis natively within the AWS ecosystem. This service reduces mean time to remediation (MTTR) by shifting security left without requiring third-party tooling integration.
+## CICD
+
+  - **(2026)** [awsiam.info: AWS IAM Search](https://awsiam.info) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — awsiam.info: AWS IAM Search: Curated technical resource in AWS Security.
+  - [netflixtechblog.com: ConsoleMe: A Central Control Plane for AWS Permissions and Access](https://netflixtechblog.com/consoleme-a-central-control-plane-for-aws-permissions-and-access-fd09afdd60a8) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for netflixtechblog.com: ConsoleMe: A Central Control Plane for AWS Permissions and Access covering CICD Security in AWS Security (netflixtechblog.com).
+  - [AWS Identity and Access Management (IAM) best practices in 2016](https://aws.amazon.com/blogs/security/adhere-to-iam-best-practices-in-2016)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWS Identity and Access Management (IAM) best practices in 2016 covering CICD Security in AWS Security (aws.amazon.com).
+  - [How to Record and Govern Your IAM Resource Configurations Using AWS Config](https://aws.amazon.com/blogs/security/how-to-record-and-govern-your-iam-resource-configurations-using-aws-config)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for How to Record and Govern Your IAM Resource Configurations Using AWS Config covering CICD Security in AWS Security (aws.amazon.com).
+  - [How to Use SAML to Automatically Direct Federated Users to a Specific AWS Management Console Page](https://aws.amazon.com/blogs/security/how-to-use-saml-to-automatically-direct-federated-users-to-a-specific-aws-management-console-page)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for How to Use SAML to Automatically Direct Federated Users to a Specific AWS Management Console Page covering CICD Security in AWS Security (aws.amazon.com).
 ## Introduction
 
   - [AWS Security Blog](https://aws.amazon.com/blogs/security) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWS Security Blog covering Introduction in AWS Security (aws.amazon.com).
@@ -184,11 +191,8 @@ description: "Top AWS Security resources for 2026, AI-ranked: AWS WAF sample rul
   - [medium.parttimepolymath.net: No more AWS Access Keys?](https://medium.parttimepolymath.net/no-more-aws-access-keys-13a3c3f2337a) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for medium.parttimepolymath.net: No more AWS Access Keys? covering Introduction in AWS Security (medium.parttimepolymath.net).
   - [Amazon s2n: AWS’s new Open Source implementation of the SSL/TLS network encryption protocols](https://aws.amazon.com/blogs/security/automated-reasoning-and-amazon-s2n)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Amazon s2n: AWS’s new Open Source implementation of the SSL/TLS network encryption protocols covering Introduction in AWS Security (aws.amazon.com).
   - [Announcing Industry Best Practices for Securing AWS Resources](https://aws.amazon.com/blogs/security/announcing-industry-best-practices-for-securing-aws-resources)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Announcing Industry Best Practices for Securing AWS Resources covering Introduction in AWS Security (aws.amazon.com).
-  - [AWS Security Blog: In Case You Missed These: AWS Security Blog Posts from June, July, and August 2016](https://aws.amazon.com/blogs/security/in-case-you-missed-these-aws-security-blog-posts-from-june-july-and-august)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWS Security Blog: In Case You Missed These: AWS Security Blog Posts from June, July, and August 2016 covering Introduction in AWS Security (aws.amazon.com).
   - [dzone: Removing the Bastion Host and Improving the Security in AWS](https://dzone.com/articles/removing-the-bastion-host-and-improving-the-securi)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Removing the Bastion Host and Improving the Security in AWS covering Introduction in AWS Security (dzone.com).
   - [How to Restrict Amazon S3 Bucket Access to a Specific IAM Role](https://aws.amazon.com/blogs/security/how-to-restrict-amazon-s3-bucket-access-to-a-specific-iam-role)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for How to Restrict Amazon S3 Bucket Access to a Specific IAM Role covering Introduction in AWS Security (aws.amazon.com).
-  - [The Most Popular AWS Security Blog Posts in 2015](https://aws.amazon.com/blogs/security/the-most-popular-aws-security-blog-posts-in-2015)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for The Most Popular AWS Security Blog Posts in 2015 covering Introduction in AWS Security (aws.amazon.com).
-  - [The Most Viewed AWS Security Blog Posts so Far in 2016](https://aws.amazon.com/blogs/security/the-most-viewed-aws-security-blog-posts-so-far-in-2016)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for The Most Viewed AWS Security Blog Posts so Far in 2016 covering Introduction in AWS Security (aws.amazon.com).
   - [Tutorial: Configure Apache Web Server on Amazon Linux to use SSL/TLS](https://docs.aws.amazon.com/linux/al2/ug/SSL-on-amazon-linux-2.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Tutorial: Configure Apache Web Server on Amazon Linux to use SSL/TLS covering Introduction in AWS Security (docs.aws.amazon.com).
   - [Updated Whitepaper Available: AWS Best Practices for DDoS Resiliency](https://aws.amazon.com/blogs/security/updated-whitepaper-available-aws-best-practices-for-ddos-resiliency)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Updated Whitepaper Available: AWS Best Practices for DDoS Resiliency covering Introduction in AWS Security (aws.amazon.com).
 ## AWS WAF Web Application Firewall
@@ -208,12 +212,6 @@ description: "Top AWS Security resources for 2026, AI-ranked: AWS WAF sample rul
 ## AWS Security Scanners
 
   - **(2026)** [AWS Weekly Roundup: AWS Builder Center at 1 year, Network Scanning in Security Hub, Loom for AWS, and more (July 13, 2026)](https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-builder-center-at-one-year-network-scanning-in-security-hub-loom-for-aws-and-more-july-13-2026) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWS Weekly Roundup: AWS Builder Center at 1 year, Network Scanning in Security Hub, Loom for AWS, and more (July 13, 2026) covering AWS Security Scanners in AWS Security (aws.amazon.com).
-## CICD
-
-  - [netflixtechblog.com: ConsoleMe: A Central Control Plane for AWS Permissions and Access](https://netflixtechblog.com/consoleme-a-central-control-plane-for-aws-permissions-and-access-fd09afdd60a8) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for netflixtechblog.com: ConsoleMe: A Central Control Plane for AWS Permissions and Access covering CICD Security in AWS Security (netflixtechblog.com).
-  - [AWS Identity and Access Management (IAM) best practices in 2016](https://aws.amazon.com/blogs/security/adhere-to-iam-best-practices-in-2016)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWS Identity and Access Management (IAM) best practices in 2016 covering CICD Security in AWS Security (aws.amazon.com).
-  - [How to Record and Govern Your IAM Resource Configurations Using AWS Config](https://aws.amazon.com/blogs/security/how-to-record-and-govern-your-iam-resource-configurations-using-aws-config)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for How to Record and Govern Your IAM Resource Configurations Using AWS Config covering CICD Security in AWS Security (aws.amazon.com).
-  - [How to Use SAML to Automatically Direct Federated Users to a Specific AWS Management Console Page](https://aws.amazon.com/blogs/security/how-to-use-saml-to-automatically-direct-federated-users-to-a-specific-aws-management-console-page)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for How to Use SAML to Automatically Direct Federated Users to a Specific AWS Management Console Page covering CICD Security in AWS Security (aws.amazon.com).
 ## AWS (1)
 
 ### Multi-account Setup
@@ -240,6 +238,9 @@ description: "Top AWS Security resources for 2026, AI-ranked: AWS WAF sample rul
 ## Security and Governance
 
   - **(2022)** [Deploying to Azure: Secure Your GitHub Workflow with OIDC](https://thomasthornton.cloud/deploying-to-azure-secure-your-github-workflow-with-oidc)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes the mechanism of securing deployment pipelines on Azure by leveraging GitHub Actions with OIDC federation. This setup eliminates credential rotation burdens and prevents high-privilege credential leakage. The article guides developers through creating federated credentials in Azure AD and configuring GitHub workflows for passwordless authentication.
+## General Reference
+
+  - [Aws Waf Security Automations](https://github.com/aws-solutions/aws-waf-security-automations) <span class='md-tag md-tag--info'>⭐ 922</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-05-19'>🟢 2026-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Aws Waf Security Automations in the AWS Security ecosystem (github.com).
 
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)

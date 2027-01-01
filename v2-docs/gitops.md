@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "GitOps"
 dimension: "Engineering Pipeline"
-resource_count: 123
-fresh_2025_2026_count: 18
+resource_count: 122
+fresh_2025_2026_count: 20
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/gitops.md"
@@ -15,7 +15,7 @@ search:
 # GitOps
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>123</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>18</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-gitops-secrets-management-compared-eso-vs-sealed-secrets-vs-sops-vs-secrets-store-csi">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 123 Links ↓</a><a class="v2-intel-v1" href="/v1/gitops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>122</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>20</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-gitops-secrets-management-compared-eso-vs-sealed-secrets-vs-sops-vs-secrets-store-csi">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 122 Links ↓</a><a class="v2-intel-v1" href="/v1/gitops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLYbmzkhLGOtI">ArgoCD &amp; GitOps Automation</a> · <a href="https://www.youtube.com/playlist?list=PLMiMCcgzkPpw">Jenkins Pure GitOps</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -324,7 +324,6 @@ spec:
   - **(2022)** [containerjournal.com: Best of 2022: GitOps: The Missing Link for CI/CD for Kubernetes](https://cloudnativenow.com/features/gitops-the-missing-link-for-ci-cd-for-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines how GitOps acts as the crucial architectural integration layer in modern Kubernetes CI/CD models. Bridges continuous code integration with cluster-native continuous deployment, resolving long-standing configuration drift dilemmas.
   - **(2022)** [containerjournal.com: GitOps Workflows Expanding Beyond Kubernetes Clusters](https://cloudnativenow.com/features/gitops-workflows-expanding-beyond-kubernetes-clusters) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explains how the GitOps operational paradigm is expanding past native Kubernetes clusters to govern external infrastructure. Showcases utilizing operators like Crossplane to declarative sync public cloud databases, networks, and SaaS services.
   - **(2022)** [developers.redhat.com: GitOps Cookbook: Kubernetes automation in practice](https://developers.redhat.com/articles/2022/12/20/gitops-cookbook-kubernetes-automation-practice)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A practical cookbook demonstrating real-world automation recipes for Red Hat OpenShift and vanilla Kubernetes. Emphasizes declarative setup patterns using ArgoCD, helm-based packages, and Kustomize patches for microservice deployments.
-  - **(2022)** [github.blog: Applying GitOps principles to your operations](https://github.blog/enterprise-software/devops/applying-gitops-principles-to-your-operations)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Presents GitHub's operational guidelines for implementing GitOps patterns at scale. Outlines secure repository structures, developer pull-request approval schemas, and automated audit structures for enterprise environments.
   - **(2022)** [hackernoon.com: What Is GitOps And Why Is It (Almost) Useless? Part 1](https://hackernoon.com/what-is-gitops-and-why-it-is-almost-useless-part-1) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A counter-perspective assessing structural drawbacks, complexity overheads, and potential friction introduced by early-stage GitOps patterns. Explores branch management overheads and reconciliation loop limitations in non-standard enterprise deployments.
   - **(2022)** [thenewstack.io: GitOps as an Evolution of Kubernetes](https://thenewstack.io/gitops-as-an-evolution-of-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Traces the structural evolution of continuous delivery. Evaluates how traditional imperative deployment systems naturally paved the way for declarative, Kubernetes-native GitOps reconciliation engines as systems grew in complexity.
   - **(2022)** [thenewstack.io: KubeCon: 14,000 More Engineers Have Their GitOps Basics Down](https://thenewstack.io/kubecon-14000-more-engineers-have-their-gitops-basics-down)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Reflects on the massive normalization of GitOps standards across CNCF landscapes, documenting the maturation of operators like ArgoCD and FluxCD into standard enterprise building blocks for large-scale container platform architectures.
@@ -346,10 +345,7 @@ spec:
 
 ### Package Management
 
-#### Glasskube
-
   - **(2024)** [==github.com/glasskube/glasskube==](https://github.com/glasskube/glasskube) <span class='md-tag md-tag--info'>⭐ 3.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-14'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — The official open-source repository for Glasskube, a next-generation package manager for Kubernetes written in Go. Glasskube simplifies package discovery, automated lifecycle updates, and dependency mapping through structured Custom Resource Definitions (CRDs) and robust validation.
-  - **(2024)** [glasskube.dev 🌟](https://glasskube.dev) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Glasskube.dev represents the homepage and core operational documentation hub for Glasskube, a modern enterprise-grade package manager for Kubernetes. Designed to eliminate Helm syntax overhead, it provides an intuitive visual UI and CLI setup for streamlining complex cluster component lifecycles.
 ### Openshift
 
 #### CICD
@@ -465,9 +461,6 @@ spec:
   - [kumomind.medium.com: Should I consider the GitOps methodology?](https://madokai.medium.com/should-i-consider-the-gitops-methodology-f49e042b8c22) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for kumomind.medium.com: Should I consider the GitOps methodology? covering Introduction in Gitops (madokai.medium.com).
   - [msrishty.medium.com: Traditional CI-CD vs gitops 🌟](https://blog.devops.dev/traditional-ci-cd-vs-gitops-e835728642fb) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for msrishty.medium.com: Traditional CI-CD vs gitops 🌟 covering Introduction in Gitops (blog.devops.dev).
   - [Dzone: 3 Steps to Developing a Successful GitOps Model](https://dzone.com/articles/3-steps-to-developing-a-successful-gitops-model)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: 3 Steps to Developing a Successful GitOps Model covering Introduction in Gitops (dzone.com).
-### Gitops Tools
-
-  - [searchitoperations.techtarget.com: GitOps pros grapple with Kubernetes configuration management. GitOps users seek ideal Kubernetes config tool 🌟](https://www.techtarget.com/it-infrastructure/news/252492459/GitOps-pros-grapple-with-Kubernetes-configuration-management) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for searchitoperations.techtarget.com: GitOps pros grapple with Kubernetes configuration management. GitOps users seek ideal Kubernetes config tool 🌟 covering GitOps Tools in Gitops (techtarget.com).
 ## Infrastructure
 
 ### Kubernetes Distributions
@@ -476,6 +469,12 @@ spec:
 ### Hybrid Cloud
 
   - **(2021)** [Kubernetes GitOps with Azure Arc and Charmed Kubernetes](https://canonical.com/blog/gitops-with-azure-arc-and-charmed-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A technical case study showcasing hybrid cloud management by linking Canonical's Charmed Kubernetes clusters with Microsoft Azure Arc. It details how Azure Arc acts as an overlay management plane, allowing administrators to push unified GitOps policies, access controls, and application resources to on-premises Charmed clusters.
+## Gitops Tools
+
+  - **(2026)** [searchitoperations.techtarget.com: GitOps pros grapple with Kubernetes configuration management. GitOps users seek ideal Kubernetes config tool 🌟](https://www.techtarget.com/news/GitOps-pros-grapple-with-Kubernetes-configuration-management/863267) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Configuration management challenges GitOps early adopters, especially at large enterprises with millions of lines of Kubernetes YAML to manage. Ultimately, the industry hasn't found an ideal approach to Kubernetes configuration management, especially for GitOps.
+## Glasskube Package Manager For Kubernetes
+
+  - **(2026)** [glasskube.dev 🌟](https://glasskube.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — glasskube.dev 🌟: Curated technical resource in GitOps.
 ## Architecture
 
 ### Critique
@@ -503,20 +502,6 @@ spec:
 ### Scale
 
   - **(2021)** [thenewstack.io: A Look at GitOps for the Modern Enterprise 🌟](https://thenewstack.io/a-look-at-gitops-for-the-modern-enterprise)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Details how legacy enterprises transition away from ticket-based provisioning models to automated GitOps. Evaluates organizational structures, change management compliance, and multi-tenant isolation within Kubernetes.
-## Methodology
-
-### Core Principles
-
-  - **(2020)** [braindose.blog: 4 Key Characteristics for a Successful GitOps Implementation](https://braindose.blog/2020/03/18/4-key-characteristics-of-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Identifies the foundational pillars of successful GitOps: declarative configurations, a single source of truth in Git, automated state reconciliation, and software agents for drift detection. It provides architectural blueprints for structuring Git-based change management processes.
-### Developer Platforms
-
-  - **(2021)** [shipa.io: GitOps meets AppOps](https://shipa.io/gitops-meets-appops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Evaluates how AppOps layers complement GitOps by shielding developers from Kubernetes YAML complexities. Highlights platform engineering concepts, allowing devs to focus on app metadata while the platform manages lower-level configurations.
-### Maturity Model
-
-  - **(2021)** [containerjournal.com: The 4 Levels of GitOps Maturity](https://cloudnativenow.com/features/the-4-levels-of-gitops-maturity)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Unpacks the levels of organizational GitOps proficiency, outlining the path from basic declarative definitions (Level 1) to fully automated drift correction, validation, and multi-tenant fleet operations (Level 4).
-### Repository Design
-
-  - **(2021)** [octopus.com: How to structure your Git repository for DevOps automation](https://octopus.com/blog/devops-automation-repo-design) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly technical deep-dive into branching strategies, mono-repo vs. multi-repo patterns, and directory structures ideal for secure continuous delivery. Evaluates how repository segregation prevents configuration drift and minimizes blast radiuses.
 ## Introduction (1)
 
 ### Spanish Resources
@@ -528,6 +513,17 @@ spec:
 ### Visual Guides
 
   - **(2021)** [redhat.com: An illustrated guide to GitOps](https://www.redhat.com/en/blog/illustrated-guide-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Offers a highly visual explanation of GitOps core loops (Git -> CI -> Container Registry -> CD Operator -> Cluster). Simplifies complex state synchronization mechanics for developers new to cloud-native delivery pipelines.
+## Methodology
+
+### Core Principles
+
+  - **(2020)** [braindose.blog: 4 Key Characteristics for a Successful GitOps Implementation](https://braindose.blog/2020/03/18/4-key-characteristics-of-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Identifies the foundational pillars of successful GitOps: declarative configurations, a single source of truth in Git, automated state reconciliation, and software agents for drift detection. It provides architectural blueprints for structuring Git-based change management processes.
+### Maturity Model
+
+  - **(2021)** [containerjournal.com: The 4 Levels of GitOps Maturity](https://cloudnativenow.com/features/the-4-levels-of-gitops-maturity)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Unpacks the levels of organizational GitOps proficiency, outlining the path from basic declarative definitions (Level 1) to fully automated drift correction, validation, and multi-tenant fleet operations (Level 4).
+### Repository Design
+
+  - **(2021)** [octopus.com: How to structure your Git repository for DevOps automation](https://octopus.com/blog/devops-automation-repo-design) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly technical deep-dive into branching strategies, mono-repo vs. multi-repo patterns, and directory structures ideal for secure continuous delivery. Evaluates how repository segregation prevents configuration drift and minimizes blast radiuses.
 ## Implementation
 
   - **(2021)** [developer.ibm.com: GitOps: Best practices for the real world](https://developer.ibm.com/blogs/gitops-best-practices-for-the-real-world)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — IBM-curated best practices compiling concrete strategies for secure secrets integration, dynamic configuration templating (using Kustomize), rollbacks, and managing complex hybrid cloud-native infrastructure pipelines.
@@ -574,6 +570,9 @@ spec:
 ## Community
 
   - **(2021)** [openshift.com: Our Favorite Things from GitOps Con at KubeCon EU 🌟](https://www.redhat.com/en/blog/our-favorite-things-from-gitops-con-at-kubecon-eu)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Summarizes breakthroughs from GitOpsCon EU, highlighting enterprise adoption trends, the formalization of GitOps principles by the CNCF GitOps Working Group, and real-world implementations using Red Hat OpenShift GitOps (Argo CD integration).
+## Data Management
+
+  - **(2022)** [portworx.com: Automating Kubernetes Data Management with GitOps & AutoPilot](https://portworx.com/blog/automating-kubernetes-data-management-with-gitops-autopilot) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explores Portworx Autopilot functionality in orchestrating automated volume capacity expansion and lifecycle data management using declarative GitOps models. Details how platform operators can automate storage provisioning dynamically based on real-time traffic demand, avoiding manual resizing overheads.
 ## Developer Experience
 
   - **(2021)** [developers.redhat.com: Why should developers care about GitOps?](https://developers.redhat.com/blog/2021/05/13/why-should-developers-care-about-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on developer velocity under the GitOps paradigm. Explains how native Git commands replace direct kubectl interactions, accelerating shipping speed, reducing cognitive load, and improving MTTR during outages through simple git reverts.

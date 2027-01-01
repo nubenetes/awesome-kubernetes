@@ -4,15 +4,15 @@
   "title": "Kubernetes Alternatives",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubernetes-alternatives/",
-  "resource_count": 39,
-  "fresh_2025_2026_count": 10,
+  "resource_count": 40,
+  "fresh_2025_2026_count": 13,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
+    "[EMERGING]",
     "[LEGACY]",
     "[ENTERPRISE-STABLE]",
-    "[LLM]",
-    "[SOVEREIGN-EU]"
+    "[LLM]"
   ],
   "resources": [
     {
@@ -95,18 +95,43 @@
       "summary": "Offers a pragmatic architectural counter-argument to automatic Kubernetes adoption. Evaluates alternatives such as managed serverless containers (ECS, Cloud Run) and PaaS solutions, analyzing whether the infrastructure scale justifies K8s operational complexity and platform engineering overhead."
     },
     {
-      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
-      "url": "https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget",
-      "year": "N/A",
-      "stars": 1,
+      "title": "cloudsavvyit.com: What is Docker Swarm Mode and When Should You Use It?",
+      "url": "https://www.howtogeek.com/devops/what-is-docker-swarm-mode-and-when-should-you-use-it",
+      "year": "2026",
+      "stars": 3,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
-        "[SOVEREIGN-EU]"
+        "[EMERGING]"
       ],
-      "summary": "Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com)."
+      "summary": "cloudsavvyit.com: What is Docker Swarm Mode and When Should You Use It?: Curated technical resource in Kubernetes Alternatives."
+    },
+    {
+      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
+      "url": "https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary 1](https://devops.com/google-dora-report-shows-modest-devops-gains) - [dzone: summary 2](https://dzone.com/articles/googles-state-of-devops-2021-report-what-sres-need)"
+    },
+    {
+      "title": "techtarget.com: Amazon ECS vs. Kubernetes: Which should you use on AWS?",
+      "url": "https://www.techtarget.com/news/Amazon-ECS-vs-Kubernetes-Which-should-you-use-on-AWS/859294",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "How can you approach container orchestration on AWS? Learn the basics about ECS, EKS, DIY Kubernetes and Fargate before you choose an application architecture for your workloads."
     },
     {
       "title": "Kubernetes vs Docker Swarm: A Comprehensive Comparison",
@@ -120,19 +145,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for Kubernetes vs Docker Swarm: A Comprehensive Comparison covering Docker Swarm in Kubernetes Alternatives (hackernoon.com)."
-    },
-    {
-      "title": "techtarget.com: Amazon ECS vs. Kubernetes: Which should you use on AWS?",
-      "url": "https://www.techtarget.com/it-infrastructure/answer/Amazon-ECS-vs-Kubernetes-Which-should-you-use-on-AWS",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for techtarget.com: Amazon ECS vs. Kubernetes: Which should you use on AWS? covering Amazon ECS in Kubernetes Alternatives (techtarget.com)."
     },
     {
       "title": "coolify.io",

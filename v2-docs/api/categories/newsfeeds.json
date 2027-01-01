@@ -4,36 +4,19 @@
   "title": "Newsfeeds",
   "dimension": "Career & Industry",
   "url": "https://nubenetes.com/newsfeeds/",
-  "resource_count": 31,
-  "fresh_2025_2026_count": 4,
+  "resource_count": 30,
+  "fresh_2025_2026_count": 3,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[EMERGING]",
-    "[ENTERPRISE-STABLE]",
     "[AGENTIC-READINESS]",
-    "[AI-ASSISTANCE]",
     "[AI-ECOSYSTEM]",
     "[CYBERSECURITY]",
-    "[DEVELOPER-PRODUCTIVITY]"
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[LEGACY]"
   ],
   "resources": [
-    {
-      "title": "Octoverse 2026: Commits and Pushes Reach New Highs as Developers Build With Agents",
-      "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents",
-      "year": "2026",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[AI-ASSISTANCE]",
-        "[DEVELOPER-PRODUCTIVITY]",
-        "[ENTERPRISE-STABLE]",
-        "[STATISTICS]",
-        "[STRATEGY]"
-      ],
-      "summary": "The 2026 GitHub Octoverse report delivers essential macro-level telemetry on the systemic integration of AI coding agents across global software engineering workflows. Curator Insight: While not a deployable Kubernetes asset, this data serves as a foundational strategic resource for platform architects evaluating the ROI and structural impact of agentic workflows on enterprise CI/CD pipelines. Live Grounding indicates a verifiable industry-wide shift where record-breaking commit volumes are directly correlated with native AI-assistance, fundamentally altering baseline expectations for developer velocity and infrastructure-as-code scale."
-    },
     {
       "title": "September 2026 AI Updates",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026",
@@ -54,7 +37,7 @@
     },
     {
       "title": "Developer policy update: Transparency, state policy, and what’s ahead",
-      "url": "https://github.blog/news-insights/policy-news-and-insights/developer-policy-update-transparency-state-policy-and-whats-ahead",
+      "url": "https://blog.github.com/news-insights/policy-news-and-insights/developer-policy-update-transparency-state-policy-and-whats-ahead",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -66,8 +49,8 @@
       "summary": "Explore GitHub’s latest transparency data and learn more about policy updates affecting developers and open source."
     },
     {
-      "title": "Your guide to GitHub Universe 2026 is here: The schedule just launched!",
-      "url": "https://github.blog/news-insights/company-news/your-guide-to-github-universe-2026-is-here-the-schedule-just-launched",
+      "title": "Octoverse 2026: Commits and Pushes Reach New Highs as Developers Build With Agents",
+      "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -76,7 +59,7 @@
       "tags": [
         "[EMERGING]"
       ],
-      "summary": "The official session catalog and schedule release for GitHub Universe 2026."
+      "summary": "The 2026 Octoverse report demonstrates record-breaking platform growth and the systemic impact of AI coding agents across global software engineering."
     },
     {
       "title": "AWS Forums",

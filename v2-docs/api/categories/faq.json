@@ -4,7 +4,7 @@
   "title": "FAQ",
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/faq/",
-  "resource_count": 22,
+  "resource_count": 21,
   "fresh_2025_2026_count": 0,
   "top_tags": [
     "[COMMUNITY-TOOL]",
@@ -246,19 +246,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Architecting microservices requires planning for inevitable network, hardware, and downstream dependency failures. This analysis outlines essential resiliency patterns, such as circuit breakers, retries with exponential backoff, and graceful degradation strategies. Implementing these patterns prevents cascading failures and maintains systemic availability under high-load or degraded operational states."
-    },
-    {
-      "title": "shekhargulati.com: Service Discovery for Modern Distributed Applications",
-      "url": "https://shekhargulati.com/2018/08/01/week-1-service-discovery-for-modern-distributed-applications",
-      "year": "2018",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An educational deep dive exploring service registry and dynamic service discovery mechanisms in distributed environments. It contrasts client-side discovery models (e.g., Netflix Eureka) with server-side proxy models (e.g., Kubernetes DNS and Envoy proxying), explaining how network addressing abstraction ensures decoupled, resilient microservices routing."
     },
     {
       "title": "dzone: 10 Commandments of Microservice Decomposition 🌟",

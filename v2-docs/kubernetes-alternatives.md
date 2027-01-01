@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Alternatives"
 dimension: "The Container Stack"
-resource_count: 39
-fresh_2025_2026_count: 10
+resource_count: 40
+fresh_2025_2026_count: 13
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-alternatives.md"
@@ -13,7 +13,7 @@ description: "Top Kubernetes Alternatives resources for 2026, AI-ranked: dreamla
 # Kubernetes Alternatives
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>39</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>10</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 39 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-alternatives/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>40</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>13</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 40 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-alternatives/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -134,24 +134,25 @@ description: "Top Kubernetes Alternatives resources for 2026, AI-ranked: dreamla
 
   - **(2026)** [coolify.io](https://coolify.io)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An open-source, self-hosted Heroku and Netlify alternative. It automates container deployments for major runtimes and databases, operating smoothly on simple VPS instances without cluster orchestration.
   - **(2021)** [towardsdatascience.com: Heroku + Docker in 10 Minutes](https://towardsdatascience.com/heroku-docker-in-10-minutes-f4329c4fd72f)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A deployment guide detailing how to host containerized applications on Heroku using the Docker runtime. Shows a frictionless path to hosting containers without any complex infrastructure layers.
+## Docker Swarm (1)
+
+  - **(2026)** [cloudsavvyit.com: What is Docker Swarm Mode and When Should You Use It?](https://www.howtogeek.com/devops/what-is-docker-swarm-mode-and-when-should-you-use-it) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — cloudsavvyit.com: What is Docker Swarm Mode and When Should You Use It?: Curated technical resource in Kubernetes Alternatives.
+  - [Kubernetes vs Docker Swarm: A Comprehensive Comparison](https://hackernoon.com/kubernetes-vs-docker-swarm-a-comprehensive-comparison-73058543771e) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Kubernetes vs Docker Swarm: A Comprehensive Comparison covering Docker Swarm in Kubernetes Alternatives (hackernoon.com).
+## Amazon ECS
+
+  - **(2026)** [techtarget.com: Amazon ECS vs. Kubernetes: Which should you use on AWS?](https://www.techtarget.com/news/Amazon-ECS-vs-Kubernetes-Which-should-you-use-on-AWS/859294) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — How can you approach container orchestration on AWS? Learn the basics about ECS, EKS, DIY Kubernetes and Fargate before you choose an application architecture for your workloads.
 ## Infrastructure
 
   - **(2026)** [Portainer 🌟](https://www.portainer.io)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Portainer is a leading container management platform designed to simplify Docker, Kubernetes, and Azure ACI environments through an intuitive web interface. It allows platform administrators to easily deploy stacks, monitor real-time resources, manage networks/volumes, and control user access (RBAC). In 2026, it serves as a robust bridging portal between command-line container engines and full-scale orchestration management.
-## Amazon ECS
+## Platform and Site Reliability
 
-  - [techtarget.com: Amazon ECS vs. Kubernetes: Which should you use on AWS?](https://www.techtarget.com/it-infrastructure/answer/Amazon-ECS-vs-Kubernetes-Which-should-you-use-on-AWS) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for techtarget.com: Amazon ECS vs. Kubernetes: Which should you use on AWS? covering Amazon ECS in Kubernetes Alternatives (techtarget.com).
-## Docker Swarm (1)
-
-  - [Kubernetes vs Docker Swarm: A Comprehensive Comparison](https://hackernoon.com/kubernetes-vs-docker-swarm-a-comprehensive-comparison-73058543771e) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Kubernetes vs Docker Swarm: A Comprehensive Comparison covering Docker Swarm in Kubernetes Alternatives (hackernoon.com).
+  - **(2026)** [itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps](https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary 1](https://devops.com/google-dora-report-shows-modest-devops-gains) - [dzone: summary 2](https://dzone.com/articles/googles-state-of-devops-2021-report-what-sres-need)
 ## Infrastructure As Code
 
   - **(2022)** [galaxy.ansible.com: Docker Ansible Role](https://galaxy.ansible.com/atosatto/docker-swarm)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An automation playbook for deploying secure Docker Swarm setups via Ansible. Highly useful for configuring Swarm managers and multi-tier network nodes programmatically.
-## Platform and Site Reliability
-
-  - [itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps](https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com).
 
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Serverless](./serverless.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
+🔗 **See Also:** [Open-Source Agentic AI Stack](./agentic-ai-stack.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 

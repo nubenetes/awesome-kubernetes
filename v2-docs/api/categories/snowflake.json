@@ -48,21 +48,6 @@
       "summary": "Authoritative reference for implementing modular SQL analytics models, automated data-quality tests, CI slim-builds, and semantic documentation on top of Snowflake Virtual Warehouses and Dynamic Tables."
     },
     {
-      "title": "Snowflake CLI (`snow`) CI/CD, Git and SPCS Automation Guide",
-      "url": "https://docs.snowflake.com/en/developer-guide/snowflake-cli/index",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]",
-        "[DOCUMENTATION]",
-        "[LAKEHOUSE]"
-      ],
-      "summary": "Official documentation for the `snow` CLI covering headless CI/CD authentication (RSA key-pair/OIDC), SPCS container image builds and service deployments, Snowflake Native Apps, Snowpark functions, and automated Zero-Copy Clone PR previews."
-    },
-    {
       "title": "Snowflake Cortex AISQL Search and Analyst",
       "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql",
       "year": "2026",
@@ -216,6 +201,19 @@
         "[LAKEHOUSE]"
       ],
       "summary": "Lightweight Python-based Database DevOps tool (`Apache-2.0`) implementing versioned and repeatable SQL migrations (`V1.1__*.sql`, `R__*.sql`) with Jinja templating for Snowflake CI/CD pipelines alongside Liquibase and Flyway."
+    },
+    {
+      "title": "Snowflake CLI (`snow`) CI/CD, Git and SPCS Automation Guide",
+      "url": "https://docs.snowflake.com/en/developer-guide/snowflake-cli",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official documentation for the `snow` CLI covering headless CI/CD authentication (RSA key-pair/OIDC), SPCS container image builds and service deployments, Snowflake Native Apps, Snowpark functions, and automated Zero-Copy Clone PR previews."
     },
     {
       "title": "Apache Polaris (Incubating)",

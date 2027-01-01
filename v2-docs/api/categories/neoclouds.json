@@ -4,8 +4,8 @@
   "title": "Neoclouds Overview, Sovereign Overlap & TCO",
   "dimension": "Neoclouds & GPU AI Clouds",
   "url": "https://nubenetes.com/neoclouds/",
-  "resource_count": 24,
-  "fresh_2025_2026_count": 24,
+  "resource_count": 23,
+  "fresh_2025_2026_count": 23,
   "top_tags": [
     "[EMERGING]",
     "[GPU]",
@@ -152,7 +152,7 @@
     },
     {
       "title": "Crusoe Cloud: Clean-Energy AI Infrastructure",
-      "url": "https://crusoe.ai",
+      "url": "https://www.crusoe.ai",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -180,7 +180,7 @@
     },
     {
       "title": "Lambda Cloud and 1-Click Clusters",
-      "url": "https://lambda.ai",
+      "url": "https://lambda.com",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -254,22 +254,6 @@
       "summary": "European-headquartered AI hyperscaler operating massive InfiniBand-interconnected NVIDIA H100, H200, and Blackwell B200 superclusters in Finland and France with Kubernetes (MK8s), Slurm, and Sovereign S3 storage."
     },
     {
-      "title": "Nscale Sovereign AI Cloud (UK and Europe)",
-      "url": "https://nscale.com",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GPU]",
-        "[NEOCLOUD]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "UK-headquartered vertically integrated Neocloud operating renewable liquid-cooled NVIDIA H100/B200 AI factories across Europe, the UK, and North America."
-    },
-    {
       "title": "NVIDIA Cloud Partners (NCP) Ecosystem",
       "url": "https://www.nvidia.com/en-us/data-center/gpu-cloud-computing/partners",
       "year": "2026",
@@ -332,7 +316,7 @@
     },
     {
       "title": "SkyPilot: Multi-Cloud and Neocloud AI Job Broker",
-      "url": "https://skypilot.readthedocs.io",
+      "url": "https://docs.skypilot.ai/en/latest",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,

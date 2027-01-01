@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Interview Questions"
 dimension: "Career & Industry"
-resource_count: 53
-fresh_2025_2026_count: 26
+resource_count: 50
+fresh_2025_2026_count: 23
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/interview-questions.md"
@@ -15,7 +15,7 @@ search:
 # Interview Questions
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Career%20%26%20Industry" title="Explore all Career &amp; Industry categories">Career &amp; Industry</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>53</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>26</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-beyond-culture-fit-anti-echo-chamber-hiring-generative-it-culture-and-the-dead-sea-effect">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 53 Links ↓</a><a class="v2-intel-v1" href="/v1/interview-questions/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Career%20%26%20Industry" title="Explore all Career &amp; Industry categories">Career &amp; Industry</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>50</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>23</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-beyond-culture-fit-anti-echo-chamber-hiring-generative-it-culture-and-the-dead-sea-effect">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 50 Links ↓</a><a class="v2-intel-v1" href="/v1/interview-questions/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Architectural Blueprint: Beyond Culture Fit — Anti-Echo-Chamber Hiring, Generative IT Culture and the Dead Sea Effect
@@ -169,11 +169,6 @@ dimensions:
 
 ### Interview Prep
 
-#### Database and SQL
-
-  - **(2026)** [artoftesting.com: Top 40 SQL Query Interview Questions and Answers for Practice](https://artoftesting.com/sql-queries-for-interview)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — A practical SQL query cookbook focusing on technical interview situations. Demonstrates complex nested joins, window analytic functions, indexing patterns, and deduplication queries under high-performance criteria.
-  - **(2026)** [gcreddy.com: SQL Interview Questions and Answers](https://www.gcreddy.com/2022/02/sql-interview-questions-and-answers.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides fundamental SQL database query interview questions. Teaches logical query execution paths, normalization theories, basic syntax structure, and joining mechanisms across tabular databases.
-  - **(2026)** [intellipaat.com: Top Answers to MySQL Interview Questions](https://intellipaat.com/blog/interview-question/mysql-interview-questions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on MySQL transactional optimizations and engineering details. Covers storage engines (InnoDB configurations), lock structures, indexing hierarchies, and query execution optimizations.
 #### Git and Version Control
 
   - **(2026)** [automationreinvented.blogspot.com: Top 40 GIT Interview Questions and Answers for SDET - DevOps - Automation QA? Useful GIT commands to refer for daily DevOps Tasks?](https://automationreinvented.blogspot.com/2021/09/top-40-git-interview-questions-and.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A curated list of functional Git command scenarios and branch management designs. Addresses standard branch methodologies, diff analysis, submodules handling, and branch security policies.
@@ -183,20 +178,19 @@ dimensions:
 
   - **(2026)** [automationqahub.com: Latest API Testing Interview Questions And Answers](https://automationqahub.com/latest-api-testing-interview-questions-and-answers)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A concise roadmap evaluating core concepts of web service API validation structures. Details functional request testing, HTTP status assert mapping, and structural performance validations in automated integration scopes.
   - **(2026)** [automationreinvented.blogspot.com: Top 30 API Testing Interview Questions & Answers for SDET/API Automation-Rest Assured? SET-03](https://automationreinvented.blogspot.com/2020/11/top-30-api-testing-interview-questions.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Contains SDET-focused interview questions highlighting API validation workflows. Emphasizes the use of REST-Assured for setting up automated testing pipelines, processing HTTP headers, and verifying JSON response payloads.
-#### AWS Platforms
-
-  - **(2026)** [Frequently Asked AWS Interview Questions](https://www.interviewbit.com/aws-interview-questions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A detailed compilation of standard AWS architecture interview scenarios. Evaluates candidate capabilities in configuring VPCs, routing tables, cloud storage levels, and application orchestration structures.
-  - **(2026)** [intellipaat.com: Top Amazon AWS Interview Questions – Most Asked](https://intellipaat.com/blog/interview-question/amazon-aws-interview-questions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on enterprise AWS technical interview expectations. Details cloud design patterns, identity structures (IAM), security boundary controls, load balancer strategies, and auto-scaling group definitions.
 #### CICD and DevOps
 
   - **(2026)** [intellipaat.com: Top DevOps Interview Questions – Most Asked](https://intellipaat.com/blog/interview-question/devops-interview-questions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A broad-spectrum reference manual for fundamental DevOps interview evaluations. Features technical breakdowns of virtualization, basic configuration pipelines, microservice deployment strategies, and monitoring solutions.
   - **(2026)** [learnsteps.com: DevOps Interview Questions: How will you scale your current CI-CD pipeline](https://www.learnsteps.com/devops-interview-questions-how-will-you-scale-your-current-ci-cd-pipeline) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Reviews scaling methodologies for massive enterprise continuous delivery systems. Addresses parallel task routing, build agent autoscaling, caching mechanisms, and automatic rollbacks upon deployment errors.
+#### Database and SQL
+
+  - **(2026)** [artoftesting.com: Top 40 SQL Query Interview Questions and Answers for Practice](https://artoftesting.com/sql-queries-for-interview)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — A practical SQL query cookbook focusing on technical interview situations. Demonstrates complex nested joins, window analytic functions, indexing patterns, and deduplication queries under high-performance criteria.
+  - **(2026)** [intellipaat.com: Top Answers to MySQL Interview Questions](https://intellipaat.com/blog/interview-question/mysql-interview-questions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on MySQL transactional optimizations and engineering details. Covers storage engines (InnoDB configurations), lock structures, indexing hierarchies, and query execution optimizations.
   - **(2026)** [automationreinvented.blogspot.com: Top 11 kubernetes interview questions for SDET/DevOps SET-02? Kubernetes deployment commands](https://automationreinvented.blogspot.com/2020/10/top-11-kubernetes-interview-questions.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A curated roadmap outlining standard cluster operations and debugging procedures for DevOps and QA engineering candidates. Focuses on kubectl command structures, scheduling policies, and network ingress troubleshooting.
   - **(2026)** [automationreinvented.blogspot.com: Top 30 Interview Questions on Automation Testing - Selenium for SDET/Automation QA?](https://automationreinvented.blogspot.com/2020/06/top-30-interview-questions-on.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — SDET-focused question sets targeting dynamic script writing, grid infrastructures, exception handling frameworks, and automated test optimization procedures in Selenium.
   - **(2026)** [fosstechnix.com: Top 50 Terraform Cloud Interview Questions and Answers](https://www.fosstechnix.com/terraform-cloud-interview-questions-and-answer) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes advanced interview scenarios tailored for Terraform Cloud installations. Explains workspace management, run triggers, policy-as-code evaluations (Sentinel/OPA), and integration with version control portals.
   - **(2026)** [grow.google: interview warmup](https://grow.google/grow-your-career/articles/interview-tips)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An interactive tool developed by Google that leverages voice-to-text and NLP algorithms to evaluate mock interview responses. Analyzes candidate language patterns to offer structural feedback for technical and programmatic roles.
-  - **(2026)** [interviewbit.com: Ansible Interview Questions](https://www.interviewbit.com/ansible-interview-questions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A study guide containing high-frequency Ansible interview queries. Outlines execution properties of playbooks, configuration roles, variables management, and execution modules used in platform operations.
-  - **(2026)** [interviewbit.com: Terraform Interview Questions](https://www.interviewbit.com/terraform-interview-questions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Prepares developers for technical reviews focusing on Terraform mechanics. Breaks down execution plans, backend lock management, module dynamics, and troubleshooting methodologies when state corruptions arise.
+  - **(2026)** [intellipaat.com: Top Amazon AWS Interview Questions – Most Asked](https://intellipaat.com/blog/interview-question/amazon-aws-interview-questions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on enterprise AWS technical interview expectations. Details cloud design patterns, identity structures (IAM), security boundary controls, load balancer strategies, and auto-scaling group definitions.
   - **(2026)** [java-success.com: 01: 9 Java low latency interview questions & answers](https://www.java-success.com/writing-low-latency-applications-in-java) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes Java runtime optimization methods for ultra-low latency processing applications. Explains lock-free ring buffers, thread CPU affinity setups, off-heap state management, and object allocation tuning.
   - **(2026)** [java-success.com: 9 Java Garbage Collection interview questions & answers](https://www.java-success.com/java-garbage-collection-interview-questions-and-answers) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Details JVM garbage collection optimization concepts for production engineers. Addresses memory structures, GC collection phases, pause optimization steps, and diagnostic CLI tools.
   - **(2026)** [java67.com: Top 15 Microservices Interview Questions with Answers for 3 to 5 Years Experienced](https://www.java67.com/2021/02/microservices-interview-questions-answers-java-spring.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Presents microservice architecture interview scenarios for experienced developers. Covers API gateways, service discovery, circuit breakers, distributed tracing, and Saga transaction patterns.
@@ -237,6 +231,9 @@ dimensions:
 
   - **(2026)** [prepare.sh: 100+ DevOps Interview Questions with Answers](https://prepare.sh/interview-questions/devops) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[DEVOPS]</span> — Curated bank of 100+ practical DevOps, Linux, CI/CD, and Kubernetes interview questions paired with architectural explanations and hands-on lab environments.
 - **Practical Assessment**: Moves beyond static theory flashcards by enabling engineers to validate troubleshooting and automation skills inside interactive scenarios.
+## Python Interview Questions
+
+  - **(2026)** [Python mini-quiz](https://utsuwafd.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Python mini-quiz: Curated technical resource in Interview Questions.
 ## Software Engineering
 
 ### Data Formats

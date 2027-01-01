@@ -4,32 +4,19 @@
   "title": "Databases",
   "dimension": "Data & Advanced Analytics",
   "url": "https://nubenetes.com/databases/",
-  "resource_count": 147,
-  "fresh_2025_2026_count": 17,
+  "resource_count": 149,
+  "fresh_2025_2026_count": 22,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[DE FACTO STANDARD]",
+    "[EMERGING]",
     "[CASE STUDY]",
     "[LEGACY]",
     "[DRP-RESILIENCE]",
-    "[EMERGING]",
     "[DB]"
   ],
   "resources": [
-    {
-      "title": "Patroni",
-      "url": "https://github.com/patroni/patroni",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 8523,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Industry-standard Python-driven template for high-availability PostgreSQL. Integrates with Distributed Consensus Stores (DCS) like etcd, Consul, or ZooKeeper to manage dynamic leader election, dynamic failover, and streaming replicas."
-    },
     {
       "title": "github.com/dolthub/dolt",
       "url": "https://github.com/dolthub/dolt",
@@ -56,6 +43,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "CockroachDB documentation for Kubernetes outlines the deployment and management of a distributed SQL database utilizing cloud-native operators. It guarantees high availability, serializable ACID transactions, and automated multi-region data distribution across cluster failure domains. The architectural trade-off involves higher storage overhead and CPU cost in exchange for resilient, linear scalability. It integrates natively via custom operators and StatefulSets in enterprise Kubernetes environments."
+    },
+    {
+      "title": "Patroni",
+      "url": "https://github.com/patroni/patroni",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 8523,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Industry-standard Python-driven template for high-availability PostgreSQL. Integrates with Distributed Consensus Stores (DCS) like etcd, Consul, or ZooKeeper to manage dynamic leader election, dynamic failover, and streaming replicas."
     },
     {
       "title": "SQL Studio: A Unified SQL Database Explorer",
@@ -215,6 +215,72 @@
       "summary": "Investigates Williams Racing's historic reliance on Microsoft Excel for managing over 20,000 individual Formula 1 car components, and their subsequent modernization. The lack of relational integrity, collaborative concurrency, and historical audit trails in spreadsheets led to massive operational overhead and design desynchronization. This serves as a stark warning on the limits of \"shadow IT\" and the urgent necessity of database-backed configuration management databases (CMDBs)."
     },
     {
+      "title": "blog.cloudneutral.se: Running CockroachDB TPC-C benchmark on GKE",
+      "url": "https://cloudneutral.se/blog/running-cockroachdb-tpc-c-benchmark-on-gke",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "This article demonstrates how to run a TPC-C 2.5K benchmark on a self-hosted, 3-node, single-region CockroachDB cluster on Google Kubernetes Engine (GKE)"
+    },
+    {
+      "title": "Percona.com: Percona Kubernetes Operator for Percona XtraDB Cluster",
+      "url": "https://docs.percona.com/percona-operator-for-xtradb-cluster/latest/kubernetes.html",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Percona.com: Percona Kubernetes Operator for Percona XtraDB Cluster: Curated technical resource in Databases."
+    },
+    {
+      "title": "rockset.com: Sequoia Capital: Why We Moved from Elasticsearch to Rockset",
+      "url": "https://openai.com/index/openai-acquires-rockset",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "rockset.com: Sequoia Capital: Why We Moved from Elasticsearch to Rockset: Curated technical resource in Databases."
+    },
+    {
+      "title": "Tabularis: Open Source Desktop Client for Modern Databases with AI and MCP Integration",
+      "url": "https://github.com/TabularisDB/tabularis",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MCP]"
+      ],
+      "summary": "*(Related to kubernetes-tools topic)*"
+    },
+    {
+      "title": "tusacentral.com: MySQL on Kubernetes demystified",
+      "url": "https://www.tusacentral.com/index.php/mysql-blogs/243-mysql-on-kubernetes-demystified",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "tusacentral.com: MySQL on Kubernetes demystified: Curated technical resource in Databases."
+    },
+    {
       "title": "Automate SQL Server Backups with PowerShell",
       "url": "https://datacrazyworld.com/index.php/2025/03/16/automatiza-backups-de-sql-server-con-powershell",
       "year": "2025",
@@ -304,19 +370,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: How to design a system to scale to your first 100 million users covering Introduction in Databases (levelup.gitconnected.com)."
-    },
-    {
-      "title": "Percona.com: Percona Kubernetes Operator for Percona XtraDB Cluster",
-      "url": "https://docs.percona.com/percona-operator-for-mysql/pxc/kubernetes.html",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for Percona.com: Percona Kubernetes Operator for Percona XtraDB Cluster covering Percona MySQL in Databases (docs.percona.com)."
     },
     {
       "title": "pub.towardsai.net: Step-by-Step Design of Enhanced Entity-Relationship (EER) in MySQL",
@@ -620,61 +673,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Deconstructs patterns for building a robust message queue inside PostgreSQL. Leverages native SKIP LOCKED and SELECT FOR UPDATE syntax to process high-throughput transactional queues without external brokers."
-    },
-    {
-      "title": "blog.crunchydata.com: Using Kubernetes? Chances Are You Need a Database 🌟",
-      "url": "https://www.crunchydata.com/blog/using-kubernetes-chances-are-you-need-a-database",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CASE STUDY]",
-        "[COMMUNITY-TOOL]",
-        "[GUIDE]"
-      ],
-      "summary": "Examines why PostgreSQL is standardizing on Kubernetes. Explains how the Crunchy Data PostgreSQL Operator implements high availability, automated back-ups, pgBackRest integration, and localized failovers for microservice application stacks."
-    },
-    {
-      "title": "blog.yugabyte.com: Are Stored Procedures and Triggers Anti-Patterns in the Cloud Native World?",
-      "url": "https://blog.yugabyte.com/are-stored-procedures-and-triggers-anti-patterns-in-the-cloud-native-world",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Examines stored procedures and database triggers in cloud-native microservice topologies. Warns against architectural coupling and operational performance bottlenecks, advocating for stateless application logic to preserve horizontal scalability."
-    },
-    {
-      "title": "cloud.google.com: To run or not to run a database on Kubernetes - What to consider",
-      "url": "https://cloud.google.com/blog/products/databases/to-run-or-not-to-run-a-database-on-kubernetes-what-to-consider",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[GUIDE]"
-      ],
-      "summary": "Google Cloud's decision matrix for running database structures on Kubernetes. Compares managed SaaS vs. native GKE container deployments, outlining networking, storage IOPS, recovery, and failover topologies."
-    },
-    {
-      "title": "cloudbees.com: Key Components of a CI/CD Pipeline",
-      "url": "https://www.cloudbees.com/blog/ci-cd-pipeline",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Breaks down core structural parts of pipeline delivery workflows. Details standard roles for source version managers, build runtimes, package registries, and staging environments."
     }
   ]
 }

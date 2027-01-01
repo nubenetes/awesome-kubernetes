@@ -85,6 +85,19 @@
       "summary": "An official Microsoft MCP server repository enabling AI Agents (like Claude or GitHub Copilot) to interact seamlessly with Azure DevOps. Allows agents to manage work items, query repositories, and orchestrate pipeline runs."
     },
     {
+      "title": "action-tmate: Debug GitHub Actions via SSH",
+      "url": "https://github.com/mxschmitt/action-tmate",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 3550,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An essential interactive troubleshooting tool that opens a secure tmate SSH session directly into active GitHub Actions runners, enabling real-time terminal diagnostics of failing pipeline runs."
+    },
+    {
       "title": "Terraform & OpenTofu Skill for AI Agents",
       "url": "https://github.com/antonbabenko/terraform-skill",
       "year": "2026",
@@ -98,19 +111,6 @@
         "[MCP]"
       ],
       "summary": "An open-source Model Context Protocol (MCP) skill set built for AI agents. Simplifies parsing, validating, and managing Terraform and OpenTofu infrastructure configurations through intelligent, context-aware LLM tool calls."
-    },
-    {
-      "title": "action-tmate: Debug GitHub Actions via SSH",
-      "url": "https://github.com/mxschmitt/action-tmate",
-      "year": "2025",
-      "stars": 4,
-      "gh_stars": 3550,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "An essential interactive troubleshooting tool that opens a secure tmate SSH session directly into active GitHub Actions runners, enabling real-time terminal diagnostics of failing pipeline runs."
     },
     {
       "title": "Programming with GitHub Copilot Agent Mode",
@@ -163,6 +163,19 @@
         "[EMERGING]"
       ],
       "summary": "An extensive curated list capturing modern DevOps platforms, delivery engines, automated linting, security scanning, and container validation tools, acting as a foundational technical index for engineering teams."
+    },
+    {
+      "title": "GitHub Copilot Now Explains Failed Actions Jobs (GA)",
+      "url": "https://blog.github.com/changelog/2025-01-15-copilot-users-can-ask-about-a-failed-actions-job-ga",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "*(Related to cicd topic)*"
     },
     {
       "title": "Install Java 23 in an Azure DevOps Pipeline",
@@ -363,45 +376,6 @@
       "summary": "Covers seven best practices for running production-grade Kubernetes CI/CD pipelines. Evaluates declarative branch states, secure RBAC configurations, health check integrations, and automatic drift detection."
     },
     {
-      "title": "harness.io: What is a CI/CD Platform and why should I care? 🌟",
-      "url": "https://www.harness.io/blog/what-is-cicd-platform-why-should-i-care",
-      "year": "2022",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[LEGACY]"
-      ],
-      "summary": "Contrasts custom-built scripts and legacy tooling loops with integrated, enterprise-class CI/CD platforms. Focuses on compliance enforcement, deployment governance, and engineering self-service capabilities."
-    },
-    {
-      "title": "jfrog.com: How to Accelerate Software Delivery with Hybrid Cloud CI/CD (e-commerce) 🌟",
-      "url": "https://jfrog.com/blog/how-to-accelerate-software-delivery-with-hybrid-cloud-ci-cd",
-      "year": "2022",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Architectural blueprint analyzing hybrid-cloud continuous delivery pipeline setups for e-commerce contexts. Discusses the coordination of on-premises assets with public cloud target clusters under strict compliance constraints."
-    },
-    {
-      "title": "thinkinglabs.io: Feature Branching considered evil 🌟",
-      "url": "https://thinkinglabs.io/talks/feature-branching-considered-evil.html",
-      "year": "2022",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An analytical critique of long-lived feature branching practices, advocating strongly for trunk-based development. Explains how delayed merges impede true continuous integration and degrade delivery velocities."
-    },
-    {
       "title": "Automating Kubernetes Deployments with Helm Charts",
       "url": "https://blog.devops.dev/automating-kubernetes-deployments-with-helm-charts-baaec0e6fbc5?gi=c9d378207430",
       "year": "N/A",
@@ -465,6 +439,45 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for harness.io: Streamlining CI/CD and Optimizing AWS Cloud Spend covering CICD Continuous Integration and Continuous Delivery in CI/CD (harness.io)."
+    },
+    {
+      "title": "harness.io: What is a CI/CD Platform and why should I care? 🌟",
+      "url": "https://www.harness.io/blog/what-is-cicd-platform-why-should-i-care",
+      "year": "2022",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Contrasts custom-built scripts and legacy tooling loops with integrated, enterprise-class CI/CD platforms. Focuses on compliance enforcement, deployment governance, and engineering self-service capabilities."
+    },
+    {
+      "title": "jfrog.com: How to Accelerate Software Delivery with Hybrid Cloud CI/CD (e-commerce) 🌟",
+      "url": "https://jfrog.com/blog/how-to-accelerate-software-delivery-with-hybrid-cloud-ci-cd",
+      "year": "2022",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Architectural blueprint analyzing hybrid-cloud continuous delivery pipeline setups for e-commerce contexts. Discusses the coordination of on-premises assets with public cloud target clusters under strict compliance constraints."
+    },
+    {
+      "title": "thinkinglabs.io: Feature Branching considered evil 🌟",
+      "url": "https://thinkinglabs.io/talks/feature-branching-considered-evil.html",
+      "year": "2022",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical critique of long-lived feature branching practices, advocating strongly for trunk-based development. Explains how delayed merges impede true continuous integration and degrade delivery velocities."
     },
     {
       "title": "CI/CD Best Practices 🌟",
@@ -662,19 +675,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "An open-source, tool-agnostic application management platform for Kubernetes. Unifies discrete CI/CD workflows, GitOps, observability tooling, and cluster resource debugging into a single visual interface, drastically lowering cognitive load."
-    },
-    {
-      "title": "Enhancing Infrastructure as Code Generation with GitHub Copilot for Azure",
-      "url": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/enhancing-infrastructure-as-code-generation-with-github-copilot-for-azure/4388514",
-      "year": "2025",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical optimization guide exploring the use of GitHub Copilot for drafting Bicep, ARM, and Terraform configurations. Shows how to engineer precise prompt schemas to maintain syntax standards."
     }
   ]
 }

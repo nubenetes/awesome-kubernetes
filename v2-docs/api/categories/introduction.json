@@ -4,8 +4,8 @@
   "title": "Introduction",
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/introduction/",
-  "resource_count": 229,
-  "fresh_2025_2026_count": 1,
+  "resource_count": 227,
+  "fresh_2025_2026_count": 5,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
@@ -14,7 +14,7 @@
     "[GUIDE]",
     "[DRP-RESILIENCE]",
     "[HYPERVISOR]",
-    "[CASE STUDY]"
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -310,20 +310,6 @@
         "[LEGACY]"
       ],
       "summary": "Details the strategy of Deloitte's EMEA Center of Excellence for enterprise application modernization. Explains how consulting frameworks assess legacy codebases, evaluate migration paths, and apply cloud-native solutions to modernize large-scale systems."
-    },
-    {
-      "title": "geeksforgeeks.org: Microservice Architecture – Introduction, Challeneges & Best Practices",
-      "url": "https://www.geeksforgeeks.org/blogs/microservice-architecture-introduction-challenges-best-practices",
-      "year": "2023",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]",
-        "[GUIDE]"
-      ],
-      "summary": "Introduces microservices architecture foundations, delineating major design trade-offs around decentralized data management, inter-service networking, and distributed tracing. Outlines tactical approaches for handling network failures via sagas, API Gateways, and transactional outbox patterns."
     },
     {
       "title": "thenewstack.io: The Future of Microservices? More Abstractions",
@@ -678,6 +664,19 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Position paper explaining how Kubernetes has outgrown its primary definition as a container orchestrator to become the universal cloud operating system. Explains the power of the K8s API model, Custom Resource Definitions (CRDs), and how it is orchestrating non-containerized assets, database clusters, and virtual machines."
+    },
+    {
+      "title": "jaxenter.com: Practical Implications for Adopting a Multi-Cluster, Multi-Cloud Kubernetes Strategy",
+      "url": "https://devm.io/kubernetes/kubernetes-practical-implications-171647",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analyzes the operational overhead and architectural patterns of deploying Kubernetes across multiple clusters and cloud providers. It contrasts local management with centralized control planes, emphasizing network topology, storage synchronization, and global load balancing. The guide demonstrates that operational complexity must be carefully traded off against high availability and disaster recovery goals."
     }
   ]
 }

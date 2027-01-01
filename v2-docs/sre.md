@@ -3,7 +3,7 @@ type: curation-hub
 okf_version: "0.3"
 name: "Site Reliability Engineering (SRE)"
 dimension: "Platform & Site Reliability"
-resource_count: 58
+resource_count: 56
 fresh_2025_2026_count: 11
 trust: verified
 freshness: active
@@ -13,7 +13,7 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 # Site Reliability Engineering (SRE)
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>58</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>11</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 58 Links ↓</a><a class="v2-intel-v1" href="/v1/sre/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>56</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>11</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 56 Links ↓</a><a class="v2-intel-v1" href="/v1/sre/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a href="https://www.youtube.com/playlist?list=PLckcDbnSNdbE">AI SRE &amp; Agentic Operations</a> · <a href="https://www.youtube.com/playlist?list=PLBUzSeBwfM7M">SLAs, SLOs &amp; Error Budgets</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -37,11 +37,6 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 </article>
 <article class="v2-pick-card">
   <div class="v2-pick-card__head"><span class="v2-pick-card__badge">ENTERPRISE-STABLE</span><span class="v2-pick-card__meta">🌟🌟🌟🌟 · 2026</span></div>
-  <div class="v2-pick-card__title"><a href="https://github.blog/news-insights/company-news/github-availability-report-september-2026" target="_blank" rel="noopener noreferrer">GitHub availability report: September 2026</a></div>
-  <p class="v2-pick-card__desc">This September 2026 availability report provides a transparent post-mortem of GitHub&#x27;s platform incidents, heavily focusing on their ongoing...</p>
-</article>
-<article class="v2-pick-card">
-  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">ENTERPRISE-STABLE</span><span class="v2-pick-card__meta">🌟🌟🌟🌟 · 2026</span></div>
   <div class="v2-pick-card__title"><a href="https://developer.nvidia.com/blog/how-to-check-and-configure-nvidia-gpudirect-storage-for-your-platform" target="_blank" rel="noopener noreferrer">How to Check and Configure NVIDIA GPUDirect Storage for Your Platform</a></div>
   <p class="v2-pick-card__desc">The gds-diag utility provides critical Day-2 diagnostic capabilities for validating NVIDIA GPUDirect Storage (GDS) deployments, ensuring Direct...</p>
 </article>
@@ -49,6 +44,11 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
   <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟 · 2026</span></div>
   <div class="v2-pick-card__title"><a href="https://openai.com/index/openai-cut-incident-investigation" target="_blank" rel="noopener noreferrer">How Ultrafast cut incident investigation at OpenAI from hours to minutes</a></div>
   <p class="v2-pick-card__desc">OpenAI&#x27;s Site Reliability Engineering teams have adopted a specialized high-speed &#x27;Ultrafast&#x27; mode within Codex to drastically reduce incident...</p>
+</article>
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">ENTERPRISE-STABLE</span><span class="v2-pick-card__meta">🌟🌟🌟🌟 · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://blog.cloudflare.com/optimizing-core-unit-boot-time" target="_blank" rel="noopener noreferrer">How we reduced core unit boot time from hours to minutes</a></div>
+  <p class="v2-pick-card__desc">This technical post explores how Cloudflare diagnosed and optimized a critical UEFI-stage boot bottleneck affecting their Gen12 bare-metal fleet...</p>
 </article>
 </div>
 
@@ -83,11 +83,14 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 ## Software Engineering
 
   - **(2025)** [==Skills for Real Engineers==](https://github.com/mattpocock/skills) <span class='md-tag md-tag--info'>⭐ 315k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-05'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An exceptionally popular repository detailing the foundational principles, design philosophies, and architectural protocols required for master-level software delivery. While the curator focuses on career advancement, live engineering practice indicates that mastering these fundamentals is vital to surviving rapid AI development shifts. It represents an elite reference for engineering standardizations.
+## Infrastructure
+
+  - **(2026)** [**How to Check and Configure NVIDIA GPUDirect Storage for Your Platform**](https://developer.nvidia.com/blog/how-to-check-and-configure-nvidia-gpudirect-storage-for-your-platform) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag v2-tag-hidden' hidden>[AI-INFRASTRUCTURE]</span> <span class='md-tag v2-tag-hidden' hidden>[DIAGNOSTICS]</span> <span class='md-tag v2-tag-hidden' hidden>[STORAGE]</span> — The gds-diag utility provides critical Day-2 diagnostic capabilities for validating NVIDIA GPUDirect Storage (GDS) deployments, ensuring Direct Memory Access (DMA) between NVMe storage and GPU memory successfully bypasses CPU bottlenecks. From an architectural perspective, cloud-native SREs utilize this open-source tool alongside the NVIDIA GPU Operator to audit hardware topologies, MOFED drivers, and PCIe bandwidth limits across high-density Kubernetes AI clusters. As 2026 AI platforms increasingly rely on massive dataset ingestion for LLM inference and training, proactively configuring and validating GDS establishes the foundational storage optimization layer necessary to prevent distributed GPU starvation.
+## Infrastructure  Bare Metal  UEFI Firmware And PXE Boot Optimization
+
+  - **(2026)** [**How we reduced core unit boot time from hours to minutes**](https://blog.cloudflare.com/optimizing-core-unit-boot-time) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — This technical post explores how Cloudflare diagnosed and optimized a critical UEFI-stage boot bottleneck affecting their Gen12 bare-metal fleet of nearly 2,000 servers. Engineers traced the multi-hour reboot delays to an unoptimized linear search through empty network boot interfaces triggered after routine firmware updates. The resolution involved explicit PXE network boot sequence declarations, custom UEFI configuration validation steps using a stateful `uefi-same-hex` boolean flag, and iPXE automation that brought reboots down from hours to minutes.
 ## Operations
 
-### SRE
-
-  - **(2026)** [**GitHub availability report: September 2026**](https://github.blog/news-insights/company-news/github-availability-report-september-2026) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[AZURE]</span> <span class='md-tag v2-tag-hidden' hidden>[INCIDENT-MANAGEMENT]</span> <span class='md-tag v2-tag-hidden' hidden>[SRE]</span> — This September 2026 availability report provides a transparent post-mortem of GitHub's platform incidents, heavily focusing on their ongoing architectural migration to Azure infrastructure. From an SRE perspective, the report serves as a critical case study in managing distributed state transitions and mitigating cascading failures in hyper-scale developer ecosystems. While not a deployable cloud-native tool, this document offers invaluable architectural telemetry on Day-2 operations, disaster recovery protocols, and enterprise incident management strategies essential for cloud architects designing resilient CI/CD pipelines.
 ### Site Reliability Engineering (2)
 
 #### Tooling
@@ -95,12 +98,9 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
   - **(2022)** [getcortexapp.com: A guide to the best SRE tools](https://www.cortex.io/post/a-guide-to-the-best-sre-tools)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Cortex's architectural guide evaluating modern SRE tooling stacks. Highlights service catalogs, central tracking, alert deduplication, automated runbooks, and performance benchmarking.
   - **(2021)** [thenewstack.io: The Best Site Reliability Engineering Tools in 2021](https://thenewstack.io/the-best-site-reliability-engineering-tools-in-2021)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An evaluative overview of top-tier reliability platforms. Focuses on tools addressing continuous anomaly detection, SLO dashboards, chaos engineering, and incident management pipelines.
   - **(2021)** [thenewstack.io: The Site Reliability Engineering Tool Stack](https://thenewstack.io/the-site-reliability-engineering-tool-stack)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores the fundamental tooling categories necessary for robust SRE practices, spanning declarative Infrastructure as Code (IaC), performance profiling, on-call management, and automated monitoring integrations.
-#### Best Practices
-
-  - **(2022)** [infracloud.io: Site Reliability Engineering (SRE) Best Practices](https://www.infracloud.io/blogs/sre-best-practices)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Compiles architectural and cultural patterns for establishing cloud-native SRE. Key focuses include automated toil elimination, disaster recovery automation, chaos engineering practices, and objective-based release gates.
-  - **(2022)** [linkedin.com: SRE: Key Insights-"Done the right way”](https://www.linkedin.com/pulse/sre-key-insights-done-right-way-shankar-muniyappa)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Outlines foundational SRE principles emphasizing the alignment of software engineering practices with operations. Discusses error budgets, blameless postmortems, and building self-healing systems as pillars to avoid organizational friction.
   - **(2022)** [devops.com: How the SRE Role Is Evolving](https://devops.com/how-the-sre-role-is-evolving)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Tracks the industry evolution of SRE from isolated teams to a core cross-functional engineering practice. Highlights the transition from managing static infrastructure to developing programmatic automation platforms.
   - **(2022)** [devops.com: Top Nine Skills for SREs to Master 🌟](https://devops.com/top-nine-skills-for-sres-to-master)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Highlights nine critical technical skills for SREs, including writing high-quality infrastructure automation, building telemetry dashboards, designing reliable distributed networks, and mastering cloud platform paradigms.
+  - **(2022)** [linkedin.com: SRE: Key Insights-"Done the right way”](https://www.linkedin.com/pulse/sre-key-insights-done-right-way-shankar-muniyappa)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Outlines foundational SRE principles emphasizing the alignment of software engineering practices with operations. Discusses error budgets, blameless postmortems, and building self-healing systems as pillars to avoid organizational friction.
   - **(2022)** [thenewstack.io: How the SRE Experience Is Changing with Cloud Native 🌟](https://thenewstack.io/how-the-sre-experience-is-changing-with-cloud-native) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Discusses how the shift to highly dynamic microservices and declarative Kubernetes operators has changed SRE workloads. SREs now prioritize building internal control planes and standardizing platform telemetry over manual server patching.
 
 ??? archive "Historical and Legacy References (7 pre-2022 or legacy items)"
@@ -127,12 +127,6 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 ### Organizational Design
 
   - **(2022)** [thenewstack.io: Centralized vs. Decentralized Operations](https://thenewstack.io/sharing-the-operations-burden-centralized-vs-decentralized) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes the architectural and operational trade-offs of centralized operations versus decentralized embedded-SRE teams. Helps platform architects structure their engineering departments based on business unit autonomy and release velocity.
-## Infrastructure
-
-  - **(2026)** [**How to Check and Configure NVIDIA GPUDirect Storage for Your Platform**](https://developer.nvidia.com/blog/how-to-check-and-configure-nvidia-gpudirect-storage-for-your-platform) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag v2-tag-hidden' hidden>[AI-INFRASTRUCTURE]</span> <span class='md-tag v2-tag-hidden' hidden>[DIAGNOSTICS]</span> <span class='md-tag v2-tag-hidden' hidden>[STORAGE]</span> — The gds-diag utility provides critical Day-2 diagnostic capabilities for validating NVIDIA GPUDirect Storage (GDS) deployments, ensuring Direct Memory Access (DMA) between NVMe storage and GPU memory successfully bypasses CPU bottlenecks. From an architectural perspective, cloud-native SREs utilize this open-source tool alongside the NVIDIA GPU Operator to audit hardware topologies, MOFED drivers, and PCIe bandwidth limits across high-density Kubernetes AI clusters. As 2026 AI platforms increasingly rely on massive dataset ingestion for LLM inference and training, proactively configuring and validating GDS establishes the foundational storage optimization layer necessary to prevent distributed GPU starvation.
-## Infrastructure  Bare Metal  UEFI Firmware And PXE Boot Optimization
-
-  - **(2026)** [**How we reduced core unit boot time from hours to minutes**](https://blog.cloudflare.com/optimizing-core-unit-boot-time) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — This technical post explores how Cloudflare diagnosed and optimized a critical UEFI-stage boot bottleneck affecting their Gen12 bare-metal fleet of nearly 2,000 servers. Engineers traced the multi-hour reboot delays to an unoptimized linear search through empty network boot interfaces triggered after routine firmware updates. The resolution involved explicit PXE network boot sequence declarations, custom UEFI configuration validation steps using a stateful `uefi-same-hex` boolean flag, and iPXE automation that brought reboots down from hours to minutes.
 ## Cloud Native
 
   - **(2024)** [**Iter8**](https://iter8.tools) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A Kubernetes-native release validation and progressive delivery tool. Iter8 enables automated canary testing, A/B testing, and SLO evaluation. It coordinates traffic shifting using Service Meshes or Gateways, evaluating metrics from Prometheus and metrics-server to automate rollbacks or promote stable microservice builds.
@@ -149,12 +143,18 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 ### Cloud Native Paradigms
 
   - **(2019)** [devops.com: SRE vs. DevOps vs. Cloud Native: The Server Cage Match](https://devops.com/sre-devops-cloud-native-server-cage-match)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A high-energy analysis contrasting SRE, DevOps, and Cloud Native architectures. Explores how container orchestration, microservices, and micro-deployments mandate both cultural DevOps adjustments and programmatic SRE automation to survive at scale.
-### SRE (1)
+### SRE
 
   - **(2016)** [Google: What is Site Reliability Engineering (SRE)?](https://sre.google) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Google's central hub for SRE methodologies, offering deep documentation on managing risk, service level objectives, monitoring, alerting, and elimination of toil. Essential reading for system architects establishing production-readiness checklists.
+## Architectural Foundations
+
+  - **(2026)** [infracloud.io: Multicluster GitOps with ArgoCD](https://www.improving.com/thoughts/blogs/all) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — infracloud.io: Multicluster GitOps with ArgoCD: Curated technical resource in Demos.
 ## Canary Analysis
 
   - **(2026)** [The Data Canary: How Netflix Validates Catalog Metadata](https://netflixtechblog.com/the-data-canary-how-netflix-validates-catalog-metadata-18b699d58e36) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for The Data Canary: How Netflix Validates Catalog Metadata covering Canary Analysis in SRE (netflixtechblog.com).
+## DevOps
+
+  - **(2026)** [itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps](https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary 1](https://devops.com/google-dora-report-shows-modest-devops-gains) - [dzone: summary 2](https://dzone.com/articles/googles-state-of-devops-2021-report-what-sres-need)
 ## Continuous Delivery
 
 ### Feature Management
@@ -169,9 +169,6 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 ## Cloud Infrastructure
 
   - **(2021)** [openshift.com: From Ops to SRE - Evolution of the OpenShift Dedicated Team](https://www.redhat.com/en/blog/from-ops-to-sre-evolution-of-the-openshift-dedicated-team)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyses the operational and structural evolution of Red Hat's OpenShift Dedicated SRE team. Documents the shift from classic system administration to an automation-first SRE model to govern fleet-scale, multi-tenant Kubernetes platforms at high availability.
-## DevOps
-
-  - [itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps](https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com).
 ## Platform Engineering (1)
 
   - **(2023)** [Platform Democracy: Rethinking Who Builds and Consumes Your Internal Platform](https://www.syntasso.io/post/platform-democracy-rethinking-who-builds-and-consumes-your-internal-platform) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores the shift from top-down platform imposition to a collaborative platform democracy model where users actively influence platform features. Focuses on Kratix-style platform design that co-creates platform capabilities to better align with actual developer workflows and organizational requirements.
@@ -183,7 +180,6 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
   - **(2026)** [A Reboot Is Still a Deployment](https://stackoverflow.blog/2026/11/24/a-reboot-is-still-a-deployment) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — SRE analysis explaining why host reboots alter kernel, mount, and concurrency boundaries and therefore require functional work verification rather than simple process uptime checks.
   - **(2026)** [How OpenAI's Performance Factory keeps ChatGPT fast](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Production engineering breakdown of OpenAI's Codex-powered autonomous system that investigates latency regressions, validates root causes, and verifies post-deploy recovery.
   - **(2026)** [Building Service Topology at Scale: Architecture, Challenges, and Lessons Learned](https://netflixtechblog.com/building-service-topology-at-scale-architecture-challenges-and-lessons-learned-f4b792f3f0d8) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Building Service Topology at Scale: Architecture, Challenges, and Lessons Learned in the SRE ecosystem (netflixtechblog.com).
-  - **(2026)** [The August 17 outage, and the work ahead](https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for The August 17 outage, and the work ahead in the SRE ecosystem (github.blog).
   - [cncf.io: DevOps vs. SRE](https://www.cncf.io/blog/2020/07/17/site-reliability-engineering-sre-101-with-devops-vs-sre)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for cncf.io: DevOps vs. SRE in the SRE ecosystem (cncf.io).
   - [cncf.io: DevOps vs. SRE vs. Platform Engineering? The gaps might be smaller' than you think](https://www.cncf.io/blog/2022/07/01/devops-vs-sre-vs-platform-engineering-the-gaps-might-be-smaller-than-you-think)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for cncf.io: DevOps vs. SRE vs. Platform Engineering? The gaps might be smaller' than you think in the SRE ecosystem (cncf.io).
   - [dzone.com: DevOps vs. SRE vs. Platform Engineer vs. Cloud Engineer](https://dzone.com/articles/devops-vs-sre-vs-platform-engineer-vs-cloud-engine)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone.com: DevOps vs. SRE vs. Platform Engineer vs. Cloud Engineer in the SRE ecosystem (dzone.com).

@@ -5,13 +5,13 @@
   "dimension": "Cloud Providers (Hyperscalers)",
   "url": "https://nubenetes.com/ibm_cloud/",
   "resource_count": 15,
-  "fresh_2025_2026_count": 4,
+  "fresh_2025_2026_count": 6,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
     "[DRP-RESILIENCE]",
-    "[HYPERVISOR]",
-    "[LEGACY]"
+    "[HYPERVISOR]"
   ],
   "resources": [
     {
@@ -67,6 +67,32 @@
       "summary": "The project portal for Open Liberty, IBM's open-source, highly modular Java runtime designed for microservices and cloud-native applications. Live Grounding highlights its performance, dynamic reloading capabilities, and seamless integration with container platforms."
     },
     {
+      "title": "github.com/IBM/CP4MCM-SDK : Business Partner App Integration with IBM MCM",
+      "url": "https://github.com/IBM-Labs/CP4MCM-SDK",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Repo to hold and manage documentation and samples for the CloudPak for MCM components. Integrating business partner apps into IBM Cloud Pak for Multicloud Management (MCM) can be mutually beneficial to both parties. Depending on the business partner’s app, there may be different scenarios and requirements for the integration. This repository provides documentations and samples for various scenarios to help business partners integrate their app into IBM MCM."
+    },
+    {
+      "title": "IBM Cloud Pak Playbook: cloudpak8s.io",
+      "url": "https://www.ibm.com/products/cloud-paks",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "IBM Cloud Pak Playbook: cloudpak8s.io: Curated technical resource in IBM Cloud."
+    },
+    {
       "title": "xataka.com: IBM se multiplica: la IBM de siempre mantiene el foco en la nube, pero crea una nueva empresa para los servicios de red gestionados 🌟",
       "url": "https://www.xataka.com/pro/ibm-se-parte-dos-109-anos-despues-nube-da-dinero-que-se-creara-empresa-centrada-ella",
       "year": "2020",
@@ -105,32 +131,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for Download WAS Liberty covering WebSphere Liberty with support of Java Microservices and Cloud Native Apps in Ibm_Cloud (openliberty.io)."
-    },
-    {
-      "title": "IBM Cloud Pak for Multicloud Management",
-      "url": "https://www.ibm.com/solutions/cloud/cloud-pak-for-management",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for IBM Cloud Pak for Multicloud Management covering IBM Cloud Pak for Multicloud Management CP4MCM in Ibm_Cloud (ibm.com)."
-    },
-    {
-      "title": "github.com/IBM/CP4MCM-SDK : Business Partner App Integration with IBM MCM",
-      "url": "https://github.com/IBM/CP4MCM-SDK",
-      "year": "2020",
-      "stars": 1,
-      "gh_stars": 2,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[LEGACY]"
-      ],
-      "summary": "An integration SDK for registering and packaging third-party application services within the IBM Cloud Pak for Multicloud Management (CP4MCM) ecosystem. Live Grounding Note: CP4MCM and this SDK are largely archived or superseded by newer Red Hat Advanced Cluster Management (RHACM) methodologies, making this mostly historical for legacy integrations."
     },
     {
       "title": "IBM Spectrum",

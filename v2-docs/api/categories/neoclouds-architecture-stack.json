@@ -4,8 +4,8 @@
   "title": "GPU Fabrics, InfiniBand, Slurm vs K8s & Storage",
   "dimension": "Neoclouds & GPU AI Clouds",
   "url": "https://nubenetes.com/neoclouds-architecture-stack/",
-  "resource_count": 25,
-  "fresh_2025_2026_count": 25,
+  "resource_count": 24,
+  "fresh_2025_2026_count": 24,
   "top_tags": [
     "[GPU]",
     "[EMERGING]",
@@ -168,21 +168,6 @@
       "summary": "High-concurrency safetensors weight streamer accelerating container startup across Kubernetes vLLM inference fleets from object and file storage."
     },
     {
-      "title": "CoreWeave Tensorizer: Ultra-Fast Kubernetes Model Deserialization",
-      "url": "https://github.com/coreweave/tensorizer",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": 329,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GPU]",
-        "[NEOCLOUD]"
-      ],
-      "summary": "Open-source PyTorch tensor streaming serializer loading multi-gigabyte model weights directly from S3/HTTP into GPU VRAM in seconds to slash cold-start autoscaling latency."
-    },
-    {
       "title": "AMD Instinct MI300X HBM3 Accelerators",
       "url": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html",
       "year": "2026",
@@ -199,7 +184,7 @@
     },
     {
       "title": "AMD ROCm Open Software Stack Documentation",
-      "url": "https://rocm.docs.amd.com",
+      "url": "https://rocm.docs.amd.com/en/latest",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -227,6 +212,20 @@
         "[GPU]"
       ],
       "summary": "Enterprise Lustre parallel filesystem powering JUPITER, Leonardo, and NVIDIA DGX SuperPOD reference architectures at extreme sequential checkpoint bandwidth."
+    },
+    {
+      "title": "Kube-Ray",
+      "url": "https://github.com/kuberay-project/kuberay",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MLOPS]"
+      ],
+      "summary": "A toolkit to run Ray applications on Kubernetes."
     },
     {
       "title": "NVIDIA BlueField Networking Platform (DPUs and SuperNICs)",
@@ -257,21 +256,6 @@
         "[NEOCLOUD]"
       ],
       "summary": "Liquid-cooled 72-Blackwell-GPU NVLink coherence domain delivering 130 TB/s intra-rack bandwidth, turning an entire Neocloud rack into a single giant accelerator for trillion-parameter training and MoE inference."
-    },
-    {
-      "title": "NVIDIA KAI Scheduler (Open-Source Run:ai Engine)",
-      "url": "https://github.com/NVIDIA/KAI-Scheduler",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": 0,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GPU]",
-        "[NEOCLOUD]"
-      ],
-      "summary": "Kubernetes-native GPU scheduler enabling gang scheduling, fractional GPU sharing, fair-share team queues, and preemption across Neocloud and on-prem clusters."
     },
     {
       "title": "NVIDIA Quantum-2 InfiniBand AI Platform",
@@ -362,6 +346,21 @@
       "summary": "Sub-millisecond POSIX and S3 NVMe-over-Fabrics parallel filesystem widely deployed inside CoreWeave, Nscale, and European AI Factories to eliminate training checkpoint stalls."
     },
     {
+      "title": "CoreWeave Tensorizer: Ultra-Fast Kubernetes Model Deserialization",
+      "url": "https://github.com/coreweave/tensorizer",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 329,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Open-source PyTorch tensor streaming serializer loading multi-gigabyte model weights directly from S3/HTTP into GPU VRAM in seconds to slash cold-start autoscaling latency."
+    },
+    {
       "title": "CoreWeave SUNK: Slurm on Kubernetes Anywhere",
       "url": "https://github.com/coreweave/sunk-anywhere",
       "year": "2026",
@@ -375,20 +374,6 @@
         "[NEOCLOUD]"
       ],
       "summary": "Production pattern co-running Slurm HPC job scheduling and Kubernetes control planes natively inside one cluster so research and serving share the same GPU pool dynamically."
-    },
-    {
-      "title": "Kube-Ray",
-      "url": "https://github.com/ray-project/kuberay",
-      "year": "2025",
-      "stars": 2,
-      "gh_stars": 2541,
-      "gh_license": "Apache-2.0",
-      "cncf_status": "sandbox",
-      "tags": [
-        "[EMERGING]",
-        "[MLOPS]"
-      ],
-      "summary": "Curator Insight: An open-source Kubernetes Operator enabling the deployment and management of Ray clusters. Live Grounding: Serves as the backbone for distributed machine learning workloads on Kubernetes, abstracting compute node scaling, memory configuration, and actor scheduling."
     }
   ]
 }

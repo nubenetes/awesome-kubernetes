@@ -4,12 +4,12 @@
   "title": "Security as Code",
   "dimension": "Hardened Infrastructure",
   "url": "https://nubenetes.com/securityascode/",
-  "resource_count": 70,
-  "fresh_2025_2026_count": 23,
+  "resource_count": 72,
+  "fresh_2025_2026_count": 29,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[DE FACTO STANDARD]",
     "[EMERGING]",
+    "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[GUIDE]",
@@ -99,19 +99,6 @@
       "summary": "A robust, YAML-configured rules engine used by enterprise platform engineers to manage multi-cloud compliance, cost control, and security posture across AWS, Azure, and GCP. Automates cost-saving resource deletions, tag compliance, and real-time security remediation."
     },
     {
-      "title": "compile OpenPolicyAgent policies into WebAssembly and run them on the edge",
-      "url": "https://github.com/open-policy-agent/contrib/tree/main/wasm/cloudflare-worker",
-      "year": "2025",
-      "stars": 5,
-      "gh_stars": 348,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "An open-source utility that compiles declarative Open Policy Agent (Rego) policies into high-performance WebAssembly (Wasm) modules. Designed for lightning-fast security and routing decisions at edge platforms like Cloudflare Workers and Envoy proxies."
-    },
-    {
       "title": "Policy Reporter 🌟",
       "url": "https://github.com/kyverno/policy-reporter",
       "year": "2026",
@@ -123,6 +110,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "A CNCF-recognized dashboard and reporter engineered to capture, aggregate, and visualize policy violations (like Kyverno or OPA findings) inside Kubernetes clusters. Converts abstract policy status reports into accessible web UI tables and distributes real-time alerts to Slack or Grafana."
+    },
+    {
+      "title": "compile OpenPolicyAgent policies into WebAssembly and run them on the edge",
+      "url": "https://github.com/open-policy-agent/contrib/tree/main/wasm/cloudflare-worker",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 348,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An open-source utility that compiles declarative Open Policy Agent (Rego) policies into high-performance WebAssembly (Wasm) modules. Designed for lightning-fast security and routing decisions at edge platforms like Cloudflare Workers and Envoy proxies."
     },
     {
       "title": "Selefra: Selefra is an open-source policy-as-code software that provides' analytics for multi-cloud and SaaS.",
@@ -267,6 +267,19 @@
       "summary": "Cloudflare details its upcoming support for Merkle Tree Certificates (MTCs) to solve the scale and performance challenges of post-quantum cryptography."
     },
     {
+      "title": "GitHub Code Security Risk Assessment: Free Vulnerability Scanning",
+      "url": "https://blog.github.com/security/application-security/how-exposed-is-your-code-find-out-in-minutes-for-free",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "This blog post from GitHub introduces the Code Security Risk Assessment, a free, one-click tool that scans up to 20 active repositories for vulnerabilities using CodeQL. It provides a dashboard summarizing findings by severity, language, detected rules, and vulnerable repositories, aiming to help organizations quickly identify and prioritize code security risks."
+    },
+    {
       "title": "How We're Building Scam Alert on WhatsApp With End-to-End Encryption and Verifiability Guarantees",
       "url": "https://engineering.fb.com/2026/08/12/security/how-were-building-scam-alert-whatsapp",
       "year": "2026",
@@ -278,6 +291,84 @@
         "[EMERGING]"
       ],
       "summary": "An early technical overview of Scam Alert, an on-device machine learning model alerting users about potential scam messages while protecting E2EE."
+    },
+    {
+      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
+      "url": "https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary 1](https://devops.com/google-dora-report-shows-modest-devops-gains) - [dzone: summary 2](https://dzone.com/articles/googles-state-of-devops-2021-report-what-sres-need)"
+    },
+    {
+      "title": "kyverno.io: Auto-Gen Rules for Pod Controllers",
+      "url": "https://release-1-18-0.kyverno.io/docs/policy-types/cluster-policy/autogen",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Automatically generate rules for Pod controllers."
+    },
+    {
+      "title": "kyverno.io: Generating resources into existing namespaces",
+      "url": "https://release-1-18-0.kyverno.io/docs/policy-types/cluster-policy/generate",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "kyverno.io: Generating resources into existing namespaces: Curated technical resource in Security as Code."
+    },
+    {
+      "title": "kyverno.io: Mutating Resources",
+      "url": "https://release-1-18-0.kyverno.io/docs/policy-types/cluster-policy/mutate",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Modify resources during admission control (Kyverno supports mutating resources)."
+    },
+    {
+      "title": "searchitoperations.techtarget.com: CNCF policy-as-code project bridges Kubernetes security gaps",
+      "url": "https://www.techtarget.com/news/CNCF-policy-as-code-project-bridges-Kubernetes-security-gaps/862240",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Kyverno, a CNCF policy-as-code sandbox project, can help platform engineers navigate the transition toward the successor to Kubernetes pod security policies."
+    },
+    {
+      "title": "searchitoperations.techtarget.com: Kubernetes policy project takes enterprise IT by storm",
+      "url": "https://www.techtarget.com/news/Kubernetes-policy-project-takes-enterprise-IT-by-storm/865792",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "A Kubernetes-friendly compliance as code project hosted by the CNCF has caught on among large enterprises in the first half of 2019, largely through word of mouth."
     },
     {
       "title": "Using AI to chart a course for our post-quantum migration",
@@ -345,20 +436,6 @@
       "summary": "Technical documentation and implementation reference for From all-or-nothing to task-based OAuth consent covering Implementations in Securityascode (blog.cloudflare.com)."
     },
     {
-      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
-      "url": "https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com)."
-    },
-    {
       "title": "kyverno.io: Check deprecated APIs 🌟",
       "url": "https://kyverno.io/policies/best-practices/check-deprecated-apis/check-deprecated-apis",
       "year": "N/A",
@@ -372,32 +449,6 @@
       "summary": "Technical documentation and implementation reference for kyverno.io: Check deprecated APIs 🌟 covering Kyverno in Securityascode (kyverno.io)."
     },
     {
-      "title": "searchitoperations.techtarget.com: CNCF policy-as-code project bridges Kubernetes security gaps",
-      "url": "https://www.techtarget.com/it-infrastructure/news/252505548/CNCF-policy-as-code-project-bridges-Kubernetes-security-gaps",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for searchitoperations.techtarget.com: CNCF policy-as-code project bridges Kubernetes security gaps covering Kyverno in Securityascode (techtarget.com)."
-    },
-    {
-      "title": "searchitoperations.techtarget.com: Kubernetes policy project takes enterprise IT by storm",
-      "url": "https://www.techtarget.com/it-infrastructure/news/252467102/Kubernetes-policy-project-takes-enterprise-IT-by-storm",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for searchitoperations.techtarget.com: Kubernetes policy project takes enterprise IT by storm covering Introduction in Securityascode (techtarget.com)."
-    },
-    {
       "title": "squadcast.com: Kyverno - Policy Management in Kubernetes 🌟",
       "url": "https://www.solarwinds.com/blog/category/incident-response",
       "year": "N/A",
@@ -409,19 +460,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for squadcast.com: Kyverno - Policy Management in Kubernetes 🌟 covering Kyverno in Securityascode (solarwinds.com)."
-    },
-    {
-      "title": "kyverno.io: Auto-Gen Rules for Pod Controllers",
-      "url": "https://kyverno.io/docs/writing-policies/autogen",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Illustrates how Kyverno automatically propagates policies applied to raw Pod specs to downstream controllers (Deployments, DaemonSets, StatefulSets). Simplifies security operations by validating configurations at high-level workloads rather than only catching errors at low-level pod schedulers."
     },
     {
       "title": "Azure Network Security Perimeter Concepts",
@@ -608,19 +646,6 @@
       "summary": "A hands-on implementation tutorial detailing the deployment of an OAuth2-compliant resource server using Spring Security. It guides through configuring middleware to parse and authenticate incoming JWT requests."
     },
     {
-      "title": "GitHub Code Security Risk Assessment: Free Vulnerability Scanning",
-      "url": "https://github.blog/security/application-security/how-exposed-is-your-code-find-out-in-minutes-for-free",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Guides users in configuring GitHub's integrated developer security capabilities to find vulnerabilities, scan code dependencies, and detect exposed tokens. Highlights configuring automated pipelines to safeguard repository secrets prior to creating deployment packages. Speeds up software supply-chain validation workflows."
-    },
-    {
       "title": "rapidapi.com:What is OAuth2.0?",
       "url": "https://rapidapi.com/guides/oath2-0",
       "year": "2022",
@@ -658,32 +683,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Detailed architectural guide on implementing declarative guardrails in EKS clusters to reduce attack surfaces. Focuses on the synergy between Kubernetes admission controllers and modern policy engines, illustrating how to validate and mutate payloads to block insecure configuration drift."
-    },
-    {
-      "title": "Apolicy",
-      "url": "https://www.sysdig.com",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Apolicy (acquired by Sysdig) provides advanced policy-as-code governance designed for shifting cloud security left. Scans Infrastructure-as-Code (IaC) templates and automatically matches security rules to production deployment settings."
-    },
-    {
-      "title": "aws.amazon.com: Easy as one-two-three policy management with Kyverno on Amazon EKS 🌟",
-      "url": "https://aws.amazon.com/blogs/containers/easy-as-one-two-three-policy-management-with-kyverno-on-amazon-eks",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Analyzes the deployment of Kyverno on Amazon EKS to enforce policy as code using native Kubernetes resources. It demonstrates how to write policies to restrict root privileges, mutate incoming resources, and audit cluster compliance directly without writing complex Rego code."
     }
   ]
 }

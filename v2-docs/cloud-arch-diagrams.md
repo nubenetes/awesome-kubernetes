@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Cloud Architecture Diagram Tools"
 dimension: "Architectural Foundations"
-resource_count: 46
-fresh_2025_2026_count: 22
+resource_count: 47
+fresh_2025_2026_count: 24
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cloud-arch-diagrams.md"
@@ -13,7 +13,7 @@ description: "Top Cloud Architecture Diagrams resources for 2026, AI-ranked: Pla
 # Cloud Architecture Diagram Tools
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>46</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>22</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 46 Links ↓</a><a class="v2-intel-v1" href="/v1/cloud-arch-diagrams/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>47</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>24</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 47 Links ↓</a><a class="v2-intel-v1" href="/v1/cloud-arch-diagrams/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -71,7 +71,6 @@ description: "Top Cloud Architecture Diagrams resources for 2026, AI-ranked: Pla
   - **(2026)** [==mingrammer/diagrams==](https://github.com/mingrammer/diagrams) <span class='md-tag md-tag--info'>⭐ 43k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A highly popular open-source Python framework that allows engineers to write cloud infrastructure diagrams directly as Python code. It supports hundreds of built-in components covering AWS, GCP, Azure, and Kubernetes services.
   - **(2026)** [==PlantUML==](https://plantuml.com) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An open-source, industry-standard tool allowing engineers to generate architecture, sequence, and component diagrams from simple, human-readable markdown-like text. Extremely useful for maintaining documentation alongside code.
   - **(2025)** [==kubernetes.io: Diagram Guide - Mermaid JavaScript library 🌟==](https://kubernetes.io/docs/contribute/style/diagram-guide) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official Kubernetes contributor documentation on diagram style guidelines, demonstrating how to programmatically draft flowcharts and sequence maps using Mermaid JS code syntax embedded directly in markdown files.
-  - **(2022)** [navveenbalani.dev: Code To Custom Cloud Architecture Diagrams](https://navveenbalani.dev/index.php/articles/code-to-custom-cloud-architecture-diagrams) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical tutorial detailing how to build custom, programmatically generated cloud architecture diagrams using open-source, code-driven graphic drawing libraries and custom Python configurations.
   - **(2024)** [github.com/dcasati/kubernetes-PlantUML](https://github.com/dcasati/kubernetes-PlantUML) <span class='md-tag md-tag--info'>⭐ 280</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An essential open-source library containing specialized sprites, components, and macro templates to model highly detailed, complex Kubernetes configurations using PlantUML syntax.
 ### Visualization
 
@@ -156,9 +155,15 @@ description: "Top Cloud Architecture Diagrams resources for 2026, AI-ranked: Pla
 ## AI Diagramming Tools
 
   - **(2026)** [drawio-skill: AI Agent Skill for Editable and CI-Tested Architecture Diagrams](https://github.com/Agents365-ai/drawio-skill) <span class='md-tag md-tag--info'>⭐ 11k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-13'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — MIT-licensed Agent Skill and optional MCP server that transforms natural language, source code, Terraform, Kubernetes, SQL, OpenAPI, and GraphQL into layout-preserving, CI-tested draw.io diagrams.
+## AWS (1)
+
+  - **(2026)** [diagrams.net: Use Cloudcraft to export your AWS architecture to a .drawio diagram](https://www.drawio.com/docs/integrations/drawio-aws-cloudcraft) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — diagrams.net: Use Cloudcraft to export your AWS architecture to a .drawio diagram: Curated technical resource in Cloud Architecture Diagrams.
 ## Container Orchestration
 
   - **(2026)** [Architecture Best Practices for Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-kubernetes-service) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official technical guide mapping Azure Well-Architected Framework (WAF) principles to Azure Kubernetes Service (AKS). It details architectural guidance on cluster networking, high availability, node pools, security integration, and cost management. This serves as the definitive reference for engineering enterprise-grade, highly resilient Kubernetes control and data planes on Azure.
+## Multicloud
+
+  - **(2026)** [navveenbalani.dev: Code To Custom Cloud Architecture Diagrams](https://navveenbalani.dev/articles/code-to-custom-cloud-architecture-diagrams) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — navveenbalani.dev: Code To Custom Cloud Architecture Diagrams: Curated technical resource in Cloud Architecture Diagrams.
 ## Cloud Platforms
 
   - **(2021)** [AWS Account Cloud9 Visualizer](https://github.com/wongcyrus/aws-account-cloud9-visualizer) <span class='md-tag md-tag--info'>⭐ 14</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A specialized developer tool tailored for deployment inside AWS Cloud9 instances. Allows engineers to quickly visualize localized cloud development patterns and inspect running sandboxes directly from the IDE.

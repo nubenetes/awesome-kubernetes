@@ -4,12 +4,12 @@
   "title": "Scaffolding",
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/scaffolding/",
-  "resource_count": 9,
+  "resource_count": 10,
   "fresh_2025_2026_count": 4,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[DE FACTO STANDARD]",
-    "[ENTERPRISE-STABLE]"
+    "[ENTERPRISE-STABLE]",
+    "[DE FACTO STANDARD]"
   ],
   "resources": [
     {
@@ -37,6 +37,19 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Google's Skaffold remains an industry-leading workflow engine that orchestrates code building, artifact pushing, and target deployment steps. It features smart caching, file sync capability, and multi-profile handling configurations."
+    },
+    {
+      "title": "docker.com: Kubernetes in Production Environments",
+      "url": "https://www.docker.com/blog",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight outlines production orchestration methodologies. Live Grounding reviews security boundary configuration, container lifecycle tracking, and host performance balancing. Best suited for teams mapping their early-stage infrastructure migrations."
     },
     {
       "title": "Google Cloud Code",

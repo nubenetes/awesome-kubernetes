@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Neoclouds Overview, Sovereign Overlap and Global GPU AI Clouds"
 dimension: "Neoclouds & GPU AI Clouds"
-resource_count: 24
-fresh_2025_2026_count: 24
+resource_count: 23
+fresh_2025_2026_count: 23
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds.md"
@@ -15,7 +15,7 @@ search:
 # Neoclouds Overview, Sovereign Overlap and Global GPU AI Clouds
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Neoclouds%20%26%20GPU%20AI%20Clouds" title="Explore all Neoclouds &amp; GPU AI Clouds categories">Neoclouds &amp; GPU AI Clouds</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>24</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>24</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 24 Links ↓</a><a class="v2-intel-v1" href="/v1/neoclouds/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Neoclouds%20%26%20GPU%20AI%20Clouds" title="Explore all Neoclouds &amp; GPU AI Clouds categories">Neoclouds &amp; GPU AI Clouds</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>23</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>23</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 23 Links ↓</a><a class="v2-intel-v1" href="/v1/neoclouds/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -229,7 +229,7 @@ flowchart LR
 ### Large-scale Bare-metal Training Neoclouds
 
   - **(2026)** [CoreWeave Cloud Platform and Documentation](https://docs.coreweave.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Pioneer US Neocloud engineered around non-blocking InfiniBand fabrics, Kubernetes-native GPU scheduling (CKS), Slurm on Kubernetes (SUNK), and multi-thousand-GPU NVIDIA Blackwell pods.
-  - **(2026)** [Lambda Cloud and 1-Click Clusters](https://lambda.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — San Jose AI compute specialist offering reserved NVIDIA HGX/Blackwell InfiniBand clusters, deep-learning stack images, and clean per-hour pricing vs AWS/Azure.
+  - **(2026)** [Lambda Cloud and 1-Click Clusters](https://lambda.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — San Jose AI compute specialist offering reserved NVIDIA HGX/Blackwell InfiniBand clusters, deep-learning stack images, and clean per-hour pricing vs AWS/Azure.
 ### Serverless Inference Elastic GPU And Canadian Green AI Hubs
 
   - **(2026)** [Baseten: High-Performance Model Inference Infrastructure](https://www.baseten.co) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Production ML inference platform pairing TensorRT-LLM model compilation and Truss Python packaging with sub-second autoscaling across dedicated and multi-cloud NVIDIA H100/B200 GPUs.
@@ -241,17 +241,16 @@ flowchart LR
   - **(2026)** [What are Civo's 40 UK edge data centres?](https://www.civo.com/blog/civo-40-uk-edge-data-centers) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Architectural breakdown of Civo's 1 GW distributed network of 40 liquid-cooled UK edge AI data centers built for NVIDIA Vera Rubin inference workloads.
 ## European Neoclouds and Country AI Factories
 
-### Nordics Alpine And UK Neoclouds Plus Eurohpc AI Factories
-
-  - **(2026)** [Nscale Sovereign AI Cloud (UK and Europe)](https://nscale.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag v2-tag-hidden' hidden>[GPU]</span> — UK-headquartered vertically integrated Neocloud operating renewable liquid-cooled NVIDIA H100/B200 AI factories across Europe, the UK, and North America.
-  - **(2026)** [Verda (formerly DataCrunch) Nordic Sovereign GPU Neocloud](https://verda.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Helsinki-headquartered European AI Neocloud operating 100% renewable-powered NVIDIA H100, H200, and Blackwell B200 InfiniBand clusters across Finland and Iceland under EU jurisdiction.
 ### Netherlands Benelux And France Neoclouds
 
   - **(2026)** [Scaleway GPU Cloud (Paris / Iliad Group)](https://www.scaleway.com/en/gpu-instances) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag v2-tag-hidden' hidden>[GPU]</span> — Leading French Neocloud offering H100 SXM5, L40S, and Blackwell GPU nodes integrated natively with Kapsule Kubernetes and Terraform (`scaleway/scaleway`).
+### Nordics Alpine And UK Neoclouds Plus Eurohpc AI Factories
+
+  - **(2026)** [Verda (formerly DataCrunch) Nordic Sovereign GPU Neocloud](https://verda.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Helsinki-headquartered European AI Neocloud operating 100% renewable-powered NVIDIA H100, H200, and Blackwell B200 InfiniBand clusters across Finland and Iceland under EU jurisdiction.
 ## Multi-cloud GPU Orchestration And Portability Reference
 
   - **(2026)** [Nebius AI Cloud Documentation and CLI](https://docs.nebius.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag v2-tag-hidden' hidden>[GPU]</span> — Reference documentation for Nebius Managed Kubernetes (MK8s), Slurm GPU clusters, InfiniBand fabrics, Shared Filesystem, and Terraform automation.
-  - **(2026)** [SkyPilot: Multi-Cloud and Neocloud AI Job Broker](https://skypilot.readthedocs.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Open-source UC Berkeley orchestration layer automating cluster provisioning, spot failover, and job queueing transparently across Neoclouds (Nebius, RunPod, Lambda, Fluidstack) and hyperscalers.
+  - **(2026)** [SkyPilot: Multi-Cloud and Neocloud AI Job Broker](https://docs.skypilot.ai/en/latest) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Open-source UC Berkeley orchestration layer automating cluster provisioning, spot failover, and job queueing transparently across Neoclouds (Nebius, RunPod, Lambda, Fluidstack) and hyperscalers.
 ## European Sovereign Cloud and Private Dcs
 
   - **(2026)** [Nebius Sovereign AI Cloud (Amsterdam HQ)](https://nebius.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag v2-tag-hidden' hidden>[GPU]</span> — European-headquartered AI hyperscaler operating massive InfiniBand-interconnected NVIDIA H100, H200, and Blackwell B200 superclusters in Finland and France with Kubernetes (MK8s), Slurm, and Sovereign S3 storage.
@@ -263,7 +262,7 @@ flowchart LR
   - **(2026)** [CoreWeave Database: Managed PostgreSQL Where Your AI Runs](https://wf.coreweave.com/blog/coreweave-database-is-here-managed-postgresql-where-your-ai-runs) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag v2-tag-hidden' hidden>[DRP-RESILIENCE]</span> — GA release of CoreWeave Database, a CloudNativePG-based managed PostgreSQL service running on CPU nodes inside CKS clusters alongside GPU workloads.
 ## Sovereign Neoclouds Vs Global Bare-metal GPU Clouds
 
-  - **(2026)** [Crusoe Cloud: Clean-Energy AI Infrastructure](https://crusoe.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Energy-first AI cloud co-locating gigawatt-scale NVIDIA and AMD GPU clusters at curtailed renewable and stranded energy sites across North America and Iceland.
+  - **(2026)** [Crusoe Cloud: Clean-Energy AI Infrastructure](https://www.crusoe.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Energy-first AI cloud co-locating gigawatt-scale NVIDIA and AMD GPU clusters at curtailed renewable and stranded energy sites across North America and Iceland.
 
 ---
 💡 **Explore Related:** [European Neoclouds & Country AI Factories](./neoclouds-europe.md) | [North America Neoclouds (US & Canada)](./neoclouds-north-america.md) | [Asia-Pacific Neoclouds & AI Clouds](./neoclouds-apac.md)

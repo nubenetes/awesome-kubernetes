@@ -5,13 +5,14 @@
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubectl-commands/",
   "resource_count": 38,
-  "fresh_2025_2026_count": 14,
+  "fresh_2025_2026_count": 15,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[DRP-RESILIENCE]",
+    "[EMERGING]",
     "[GUIDE]",
     "[HYPERVISOR]"
   ],
@@ -250,6 +251,19 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Details a Zsh shell utility that displays current Kubernetes context and namespace info in the terminal prompt. Minimizes chances of entering execution instructions in wrong production sectors."
+    },
+    {
+      "title": "pixelstech.net: Update & Delete Kubernetes resources in one-line command",
+      "url": "https://www.pixelstech.net/article/1604225312-update-%26amp-delete-kubernetes-resources-in-one-line-command",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "pixelstech.net: Update & Delete Kubernetes resources in one-line command: Curated technical resource in kubectl Commands."
     },
     {
       "title": "howtogeek.com: Getting Started With Kubectl to Manage Kubernetes Clusters",
@@ -499,19 +513,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for Copy secrets between namespaces covering Copy secrets in kubernetes between namespaces in Kubectl Commands (stackoverflow.com)."
-    },
-    {
-      "title": "pixelstech.net: Update & Delete Kubernetes resources in one-line command",
-      "url": "https://www.pixelstech.net/article/1604225312-Update-&amp-Delete-Kubernetes-resources-in-one-line-command",
-      "year": "N/A",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for pixelstech.net: Update & Delete Kubernetes resources in one-line command covering Introduction in Kubectl Commands (pixelstech.net)."
     }
   ]
 }

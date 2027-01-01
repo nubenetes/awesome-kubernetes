@@ -3,7 +3,7 @@ type: curation-hub
 okf_version: "0.3"
 name: "Remote Tech Jobs"
 dimension: "Career & Industry"
-resource_count: 9
+resource_count: 8
 fresh_2025_2026_count: 0
 trust: verified
 freshness: historical
@@ -13,7 +13,7 @@ description: "Curated, AI-ranked Remote Tech Jobs resources for the 2026 Cloud N
 # Remote Tech Jobs
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Career%20%26%20Industry" title="Explore all Career &amp; Industry categories">Career &amp; Industry</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>9</strong> Curated</a><a class="v2-intel-v1" href="/v1/remote-tech-jobs/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Career%20%26%20Industry" title="Explore all Career &amp; Industry categories">Career &amp; Industry</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>8</strong> Curated</a><a class="v2-intel-v1" href="/v1/remote-tech-jobs/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>
@@ -30,7 +30,6 @@ description: "Curated, AI-ranked Remote Tech Jobs resources for the 2026 Cloud N
 
   - **(2021)** [esquire.com: ¿Por qué tu empresa no quiere que teletrabajes?](https://www.esquire.com/es/trabajo/a37314227/teletrabajo-volver-oficina) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Curator Insight outlines corporate motivations driving return-to-office (RTO) mandates. Live Grounding shows that post-2024, many enterprises instituted hybrid policies, but high-tier engineering talent continues to strongly favor asynchronous, geographically distributed operational environments.
   - **(2021)** [theatlantic.com: Why Managers Fear a Remote-Work Future](https://www.theatlantic.com/ideas/archive/2021/07/work-from-home-benefits/619597)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Curator Insight explores the psychological and systemic reasons why corporate managers resist shifting to permanent remote-work paradigms. Live Grounding shows that post-pandemic, the debate on hybrid vs. office models continues, highlighting that the challenge of measuring impact over physical presence remains a major cultural obstacle.
-  - **(2023)** [sincrogo.com: Teletrabajo desde España para el extranjero: ¿dónde hay que tributar?](https://sincro.es/blog/actualidad-fiscal-contable/teletrabajo-desde-espana-para-el-extranjero-donde-hay-que-tributar) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight parses the complex tax and labor legalities of working remotely from Spain for international employers. Live Grounding highlights this as a critical blueprint for digital nomads and global remote contractors navigating dual-taxation, local social security, and Spanish Beckham Law regulations.
   - **(2022)** [ireviews.com: The Top 60 Remote Work Websites for New Opportunities in 2022](https://www.ireviews.com/the-top-60-remote-work-websites-for-new-opportunities-in-2022)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight catalogs premier remote-work directories for technical and creative job seekers. Live Grounding indicates that while directories evolve, standard platforms like LinkedIn, Wellfound, and specialized portals remain essential avenues for distributed engineering talent seeking global roles.
   - **(2022)** [starkephillip.com: The effects of remote work on company culture](https://starkephillip.com/the-effects-of-remote-work-on-company-culture)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight analyzes the shifting dynamics of company culture within fully distributed teams. Live Grounding demonstrates that cultivating psychological safety, explicit async communication standards, and periodic intentional offsites are essential actions to prevent silos in modern engineering organizations.
 ## Career Development

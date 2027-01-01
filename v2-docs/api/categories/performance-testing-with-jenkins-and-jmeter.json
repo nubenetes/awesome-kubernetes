@@ -4,13 +4,14 @@
   "title": "Performance Testing (Jenkins & JMeter)",
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/performance-testing-with-jenkins-and-jmeter/",
-  "resource_count": 45,
-  "fresh_2025_2026_count": 8,
+  "resource_count": 50,
+  "fresh_2025_2026_count": 11,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
     "[GUIDE]",
+    "[EMERGING]",
     "[LEGACY]"
   ],
   "resources": [
@@ -106,6 +107,20 @@
       "summary": "Educational walkthrough mapping API load-test workflows. Covers parameterizing user requests, analyzing server metrics, and troubleshooting unexpected timeouts in dynamic microservices backends."
     },
     {
+      "title": "Blazemeter.com: Continuous Integration 101 - How to run Jmeter with jenkins 🌟",
+      "url": "https://www.blazemeter.com/blog/continuous-integration-jenkins",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Step-by-step technical guide for integrating Apache JMeter load tests within Jenkins CI/CD pipelines. Explains performance threshold configuration, dynamic build promotion, and reporting plugins. Highly valuable for establishing automated performance regression gates in automated delivery cycles."
+    },
+    {
       "title": "dev.to: The most elegant way to performance test your microservices running on Kubernetes",
       "url": "https://dev.to/ksingh7/the-most-elegant-way-to-performance-test-your-microservices-running-on-kubernetes-2mo2",
       "year": "2022",
@@ -144,6 +159,58 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Examines methodologies for directing live JMeter thread telemetry to Grafana dashboards via InfluxDB. Gives operational teams real-time visibility into transaction metrics during heavy profiling runs."
+    },
+    {
+      "title": "baeldung.com: Configure Jenkins to Run and Show JMeter Tests",
+      "url": "https://www.baeldung.com/ops/jenkins-and-jmeter",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "baeldung.com: Configure Jenkins to Run and Show JMeter Tests: Curated technical resource in Performance Testing (Jenkins & JMeter)."
+    },
+    {
+      "title": "baeldung.com: Run Gatling Tests From Jenkins",
+      "url": "https://www.baeldung.com/ops/jenkins-run-gatling-tests",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "baeldung.com: Run Gatling Tests From Jenkins: Curated technical resource in Performance Testing (Jenkins & JMeter)."
+    },
+    {
+      "title": "Guru99.com: Jmeter and BlazeMeter Integration with Jenkins",
+      "url": "https://www.guru99.com/jmeter-tutorials.html",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Guru99.com: Jmeter and BlazeMeter Integration with Jenkins: Curated technical resource in Performance Testing (Jenkins & JMeter)."
+    },
+    {
+      "title": "blazemeter.com: Open Source Load Testing Tools: Which One Should You Use?",
+      "url": "https://www.blazemeter.com/blog/open-source-load-testing-tools",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive comparison of open-source load testing utilities including JMeter, Locust, and k6. The guide evaluates key selection criteria such as protocol support, scripting language, and distributed execution capabilities. It assists infrastructure and quality engineers in selecting the optimal performance verification framework."
     },
     {
       "title": "tutorialspoint.com: JMeter Quick Guide",

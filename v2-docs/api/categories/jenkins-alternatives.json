@@ -5,7 +5,7 @@
   "dimension": "Engineering Pipeline",
   "url": "https://nubenetes.com/jenkins-alternatives/",
   "resource_count": 87,
-  "fresh_2025_2026_count": 49,
+  "fresh_2025_2026_count": 48,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
@@ -124,19 +124,6 @@
       "summary": "A dedicated GitHub Action designed to dynamically download and configure vital Kubernetes operational binaries (such as kubectl, helm, kustomize, and minikube) across runner agents, ensuring strict parity between tool states."
     },
     {
-      "title": "github.com/OctopusDeploy/go-octopusdeploy",
-      "url": "https://github.com/OctopusDeploy/go-octopusdeploy",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 15,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "The official Go client library designed to facilitate programmatic interaction with the Octopus Deploy REST API. Widely used for creating custom cloud-native controllers, deployment operators, and scripts."
-    },
-    {
       "title": "csweichel/werft",
       "url": "https://github.com/csweichel/werft",
       "year": "2022",
@@ -148,6 +135,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Werft is a lightweight, Kubernetes-native CI system designed to launch build tasks as custom pods directly from Git actions. Bypassing bulky traditional build systems, it leverages native Kubernetes scheduling to guarantee isolated, deterministic execution environments."
+    },
+    {
+      "title": "github.com/OctopusDeploy/go-octopusdeploy",
+      "url": "https://github.com/OctopusDeploy/go-octopusdeploy",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 15,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Go client library designed to facilitate programmatic interaction with the Octopus Deploy REST API. Widely used for creating custom cloud-native controllers, deployment operators, and scripts."
     },
     {
       "title": "Jenkins-X + Tekton on OpenShift",
@@ -241,20 +241,6 @@
       "summary": "Managed Linux x86-64 runners for GitHub Actions (commercial). Each job gets a new virtual machine with its own kernel, deleted when the job ends, and the `runs-on` label sets its size from 2 to 64 vCPU. `actions/cache`, service containers, container jobs and OIDC tokens work without changes to the workflow. Billed by the millisecond of job time at $0.001 per vCPU-minute, so a job costs about 1/5 of what it does on GitHub-hosted runners."
     },
     {
-      "title": "github.com/openshift/pipelines-tutorial",
-      "url": "https://github.com/openshift/pipelines-tutorial",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": 322,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[GUIDE]"
-      ],
-      "summary": "A comprehensive learning path and hands-on laboratory environment focused on Tekton. Provides configurations for Tasks, Pipelines, PipelineRuns, and Trigger EventListeners on OpenShift clusters, validating cloud-native automation patterns."
-    },
-    {
       "title": "harness.io: Migrating CD Jenkins Pipelines To Harness Using Helm",
       "url": "https://www.harness.io/blog/how-to-migrate-off-jenkins-the-road-to-modern-ci-cd",
       "year": "2023",
@@ -267,6 +253,20 @@
         "[LEGACY]"
       ],
       "summary": "This migration guide details the process of transitioning continuous delivery pipelines from legacy Jenkins servers to Harness, leveraging Helm charts for standardized deployments. It highlights the elimination of imperative pipeline maintenance in favor of declarative, template-driven delivery models. Architectural trade-offs include platform migration friction versus drastically improved deployment velocity and governance. It assists organizations modernizing their CI/CD toolchains."
+    },
+    {
+      "title": "github.com/openshift/pipelines-tutorial",
+      "url": "https://github.com/openshift/pipelines-tutorial",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 322,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A comprehensive learning path and hands-on laboratory environment focused on Tekton. Provides configurations for Tasks, Pipelines, PipelineRuns, and Trigger EventListeners on OpenShift clusters, validating cloud-native automation patterns."
     },
     {
       "title": "https://github.com/jenkins-x/jenkins-x-openshift-image",
@@ -516,19 +516,6 @@
       "summary": "A foundational operational guide designed to bridge the transition of developers to cloud-native platforms. Outlines the primary architectural elements of Kubernetes clusters, describing Nodes, Pods, Services, and core control planes."
     },
     {
-      "title": "GitHub Actions CI/CD",
-      "url": "https://github.blog/news-insights/product-news/github-actions-now-supports-ci-cd",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "The de facto standard enterprise platform for CI/CD, integrated natively directly within the GitHub ecosystem. Offering matrix builds, multi-platform environments, and an extensive repository of marketplace actions, it has redefined modern platform engineering."
-    },
-    {
       "title": "github.com/OctopusDeploy/Octopus-TeamCity: JetBrains TeamCity plugin to' trigger releases on build completion",
       "url": "https://github.com/OctopusDeploy/Octopus-TeamCity",
       "year": "2026",
@@ -670,6 +657,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "An operational guide focusing on Octopus Deploy's configuration-as-code pattern. Explains how release steps, parameters, and variable definitions are described natively in Git repositories using Octopus Configuration Language (OCL)."
+    },
+    {
+      "title": "registry.terraform.io: octopusdeploy Provider",
+      "url": "https://registry.terraform.io/providers/OctopusDeployLabs/octopusdeploylatest/docs",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official Terraform provider for managing Octopus Deploy resources. Enables infrastructure teams to programmatically construct projects, target deployment environments, tenants, and target resources."
     }
   ]
 }

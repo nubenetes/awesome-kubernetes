@@ -4,17 +4,17 @@
   "title": "Developer Portals",
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/developerportals/",
-  "resource_count": 81,
+  "resource_count": 78,
   "fresh_2025_2026_count": 44,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[EMERGING]",
     "[GUIDE]",
     "[DE FACTO STANDARD]",
-    "[ENTERPRISE-STABLE]",
     "[DRP-RESILIENCE]",
+    "[ENTERPRISE-STABLE]",
     "[CASE STUDY]",
-    "[LEGACY]"
+    "[LLM]"
   ],
   "resources": [
     {
@@ -253,6 +253,19 @@
       "summary": "Cecabank's developer platform designed to align financial integration with the PSD2 mandate. It provides endpoints for third-party providers (TPPs) to execute payment initiations and retrieve consolidated account balance statements."
     },
     {
+      "title": "Cursor AI Fundamentals Course",
+      "url": "https://docs.grok.com/build/agents-window/learn",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "*(Related to ai topic)*"
+    },
+    {
       "title": "high-mobility.com",
       "url": "https://www.high-mobility.com",
       "year": "2026",
@@ -264,6 +277,19 @@
         "[EMERGING]"
       ],
       "summary": "High Mobility offers an enterprise platform that standardizes vehicle APIs across multiple major car manufacturers. Developers can retrieve standardized telematics, status, and control endpoints through a secure, unified gateway infrastructure."
+    },
+    {
+      "title": "howhttps.works",
+      "url": "https://dnsimple.com/comics/how-https-works",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "howhttps.works: Curated technical resource in Developer Portals."
     },
     {
       "title": "Open Insurance",
@@ -476,6 +502,20 @@
       "summary": "Official YouTube channel containing technical deep dives, system integration tutorials, and architectural best practices for the MuleSoft Anypoint Platform. It covers API-led connectivity, microservices orchestration, and complex enterprise integration patterns (EIPs)."
     },
     {
+      "title": "Axway API Management",
+      "url": "https://blog.axway.com/learning-center/apis/basics/full-lifecycle-api-management",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Curator Insight introduces Axway's enterprise-grade API suite. Live Grounding verifies that full-lifecycle API management coordinates API design, discovery, security, and usage monitoring under a unified management plane. It acts as a de facto reference for corporate digital transformation plans."
+    },
+    {
       "title": "Apigee @Youtube",
       "url": "https://www.youtube.com/user/apigee",
       "year": "2026",
@@ -500,20 +540,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Authoritative guidelines from GitHub designed to optimize interaction with Copilot. Covers prompt engineering tactics (such as context-setting files and comments), managing AI security and license compliance, and verifying generated output."
-    },
-    {
-      "title": "GitHub Copilot CLI for Beginners: Getting Started",
-      "url": "https://github.blog/ai-and-ml/github-copilot/github-copilot-cli-for-beginners-getting-started-with-github-copilot-cli",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[GUIDE]"
-      ],
-      "summary": "Highlights setup and early integration techniques for GitHub Copilot CLI, translating natural language prompts into executable terminal and shell scripts. Enhances sysadmin and shell workflow automation while maintaining a human-in-the-loop review step for safety and correctness."
     },
     {
       "title": "Google Apigee API Manager",
@@ -645,34 +671,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Official visual channel for WSO2. Highlights integration capabilities, open-source API gateway patterns, and customer identity access management (CIAM) setups on Kubernetes-centric topologies."
-    },
-    {
-      "title": "Claude 101: Free Guides to Master Claude",
-      "url": "https://claude101.com",
-      "year": "2025",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[GUIDE]"
-      ],
-      "summary": "A curated reference hub containing structured tutorials, system prompting templates, and context optimization strategies for leveraging Anthropic's Claude models. Focuses on maximizing the quality of complex reasoning pipelines and architectural code reviews."
-    },
-    {
-      "title": "Cursor AI Fundamentals Course",
-      "url": "https://cursor.com/es/learn",
-      "year": "2025",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[GUIDE]",
-        "[LEGACY]"
-      ],
-      "summary": "An educational program designed to train engineers on utilizing the Cursor AI code editor effectively. The curriculum covers foundational concepts of context inclusion, codebase indexing, and multi-file code transformations. It teaches developers how to write highly optimized prompts to synthesize software architecture and debug legacy systems directly inside the IDE."
     }
   ]
 }

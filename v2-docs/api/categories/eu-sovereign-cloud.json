@@ -49,7 +49,7 @@
     },
     {
       "title": "Bleu Trusted Cloud (Capgemini and Orange)",
-      "url": "https://www.bleucloud.fr/en",
+      "url": "https://www.bleucloud.fr/engagements-rse",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -63,7 +63,7 @@
     },
     {
       "title": "CCN-CERT Esquema Nacional de Seguridad (ENS)",
-      "url": "https://ens.ccn.cni.es/en",
+      "url": "https://ens.ccn.cni.es/en/home",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -76,7 +76,7 @@
     },
     {
       "title": "CISPE: Cloud Infrastructure Services Providers in Europe",
-      "url": "https://cispe.cloud",
+      "url": "https://www.cispe.cloud",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -169,7 +169,7 @@
     },
     {
       "title": "Production Touch Ledger (PTL): Verifiable records for operator transparency in the Sovereign Cloud",
-      "url": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/production-touch-ledger-ptl-verifiable-records-for-operator/ba-p/4573858",
+      "url": "https://techcommunity.microsoft.com/blog/azureinfrastructureblog/production-touch-ledger-ptl-verifiable-records-for-operator-transparency-in-the-/4573858",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -224,7 +224,7 @@
     },
     {
       "title": "Sovereign Cloud Stack (SCS)",
-      "url": "https://scs.community",
+      "url": "https://sovereigncloudstack.org",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,

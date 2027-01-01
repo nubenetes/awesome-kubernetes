@@ -4,17 +4,17 @@
   "title": "Docker",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/docker/",
-  "resource_count": 181,
-  "fresh_2025_2026_count": 55,
+  "resource_count": 183,
+  "fresh_2025_2026_count": 65,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[DE FACTO STANDARD]",
-    "[ENTERPRISE-STABLE]",
-    "[LEGACY]",
+    "[EMERGING]",
     "[DRP-RESILIENCE]",
-    "[HYPERVISOR]",
-    "[EMERGING]"
+    "[LEGACY]",
+    "[ENTERPRISE-STABLE]",
+    "[HYPERVISOR]"
   ],
   "resources": [
     {
@@ -148,46 +148,6 @@
       "summary": "Podman delivers a daemonless container engine framework for executing, managing, and building OCI containers. Rootless orchestration patterns are native to Podman, allowing seamless integration with Linux systemd configurations."
     },
     {
-      "title": "ctop 🌟",
-      "url": "https://github.com/bcicen/ctop",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 17764,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "ctop provides a real-time, top-like container metrics display for command-line resource tracking. Built in Go, it supports both Docker and runC runtimes, delivering an instant overview of CPU, memory, network, and disk I/O metrics across active containers. It serves as an essential tool for local container debugging and quick bare-metal performance triage without the overhead of heavy APM agents."
-    },
-    {
-      "title": "ory/dockertest",
-      "url": "https://github.com/ory/dockertest",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 4519,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Dockertest enables developers to spin up ephemeral Docker containers directly from Go, Rust, or other language test suites to act as real dependencies (e.g., PostgreSQL, Redis). Unlike mock interfaces, it guarantees that integration tests run against actual database engines and stateful systems, disposing of them automatically when tests finish. It represents a gold standard in unit and integration testing pipelines for cloud-native microservices."
-    },
-    {
-      "title": "itnext.io: Software development in containers — a cookbook 🌟🌟🌟",
-      "url": "https://itnext.io/software-development-in-containers-a-cookbook-2ba14d07e535?gi=6520a7bdc70b",
-      "year": "2022",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]",
-        "[GUIDE]"
-      ],
-      "summary": "Duplicate reference for the Docker container development cookbook, providing practical multi-stage build and environment isolation recipes for container-native engineering teams."
-    },
-    {
       "title": "slim.ai",
       "url": "https://www.aikido.dev/cloud/hardened-images",
       "year": "N/A",
@@ -228,17 +188,18 @@
       "summary": "Nerdctl is a Docker-compatible CLI designed specifically for containerd, offering matching CLI experiences (e.g., nerdctl run, nerdctl compose) for non-Docker environments. It supports advanced container features like lazy pulling (e.g., eStargz/soci), rootless execution, IPFS container sharing, and encryption. It acts as a bridge for developers migrating to pure containerd-based systems."
     },
     {
-      "title": "iximiuz.com: Learning Containers From The Bottom Up | Ivan Velichko 🌟🌟🌟",
-      "url": "https://iximiuz.com/en/posts/container-learning-path",
-      "year": "2021",
+      "title": "itnext.io: Software development in containers — a cookbook 🌟🌟🌟",
+      "url": "https://itnext.io/software-development-in-containers-a-cookbook-2ba14d07e535?gi=6520a7bdc70b",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "A highly-rated, bottom-up container learning path created by Ivan Velichko. Traces container concepts back to bare-metal OS fundamentals, covering chroot, cgroups, linux namespaces, and runc."
+      "summary": "Duplicate reference for the Docker container development cookbook, providing practical multi-stage build and environment isolation recipes for container-native engineering teams."
     },
     {
       "title": "hadolint/hadolint: Haskell Dockerfile Linter",
@@ -265,6 +226,32 @@
         "[LEGACY]"
       ],
       "summary": "Watchtower is an automation utility that monitors running Docker containers and automatically updates them whenever a new version of their base image is pushed to a remote registry. It executes graceful shutdowns, restarts the container with its original configurations, and sends notifications via webhooks. This is an optimal solution for staging, homelab, and edge environments where manual container updates are highly inefficient."
+    },
+    {
+      "title": "ctop 🌟",
+      "url": "https://github.com/bcicen/ctop",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 17764,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "ctop provides a real-time, top-like container metrics display for command-line resource tracking. Built in Go, it supports both Docker and runC runtimes, delivering an instant overview of CPU, memory, network, and disk I/O metrics across active containers. It serves as an essential tool for local container debugging and quick bare-metal performance triage without the overhead of heavy APM agents."
+    },
+    {
+      "title": "ory/dockertest",
+      "url": "https://github.com/ory/dockertest",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 4519,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Dockertest enables developers to spin up ephemeral Docker containers directly from Go, Rust, or other language test suites to act as real dependencies (e.g., PostgreSQL, Redis). Unlike mock interfaces, it guarantees that integration tests run against actual database engines and stateful systems, disposing of them automatically when tests finish. It represents a gold standard in unit and integration testing pipelines for cloud-native microservices."
     },
     {
       "title": "kaniko",
@@ -439,19 +426,6 @@
       "summary": "Curator Insight breaks down fundamental OCI execution flags. Live Grounding highlights the difference between attaching to a main container process (TTY/STDIN sharing) and starting an independent debug process via exec. Essential reading for system level container operations."
     },
     {
-      "title": "iximiuz.com: What Actually Happens When You Publish a Container Port 🌟",
-      "url": "https://iximiuz.com/en/posts/docker-publish-container-ports",
-      "year": "2021",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "An elite architectural exploration of how published ports route traffic. Explains packet pathways from the host NIC through iptables, DNAT rules, virtual interfaces, and down to the application's listen sockets."
-    },
-    {
       "title": "technology.doximity.com: Buildpacks vs Dockerfiles 🌟",
       "url": "https://technology.doximity.com/articles/buildpacks-vs-dockerfiles",
       "year": "2021",
@@ -492,6 +466,19 @@
       "summary": "Critically examines the OCI (Open Container Initiative) layer architecture to dismantle the assumption that the Docker daemon is required for packaging applications. Promotes alternative tooling such as Podman, Buildah, and Skopeo to improve daemonless security and run containers without root privileges."
     },
     {
+      "title": "adictosaltrabajo.com: Cómo crear y desplegar microservicios con Spring Boot, Spring Cloud Netflix y Docker",
+      "url": "https://beyondtechnotes.com/2020/12/22/como-crear-y-desplegar-microservicios-con-spring-boot-spring-cloud-netflix-y-docker",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "adictosaltrabajo.com: Cómo crear y desplegar microservicios con Spring Boot, Spring Cloud Netflix y Docker: Curated technical resource in Docker."
+    },
+    {
       "title": "Building Guarded Entrypoint for Chainguard Containers",
       "url": "https://www.chainguard.dev/unchained/building-guarded-entrypoint-for-chainguard-containers",
       "year": "2026",
@@ -505,6 +492,32 @@
       "summary": "Chainguard introduces Guarded Entrypoint for Custom Assembly, enabling declarative container startup secret injection, preflight checks, and Java truststore setup without derived Dockerfiles."
     },
     {
+      "title": "cloudsavvyit.com: How (and Why) to Run Docker Inside Docker",
+      "url": "https://www.howtogeek.com/devops/how-and-why-to-run-docker-inside-docker",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "cloudsavvyit.com: How (and Why) to Run Docker Inside Docker: Curated technical resource in Docker."
+    },
+    {
+      "title": "cloudsavvyit.com: How to SSH into a Docker container",
+      "url": "https://www.howtogeek.com/devops/how-to-ssh-into-a-docker-container",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "cloudsavvyit.com: How to SSH into a Docker container: Curated technical resource in Docker."
+    },
+    {
       "title": "Depot: Remote Container Builds",
       "url": "https://depot.dev/docs/container-builds/overview",
       "year": "2026",
@@ -516,6 +529,98 @@
         "[EMERGING]"
       ],
       "summary": "Hosted build service (commercial) that runs `docker build`, `docker buildx bake` and Compose builds on remote BuildKit builders. The layer cache persists on NVMe storage and is shared between developers and CI jobs, and multi-platform images build on native x86 and Arm machines instead of under QEMU emulation."
+    },
+    {
+      "title": "docker.com: Year in Review: The Most Viewed Docker Blog Posts of 2020 Part 1 🌟",
+      "url": "https://www.docker.com/blog/dockercon-2020-top-rated-sessions-the-fundamentals",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "docker.com: Year in Review: The Most Viewed Docker Blog Posts of 2020 Part 1 🌟: Curated technical resource in Docker."
+    },
+    {
+      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
+      "url": "https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary 1](https://devops.com/google-dora-report-shows-modest-devops-gains) - [dzone: summary 2](https://dzone.com/articles/googles-state-of-devops-2021-report-what-sres-need)"
+    },
+    {
+      "title": "iximiuz.com: Docker: How To Debug Distroless And Slim Containers 🌟",
+      "url": "https://labs.iximiuz.com/blog/docker-debug-slim-containers",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "A handy way to troubleshoot containers lacking a shell and/or debugging tools (e.g, scratch, slim, or distroless)"
+    },
+    {
+      "title": "iximiuz.com: How To Publish a Port of a Running Container 🌟",
+      "url": "https://labs.iximiuz.com/blog/docker-publish-port-of-running-container",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "iximiuz.com: How To Publish a Port of a Running Container 🌟: Curated technical resource in Docker."
+    },
+    {
+      "title": "iximiuz.com: Learning Containers From The Bottom Up | Ivan Velichko 🌟🌟🌟",
+      "url": "https://labs.iximiuz.com/blog/container-learning-path",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Efficient Learning Path to Grasp Containers Fundamentals"
+    },
+    {
+      "title": "iximiuz.com: What Actually Happens When You Publish a Container Port 🌟",
+      "url": "https://labs.iximiuz.com/blog/docker-publish-container-ports",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "\"Port publishing\" seems to be a term coined by Docker. But \"port forwarding\" aka \"port mapping - as a form of socket redirection - was a well-known trick well before the invention of containers. How are the two different?"
+    },
+    {
+      "title": "Visual docker-compose.yml file generator 🌟",
+      "url": "https://www.containertoolkit.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
+      ],
+      "summary": "Visual docker-compose.yml file generator 🌟: Curated technical resource in Docker."
     },
     {
       "title": "blog.logrocket.com: Top Docker alternatives for 2022",
@@ -568,111 +673,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for blog.devgenius.io: Container — Namespace Introduction covering Introduction and Tutorials in Docker (blog.devgenius.io)."
-    },
-    {
-      "title": "blog.devgenius.io: DevOps in K8s — Write Dockerfile Efficiently 🌟",
-      "url": "https://blog.devgenius.io/devops-in-k8s-write-dockerfile-efficiently-37eaedf87163?gi=251c8ac7dade",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for blog.devgenius.io: DevOps in K8s — Write Dockerfile Efficiently 🌟 covering How To Build a Smaller Docker Image and write dockerfiles efficiently in Docker (blog.devgenius.io)."
-    },
-    {
-      "title": "faun.pub: Dockerfile Best Practices for Developers | Pavan Belagatti",
-      "url": "https://faun.pub/dockerfile-best-practices-for-developers-87a2c19b4abe?gi=686e2f18c1de",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for faun.pub: Dockerfile Best Practices for Developers | Pavan Belagatti covering Docker Best Practices in Docker (faun.pub)."
-    },
-    {
-      "title": "grafana.com: Docker Integration for Grafana Cloud",
-      "url": "https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-infrastructure/integrations/integration-reference/integration-docker",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for grafana.com: Docker Integration for Grafana Cloud covering Introduction and Tutorials in Docker (grafana.com)."
-    },
-    {
-      "title": "infosecwriteups.com: Attacking and securing Docker containers",
-      "url": "https://infosecwriteups.com/attacking-and-securing-docker-containers-cc8c80f05b5b?gi=4977f2479f36",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for infosecwriteups.com: Attacking and securing Docker containers covering Docker Security in Docker (infosecwriteups.com)."
-    },
-    {
-      "title": "itnext.io: Building Docker Images The Proper Way 🌟",
-      "url": "https://itnext.io/building-docker-images-the-proper-way-3c9807524582?gi=46a905ea9896",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Building Docker Images The Proper Way 🌟 covering How To Build a Smaller Docker Image and write dockerfiles efficiently in Docker (itnext.io)."
-    },
-    {
-      "title": "itnext.io: Getting Started with Docker: Facts You Should Know 🌟",
-      "url": "https://itnext.io/getting-started-with-docker-facts-you-should-know-d000e5815598?gi=a8d175071a6f",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Getting Started with Docker: Facts You Should Know 🌟 covering Introduction and Tutorials in Docker (itnext.io)."
-    },
-    {
-      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
-      "url": "https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com)."
-    },
-    {
-      "title": "Portainer Community Edition",
-      "url": "https://www.portainer.io/get-started",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for Portainer Community Edition covering Portainer in Docker (portainer.io)."
     }
   ]
 }

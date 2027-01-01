@@ -231,14 +231,14 @@ Additionally, as of May 2026, Nubenetes has reached the **Platinum Operational T
 ## 2. Repository Metrics and Evolution
 
 ### 2.1. The "Heart" of Nubenetes
-(Stats as of 2026-12-31)
+(Stats as of 2027-01-01)
 
 <!-- HEART_STATS_START -->
 | Metric | Value |
 | :--- | :--- |
-| **Total Technical Resources (Links)** | **22039+** |
+| **Total Technical Resources (Links)** | **22433+** |
 | **Specialized MD Pages** | **200** |
-| **Total Commits** | **8255+** |
+| **Total Commits** | **8400+** |
 | **Primary AI Engine** | **Google Gemini (Agentic)** |
 <!-- HEART_STATS_END -->
 
@@ -248,16 +248,16 @@ Top 10 categories by link volume in the exhaustive V1 archive.
 <!-- TOP_CATEGORIES_START -->
 | Category (Markdown Page) | Total Links |
 | :--- | :---: |
-| [Kubernetes](docs/kubernetes.md) | 1322 |
-| [Kubernetes Tools](docs/kubernetes-tools.md) | 856 |
-| [Terraform](docs/terraform.md) | 796 |
-| [Azure](docs/azure.md) | 679 |
-| [Demos](docs/demos.md) | 623 |
-| [Git](docs/git.md) | 606 |
-| [Ai Agents Mcp](docs/ai-agents-mcp.md) | 581 |
-| [Devsecops](docs/devsecops.md) | 547 |
-| [Aws](docs/aws.md) | 469 |
-| [Jenkins](docs/jenkins.md) | 462 |
+| [Kubernetes](docs/kubernetes.md) | 1354 |
+| [Kubernetes Tools](docs/kubernetes-tools.md) | 864 |
+| [Terraform](docs/terraform.md) | 807 |
+| [Azure](docs/azure.md) | 699 |
+| [Git](docs/git.md) | 661 |
+| [Demos](docs/demos.md) | 627 |
+| [Ai Agents Mcp](docs/ai-agents-mcp.md) | 603 |
+| [Devsecops](docs/devsecops.md) | 569 |
+| [Aws](docs/aws.md) | 477 |
+| [Managed Kubernetes In Public Cloud](docs/managed-kubernetes-in-public-cloud.md) | 466 |
 <!-- TOP_CATEGORIES_END -->
 
 ### 2.3. Historical Growth (Commits and References)
@@ -276,7 +276,8 @@ The growth of Nubenetes reflects the acceleration of the Cloud Native ecosystem.
 | 6 | 2023 | 30 | 123 | Maintenance & Refinement |
 | 7 | 2024 | 53 | 218 | Curation Strategy Pivot |
 | 8 | 2025 | 5 | 20 | Stability & Research Phase |
-| 9 | 2026 | 4696 | 19,394 | **Agentic AI Surge** (May 2026 Inception) |
+| 9 | 2026 | 4697 | 19,398 | **Agentic AI Surge** (May 2026 Inception) |
+| 10 | 2027 | 144 | 594 | Continuing Evolution |
 <!-- ANNUAL_GROWTH_END -->
 
 <!-- ANNUAL_CHART_START -->
@@ -290,10 +291,10 @@ config:
 ---
 xychart-beta
     title "Nubenetes Annual Growth Metrics (2018–2026)"
-    x-axis ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+    x-axis ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     y-axis "Volume (Commits / Estimated New Refs)" 0 --> 20000
-    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 19394]
-    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4696]
+    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 19398, 594]
+    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4697, 144]
 ```
 <!-- ANNUAL_CHART_END -->
 
@@ -304,7 +305,7 @@ xychart-beta
 | 2026-04 | 25 | 103 | Active Curation |
 | 2026-05 | 2101 | 8,677 | **Agentic Inception (Gemini Era)** |
 | 2026-06 | 853 | 3,522 | Active Curation |
-| 2026-12 | 634 | 2,618 | Active Curation |
+| 2026-12 | 635 | 2,622 | Active Curation |
 | 2026-11 | 394 | 1,627 | Active Curation |
 | 2026-07 | 382 | 1,577 | Active Curation |
 | 2026-10 | 170 | 702 | Active Curation |
@@ -322,38 +323,38 @@ This distribution is calculated dynamically from `data/inventory.yaml` across in
 <!-- PILLAR_CHART_START -->
 ```mermaid
 pie title Nubenetes Major Ecosystem Pillars
-    "Kubernetes and Containers" : 5699
-    "Hyperscalers and Public Cloud" : 2424
-    "Foundations, Linux and Demos" : 2222
-    "CI/CD, Git and GitOps" : 2060
-    "SRE, Observability and Platform Eng" : 1825
-    "Developer Ecosystem and APIs" : 1660
-    "AI, Agents, MCP and MLOps" : 1336
-    "Infra as Code and Config Mgmt" : 1289
-    "Security and DevSecOps" : 1059
-    "Data, Messaging and Storage" : 972
-    "Networking and Service Mesh" : 772
-    "FinOps, Agile and Career" : 752
-    "Sovereign Cloud and AI Neoclouds" : 383
+    "Kubernetes and Containers" : 5797
+    "Hyperscalers and Public Cloud" : 2462
+    "Foundations, Linux and Demos" : 2246
+    "CI/CD, Git and GitOps" : 2125
+    "SRE, Observability and Platform Eng" : 1873
+    "Developer Ecosystem and APIs" : 1689
+    "AI, Agents, MCP and MLOps" : 1397
+    "Infra as Code and Config Mgmt" : 1305
+    "Security and DevSecOps" : 1091
+    "Data, Messaging and Storage" : 988
+    "Networking and Service Mesh" : 784
+    "FinOps, Agile and Career" : 764
+    "Sovereign Cloud and AI Neoclouds" : 420
 ```
 <!-- PILLAR_CHART_END -->
 
 <!-- PILLAR_SUMMARY_START -->
 | Ecosystem Pillar | Indexed Refs | Share | Pages | Scope and Key Domains |
 | :--- | :---: | :---: | :---: | :--- |
-| **Kubernetes and Containers** | 5,699 | 25.4% | 32 | Core K8s, tools, operators, autoscaling, storage, Helm, Kustomize, Docker, OpenShift (OCP 3/4/5), VMware Exit and Virtualization, Nutanix AHV/NKP, Rancher, Managed K8s, Serverless |
-| **Hyperscalers and Public Cloud** | 2,424 | 10.8% | 30 | AWS (core + specialized sub-hubs), Azure, GCP, IBM Cloud, OCI, DigitalOcean, Edge Computing, Architecture Diagrams |
-| **Foundations, Linux and Demos** | 2,222 | 9.9% | 10 | Cloud Native introductions, Linux internals, live demos and boilerplates, cheatsheets, curated awesome lists |
-| **CI/CD, Git and GitOps** | 2,060 | 9.2% | 14 | Git workflows, Argo CD, Flux, Tekton, Jenkins and alternatives, OpenShift Pipelines, SonarQube, OCI registries |
-| **SRE, Observability and Platform Eng** | 1,825 | 8.1% | 13 | Monitoring, Prometheus, Grafana, K8s observability, SRE, DevOps, Developer Portals, Chaos Engineering, QA and TestOps |
-| **Developer Ecosystem and APIs** | 1,660 | 7.4% | 25 | Python, Go, Java and JVM tuning, JavaScript, .NET, REST/gRPC/OpenAPI, Postman, VS Code, Chrome DevTools |
-| **AI, Agents, MCP and MLOps** | 1,336 | 6.0% | 13 | AI Agents and MCP, AI Engineering 2026 Roadmap, Forward Deployed Engineering (FDE), RAG and OKF, Enterprise AI Platforms, LLM Evals, AI Infra, MLOps |
-| **Infra as Code and Config Mgmt** | 1,289 | 5.7% | 8 | Terraform/OpenTofu, Ansible, Crossplane, Pulumi, IaC patterns, Liquibase database migrations |
-| **Security and DevSecOps** | 1,059 | 4.7% | 5 | DevSecOps, Kubernetes security, Policy as Code (OPA/Kyverno), container and supply-chain security |
-| **Data, Messaging and Storage** | 972 | 4.3% | 9 | Cloud Data Platforms (Databricks, Snowflake, Open Lakehouse, Iceberg, ClickHouse, Trino), Relational databases, Crunchy Data, NoSQL, Kafka/NATS/RabbitMQ messaging, YAML |
-| **Networking and Service Mesh** | 772 | 3.4% | 7 | K8s CNI/eBPF/Gateway API networking, Istio, Service Mesh, Cloudflare, caching, reverse proxies and web servers |
-| **FinOps, Agile and Career** | 752 | 3.3% | 13 | Cloud FinOps, Agile/PM tooling, e-learning, interview preparation, recruitment, freelancing, remote engineering |
-| **Sovereign Cloud and AI Neoclouds** | 383 | 1.7% | 20 | European Sovereign Cloud and Private DCs (12 EU/country guides) and Global GPU AI Neoclouds (8 regional/stack guides) |
+| **Kubernetes and Containers** | 5,797 | 25.3% | 32 | Core K8s, tools, operators, autoscaling, storage, Helm, Kustomize, Docker, OpenShift (OCP 3/4/5), VMware Exit and Virtualization, Nutanix AHV/NKP, Rancher, Managed K8s, Serverless |
+| **Hyperscalers and Public Cloud** | 2,462 | 10.7% | 30 | AWS (core + specialized sub-hubs), Azure, GCP, IBM Cloud, OCI, DigitalOcean, Edge Computing, Architecture Diagrams |
+| **Foundations, Linux and Demos** | 2,246 | 9.8% | 10 | Cloud Native introductions, Linux internals, live demos and boilerplates, cheatsheets, curated awesome lists |
+| **CI/CD, Git and GitOps** | 2,125 | 9.3% | 14 | Git workflows, Argo CD, Flux, Tekton, Jenkins and alternatives, OpenShift Pipelines, SonarQube, OCI registries |
+| **SRE, Observability and Platform Eng** | 1,873 | 8.2% | 13 | Monitoring, Prometheus, Grafana, K8s observability, SRE, DevOps, Developer Portals, Chaos Engineering, QA and TestOps |
+| **Developer Ecosystem and APIs** | 1,689 | 7.4% | 25 | Python, Go, Java and JVM tuning, JavaScript, .NET, REST/gRPC/OpenAPI, Postman, VS Code, Chrome DevTools |
+| **AI, Agents, MCP and MLOps** | 1,397 | 6.1% | 13 | AI Agents and MCP, AI Engineering 2026 Roadmap, Forward Deployed Engineering (FDE), RAG and OKF, Enterprise AI Platforms, LLM Evals, AI Infra, MLOps |
+| **Infra as Code and Config Mgmt** | 1,305 | 5.7% | 8 | Terraform/OpenTofu, Ansible, Crossplane, Pulumi, IaC patterns, Liquibase database migrations |
+| **Security and DevSecOps** | 1,091 | 4.8% | 5 | DevSecOps, Kubernetes security, Policy as Code (OPA/Kyverno), container and supply-chain security |
+| **Data, Messaging and Storage** | 988 | 4.3% | 9 | Cloud Data Platforms (Databricks, Snowflake, Open Lakehouse, Iceberg, ClickHouse, Trino), Relational databases, Crunchy Data, NoSQL, Kafka/NATS/RabbitMQ messaging, YAML |
+| **Networking and Service Mesh** | 784 | 3.4% | 7 | K8s CNI/eBPF/Gateway API networking, Istio, Service Mesh, Cloudflare, caching, reverse proxies and web servers |
+| **FinOps, Agile and Career** | 764 | 3.3% | 13 | Cloud FinOps, Agile/PM tooling, e-learning, interview preparation, recruitment, freelancing, remote engineering |
+| **Sovereign Cloud and AI Neoclouds** | 420 | 1.8% | 20 | European Sovereign Cloud and Private DCs (12 EU/country guides) and Global GPU AI Neoclouds (8 regional/stack guides) |
 <!-- PILLAR_SUMMARY_END -->
 
 #### 2.4.2. Global Linguistic Diversity
@@ -362,10 +363,10 @@ Reflecting Nubenetes' mission of global access while maintaining technical Engli
 <!-- SUB_ECO_CHART_START -->
 ```mermaid
 pie title Linguistic Diversity (Global Access)
-    "English" : 19835
-    "Spanish" : 1322
-    "French" : 220
-    "Others" : 661
+    "English" : 20189
+    "Spanish" : 1345
+    "French" : 224
+    "Others" : 672
 ```
 <!-- SUB_ECO_CHART_END -->
 

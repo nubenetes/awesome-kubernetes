@@ -10,11 +10,11 @@
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
+    "[EMERGING]",
     "[LEGACY]",
     "[AGENTIC-QA]",
     "[AUTOMATED-TESTING]",
-    "[CASE STUDY]",
-    "[DRP-RESILIENCE]"
+    "[CASE STUDY]"
   ],
   "resources": [
     {
@@ -191,6 +191,19 @@
       "summary": "you'll learn how to perform load testing natively on a Kubernetes cluster using multiple pods simulating real-world traffic to test an ElasticSearch cluster deployed using the ECK Operator"
     },
     {
+      "title": "Your alt text passes automated checks. That doesn't mean it's any good.",
+      "url": "https://blog.github.com/engineering/user-experience/your-alt-text-passes-automated-checks-that-doesnt-mean-its-any-good",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Building a plugin for the GitHub Accessibility Scanner to ensure qualitative alt text evaluation."
+    },
+    {
       "title": "grafana.com: How to build performance tests into your CI pipeline with k6, GitHub Actions, and Grafana",
       "url": "https://grafana.com/blog/how-to-build-performance-tests-into-your-ci-pipeline-with-k6-github-actions-and-grafana",
       "year": "2023",
@@ -228,19 +241,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Lightweight alternative to ClusterFuzz designed specifically for CI/CD environments. Easily executes security fuzz testing on target APIs to find memory leaks, crashes, and buffer overflows."
-    },
-    {
-      "title": "Your alt text passes automated checks. That doesn't mean it's any good.",
-      "url": "https://github.blog/engineering/user-experience/your-alt-text-passes-automated-checks-that-doesnt-mean-its-any-good",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for Your alt text passes automated checks. That doesn't mean it's any good. covering Blogs in QA (github.blog)."
     },
     {
       "title": "itnext.io: Software Development Is Misunderstood 🌟",

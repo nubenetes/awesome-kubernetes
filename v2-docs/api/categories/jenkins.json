@@ -4,16 +4,16 @@
   "title": "Jenkins",
   "dimension": "Engineering Pipeline",
   "url": "https://nubenetes.com/jenkins/",
-  "resource_count": 312,
-  "fresh_2025_2026_count": 85,
+  "resource_count": 313,
+  "fresh_2025_2026_count": 87,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[LEGACY]",
     "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
     "[GUIDE]",
-    "[DRP-RESILIENCE]",
     "[EMERGING]",
+    "[DRP-RESILIENCE]",
     "[HYPERVISOR]"
   ],
   "resources": [
@@ -174,19 +174,6 @@
       "summary": "Wraps the `kubectl` CLI utility in Jenkins workflows, configuring cluster credentials (`kubeconfig`) securely within a controlled scope. Simplifies interactions with remote Kubernetes control planes across multiple environments directly from pipeline scripts."
     },
     {
-      "title": "Jenkins Kubernetes Plugin",
-      "url": "https://plugins.jenkins.io/kubernetes",
-      "year": "2024",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "A foundational plugin that integrates Jenkins with Kubernetes clusters to dynamically provision Jenkins agent pods on-demand. By leveraging Kubernetes namespaces and resources, it ensures isolated build environments, scaling agent capacity up during intensive test stages and scaling down to save compute budget."
-    },
-    {
       "title": "Connecting and authenticating to Jenkins with Teleport Application Access",
       "url": "https://github.com/gravitational/teleport/discussions/8330",
       "year": "2021",
@@ -198,6 +185,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Explains how to secure Jenkins controller instances with identity-aware authorization proxies via Teleport Application Access. *Curator Insight*: Security gateways. *Live Grounding*: Critical blueprint for modern security compliance, eliminating the vulnerability of exposing Jenkins directly to the internet."
+    },
+    {
+      "title": "Jenkins Kubernetes Plugin",
+      "url": "https://plugins.jenkins.io/kubernetes",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A foundational plugin that integrates Jenkins with Kubernetes clusters to dynamically provision Jenkins agent pods on-demand. By leveraging Kubernetes namespaces and resources, it ensures isolated build environments, scaling agent capacity up during intensive test stages and scaling down to save compute budget."
     },
     {
       "title": "Kubernetes Continuous Deploy",
@@ -411,19 +411,6 @@
       "summary": "Curator Insight introduces the underlying Continuation Passing Style (CPS) engine used for executing asynchronous Groovy scripts in Jenkins pipelines. Live Grounding reveals that understanding CPS is critical for debugging serialization errors during master restarts. This technical library ensures execution state can survive controller crashes and resume safely."
     },
     {
-      "title": "Amazon Web Services SDK",
-      "url": "https://plugins.jenkins.io/aws-java-sdk",
-      "year": "2026",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "Bundles the AWS Java SDK into a single Jenkins plugin, acting as a shared dependency library for other cloud plugins. Prevents dependency conflicts by centralizing the AWS API runtime across the entire controller engine."
-    },
-    {
       "title": "eksctl: EKS installer",
       "url": "https://github.com/eksctl-io/eksctl",
       "year": "2024",
@@ -435,6 +422,19 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The official CLI orchestration tool for provisioning AWS EKS clusters. It compiles high-level YAML inputs into CloudFormation actions to automatically establish VPC, IAM, and worker nodes."
+    },
+    {
+      "title": "Amazon Web Services SDK",
+      "url": "https://plugins.jenkins.io/aws-java-sdk",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Bundles the AWS Java SDK into a single Jenkins plugin, acting as a shared dependency library for other cloud plugins. Prevents dependency conflicts by centralizing the AWS API runtime across the entire controller engine."
     },
     {
       "title": "Allure 🌟",
@@ -606,19 +606,6 @@
       "summary": "Integrates Robot Framework test results within Jenkins pipelines. Captures HTML test outputs, generates interactive charts showing trends, and allows granular compliance and build quality gate integration based on test run metrics."
     },
     {
-      "title": "Migrating CI/CD from Jenkins to Argo Workflows",
-      "url": "https://dev.to/intuitdev/migrating-cicd-from-jenkins-to-argo-1km4",
-      "year": "2022",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[LEGACY]"
-      ],
-      "summary": "Shares practical lessons from migrating a legacy Jenkins CI pipeline stack over to container-native Argo Workflows. Compares the performance, cost efficiency, resource overhead, and maintainability of step-based DAG flows."
-    },
-    {
       "title": "itnext.io: Jenkins Tutorial — Part 1 — Pipelines 🌟",
       "url": "https://itnext.io/jenkins-tutorial-part-1-pipelines-bd1397cf5509?gi=67b4a24546f0",
       "year": "N/A",
@@ -645,6 +632,19 @@
       "summary": "An operational setup manual detailing how to bootstrap a primary seed job inside configuration-as-code files. This enables the controller to dynamically generate all subsequent projects automatically on initial server launch."
     },
     {
+      "title": "Migrating CI/CD from Jenkins to Argo Workflows",
+      "url": "https://dev.to/intuitdev/migrating-cicd-from-jenkins-to-argo-1km4",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Shares practical lessons from migrating a legacy Jenkins CI pipeline stack over to container-native Argo Workflows. Compares the performance, cost efficiency, resource overhead, and maintainability of step-based DAG flows."
+    },
+    {
       "title": "Easily reuse Tekton and Jenkins X from Jenkins",
       "url": "https://www.jenkins.io/blog/2021/04/21/tekton-plugin",
       "year": "2021",
@@ -658,17 +658,17 @@
       "summary": "Details the technical cooperation between Jenkins, Jenkins X, and Tekton. It demonstrates how traditional Jenkins users can trigger Tekton's containerized cloud-native tasks, allowing teams to smoothly modernize their build architectures incrementally without completely rewriting their legacy Jenkinsfiles."
     },
     {
-      "title": "Atlassian's new Bitbucket Server integration for Jenkins 🌟",
-      "url": "https://www.jenkins.io/blog/2020/01/08/atlassians-new-bitbucket-server-integration-for-jenkins",
-      "year": "2020",
+      "title": "ref1: docker build --network=host",
+      "url": "https://github.com/awslabs/amazon-eks-ami/issues/183",
+      "year": "2018",
       "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
+      "gh_stars": 2651,
+      "gh_license": "MIT-0",
       "cncf_status": null,
       "tags": [
         "[ENTERPRISE-STABLE]"
       ],
-      "summary": "Atlassian-supported integration linking Bitbucket Server and Jenkins. Optimizes webhook notifications, automates pull-request build triggers, and feeds build statuses directly back to Bitbucket's UI, streamlining the DevOps feedback loop."
+      "summary": "A long-standing GitHub issue discussing Docker build networking constraints, specifically regarding the utilization of host-networking. Valuable for troubleshooting build-time network discovery and enterprise proxy traversal."
     }
   ]
 }

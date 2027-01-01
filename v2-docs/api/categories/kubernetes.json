@@ -4,17 +4,17 @@
   "title": "Kubernetes",
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/kubernetes/",
-  "resource_count": 668,
-  "fresh_2025_2026_count": 92,
+  "resource_count": 674,
+  "fresh_2025_2026_count": 116,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[GUIDE]",
     "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
     "[LEGACY]",
     "[DRP-RESILIENCE]",
-    "[CASE STUDY]",
-    "[HYPERVISOR]"
+    "[CASE STUDY]"
   ],
   "resources": [
     {
@@ -42,6 +42,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Complete directory of supported Kubernetes API client libraries (Python, Go, Java, JavaScript, etc.). Details patterns for programmatic service discovery, controller building, and custom automation direct from application runtime code."
+    },
+    {
+      "title": "cncf.io: Certified Kubernetes Application Developer (CKAD)",
+      "url": "https://www.cncf.io/training/certification/ckad",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official CNCF training and certification page for the Certified Kubernetes Application Developer (CKAD) program. Validates a developer's hands-on ability to build, configure, expose, and troubleshoot cloud-native applications on standard Kubernetes engines. Globally recognized standard for application developers in modern platforms."
     },
     {
       "title": "Crossplane",
@@ -96,6 +109,19 @@
       "summary": "The official documentation reference for the Kubernetes REST API. Maps core concepts, path definitions, custom resources, authorization structures, and api resource versions across stable and beta branches."
     },
     {
+      "title": "kubernetes.io: Kubernetes Tutorials",
+      "url": "https://kubernetes.io/docs/tutorials",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The definitive, authoritative reference portal for Kubernetes concepts. Integrates fundamental conceptual walk-throughs with direct command-line execution, showing how to create Services, scale Deployments, and manage local volumes."
+    },
+    {
       "title": "Serverless Architectures",
       "url": "https://nubenetes.com/serverless",
       "year": "2026",
@@ -138,19 +164,6 @@
       "summary": "Insightful analysis explaining how Kubernetes replicates hypervisor features through API-driven isolation, network namespaces, and cgroups. Demonstrates how K8s serves as the cloud operating system, abstraction layer, and software-defined datacenter."
     },
     {
-      "title": "cdk8s",
-      "url": "https://github.com/cdk8s-team/cdk8s",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 4823,
-      "gh_license": "Apache-2.0",
-      "cncf_status": "sandbox",
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "The GitHub repository containing the core source code for CDK8s. It allows developers to model Kubernetes resources as structured code in TypeScript, Python, Java, or Go. It features full support for custom-generated CRDs, letting platform teams build clean, reusable configuration libraries."
-    },
-    {
       "title": "cloud.google.com: What is Kubernetes? 🌟",
       "url": "https://cloud.google.com/learn/what-is-kubernetes",
       "year": "2023",
@@ -176,6 +189,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "A real-world architectural dissection of how monday.com implemented a highly resilient, multi-regional cloud strategy to improve latency and adhere to strict regional data regulations. Explains state replication strategies, request routing optimizations, and database scaling bottlenecks encountered during global scaling."
+    },
+    {
+      "title": "kustomize",
+      "url": "https://github.com/kubernetes-sigs/kustomize",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 12194,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Duplicate entry for Kustomize, highlighting its role as a CNCF-backed declarative customization engine. It uses a composition-based system to configure variations of YAML files without standard template parameters, serving as a clean alternative to Helm."
     },
     {
       "title": "\"It's funny: everyone thinks CPU requests are only used for scheduling (WRONG) and memory requests determine who gets OOMKilled (WRONG) but it's actually the opposite! At runtime, memory requests do nothing, but CPU requests DO\" 🌟",
@@ -270,17 +296,17 @@
       "summary": "The official repository for OpenCost, the CNCF sandbox standard defining vendor-neutral APIs for cloud-native cost allocation. Operates as an open-source real-time metrics exporter for Prometheus, serving as the industry standard benchmark across multi-cloud deployments."
     },
     {
-      "title": "kustomize",
-      "url": "https://github.com/kubernetes-sigs/kustomize",
+      "title": "cdk8s",
+      "url": "https://github.com/cdk8s-team/cdk8s",
       "year": "2026",
       "stars": 5,
-      "gh_stars": 12194,
+      "gh_stars": 4823,
       "gh_license": "Apache-2.0",
-      "cncf_status": null,
+      "cncf_status": "sandbox",
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "Duplicate entry for Kustomize, highlighting its role as a CNCF-backed declarative customization engine. It uses a composition-based system to configure variations of YAML files without standard template parameters, serving as a clean alternative to Helm."
+      "summary": "The GitHub repository containing the core source code for CDK8s. It allows developers to model Kubernetes resources as structured code in TypeScript, Python, Java, or Go. It features full support for custom-generated CRDs, letting platform teams build clean, reusable configuration libraries."
     },
     {
       "title": "awstip.com: Essential plugins for Kubectl CLI",
@@ -547,60 +573,6 @@
       "summary": "Examines the internal architecture of the Kubernetes API server, covering request authentication, authorization, admission control, and etcd persistence. It provides practical patterns for interacting with the API programmatically via client libraries or `kubectl proxy`. Understanding API request lifecycles is essential for building custom controllers and auditing cluster activity."
     },
     {
-      "title": "iximiuz.com: How To Call Kubernetes API using Simple HTTP Client 🌟🌟🌟",
-      "url": "https://iximiuz.com/en/posts/kubernetes-api-call-simple-http-client",
-      "year": "2021",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]",
-        "[GUIDE]"
-      ],
-      "summary": "A highly practical walk-through illustrating how to query the Kubernetes API securely from any external script or HTTP client. Focuses on certificate manipulation and authentication headers."
-    },
-    {
-      "title": "iximiuz.com: How To Extend Kubernetes API - Kubernetes vs. Django",
-      "url": "https://iximiuz.com/en/posts/kubernetes-api-how-to-extend",
-      "year": "2021",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Contrasts the architectural approaches of the Kubernetes API with classical web frameworks like Django. Highlights reconciliation loops and declarative infrastructure patterns."
-    },
-    {
-      "title": "iximiuz.com: Working with Kubernetes API",
-      "url": "https://iximiuz.com/en/series/working-with-kubernetes-api",
-      "year": "2021",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "A comprehensive series dissecting the internal design of the API Server. Thoroughly details etcd storage bindings, API conversion rules, and the mechanics of watch events."
-    },
-    {
-      "title": "iximiuz.com: Working with Kubernetes API - Resources, Kinds, and Objects",
-      "url": "https://iximiuz.com/en/posts/kubernetes-api-structure-and-terminology",
-      "year": "2021",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]",
-        "[GUIDE]"
-      ],
-      "summary": "An elegant structural analysis clarifying confusing terminology in the Kubernetes API. Explores the explicit definitions and dependencies of Kinds, Resources, and active cluster Objects."
-    },
-    {
       "title": "kubernetes.io: Introducing ClusterClass and Managed Topologies in Cluster API",
       "url": "https://kubernetes.io/blog/2021/10/08/capi-clusterclass-and-managed-topologies",
       "year": "2021",
@@ -691,6 +663,32 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Critiques the common anti-pattern of running tightly-coupled monolithic applications on Kubernetes without adjusting architectural paradigms. Demonstrates why horizontal scaling and self-healing require loose coupling."
+    },
+    {
+      "title": "external-dns",
+      "url": "https://github.com/kubernetes-sigs/external-dns",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 9145,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A vital ecosystem add-on that dynamically configures external DNS providers based on active Ingress and Service host declarations. Ensures automated external network connectivity."
+    },
+    {
+      "title": "Get applied and effective apiVersion from Kubernetes objects",
+      "url": "https://gist.github.com/ninlil/affbf7514d4e74c7634e77f47e172236",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly specialized GitHub Gist that details mechanisms to query and extract both the applied and effective apiVersion from active Kubernetes objects. This tool is vital for API deprecation migrations and multi-version cluster upgrades where Helm or GitOps manifests diverge from runtime configurations. It leverages native kubectl Go templates and JSONPath filters to expose internal cluster metadata."
     }
   ]
 }

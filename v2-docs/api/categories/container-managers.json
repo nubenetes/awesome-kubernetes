@@ -5,7 +5,7 @@
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/container-managers/",
   "resource_count": 78,
-  "fresh_2025_2026_count": 11,
+  "fresh_2025_2026_count": 12,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[LEGACY]",
@@ -13,6 +13,7 @@
     "[GUIDE]",
     "[HYPERVISOR]",
     "[SOVEREIGN-EU]",
+    "[EMERGING]",
     "[ENTERPRISE-STABLE]"
   ],
   "resources": [
@@ -122,6 +123,19 @@
       "summary": "Critical Live Grounding: Built originally to support hypervisor-based Container Runtime Interfaces (CRI), Frakti has been officially retired and archived by the Kubernetes organization. Modern environments utilize container-native VM interfaces like Kata Containers or Firecracker integrated directly into containerd."
     },
     {
+      "title": "iximiuz.com: In Pursuit of Better Container Images: Alpine, Distroless, Apko, Chisel, DockerSlim, oh my!",
+      "url": "https://labs.iximiuz.com/blog/containers-making-images-better",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "iximiuz.com: In Pursuit of Better Container Images: Alpine, Distroless, Apko, Chisel, DockerSlim, oh my!: Curated technical resource in Container Managers."
+    },
+    {
       "title": "Skopeo",
       "url": "https://github.com/podman-container-tools/skopeo",
       "year": "N/A",
@@ -211,19 +225,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "The official Kubernetes documentation detailing installation and integration patterns for CRI-compliant container runtimes. It provides step-by-step production setup configurations for containerd and CRI-O, detailing necessary kernel parameters, socket configurations, and systemd driver alignments."
-    },
-    {
-      "title": "iximiuz.com: In Pursuit of Better Container Images: Alpine, Distroless, Apko, Chisel, DockerSlim, oh my!",
-      "url": "https://iximiuz.com/en/posts/containers-making-images-better",
-      "year": "2023",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A deep technical comparison of minimalist base image architectures (apko, Distroless, Chisel, DockerSlim) and their role in shrinking microservice attack surfaces. This guide walks through the trade-offs between packaging minimum system packages and compiling entirely distroless, binary-only configurations."
     },
     {
       "title": "Podman Desktop",

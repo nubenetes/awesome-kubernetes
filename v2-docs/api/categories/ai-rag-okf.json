@@ -4,8 +4,8 @@
   "title": "AI RAG & OKF",
   "dimension": "AI",
   "url": "https://nubenetes.com/ai-rag-okf/",
-  "resource_count": 63,
-  "fresh_2025_2026_count": 63,
+  "resource_count": 62,
+  "fresh_2025_2026_count": 62,
   "top_tags": [
     "[EMERGING]",
     "[RAG]",
@@ -265,20 +265,6 @@
       "summary": "Stateful Agent OS enabling LLMs to explicitly manage their own tiered memory hierarchy (in-context core memory vs archival recall storage) across long-running autonomous tasks."
     },
     {
-      "title": "Ragas v0.4.4",
-      "url": "https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.4",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": 16600,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]",
-        "[RAG]"
-      ],
-      "summary": "Critical security and compatibility release for the Ragas RAG/agent evaluation library fixing SSRF CVE-2026-6587 and restoring langchain-community 0.4 and Claude/OpenAI support."
-    },
-    {
       "title": "GitHub: deepset-ai/haystack",
       "url": "https://github.com/deepset-ai/haystack",
       "year": "2026",
@@ -362,6 +348,20 @@
         "[RAG]"
       ],
       "summary": "Reference implementation of Cache-Augmented Generation (CAG), preloading bounded document corpora into LLM long-context KV caches to eliminate runtime retrieval latency and ranking errors."
+    },
+    {
+      "title": "GitHub: open-knowledge-format/open-knowledge-format",
+      "url": "https://github.com/open-knowledge-format/open-knowledge-format",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 125,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[OKF]"
+      ],
+      "summary": "Official vendor-neutral specification (`SPEC.md`), conformance rules, reference bundles, and tooling for OKF (migrated from `GoogleCloudPlatform/open-knowledge-format`)."
     },
     {
       "title": "2026 AI Knowledge Stack: RAG, OKF, GraphRAG, CAG & Agent Memory Architecture",
@@ -555,7 +555,7 @@
     },
     {
       "title": "Foundry IQ: now managed for you in every Foundry project",
-      "url": "https://techcommunity.microsoft.com/blog/-/foundry-iq-now-managed-for-you-in-every-foundry-project/4573316",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-iq-now-managed-for-you-in-every-foundry-project/4573316",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -569,10 +569,10 @@
     },
     {
       "title": "GitHub: explodinggradients/ragas",
-      "url": "https://github.com/explodinggradients/ragas",
+      "url": "https://github.com/vibrantlabsai/ragas",
       "year": "2026",
       "stars": 3,
-      "gh_stars": 0,
+      "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [

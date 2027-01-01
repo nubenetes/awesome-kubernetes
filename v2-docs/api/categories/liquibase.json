@@ -5,10 +5,11 @@
   "dimension": "Hardened Infrastructure",
   "url": "https://nubenetes.com/liquibase/",
   "resource_count": 11,
-  "fresh_2025_2026_count": 1,
+  "fresh_2025_2026_count": 2,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[DE FACTO STANDARD]"
+    "[DE FACTO STANDARD]",
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -25,6 +26,19 @@
       "summary": "Open-source, web-based database schema change and collaboration tool engineered for DevOps teams and DBAs. Features GitOps-driven workflow mechanics, automated visual SQL review, and centralized security compliance policies to govern multi-engine environments."
     },
     {
+      "title": "liquibase.org: Liquibase vs. Flyway",
+      "url": "https://www.liquibase.com/resources/whitepapers/liquibase-vs-flyway-comparison-guide",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "liquibase.org: Liquibase vs. Flyway: Curated technical resource in Liquibase."
+    },
+    {
       "title": "liquibase.org",
       "url": "https://www.liquibase.com/community",
       "year": "N/A",
@@ -36,19 +50,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and architectural reference for liquibase.org in the Liquibase ecosystem (liquibase.com)."
-    },
-    {
-      "title": "liquibase.org: Liquibase vs. Flyway",
-      "url": "https://www.liquibase.com/liquibase-vs-flyway",
-      "year": "2024",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A detailed evaluation of the architectural trade-offs between Liquibase and Flyway. This resource explores Liquibase's multi-database abstraction layers (XML, YAML, JSON) alongside Flyway's developer-focused, SQL-first approach, explaining their impact on continuous delivery pipelines and database schema version control."
     },
     {
       "title": "martinfowler.com",

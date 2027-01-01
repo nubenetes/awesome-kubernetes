@@ -4,7 +4,7 @@
   "title": "IaC",
   "dimension": "Hardened Infrastructure",
   "url": "https://nubenetes.com/iac/",
-  "resource_count": 81,
+  "resource_count": 80,
   "fresh_2025_2026_count": 40,
   "top_tags": [
     "[COMMUNITY-TOOL]",
@@ -12,9 +12,9 @@
     "[GUIDE]",
     "[IAC]",
     "[TERRAFORM]",
-    "[AZURE]",
     "[EMERGING]",
-    "[DRP-RESILIENCE]"
+    "[AZURE]",
+    "[LEGACY]"
   ],
   "resources": [
     {
@@ -157,19 +157,6 @@
       "summary": "Hands-on implementation labs and end-to-end Terraform walkthrough for Microsoft Azure Verified Modules (AVM). Covers toolchain setup (VS Code, Azure CLI, Terraform), Log Analytics centralized telemetry sinks, Azure Key Vault secret management, Storage Account Customer-Managed Key (CMK) encryption, Private Endpoints network isolation, zero public IP VM access via Azure Bastion, System-Assigned Managed Identity RBAC, and deterministic infrastructure lifecycle automation."
     },
     {
-      "title": "Building a FinOps-Ready Azure Landing Zone: Infrastructure Foundations for Cost Optimization",
-      "url": "https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/building-a-finops-ready-azure-landing-zone-infrastructure-foundations-for-cost-o/4411706",
-      "year": "2025",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Details how to configure a FinOps-compliant Azure Landing Zone. Uses Azure Policy and management groups to enforce resource tag policies, mandate budget limits at subscription boundaries, and automate continuous cost governance."
-    },
-    {
       "title": "Pulumi: Infrastructure as Code in Any Programming Language",
       "url": "https://github.com/pulumi/pulumi",
       "year": "2026",
@@ -182,6 +169,19 @@
         "[DRP-RESILIENCE]"
       ],
       "summary": "An open-source, multi-cloud infrastructure platform that enables architects to build, deploy, and manage resources using general-purpose programming languages. Supports TypeScript, Go, Python, C#, and Java, using real language constructs like loops, functions, and standard testing libraries."
+    },
+    {
+      "title": "Building a FinOps-Ready Azure Landing Zone: Infrastructure Foundations for Cost Optimization",
+      "url": "https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/building-a-finops-ready-azure-landing-zone-infrastructure-foundations-for-cost-o/4411706",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Details how to configure a FinOps-compliant Azure Landing Zone. Uses Azure Policy and management groups to enforce resource tag policies, mandate budget limits at subscription boundaries, and automate continuous cost governance."
     },
     {
       "title": "diggerhq/digger: Open-Source IaC CI/CD Orchestrator for GitHub Actions",
@@ -309,6 +309,32 @@
         "[EMERGING]"
       ],
       "summary": "An open-source static code analysis engine designed to uncover vulnerabilities and structural issues in IaC manifests. Parses Terraform, Kubernetes manifests, Helm charts, Dockerfiles, and Ansible files for compliance discrepancies."
+    },
+    {
+      "title": "Announcing General Availability of Terraform Azure Verified Modules for Platform Landing Zone (ALZ)",
+      "url": "https://techcommunity.microsoft.com/blog/azure-deployments-blog/announcing-general-availability-of-terraform-azure-verified-modules-for-platform/4366027",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "*(Related to terraform topic)*"
+    },
+    {
+      "title": "Announcing Public Preview of Terraform Export from the Azure Portal",
+      "url": "https://techcommunity.microsoft.com/blog/azure-deployments-blog/announcing-public-preview-of-terraform-export-from-the-azure-portal/4409889",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "*(Related to terraform topic)*"
     },
     {
       "title": "AWS Well-Architected IaC Analyzer",
@@ -530,32 +556,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "An in-depth video interview exploring the early development, design constraints, and technological milestones of HashiCorp's suite. Offers high-level insights into state management and the evolution of cloud orchestration."
-    },
-    {
-      "title": "Announcing General Availability of Terraform Azure Verified Modules for Platform Landing Zone (ALZ)",
-      "url": "https://techcommunity.microsoft.com/blog/azuretoolsblog/announcing-general-availability-of-terraform-azure-verified-modules-for-platform/4366027",
-      "year": "2025",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Details the general availability of Terraform-based Azure Verified Modules (AVM) for constructing platform landing zones. These modules offer verified, highly robust IaC templates that align with Microsoft's official structural guidelines. This release significantly reduces the development overhead required to build enterprise platform hubs."
-    },
-    {
-      "title": "Announcing Public Preview of Terraform Export from the Azure Portal",
-      "url": "https://techcommunity.microsoft.com/blog/AzureToolsBlog/announcing-public-preview-of-terraform-export-from-the-azure-portal/4409889",
-      "year": "2025",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Official announcement detailing native preview features to export existing Azure assets into declarative Terraform code blocks directly inside the portal interface. Eliminates reliance on custom parsing tools."
     },
     {
       "title": "Deploying Virtual Networks Across Tenants Using Azure Virtual Network Manager",

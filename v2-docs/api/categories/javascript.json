@@ -5,7 +5,7 @@
   "dimension": "Developer Ecosystem",
   "url": "https://nubenetes.com/javascript/",
   "resource_count": 37,
-  "fresh_2025_2026_count": 12,
+  "fresh_2025_2026_count": 13,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
@@ -13,8 +13,8 @@
     "[GUIDE]",
     "[BROWSER-STORAGE]",
     "[COMPILER]",
-    "[RUST]",
-    "[TYPESCRIPT]"
+    "[EMERGING]",
+    "[RUST]"
   ],
   "resources": [
     {
@@ -74,6 +74,19 @@
         "[WASM]"
       ],
       "summary": "Cloudflare, in collaboration with VoidZero and Owner.com, introduced 'tsrs', a high-performance Rust port of the TypeScript compiler incubated within the Oxc JavaScript toolchain. Early benchmarks demonstrate that tsrs is up to 8x faster and consumes 70% less memory than TypeScript 7.0 by leveraging Rust's memory management model, which is particularly advantageous for WebAssembly compilation. Unlike a fork, this initiative meticulously preserves the original language design and type-checking logic governed by the TypeScript team. This port significantly advances the feasibility of running complete, performant development environments directly in the browser."
+    },
+    {
+      "title": "Koa.js",
+      "url": "https://koajs.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "*(Related to web-servers topic)*"
     },
     {
       "title": "Next.js applications, powered by Vite: introducing Vinext 1.0",
@@ -414,19 +427,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Light and fast CLI utility to find and eliminate heavy `node_modules` folders, optimizing local disk space and build pipeline footprints during modern development."
-    },
-    {
-      "title": "npm has joined GitHub",
-      "url": "https://github.blog/news-insights/company-news/npm-has-joined-github",
-      "year": "2020",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Official announcement details the strategic acquisition of npm by GitHub, paving the way for integrated supply chain security, advanced registry caching, and unified CI/CD workflow security features."
     },
     {
       "title": "useHooks - React Hooks Library",

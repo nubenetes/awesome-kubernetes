@@ -4,13 +4,14 @@
   "title": "Recruitment",
   "dimension": "Career & Industry",
   "url": "https://nubenetes.com/recruitment/",
-  "resource_count": 65,
-  "fresh_2025_2026_count": 3,
+  "resource_count": 62,
+  "fresh_2025_2026_count": 5,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DRP-RESILIENCE]",
     "[LEGACY]",
     "[CASE STUDY]",
+    "[EMERGING]",
     "[DE FACTO STANDARD]"
   ],
   "resources": [
@@ -27,6 +28,33 @@
         "[DRP-RESILIENCE]"
       ],
       "summary": "Curator Insight: An open-source global job search manual providing metadata on visa processes and relocation budgets. Live Grounding: Continues to be a vital community asset for tech professionals traversing global borders, offering real-time data on corporate immigration compliance and tax architectures."
+    },
+    {
+      "title": "ideas.ted.com: How to find your sense of purpose at work",
+      "url": "https://www.ted.com/ideas/want-to-discover-or-re-discover-your-sense-of-purpose-at-work-heres-how",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
+      ],
+      "summary": "ideas.ted.com: How to find your sense of purpose at work: Curated technical resource in Recruitment."
+    },
+    {
+      "title": "tigerabrodi.hashnode.dev: Interviewing software developers",
+      "url": "https://tigerabrodi.blog/interviewing-software-developers",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Tips when interviewing software developers, find the right candidate"
     },
     {
       "title": "computing.es: Retos del outsourcing de servicios IT en España",
@@ -118,33 +146,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A detailed look at the post-2023 technical labor contraction. It details the macroeconomic forces, high interest rates, and mass layoffs that ended the developer recruiting boom of 2021, shifting leverage back to employers."
-    },
-    {
-      "title": "businessinsider.es: El fin de la lealtad laboral",
-      "url": "https://www.businessinsider.es/desarrollo-profesional/fin-lealtad-laboral-empleados-ya-no-son-fieles-jefes-1358974",
-      "year": "2023",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[DRP-RESILIENCE]"
-      ],
-      "summary": "Curator Insight: Details the paradigm shift away from traditional employer-employee loyalty in modern corporate tech. Live Grounding: Highlights how transactional employer-employee dynamics necessitate continuous talent pipeline management and standardized onboarding protocols."
-    },
-    {
-      "title": "businessinsider.es: Mentí en mi currículum para conseguir un trabajo mejor pagado y creo que otros deberían hacer lo mismo",
-      "url": "https://www.businessinsider.es/desarrollo-profesional/menti-mi-cv-conseguir-mejor-trabajo-recomiendo-otros-1226162",
-      "year": "2023",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Curator Insight: Explains the risks and incentives associated with embellishing resume credentials to acquire high-paying roles. Live Grounding: Analyzes how background verification tools and rigorous automated technical testing are countering false claims in engineering profiles, emphasizing authentic competency."
     },
     {
       "title": "forbes.com: Hiring Managers Often Lie To Candidates, Here’s How To Spot When They Do",
@@ -304,19 +305,6 @@
       "summary": "A comparative leadership analysis in Spanish examining how top-down executive egos disrupt collaborative work cultures. This study translates effectively into engineering leadership lessons against micromanagement."
     },
     {
-      "title": "businessinsider.es: Los 9 factores que más repercuten en la felicidad en el trabajo, según los trabajadores",
-      "url": "https://www.businessinsider.es/desarrollo-profesional/9-factores-repercuten-felicidad-trabajador-352445",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Curator Insight: Examines nine primary factors contributing to happiness and stability in modern workplaces. Live Grounding: Pinpoints flexibility, operational autonomy, psychological safety, and meaningful work as key drivers to minimize technical debt and turnover within engineering groups."
-    },
-    {
       "title": "codigonuevo.com: ¿Debería adaptarse el sueldo del teletrabajo al lugar en el que vivas?",
       "url": "https://www.codigonuevo.com/yo/deberia-adaptarse-sueldo-teletrabajo-lugar-vivas-AOCN305757",
       "year": "2022",
@@ -434,20 +422,6 @@
         "[DRP-RESILIENCE]"
       ],
       "summary": "Curator Insight: Chronicles hiring strategies and rigorous tests applied to senior engineers during corporate restructuring events. Live Grounding: Explores real-world technical screening processes, demonstrating how architectural competency and system design are prioritized during high-profile corporate restructuring events."
-    },
-    {
-      "title": "ideas.ted.com: How to find your sense of purpose at work",
-      "url": "https://ideas.ted.com/want-to-discover-or-re-discover-your-sense-of-purpose-at-work-heres-how",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[DRP-RESILIENCE]"
-      ],
-      "summary": "This resource maps out psychological methods to find purpose and agency in professional settings. It offers developers actionable advice for aligning day-to-day coding sprints with broader architectural and social goals."
     },
     {
       "title": "lavanguardia.com: Cómo saber si tu jefe es un \"ahuyenta talentos\" que puede frustrar tu carrera",
@@ -609,19 +583,6 @@
       "summary": "A detailed market survey of software developer compensation in Spain for 2021. It serves as a historical baseline analyzing local salary ranges across front-end, back-end, and cloud specialties compared to remote international offers."
     },
     {
-      "title": "devopsonline.co.uk: Robotics and automation to cause anxiety for workers",
-      "url": "https://www.devopsonline.co.uk/robotics-and-automation-to-cause-anxiety-for-workers",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "This research outlines the sociotechnical friction generated by rapid automated pipeline deployments and cognitive labor automation. It instructs operational leaders on how to design supportive training matrices that alleviate engineer anxiety during automation rollouts."
-    },
-    {
       "title": "elespanol.com: Qué tipos de jefes hay y cómo trabajar con ellos sin desfallecer: los consejos de Maribel Garben",
       "url": "https://www.elespanol.com/reportajes/20211211/tipos-trabajar-sin-desfallecer-consejos-maribel-garben/633687616_0.html",
       "year": "2021",
@@ -673,6 +634,46 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "An analysis of generational workplace transitions, detailing why entry-level cohorts demand greater cultural alignment and transparent organizational pipelines. It guides engineering managers in refining talent onboarding strategies and organizational goal architectures."
+    },
+    {
+      "title": "hbr.org: Forget Flexibility. Your Employees Want Autonomy",
+      "url": "https://hbr.org/2021/10/forget-flexibility-your-employees-want-autonomy",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An HBR diagnostic showing that employee retention depends more on decision-making autonomy than superficial schedule flexibility. It provides managers with frameworks to delegate technical ownership, establish self-organizing teams, and minimize micro-management."
+    },
+    {
+      "title": "joshbersin.com: From The Great Resignation To The Great Migration",
+      "url": "https://joshbersin.com/2021/12/from-the-great-resignation-to-the-great-migration",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A market report analyzing the transformation of the 'Great Resignation' into a 'Great Migration.' It details how top engineering talent did not exit the workforce but rather moved toward organized, remote-friendly, and technically mature companies."
+    },
+    {
+      "title": "linkedin.com: Look Before You Leap!",
+      "url": "https://www.linkedin.com/pulse/look-before-you-leap-sarah-robb-o-hagan",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A leadership-focused strategic advisory illustrating how senior technical leaders should evaluate high-risk organizational changes. It offers objective templates to balance personal risk thresholds, company balance sheets, and architectural growth trajectories before making a career change."
     }
   ]
 }

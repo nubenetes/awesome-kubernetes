@@ -4,8 +4,8 @@
   "title": "AWS Security",
   "dimension": "Cloud Providers (Hyperscalers)",
   "url": "https://nubenetes.com/aws-security/",
-  "resource_count": 89,
-  "fresh_2025_2026_count": 19,
+  "resource_count": 88,
+  "fresh_2025_2026_count": 21,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
@@ -151,6 +151,19 @@
         "[EMERGING]"
       ],
       "summary": "AWS WAF launches an edge-based capability within Bot Control allowing publishers to charge AI agents for web and API content access."
+    },
+    {
+      "title": "awsiam.info: AWS IAM Search",
+      "url": "https://awsiam.info",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "awsiam.info: AWS IAM Search: Curated technical resource in AWS Security."
     },
     {
       "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
@@ -360,6 +373,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "An AWS-samples repository containing code to continuously replicate secret assets between external managers (such as HashiCorp Vault) and AWS Secrets Manager. Features serverless execution scripts to maintain secrets synchronization across hybrid-cloud infrastructures."
+    },
+    {
+      "title": "Aws Waf Security Automations",
+      "url": "https://github.com/aws-solutions/aws-waf-security-automations",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": 922,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for Aws Waf Security Automations in the AWS Security ecosystem (github.com)."
     },
     {
       "title": "AWS Identity and Access Management - Getting Started",
@@ -648,32 +674,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A reference architecture blueprint demonstrating how to centralize finding logs from AWS Security Hub and ingestion-routing them into Amazon OpenSearch Service. It serves as a cost-effective, real-time Security Information and Event Management (SIEM) dashboard for continuous log investigation."
-    },
-    {
-      "title": "infoq.com: Incorrect IAM Policy Raised Questions About AWS Access to S3 Data",
-      "url": "https://www.infoq.com/news/2022/01/aws-iam-s3-access",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An InfoQ news analysis detailing a public debate over AWS default managed policy definitions and their theoretical data exposure risks. It highlights why security engineers must review managed boundaries and use customer-defined resource limits for strict security."
-    },
-    {
-      "title": "jimmydqv.com: AWS IAM Anywhere 🌟",
-      "url": "https://jimmydqv.com/iam-anywhere",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A hands-on case study explaining how to integrate on-premises ingestion workloads with AWS S3 using AWS IAM Roles Anywhere. It highlights the PKI handshake mechanism exchanging x.509 certificates for short-lived STS credentials, effectively deprecating long-lived IAM user keys in non-cloud environments."
     }
   ]
 }

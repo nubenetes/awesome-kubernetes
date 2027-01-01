@@ -4,7 +4,7 @@
   "title": "Kubernetes Releases",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubernetes-releases/",
-  "resource_count": 71,
+  "resource_count": 70,
   "fresh_2025_2026_count": 14,
   "top_tags": [
     "[COMMUNITY-TOOL]",
@@ -432,20 +432,6 @@
       "summary": "Curator Insight covers EKS supporting Kubernetes 1.22. Live grounding in 2026 treats this as historical information; modern EKS runs vastly newer versions, but this article highlights EKS migration paths and deprecation management."
     },
     {
-      "title": "datree.io: EKS 1.22 Upgrade Tutorial",
-      "url": "https://www.datree.io/resources/eks-1-22-upgrade-tutorial",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[GUIDE]",
-        "[LEGACY]"
-      ],
-      "summary": "An operations-oriented technical walkthrough focusing on upgrading Amazon EKS clusters to version 1.22. It documents the impact of deprecated v1beta1 API removals, specifically detailing transitions for Ingress and CustomResourceDefinition objects. SREs can leverage this guide to configure validation scripts and preventative gatekeeping within CI/CD pipelines prior to AWS control-plane updates."
-    },
-    {
       "title": "infoq.com: Kubernetes Proceeding with Deprecation of Dockershim in Upcoming 1.24 Release",
       "url": "https://www.infoq.com/news/2022/01/kubernetes-dockershim-removal",
       "year": "2022",
@@ -704,6 +690,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Curator Insight offers an overview of Kubernetes 1.21. In 2026, we track this release as a major evolution that brought CronJobs to GA and introduced PodDisruptionBudget stability."
+    },
+    {
+      "title": "kubernetes.io: Dockershim removal is coming. Are you ready?",
+      "url": "https://kubernetes.io/blog/2021/11/12/are-you-ready-for-dockershim-removal",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight focuses on Dockershim removal readiness. In 2026, this remains a valuable reference artifact for migrating air-gapped systems or old enterprise clusters from Docker to containerd."
     }
   ]
 }

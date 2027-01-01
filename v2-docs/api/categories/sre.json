@@ -4,17 +4,17 @@
   "title": "SRE",
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/sre/",
-  "resource_count": 58,
+  "resource_count": 56,
   "fresh_2025_2026_count": 11,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
-    "[ENTERPRISE-STABLE]",
     "[EMERGING]",
-    "[SRE]",
+    "[ENTERPRISE-STABLE]",
     "[AI-INFRASTRUCTURE]",
     "[AIOPS]",
-    "[AZURE]"
+    "[DIAGNOSTICS]",
+    "[GPU]"
   ],
   "resources": [
     {
@@ -55,23 +55,6 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "The vendor-agnostic OpenSLO specification defines standard YAML schemas for declaring SLOs, SLIs, and error budgets. In 2026, it remains the standard for orchestrating declarative system health models inside GitOps automation."
-    },
-    {
-      "title": "GitHub availability report: September 2026",
-      "url": "https://github.blog/news-insights/company-news/github-availability-report-september-2026",
-      "year": "2026",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[AZURE]",
-        "[CASE STUDY]",
-        "[ENTERPRISE-STABLE]",
-        "[INCIDENT-MANAGEMENT]",
-        "[SRE]"
-      ],
-      "summary": "This September 2026 availability report provides a transparent post-mortem of GitHub's platform incidents, heavily focusing on their ongoing architectural migration to Azure infrastructure. From an SRE perspective, the report serves as a critical case study in managing distributed state transitions and mitigating cascading failures in hyper-scale developer ecosystems. While not a deployable cloud-native tool, this document offers invaluable architectural telemetry on Day-2 operations, disaster recovery protocols, and enterprise incident management strategies essential for cloud architects designing resilient CI/CD pipelines."
     },
     {
       "title": "How to Check and Configure NVIDIA GPUDirect Storage for Your Platform",
@@ -160,6 +143,32 @@
       "summary": "Production engineering breakdown of OpenAI's Codex-powered autonomous system that investigates latency regressions, validates root causes, and verifies post-deploy recovery."
     },
     {
+      "title": "infracloud.io: Multicluster GitOps with ArgoCD",
+      "url": "https://www.improving.com/thoughts/blogs/all",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "infracloud.io: Multicluster GitOps with ArgoCD: Curated technical resource in Demos."
+    },
+    {
+      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
+      "url": "https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary 1](https://devops.com/google-dora-report-shows-modest-devops-gains) - [dzone: summary 2](https://dzone.com/articles/googles-state-of-devops-2021-report-what-sres-need)"
+    },
+    {
       "title": "Building Service Topology at Scale: Architecture, Challenges, and Lessons Learned",
       "url": "https://netflixtechblog.com/building-service-topology-at-scale-architecture-challenges-and-lessons-learned-f4b792f3f0d8?source=rss----2615bd06b42e---4",
       "year": "2026",
@@ -171,19 +180,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and architectural reference for Building Service Topology at Scale: Architecture, Challenges, and Lessons Learned in the SRE ecosystem (netflixtechblog.com)."
-    },
-    {
-      "title": "The August 17 outage, and the work ahead",
-      "url": "https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and architectural reference for The August 17 outage, and the work ahead in the SRE ecosystem (github.blog)."
     },
     {
       "title": "The Data Canary: How Netflix Validates Catalog Metadata",
@@ -210,20 +206,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for blog.acethecloud.com: A Step-by-Step Guide to Calculate SLAs, SLIs, and SLOs for Your IT Services covering Service Level Objectives SLO in SRE (blog.acethecloud.com)."
-    },
-    {
-      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
-      "url": "https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com)."
     },
     {
       "title": "Platform Democracy: Rethinking Who Builds and Consumes Your Internal Platform",
@@ -315,19 +297,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Cortex's architectural guide evaluating modern SRE tooling stacks. Highlights service catalogs, central tracking, alert deduplication, automated runbooks, and performance benchmarking."
-    },
-    {
-      "title": "infracloud.io: Site Reliability Engineering (SRE) Best Practices",
-      "url": "https://www.infracloud.io/blogs/sre-best-practices",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Compiles architectural and cultural patterns for establishing cloud-native SRE. Key focuses include automated toil elimination, disaster recovery automation, chaos engineering practices, and objective-based release gates."
     },
     {
       "title": "linkedin.com: SRE: Key Insights-\"Done the right way”",
@@ -679,6 +648,32 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A key Google conceptual piece defining SRE as a concrete class implementation of the DevOps interface. Contrasts organizational goals, highlighting how SRE materializes abstract DevOps ideals through structured, software-oriented reliability standards."
+    },
+    {
+      "title": "devops.com: Site Reliability Engineering 101: DevOps Versus SRE",
+      "url": "https://devops.com/site-reliability-engineering-101-devops-versus-sre",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Provides an entry-level comparison of SRE and DevOps methodologies. Explains key tenets of both schools of thought, with a focus on how teams share operational ownership and handle blameless post-mortems to foster high-velocity engineering."
+    },
+    {
+      "title": "opensource.com: What is an SRE and how does it relate to DevOps?",
+      "url": "https://opensource.com/article/18/10/sre-startup",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An open-source community exploration of SRE's role within fast-paced startup environments. Outlines how small engineering teams can apply SRE principles incrementally without the overhead of massive dedicated operations divisions."
     }
   ]
 }

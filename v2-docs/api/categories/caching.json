@@ -5,7 +5,7 @@
   "dimension": "Networking & Service Mesh",
   "url": "https://nubenetes.com/caching/",
   "resource_count": 35,
-  "fresh_2025_2026_count": 7,
+  "fresh_2025_2026_count": 8,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
@@ -14,7 +14,7 @@
     "[CACHING]",
     "[CDN]",
     "[EDGE-COMPUTING]",
-    "[GUIDE]"
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -86,6 +86,19 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An exceptional, visually illustrated deep-dive analyzing Redis execution cycles, single-threaded multiplexing event loops, and data structural formats. Demystifies complex operational mechanisms such as AOF/RDB persistence and memory eviction strategies."
+    },
+    {
+      "title": "highscalability.com: Building nginx and Tarantool based services 🌟",
+      "url": "https://highscalability.com/building-nginx-and-tarantool-based-services",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "highscalability.com: Building nginx and Tarantool based services 🌟: Curated technical resource in Caching."
     },
     {
       "title": "github.com/mittwald/kube-httpcache",
@@ -296,19 +309,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "The definitive technical documentation book for Varnish configurations. It provides advanced tutorials on VCL architecture, Edge Side Includes (ESI) structures, security rules, and performance analysis."
-    },
-    {
-      "title": "highscalability.com: Building nginx and Tarantool based services 🌟",
-      "url": "https://highscalability.com/blog/2016/2/17/building-nginx-and-tarantool-based-services.html",
-      "year": "2016",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An architectural breakdown of low-latency services combining Nginx and the Tarantool in-memory database. Highlights how custom application routing directly bypassing intermediate application runtimes yields astronomical throughput with sub-millisecond delays."
     },
     {
       "title": "Red Hat JBoss Data Grid is Not Just for Caching Java Objects Anymore 🌟",

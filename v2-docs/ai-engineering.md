@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap"
 dimension: "AI"
-resource_count: 10
-fresh_2025_2026_count: 10
+resource_count: 9
+fresh_2025_2026_count: 9
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-engineering.md"
@@ -15,7 +15,7 @@ search:
 # AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>10</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>10</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 10 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-engineering/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>9</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>9</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 9 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-engineering/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLaeTtfcGN1dw">The 48-Concept AI Atlas (27-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLdo13p7J73n4">AI Software Factories (25-Part)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -442,10 +442,9 @@ flowchart LR
 ## Curated References Benchmarks And Learning Resources
 
   - **(2026)** [AI Engineering: Building Applications with Foundation Models (Chip Huyen, O'Reilly)](https://www.oreilly.com/library/view/ai-engineering/9781098166298) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Definitive engineering blueprint covering the modern AI stack, RAG, fine-tuning, agentic workflows, evaluation methodologies, and latency/cost optimization.
-  - **(2026)** [Anthropic: Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Essential architectural guide distinguishing deterministic workflows (prompt chaining, routing, parallelization) from autonomous tool-using agents in production.
   - **(2026)** [Enterprise AI Platforms: Cloud AI Control Planes vs Kubernetes](https://nubenetes.com/enterprise-ai-platforms) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> — Nubenetes architectural guide comparing Azure AI Foundry, Amazon Bedrock AgentCore, Google Vertex AI, and Red Hat OpenShift AI.
   - **(2026)** [GitHub Octoverse](https://github.blog/news-insights/octoverse) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Annual developer ecosystem report documenting the rapid rise of AI-assisted pull requests, agent workflows, and typed language adoption.
-  - **(2026)** [Latent Space: The Rise of the AI Engineer (swyx and Alessio Fanelli)](https://www.latent.space/p/ai-engineer) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Seminal industry essay defining the AI Engineer discipline as software engineers building production products on top of foundation models.
+  - **(2026)** [Latent Space: The Rise of the AI Engineer (swyx and Alessio Fanelli)](https://latent.space/p/ai-engineer) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Seminal industry essay defining the AI Engineer discipline as software engineers building production products on top of foundation models.
   - **(2026)** [PwC Global AI Jobs Barometer](https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Global labor-market study analyzing millions of job postings, demonstrating AI skill wage premiums and productivity acceleration.
   - **(2026)** [Roadmap.sh: AI Engineer Roadmap](https://roadmap.sh/ai-engineer) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Interactive community standard roadmap covering foundation model APIs, RAG, vector databases, prompt engineering, and production AI application architecture.
   - **(2026)** [Stanford HAI: AI Index Report](https://hai.stanford.edu/ai-index) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Annual empirical benchmark tracking AI research, enterprise investment, technical performance, and global labor-market trends.

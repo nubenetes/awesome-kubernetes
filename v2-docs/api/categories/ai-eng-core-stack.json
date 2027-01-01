@@ -72,7 +72,7 @@
     },
     {
       "title": "Anthropic Prompt Engineering Overview",
-      "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -138,7 +138,7 @@
     },
     {
       "title": "Pydantic Documentation and Validation Guide",
-      "url": "https://docs.pydantic.dev",
+      "url": "https://pydantic.dev/docs",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,

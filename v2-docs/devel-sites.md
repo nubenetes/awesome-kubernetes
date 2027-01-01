@@ -4,16 +4,16 @@ okf_version: "0.3"
 name: "Development and Frameworks. Websites for web developers"
 dimension: "Developer Ecosystem"
 resource_count: 36
-fresh_2025_2026_count: 9
+fresh_2025_2026_count: 11
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devel-sites.md"
-description: "Top Developer Sites resources for 2026, AI-ranked: Build Your Own X, GitHub Copilot and more — curated Cloud Native tools, guides and references."
+description: "Top Developer Sites resources for 2026, AI-ranked: Build Your Own X, FreeLens and more — curated Cloud Native tools, guides and references."
 ---
 # Development and Frameworks. Websites for web developers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>36</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>9</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 36 Links ↓</a><a class="v2-intel-v1" href="/v1/devel-sites/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>36</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>11</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 36 Links ↓</a><a class="v2-intel-v1" href="/v1/devel-sites/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -23,11 +23,6 @@ description: "Top Developer Sites resources for 2026, AI-ranked: Build Your Own 
   <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟🌟 · 2024</span></div>
   <div class="v2-pick-card__title"><a href="https://github.com/codecrafters-io/build-your-own-x" target="_blank" rel="noopener noreferrer">Build Your Own X</a></div>
   <p class="v2-pick-card__desc">An immensely popular community-driven compilation of step-by-step guides for building complex software systems (compilers, databases, operating...</p>
-</article>
-<article class="v2-pick-card">
-  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟🌟 · 2023</span></div>
-  <div class="v2-pick-card__title"><a href="https://github.com/copilot" target="_blank" rel="noopener noreferrer">GitHub Copilot 🌟</a></div>
-  <p class="v2-pick-card__desc">The main landing framework for GitHub Copilot&#x27;s developer organization. As an AI-assisted development standard, it houses the core SDK components,...</p>
 </article>
 <article class="v2-pick-card">
   <div class="v2-pick-card__head"><span class="v2-pick-card__badge">ENTERPRISE-STABLE</span><span class="v2-pick-card__meta">⭐ 3.5k · 2024</span></div>
@@ -45,9 +40,6 @@ description: "Top Developer Sites resources for 2026, AI-ranked: Build Your Own 
 
 ## Software Engineering
 
-### Ai-assisted Development
-
-  - **(2023)** [==GitHub Copilot 🌟==](https://github.com/copilot) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The main landing framework for GitHub Copilot's developer organization. As an AI-assisted development standard, it houses the core SDK components, extension configurations, and telemetry hooks driving modern contextual code synthesis inside major integrated development environments (IDEs).
 ### Education
 
   - **(2024)** [==Build Your Own X==](https://github.com/codecrafters-io/build-your-own-x) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An immensely popular community-driven compilation of step-by-step guides for building complex software systems (compilers, databases, operating systems, Docker) from scratch. Perfect for deep pedagogical exploration of core engineering systems.
@@ -68,7 +60,6 @@ description: "Top Developer Sites resources for 2026, AI-ranked: Build Your Own 
 
   - **(2022)** [dev.to: 15 Developer Tools to Make You Super Productive](https://dev.to/sourcegraph/15-developer-tools-to-make-you-super-productive-2g0a)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines fifteen specialized software developer tools, covering shell customization utilities, automated search engines, linting systems, and IDE extensions engineered to maximize coding velocity.
   - **(2022)** [dev.to: Top 3 sites for programmers](https://dev.to/why_and_how/top-3-sites-for-programmers-4bmc)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines top interactive websites and platforms for software developers to hone programming logic, learn syntax, and prepare for architectural coding interviews.
-  - **(2021)** [dev.to: 10 best GitHub repos for developers](https://dev.to/mariamarsh/10-best-github-repos-for-developers-5gmp)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Highlights ten essential GitHub repositories containing computer science guidelines, system architecture patterns, and algorithmic exercises critical for platform and backend software engineering.
   - **(2022)** [dev.to: 19 Valuable GitHub Repositories for Beginner Developers 📚✨](https://dev.to/madza/19-valuable-github-repositories-for-beginner-developers-3i18)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A collection of nineteen core GitHub repositories offering essential templates, API collections, and documentation guidelines to bootstrap professional developers.
 ### Fundamentals
 
@@ -103,6 +94,9 @@ description: "Top Developer Sites resources for 2026, AI-ranked: Build Your Own 
 
   - **(2026)** [ddev.com](https://ddev.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — DDEV is an open-source local development tool built on Docker that abstracts container complexity for PHP, Node.js, and Python CMS environments. Live grounding confirms its extensive use in enterprise web development, offering automated local SSL, seamless DB migrations, and platform integrations. It remains a key standard for teams looking to mirror production architectures locally with minimal overhead.
   - **(2022)** [opensource.com: 16 reasons DDEV will be your new favorite web development environment](https://opensource.com/article/22/12/ddev)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This foundational guide details DDEV's architecture and outlines several core operational reasons to adopt it for local developer environments. The resource highlights zero-config SSL, automated multisite networking, and seamless cross-platform orchestration. It acts as a clear migration roadmap from customized Docker Compose layouts to a standardized, team-wide orchestration abstraction layer.
+## AI Programming
+
+  - **(2026)** [GitHub Copilot](https://github.com/features/copilot?ref=copilot_redirect) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — GitHub Copilot: Curated technical resource in Developer Sites.
 ## Artificial Intelligence
 
   - **(2026)** [Amazon CodeWhisperer](https://aws.amazon.com/q/developer) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Amazon Q Developer (formerly CodeWhisperer) is AWS's flagship generative AI-assisted programming agent. It generates real-time, context-aware code suggestions while performing security scanning and structural code upgrades. Live grounding demonstrates its evolution into a highly secure, enterprise-compliant workspace tool with advanced reference tracking mechanisms.
@@ -112,6 +106,9 @@ description: "Top Developer Sites resources for 2026, AI-ranked: Build Your Own 
 ## Developer Tooling
 
   - **(2026)** [oclif.io 🌟](https://oclif.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Oclif is an extensible Node.js CLI framework engineered by Salesforce/Heroku for constructing robust command-line tools. It supports self-documenting commands, precise flag parsing, and an advanced, scalable plugin architecture. Live grounding indicates its continued dominance as the underlying engine for enterprise-grade command-line environments and developer tooling kits globally.
+## Red Hat Software Collections And Red Hat Developer Toolset
+
+  - **(2026)** [softwarecollections.org](https://www.redhat.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Software Collections give you the power to build, install, and use multiple versions of software on the same system, without affecting system-wide installed packages.
 ## Career
 
 ### Industry Trends

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Prometheus"
 dimension: "Platform & Site Reliability"
-resource_count: 140
-fresh_2025_2026_count: 40
+resource_count: 141
+fresh_2025_2026_count: 42
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/prometheus.md"
@@ -15,7 +15,7 @@ search:
 # Prometheus
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>140</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>40</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>2</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 140 Links ↓</a><a class="v2-intel-v1" href="/v1/prometheus/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>141</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>42</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>2</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 141 Links ↓</a><a class="v2-intel-v1" href="/v1/prometheus/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLZhOsH66dFmw">eBPF Kernel Telemetry &amp; Prometheus</a> · <a href="https://www.youtube.com/playlist?list=PLBUzSeBwfM7M">SLAs, SLOs &amp; Error Budgets</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -149,9 +149,8 @@ search:
   - **(2023)** [prometheus.io: Comparison to Alternatives 🌟](https://prometheus.io/docs/introduction/comparison)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official reference comparison of Prometheus against alternative timeseries systems like InfluxDB and OpenTelemetry. Highlights key differences regarding pull vs push architectures and dimensional data storage.
   - **(2022)** [promlabs.com: Avoid These 6 Mistakes When Getting Started With Prometheus](https://promlabs.com/blog/2022/12/11/avoid-these-6-mistakes-when-getting-started-with-prometheus)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes six critical anti-patterns when setting up Prometheus. Addresses excessive metrics cardinality, sub-optimal query designs using rate(), and failing to configure robust alert routing mechanisms.
 
-??? archive "Historical and Legacy References (4 pre-2022 or legacy items)"
+??? archive "Historical and Legacy References (3 pre-2022 or legacy items)"
 
-    - **(2021)** [infracloud.io: Prometheus Definitive Guide Part I - Metrics and Use Cases](https://www.infracloud.io/blogs/prometheus-architecture-metrics-use-cases)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Comprehensive three-part technical series explaining Prometheus metric data types, PromQL operations, and declarative target auto-discovery workflows powered by the Prometheus Operator.
     - **(2021)** [prometheus.io: Introducing Prometheus Agent Mode, an Efficient and Cloud-Native Way for Metric Forwarding](https://prometheus.io/blog/2021/11/16/agent)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Covers the official introducing of Prometheus Agent Mode. Details an optimized, lightweight metrics forwarding mode that omits local query operations to cut resource budgets in high-scale environments.
     - **(2021)** [source.coveo.com: Prometheus at scale](https://source.coveo.com/2021/11/11/prometheus-at-scale) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An enterprise-grade case study addressing scale challenges within high-ingestion environments. Proposes architectures utilizing remote write protocols, query caching layers, and multi-tenant Prometheus aggregators.
     - **(2021)** [thenewstack.io: CNCF Prometheus Agent Could Be a ‘Game Changer’ for Edge](https://thenewstack.io/cncf-prometheus-agent-could-be-a-game-changer-for-edge)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes the operational and cost-efficiency impacts of deploying Prometheus Agent Mode at edge scale. Reviews real-world tests illustrating drastic RAM reductions during dynamic cloud metrics forwarding.
@@ -303,7 +302,6 @@ search:
 #### Prometheus Exporters. Plug-in Architecture And Extensibility With Prometheus Exporters Collectors
 
   - [blog.devops.dev: Monitoring MySQL using Prometheus, Grafana and mysqld_exporter in Kubernetes](https://blog.devops.dev/monitoring-mysql-using-prometheus-and-grafana-in-kubernetes-16e7ae3de5dd) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: Monitoring MySQL using Prometheus, Grafana and mysqld_exporter in Kubernetes covering Prometheus Exporters. Plug-in architecture and extensibility with Prometheus Exporters collectors in Prometheus (blog.devops.dev).
-  - [exporterhub.io 🌟](https://zedible.io) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for exporterhub.io 🌟 covering Prometheus Exporters. Plug-in architecture and extensibility with Prometheus Exporters collectors in Prometheus (zedible.io).
   - [Example: How to Use Prometheus Monitoring With Java to Gather Data. Gathering' Java Metrics with Prometheus Monitoring (ActiveMQ)](https://www.openlogic.com/blog/prometheus-java-monitoring-and-gathering-data)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Example: How to Use Prometheus Monitoring With Java to Gather Data. Gathering' Java Metrics with Prometheus Monitoring (ActiveMQ) covering Prometheus Exporters. Plug-in architecture and extensibility with Prometheus Exporters collectors in Prometheus (openlogic.com).
   - **(2026)** [Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust](https://prometheus.io/blog/2026/11/26/exploring-horizontally-scalable-prometheus-in-rust) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official architectural overview of PROM-116 and Distributed Prometheus.rs, exploring modular Rust crates and Apache Arrow/DataFusion/Parquet columnar storage for horizontally scalable metrics.
   - **(2026)** [Managed Prometheus in AWS](https://nubenetes.com/aws-monitoring/#managed-services) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Managed Prometheus in AWS: Curated technical resource in Prometheus.
@@ -321,9 +319,18 @@ search:
 ### Message Brokers
 
   - **(2023)** [ActiveMQ 5.x "classic"](https://activemq.apache.org/components/classic) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Reference page for the classic Apache ActiveMQ 5.x architecture. While stable and widely deployed across global enterprises, it is gradually being superseded by the non-blocking ActiveMQ Artemis engine.
+## Prometheus Demo
+
+  - **(2026)** [Prometheus Demo: prometheus.demo.do.prometheus.io 🌟](https://prometheus.io/community) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Prometheus Demo: prometheus.demo.do.prometheus.io 🌟: Curated technical resource in Prometheus.
+## Prometheus Exporters. Plug-in Architecture And Extensibility With Prometheus Exporters Collectors (1)
+
+  - **(2026)** [exporterhub.io 🌟](https://xoilacvae.cc) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Exporterhub is a curated List of Prometheus Exporters
 ## Cloud Providers hyperscalers
 
   - [logz.io: A Guide to Monitoring AWS Lambda Metrics with Prometheus & Logz.io](https://logz.io/blog/aws-lambda-metrics-monitoring-guide)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for logz.io: A Guide to Monitoring AWS Lambda Metrics with Prometheus & Logz.io covering Metrics in AWS (logz.io).
+## Data Management
+
+  - **(2023)** [portworx.com: Monitoring Kubernetes Backup with Prometheus and Grafana](https://portworx.com/blog/kubernetes-backup-monitoring) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Technical overview of configuring Prometheus and Grafana to monitor stateful backup operations within Kubernetes. Evaluates critical operational metrics such as recovery point objective (RPO) compliance, storage utilization, and backup job failures. Crucial for operations teams managing enterprise-grade database persistence on Kubernetes.
 ## Messaging
 
   - **(2024)** [Apache ActiveMQ Artemis Metrics](https://artemis.apache.org/components/artemis/documentation/latest/metrics.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Official documentation detailing the metrics exposure mechanisms for Apache ActiveMQ Artemis brokers. It outlines telemetry integration points compatible with Prometheus and JMX endpoints for queue depth and throughput tracking. Architects use this reference to enforce robust messaging SLOs in high-concurrency event-driven systems.

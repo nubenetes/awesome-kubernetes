@@ -3,7 +3,7 @@ type: curation-hub
 okf_version: "0.3"
 name: "Swagger code generator for REST APIs"
 dimension: "Developer Ecosystem"
-resource_count: 5
+resource_count: 4
 fresh_2025_2026_count: 2
 trust: verified
 freshness: active
@@ -13,7 +13,7 @@ description: "Curated, AI-ranked Swagger / OpenAPI Codegen resources for the 202
 # Swagger code generator for REST APIs
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>5</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>2</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/swagger-code-generator-for-rest-apis/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>4</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>2</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/swagger-code-generator-for-rest-apis/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>
@@ -32,9 +32,6 @@ description: "Curated, AI-ranked Swagger / OpenAPI Codegen resources for the 202
 ### API Design Collaboration
 
   - **(2020)** [youtube.com: SwaggerHub 101 An Introduction to Getting Started with SwaggerHub](https://www.youtube.com/watch?v=CoUl9_NWdqQ) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/CoUl9_NWdqQ' data-yt-raw='https://www.youtube.com/watch?v=CoUl9_NWdqQ' data-yt-short='0' data-yt-title='youtube.com: SwaggerHub 101 An Introduction to Getting Started with SwaggerHub'>▶ Watch</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A fast-track video guide introducing SwaggerHub, focusing on collaborative design structures, style guide validation, unified organization workspaces, and automatic mock testing for enterprise API platforms.
-### Kubernetes Administration
-
-  - **(2020)** [jonnylangefeld.com: Kubernetes: How to View Swagger UI](https://jonnylangefeld.com/blog/kubernetes-how-to-view-swagger-ui)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This tutorial shows how to expose Swagger UI within a Kubernetes environment to dynamically explore and test internal cluster APIs. It covers secure proxying, namespace-level configurations, and JWT token passing.
 
 ---
 💡 **Explore Related:** [Visual Studio](./visual-studio.md) | [JavaScript](./javascript.md) | [Golang](./golang.md)

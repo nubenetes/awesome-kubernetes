@@ -4,7 +4,7 @@
   "title": "Helm",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/helm/",
-  "resource_count": 99,
+  "resource_count": 97,
   "fresh_2025_2026_count": 27,
   "top_tags": [
     "[COMMUNITY-TOOL]",
@@ -199,19 +199,6 @@
       "summary": "Practical guide deploying Helm-based software within HashiCorp Waypoint pipelines. Compares native Waypoint continuous operations with declarative GitOps reconciliations, establishing streamlined automation protocols."
     },
     {
-      "title": "Codecentric Jenkins 🌟",
-      "url": "https://github.com/codecentric/helm-charts",
-      "year": "2025",
-      "stars": 3,
-      "gh_stars": 733,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "An active, community-maintained collection of high-quality Helm charts, featuring a robust configuration path for DevOps tooling like Jenkins. It provides clean, production-ready, security-hardened manifests optimized for enterprise use."
-    },
-    {
       "title": "Helm mapkubeapis Plugin",
       "url": "https://github.com/helm/helm-mapkubeapis",
       "year": "2026",
@@ -238,17 +225,17 @@
       "summary": "A critical cluster auditing utility that proactively scans running environments for outdated, insecure, or orphaned Helm releases. It cross-references current cluster deployments against upstream registries to alert operators of crucial patch requirements."
     },
     {
-      "title": "Choerodon Nexus3 🌟",
-      "url": "https://artifacthub.io/packages/helm/choerodon/nexus3",
-      "year": "2024",
+      "title": "Codecentric Jenkins 🌟",
+      "url": "https://github.com/codecentric/helm-charts",
+      "year": "2025",
       "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
+      "gh_stars": 733,
+      "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]"
+        "[EMERGING]"
       ],
-      "summary": "An active Helm package designed to configure and orchestrate Sonatype Nexus3 instances. It handles data persistence, ingress routing, and performance tuning configurations optimized for enterprise container workloads."
+      "summary": "An active, community-maintained collection of high-quality Helm charts, featuring a robust configuration path for DevOps tooling like Jenkins. It provides clean, production-ready, security-hardened manifests optimized for enterprise use."
     },
     {
       "title": "helmwave/helmwave",
@@ -262,6 +249,32 @@
         "[EMERGING]"
       ],
       "summary": "An emerging orchestrator implementing a 'Docker Compose' deployment feel for Helm charts. Featuring parallel execution plans, strict dependency resolution, and declarative configs, it offers platform teams a robust multi-chart orchestration tool."
+    },
+    {
+      "title": "Choerodon Nexus3 🌟",
+      "url": "https://artifacthub.io/packages/helm/choerodon/nexus3",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An active Helm package designed to configure and orchestrate Sonatype Nexus3 instances. It handles data persistence, ingress routing, and performance tuning configurations optimized for enterprise container workloads."
+    },
+    {
+      "title": "cncf.io: Quick application deployments on MicroK8s using Helm Charts",
+      "url": "https://www.cncf.io/blog/2021/03/23/quick-application-deployments-on-microk8s-using-helm-charts",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight explores lightweight Kubernetes distributions. Live Grounding shows how combining MicroK8s' single-command setup with Helm deployments yields ultra-fast feedback loops for edge computing and local testing. Essential for local testing scenarios."
     },
     {
       "title": "HULL",
@@ -652,19 +665,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Official documentation and getting started guide for Helm. Serves as the authoritative resource for understanding chart anatomy, template engines, and client commands, ensuring standardization in continuous integration pipelines."
-    },
-    {
-      "title": "prometheus-community.github.io: Prometheus Community Kubernetes Helm Charts 🌟",
-      "url": "https://prometheus-community.github.io/helm-charts",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "The official Prometheus community Helm charts registry, housing the essential kube-prometheus-stack. This remains the absolute industry standard for managing Prometheus, Grafana dashboards, Alertmanager definitions, and metrics-collector sidecars."
     }
   ]
 }

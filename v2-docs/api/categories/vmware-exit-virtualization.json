@@ -160,6 +160,21 @@
       "summary": "Official product hub for running Linux and Windows virtual machines side-by-side with containers on a single Kubernetes platform backed by CNCF Graduated KubeVirt, live migration, and unified RBAC."
     },
     {
+      "title": "Harvester",
+      "url": "https://github.com/harvester/harvester",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 5232,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Curator Insight showcases Harvester as a modern open-source HCI built on KubeVirt and Longhorn. Live grounding in 2026 confirms Harvester has fully matured into an enterprise-stable alternative to VMware ESXi, enabling seamless co-habitation of VM and container environments under unified Kubernetes control planes."
+    },
+    {
       "title": "GitHub: bpg/terraform-provider-proxmox",
       "url": "https://github.com/bpg/terraform-provider-proxmox",
       "year": "2026",
@@ -175,21 +190,6 @@
         "[VIRTUALIZATION]"
       ],
       "summary": "Actively maintained Terraform and OpenTofu provider automating Proxmox VE VMs, LXC containers, storage pools, SDN bridges, and cluster resources via declarative IaC."
-    },
-    {
-      "title": "Harvester",
-      "url": "https://github.com/harvester/harvester",
-      "year": "2025",
-      "stars": 5,
-      "gh_stars": 5232,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]",
-        "[HYPERVISOR]",
-        "[VIRTUALIZATION]"
-      ],
-      "summary": "Curator Insight showcases Harvester as a modern open-source HCI built on KubeVirt and Longhorn. Live grounding in 2026 confirms Harvester has fully matured into an enterprise-stable alternative to VMware ESXi, enabling seamless co-habitation of VM and container environments under unified Kubernetes control planes."
     },
     {
       "title": "GitHub: kubev2v/forklift",

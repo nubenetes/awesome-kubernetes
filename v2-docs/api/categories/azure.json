@@ -5,13 +5,13 @@
   "dimension": "Cloud Providers (Hyperscalers)",
   "url": "https://nubenetes.com/azure/",
   "resource_count": 415,
-  "fresh_2025_2026_count": 134,
+  "fresh_2025_2026_count": 143,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[GUIDE]",
-    "[ENTERPRISE-STABLE]",
     "[LEGACY]",
+    "[ENTERPRISE-STABLE]",
     "[EMERGING]",
     "[DRP-RESILIENCE]",
     "[CLOUD-AI]"
@@ -45,22 +45,6 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "The official open-source repository for winget-cli, Microsoft's Windows Package Manager. Standardizes command-line app deployment, installation, dependency discovery, and workspace updates."
-    },
-    {
-      "title": "Azure AI Foundry Agent Service",
-      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[AI]",
-        "[CLOUD-AI]",
-        "[DE FACTO STANDARD]",
-        "[MCP]"
-      ],
-      "summary": "Curator Insight: Fully managed enterprise runtime for building, deploying, and scaling stateful multi-agent workflows on Azure. Live Grounding: Provides server-side thread and memory persistence, native Model Context Protocol (MCP) tool invocation, isolated code interpreter sandboxes, OpenTelemetry distributed tracing, and Microsoft Entra Agent ID security without requiring custom Kubernetes state orchestration."
     },
     {
       "title": "Azure AI Foundry Architecture and Documentation",
@@ -210,6 +194,19 @@
       "summary": "The central repository for discovering, sharing, and downloading PowerShell modules, scripts, and DSC resources. Supported directly by Microsoft, it hosts crucial operational toolkits like Az, Microsoft.Graph, and Pester. It serves as the primary gateway for platform engineers building reusable scripting abstractions and automation pipelines."
     },
     {
+      "title": "Microsoft REST API Guidelines 🌟🌟🌟",
+      "url": "https://github.com/microsoft/api-guidelines/blob/vNext/Guidelines.md",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 23342,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The comprehensive standards document establishing design specifications for REST APIs across Microsoft platforms. It defines explicit protocols for HTTP methods, error handling, versioning, pagination, and JSON schemas. This serves as a highly robust benchmark for software engineers designing public-facing and microservices-based API endpoints."
+    },
+    {
       "title": "Application Gateway for Containers with AKS Overlay Networking and VNet Flow Logs",
       "url": "https://blog.cloudtrooper.net/2025/04/02/application-gateway-for-containers-a-not-so-gentle-intro-4",
       "year": "2025",
@@ -234,19 +231,6 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Details how to configure a FinOps-compliant Azure Landing Zone. Uses Azure Policy and management groups to enforce resource tag policies, mandate budget limits at subscription boundaries, and automate continuous cost governance."
-    },
-    {
-      "title": "Microsoft REST API Guidelines 🌟🌟🌟",
-      "url": "https://github.com/microsoft/api-guidelines/blob/vNext/Guidelines.md",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 23342,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "The comprehensive standards document establishing design specifications for REST APIs across Microsoft platforms. It defines explicit protocols for HTTP methods, error handling, versioning, pagination, and JSON schemas. This serves as a highly robust benchmark for software engineers designing public-facing and microservices-based API endpoints."
     },
     {
       "title": "codewithme.cloud: Why aren’t you using Managed Identities?!",
@@ -377,20 +361,6 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Announcement of the native, fully managed Prometheus monitoring service integrated into Azure Monitor. This managed engine allows teams to leverage standard PromQL queries, alerting rules, and Grafana dashboarding without the maintenance complexity of scaling self-hosted Prometheus instances. This service has become the primary standard for collecting metrics from AKS and cloud-native workloads."
-    },
-    {
-      "title": "techtarget.com: Get up to speed with PowerShell and the Microsoft Graph API",
-      "url": "https://www.techtarget.com/it-infrastructure/tutorial/Get-up-to-speed-with-PowerShell-and-the-Microsoft-Graph-API",
-      "year": "2023",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[GUIDE]",
-        "[LEGACY]"
-      ],
-      "summary": "This tutorial explores administrative automation using PowerShell core and the Microsoft Graph API to manage M365 and Azure Active Directory resources efficiently. It provides scriptable patterns for bulk user management, permission audits, and cloud tenant configurations. The architectural significance lies in replacing legacy MSOnline modules with a unified, standards-compliant REST endpoint query pattern. It fits well into enterprise automation frameworks requiring robust identity and access management workflows."
     },
     {
       "title": "towardsdev.com: Azure DevOps Project Creation and Setup via Terraform",
@@ -706,6 +676,32 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Consolidated script library for administrative management of Azure infrastructures. Includes configuration patterns for hybrid Active Directory networks, cloud storage profiles, and identity lifecycle events."
+    },
+    {
+      "title": "mattfeltonma/azure-networking-patterns",
+      "url": "https://github.com/mattfeltonma/azure-networking-patterns",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 166,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A curated library containing declarative architectural examples of Azure networking infrastructure. Simplifies deployment patterns such as hub-and-spoke virtual networks and private endpoints."
+    },
+    {
+      "title": "github.com/Azure-Samples/azure-load-testing-samples 🌟",
+      "url": "https://github.com/Azure-Samples/azure-load-testing-samples",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 27,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official Microsoft repository containing sample configurations and automation scripts for Azure Load Testing. Promotes direct integration of high-scale performance testing pipelines within existing Git workflows."
     }
   ]
 }

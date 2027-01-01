@@ -4,8 +4,8 @@
   "title": "AI Agents & MCP",
   "dimension": "AI",
   "url": "https://nubenetes.com/ai-agents-mcp/",
-  "resource_count": 559,
-  "fresh_2025_2026_count": 557,
+  "resource_count": 547,
+  "fresh_2025_2026_count": 545,
   "top_tags": [
     "[MCP]",
     "[COMMUNITY-TOOL]",
@@ -129,19 +129,6 @@
       "summary": "Curator Insight: Code-first open-source framework by Google for engineering deterministic and LLM-driven multi-agent systems. Live Grounding: Features native support for the Model Context Protocol (MCP), the Agent2Agent (A2A) open interoperability standard, bidirectional audio/video streaming, and one-command deployment to either Google Cloud Vertex AI Agent Engine or containerized GKE/Cloud Run clusters."
     },
     {
-      "title": "Skyvern",
-      "url": "https://github.com/Skyvern-ai/Skyvern",
-      "year": "2025",
-      "stars": 5,
-      "gh_stars": 21899,
-      "gh_license": "AGPL-3.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Curator Insight: An AI-powered web browser automation agent designed to extract data and execute workflows on complex interfaces. Live Grounding: Translates plain-text instructions into resilient selenium-style interactions, dynamically adapting to DOM mutations and bypassing rigid selector patterns."
-    },
-    {
       "title": "Microsoft Agent Framework",
       "url": "https://github.com/microsoft/agent-framework",
       "year": "2026",
@@ -156,6 +143,19 @@
         "[MCP]"
       ],
       "summary": "Curator Insight: Open-source multi-language SDK and runtime (Python and .NET) by Microsoft that unifies Semantic Kernel and AutoGen into a single enterprise foundation. Live Grounding: Enables multi-agent orchestration, deterministic graph workflows, and native Model Context Protocol (MCP) tool execution across both self-hosted Kubernetes clusters and Azure AI Foundry Agent Service."
+    },
+    {
+      "title": "Skyvern",
+      "url": "https://github.com/Skyvern-ai/Skyvern",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 21899,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Curator Insight: An AI-powered web browser automation agent designed to extract data and execute workflows on complex interfaces. Live Grounding: Translates plain-text instructions into resilient selenium-style interactions, dynamically adapting to DOM mutations and bypassing rigid selector patterns."
     },
     {
       "title": "antigravity.google: Google Antigravity Agentic Platform",
@@ -230,19 +230,6 @@
         "[LLM]"
       ],
       "summary": "Free ($0 / €0.00), 4h browser-based (no local GPU required) hands-on lab with Competency Certificate in EN/ES/PT-BR taking engineers from single LLM API calls to coordinated multi-agent execution inside OpenShell sandboxes with NVIDIA NemoClaw."
-    },
-    {
-      "title": "docs.anthropic.com: Claude Code CLI",
-      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview",
-      "year": "2025",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Anthropic's official command-line interface (CLI) tool designed for autonomous agentic software engineering. Claude Code can read codebases, execute commands, run tests, and manage git workflows directly in terminal environments."
     },
     {
       "title": "Strands Agents SDK",
@@ -831,6 +818,24 @@
         "[LLM]"
       ],
       "summary": "The Allen Institute for AI (Ai2) has developed BenchMIRT, an advanced auditing methodology that applies Item Response Theory (IRT) to evaluate LLM benchmarks at the granular prompt level. The analysis reveals that many safety and bias tests inadvertently measure fundamental reasoning capabilities, leading to confounded scoring. This provides AI researchers with a crucial empirical framework for refining benchmark purity and interpreting model evaluation data correctly."
+    },
+    {
+      "title": "Beyond LLMs: Why Scalable Enterprise AI Adoption Depends on Agent Logic",
+      "url": "https://huggingface.co/blog/ibm-research/agent-logic-and-scalable-ai-adoption",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[ENTERPRISE-ARCHITECTURE]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[LLMOPS]",
+        "[LLM]"
+      ],
+      "summary": "True scalable AI adoption in enterprise environments requires transitioning from reactive Large Language Models to robust, goal-oriented agent logic. IBM Research details how agentic architectures—equipped with deterministic planning, state management, and strict tool-calling boundaries—mitigate the unreliability of raw LLM outputs. This structural evolution is critical for deploying autonomous systems capable of safely executing complex, multi-step business operations."
     }
   ]
 }

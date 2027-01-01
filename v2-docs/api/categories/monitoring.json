@@ -4,16 +4,16 @@
   "title": "Monitoring",
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/monitoring/",
-  "resource_count": 185,
-  "fresh_2025_2026_count": 32,
+  "resource_count": 184,
+  "fresh_2025_2026_count": 39,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
-    "[LEGACY]",
-    "[GUIDE]",
-    "[ENTERPRISE-STABLE]",
-    "[EBPF]",
     "[EMERGING]",
+    "[LEGACY]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[EBPF]",
     "[LLM]"
   ],
   "resources": [
@@ -135,19 +135,6 @@
       "summary": "An open-source time-series database optimized specifically for IoT and telemetry data storage. Utilizing a unique 'one table per data source' structure, TDengine offers extremely fast writing speeds and high-efficiency query execution, challenging traditional solutions in 2026."
     },
     {
-      "title": "OpenTelemetry Collector",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 7132,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "A high-performance processing engine capable of receiving, parsing, filtering, and routing traces, metrics, and logs across vendor-agnostic infrastructure. Serves as the central data pipeline component in modern cloud-native observability stacks."
-    },
-    {
       "title": "github.com/prometheus-operator",
       "url": "https://github.com/prometheus-operator",
       "year": "2024",
@@ -159,6 +146,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "The foundational open-source Prometheus Operator repository, automating the deployment, scaling, configuration, and maintenance of Prometheus instances inside Kubernetes clusters. Curator Insight: Kubernetes-native operator configurations. Live Grounding: The industry standard framework for implementing declarative, declarative-driven metrics infrastructure on Kubernetes."
+    },
+    {
+      "title": "OpenTelemetry Collector",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 7132,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A high-performance processing engine capable of receiving, parsing, filtering, and routing traces, metrics, and logs across vendor-agnostic infrastructure. Serves as the central data pipeline component in modern cloud-native observability stacks."
     },
     {
       "title": "Grafana Tempo",
@@ -280,8 +280,73 @@
       "summary": "A modern APM for metrics,traces and logs, also datav is a lightweight alternative to Grafana. It has fully native support for open-telemetry, is an open-source alternative to DataDog, NewRelic."
     },
     {
+      "title": "adictosaltrabajo.com: Monitorización y análisis de rendimiento de aplicaciones con Dynatrace APM",
+      "url": "https://beyondtechnotes.com/2016/10/26/monitorizacion-y-analisis-de-rendimiento-de-aplicaciones-con-dynatrace",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "adictosaltrabajo.com: Monitorización y análisis de rendimiento de aplicaciones con Dynatrace APM: Curated technical resource in Monitoring."
+    },
+    {
+      "title": "cloudforecast.io: cAdvisor and Kubernetes Monitoring Guide 🌟",
+      "url": "https://www.cloudforecast.io/blog/cadvisor-and-kubernetes-monitoring-guide",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "cloudforecast.io: cAdvisor and Kubernetes Monitoring Guide 🌟: Curated technical resource in Monitoring."
+    },
+    {
+      "title": "dynatrace.com: Deploy OneAgent on OpenShift Container Platform",
+      "url": "https://docs.dynatrace.com/latest/ingest/setup-on-container-platforms/kubernetes/deploy-oneagent-operator-openshift-legacy",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "dynatrace.com: Deploy OneAgent on OpenShift Container Platform: Curated technical resource in Monitoring."
+    },
+    {
+      "title": "fclairamb/solidping",
+      "url": "https://github.com/solidping/solidping",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Open-source uptime and synthetic monitoring in Go: 40+ check types including Kubernetes and gRPC, private agents, status pages, Helm chart."
+    },
+    {
+      "title": "Krossboard",
+      "url": "https://github.com/krossboard",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "All in one single place, Krossboard tracks the usage of all your clusters over time, it helps forecast capacity scale up/down, thereby enabling you to easily anticipate and master operations costs."
+    },
+    {
       "title": "LogBrew",
-      "url": "https://logbrew.co",
+      "url": "https://logbrew.co/en",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -292,6 +357,45 @@
         "[MCP]"
       ],
       "summary": "Hosted observability tool for error tracking, logs, metrics, and distributed tracing. Errors are grouped into issues, and each issue links to its stack trace, logs, trace, release, and affected users. It ingests OTLP logs, traces, and metrics from any OpenTelemetry SDK or Collector, so a cluster that already runs the Collector can export to it without a new agent. A hosted MCP server and CLI let AI coding agents read the same issues and logs."
+    },
+    {
+      "title": "Monitor your Azure cloud estate - Cloud Adoption Framework",
+      "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "This Microsoft Learn article outlines how to plan, configure, and optimize monitoring for Azure cloud environments. It covers integrating data from other clouds, on-premises, and edge locations, and details monitoring responsibilities based on deployment models (IaaS, PaaS, SaaS). The article emphasizes defining a monitoring strategy to detect, diagnose, and predict issues."
+    },
+    {
+      "title": "redhat.com: How do I analyze a Java heap dump?",
+      "url": "https://access.redhat.com/kb/18301",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "redhat.com: How do I analyze a Java heap dump?: Curated technical resource in Monitoring."
+    },
+    {
+      "title": "tetrate.io: SkyWalking 8.4 provides infrastucture monitoring for VMs",
+      "url": "https://tetrate.io/blog/skywalking-8-4",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "tetrate.io: SkyWalking 8.4 provides infrastucture monitoring for VMs: Curated technical resource in Monitoring."
     },
     {
       "title": "faun.pub: How to deploy Jaeger on Kubernetes. A beginner’s guide to Jaeger (5 Part Series)",
@@ -320,33 +424,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "An introductory resource explaining how to divide shared Kubernetes costs across teams. Describes using namespace resource limits and pod metadata tags to set up fair chargeback structures."
-    },
-    {
-      "title": "fclairamb/solidping",
-      "url": "https://github.com/fclairamb/solidping",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": 35,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[KUBERNETES]"
-      ],
-      "summary": "Open-source synthetic monitoring and uptime engine written in Go featuring 40+ native check types including Kubernetes workload probes, gRPC, HTTP, DNS, TLS, and TCP endpoints. - **Hybrid Deployment Model**: Supports distributed private monitoring agents alongside public status pages and an official Helm chart for turnkey in-cluster operation. - **Operational Positioning**: Unified lightweight self-hosted alternative to pairing Blackbox Exporter with separate status page services."
-    },
-    {
-      "title": "Monitor Etcd with Prometheus and Grafana using Rancher",
-      "url": "https://www.suse.com/c/rancher_blog/monitor-etcd-with-prometheus-and-grafana-using-rancher",
-      "year": "2023",
-      "stars": 2,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An operational runbook explaining how to configure Prometheus and Grafana within SUSE Rancher to audit and visualize etcd status. Evaluates critical etcd parameters including database size, disk synchronization latency, and peer communication health."
     },
     {
       "title": "cloudbees.com: Automated Build and Deploy Feedback Using Jenkins and Instana 🌟",
@@ -595,84 +672,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Platform behind core JVM diagnostic tools such as GCEasy, FastThread, and HeapHero. Provides automated analysis of GC logs, thread dumps, and heap dumps to resolve memory leaks and performance bottlenecks."
-    },
-    {
-      "title": "Zipkin",
-      "url": "https://zipkin.io",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A dedicated distribution of the Zipkin tracing framework, focused on light-overhead propagation of Span IDs and trace context across REST and gRPC microservice boundaries."
-    },
-    {
-      "title": "OOMKilled in Kubernetes: Understanding and Preventing Hidden Memory Leaks",
-      "url": "https://unixarena.com/2025/04/oomkilled-in-kubernetes-the-hidden-memory-leaks-youre-missing.html",
-      "year": "2025",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Diagnoses Kubernetes `OOMKilled` (Exit Code 137) events caused by memory leaks, misconfigured resource limits, and JVM heap management issues. Explains how to set appropriate limits/requests while implementing profiling tools to prevent container churn."
-    },
-    {
-      "title": "Rancher Logging Operator 🌟",
-      "url": "https://rancher.com/docs/rancher/v2.x/en/logging/v2.5",
-      "year": "2025",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An advanced Kubernetes controller that automates the deployment and management of Fluentd and Fluent Bit pipelines. It offers custom resource definitions (CRDs) to route, filter, and output log streams to multi-tenant backends dynamically."
-    },
-    {
-      "title": "dynatrace.com: openshift monitoring",
-      "url": "https://www.dynatrace.com/hub/detail/red-hat-openshift",
-      "year": "2024",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Outlines native integration capabilities of the Dynatrace Operator inside Red Hat OpenShift, securing auto-discovery and telemetry indexing for containerized control planes, nodes, and applications."
-    },
-    {
-      "title": "Elastic APM",
-      "url": "https://www.elastic.co/observability/application-performance-monitoring",
-      "year": "2024",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An extensible APM engine integrated natively into the Elastic ecosystem. Provides distributed tracing, application-level error capturing, system metrics logging, and auto-instrumentation capabilities for modern software stacks."
-    },
-    {
-      "title": "Elastic APM Server",
-      "url": "https://www.elastic.co/docs/solutions/observability/apm",
-      "year": "2024",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "The architectural pipeline middleware component that receives telemetry from Elastic APM agents, validates schemas, processes events, and indexes performance metrics into Elasticsearch."
     }
   ]
 }

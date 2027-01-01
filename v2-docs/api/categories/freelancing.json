@@ -4,15 +4,29 @@
   "title": "Freelancing",
   "dimension": "Career & Industry",
   "url": "https://nubenetes.com/freelancing/",
-  "resource_count": 38,
-  "fresh_2025_2026_count": 17,
+  "resource_count": 37,
+  "fresh_2025_2026_count": 18,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DRP-RESILIENCE]",
     "[GUIDE]",
-    "[SOVEREIGN-EU]"
+    "[SOVEREIGN-EU]",
+    "[EMERGING]"
   ],
   "resources": [
+    {
+      "title": "autonomosyemprendedor.es: Los autónomos no sólo deben presentar el IVA en octubre, hay más obligaciones tributarias este mes",
+      "url": "https://www.autonomosyemprendedor.es/finanzas-personales/autonomos-solo-deben-presentar-iva-octubre-mas-obligaciones-tributarias-mes/20210927125637025167.html",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "autonomosyemprendedor.es: Los autónomos no sólo deben presentar el IVA en octubre, hay más obligaciones tributarias este mes: Curated technical resource in Freelancing."
+    },
     {
       "title": "adeva",
       "url": "https://adevait.com",
@@ -241,19 +255,6 @@
       "summary": "A specialized platform dedicated to managing the compliance, invoicing, and tax liabilities of freelance workforces. It simplifies cross-border payments and contractor verification workflows. Live grounding showcases its extensive utility for HR compliance departments under shifting labor regulations."
     },
     {
-      "title": "Acento: Cooperativa de freelance",
-      "url": "https://acentocoop.es",
-      "year": "2024",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A cooperative platform in Spain designed to let freelance professionals pool resources, bill clients legally, and manage tax requirements without having to maintain a costly self-employed registration status."
-    },
-    {
       "title": "calculadora.malt.es",
       "url": "https://calculadora.malt.es",
       "year": "2024",
@@ -422,19 +423,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Reporting on the official Spanish Social Security app designed to manage the updated real-income-based contribution system. It describes the integration of digital tools that allow freelancers to dynamically adjust their monthly insurance brackets based on real-time net earnings."
-    },
-    {
-      "title": "autonomosyemprendedor.es: Los autónomos no sólo deben presentar el IVA en octubre, hay más obligaciones tributarias este mes",
-      "url": "https://www.autonomosyemprendedor.es/articulo/finanzas-personales/autonomos-solo-deben-presentar-iva-octubre-mas-obligaciones-tributarias-mes/20210927125637025167.html",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A tax-compliance guide warning Spanish independent contractors of their extensive third-quarter fiscal obligations, beyond standard VAT reporting. Covers personal income tax payments and withholding statements, which are crucial for maintaining compliance and preventing administrative fines."
     },
     {
       "title": "blog.xolo.io: ¿Es rentable ser autónomo en España?",

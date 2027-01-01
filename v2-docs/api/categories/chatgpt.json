@@ -4,17 +4,17 @@
   "title": "ChatGPT",
   "dimension": "AI",
   "url": "https://nubenetes.com/chatgpt/",
-  "resource_count": 34,
+  "resource_count": 33,
   "fresh_2025_2026_count": 19,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DRP-RESILIENCE]",
     "[LLM]",
+    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[GUIDE]",
     "[CASE STUDY]",
-    "[DE FACTO STANDARD]",
-    "[EMERGING]"
+    "[DE FACTO STANDARD]"
   ],
   "resources": [
     {
@@ -43,6 +43,19 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A master curation of system-level prompt templates specifically optimized for Google NotebookLM. It accelerates complex source material ingestions, contextual extractions, and structured summarizing processes for technical architects. (Live Grounding: Highlights the 2026 intersection of AI workflow orchestration and engineering documentation maintenance)."
+    },
+    {
+      "title": "GitHub Copilot Now Explains Failed Actions Jobs (GA)",
+      "url": "https://blog.github.com/changelog/2025-01-15-copilot-users-can-ask-about-a-failed-actions-job-ga",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "*(Related to cicd topic)*"
     },
     {
       "title": "How ChatGPT adoption has expanded",
@@ -270,19 +283,6 @@
       "summary": "An intelligent triage chatbot linking cluster failures directly to LLM advice. Hooks Prometheus alert outputs to supply operators with instantaneous log summaries and debug steps."
     },
     {
-      "title": "github.com/robusta-dev/chatgpt-yaml-generator",
-      "url": "https://github.com/robusta-dev/chatgpt-yaml-generator",
-      "year": "N/A",
-      "stars": 0,
-      "gh_stars": 118,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A tailored schema wizard matching generative prompts to robust Kubernetes structures. Generates production-ready configurations containing service boundaries, volume bindings, and routing structures."
-    },
-    {
       "title": "Cerebras AI",
       "url": "https://www.cerebras.ai",
       "year": "2025",
@@ -309,19 +309,6 @@
         "[GUIDE]"
       ],
       "summary": "A curated reference hub containing structured tutorials, system prompting templates, and context optimization strategies for leveraging Anthropic's Claude models. Focuses on maximizing the quality of complex reasoning pipelines and architectural code reviews."
-    },
-    {
-      "title": "GitHub Copilot Now Explains Failed Actions Jobs (GA)",
-      "url": "https://github.blog/changelog/2025-01-15-copilot-users-can-ask-about-a-failed-actions-job-ga",
-      "year": "2025",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "General availability announcement detailing Copilot's integration into the GitHub Actions run logs. Empowers engineers to ask AI to interpret errors, trace failures, and propose immediate pipeline repair steps."
     },
     {
       "title": "Microsoft Dragon Copilot: Unified Voice AI Assistant for Healthcare",

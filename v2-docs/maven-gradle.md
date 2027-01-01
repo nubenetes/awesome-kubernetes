@@ -171,5 +171,5 @@ description: "Top Maven & Gradle resources for 2026, AI-ranked: Gradle Cheat She
 ---
 💡 **Explore Related:** [Visual Studio](./visual-studio.md) | [JavaScript](./javascript.md) | [Golang](./golang.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AWS Serverless](./aws-serverless.md)
 

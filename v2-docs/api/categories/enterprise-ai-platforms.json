@@ -4,13 +4,13 @@
   "title": "Enterprise AI Platforms",
   "dimension": "AI",
   "url": "https://nubenetes.com/enterprise-ai-platforms/",
-  "resource_count": 31,
-  "fresh_2025_2026_count": 31,
+  "resource_count": 29,
+  "fresh_2025_2026_count": 29,
   "top_tags": [
     "[CLOUD-AI]",
     "[DE FACTO STANDARD]",
-    "[AI]",
     "[LLM]",
+    "[AI]",
     "[MCP]",
     "[GPU]",
     "[MLOPS]",
@@ -68,6 +68,23 @@
       "summary": "Curator Insight: Open-source multi-language SDK and runtime (Python and .NET) by Microsoft that unifies Semantic Kernel and AutoGen into a single enterprise foundation. Live Grounding: Enables multi-agent orchestration, deterministic graph workflows, and native Model Context Protocol (MCP) tool execution across both self-hosted Kubernetes clusters and Azure AI Foundry Agent Service."
     },
     {
+      "title": "Google Cloud Generative AI and Vertex AI Reference Architectures",
+      "url": "https://github.com/GoogleCloudPlatform/generative-ai",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 17847,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: Official Google Cloud repository of production notebooks, sample apps, and architectural workflows for Gemini on Vertex AI. Live Grounding: Covers Vertex AI Agent Engine, RAG grounding, function calling, multimodal pipelines, evaluation frameworks, and hybrid GKE AI inference deployments."
+    },
+    {
       "title": "Amazon Bedrock",
       "url": "https://aws.amazon.com/bedrock",
       "year": "2026",
@@ -120,22 +137,6 @@
       "summary": "Curator Insight: AWS's managed machine learning and foundation model development platform featuring Amazon SageMaker HyperPod with native Amazon EKS orchestration. Live Grounding: Automates fault-tolerant distributed training, automated node health recovery, checkpoint management, and high-throughput model serving across thousands of NVIDIA GPU and AWS Trainium accelerators."
     },
     {
-      "title": "Azure AI Foundry Agent Service",
-      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[AI]",
-        "[CLOUD-AI]",
-        "[DE FACTO STANDARD]",
-        "[MCP]"
-      ],
-      "summary": "Curator Insight: Fully managed enterprise runtime for building, deploying, and scaling stateful multi-agent workflows on Azure. Live Grounding: Provides server-side thread and memory persistence, native Model Context Protocol (MCP) tool invocation, isolated code interpreter sandboxes, OpenTelemetry distributed tracing, and Microsoft Entra Agent ID security without requiring custom Kubernetes state orchestration."
-    },
-    {
       "title": "Azure AI Foundry Architecture and Documentation",
       "url": "https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry",
       "year": "2026",
@@ -186,55 +187,6 @@
         "[MLOPS]"
       ],
       "summary": "Curator Insight: Unified Data Intelligence platform for building, evaluating, and governing enterprise AI agents, RAG vector indexes, and fine-tuned models directly alongside Lakehouse data. Live Grounding: Combines Mosaic AI Agent Framework, Mosaic AI Gateway, Unity Catalog governance, and MLflow 3.0 observability across AWS, Azure, and GCP."
-    },
-    {
-      "title": "Google Cloud Vertex AI Agent Builder",
-      "url": "https://cloud.google.com/products/agent-builder",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[AI]",
-        "[CLOUD-AI]",
-        "[DE FACTO STANDARD]",
-        "[LLM]",
-        "[MCP]"
-      ],
-      "summary": "Curator Insight: Google Cloud's unified enterprise platform for building, grounding, and orchestrating multi-agent systems powered by Gemini and over 200 foundation models. Live Grounding: Combines the managed Vertex AI Agent Engine runtime, Agent Development Kit (ADK), native Model Context Protocol (MCP) and Agent2Agent (A2A) interoperability, and enterprise grounding with seamless portability to Google Kubernetes Engine (GKE)."
-    },
-    {
-      "title": "Google Cloud Vertex AI and Gemini Enterprise Agent Platform",
-      "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[AI]",
-        "[CLOUD-AI]",
-        "[DE FACTO STANDARD]",
-        "[LLM]",
-        "[MCP]"
-      ],
-      "summary": "Curator Insight: Google Cloud's unified enterprise AI platform featuring Model Garden, Vertex AI Agent Builder, and the managed Agent Engine runtime. Live Grounding: Combines Google Search and enterprise data grounding, native MCP and Agent2Agent (A2A) protocols, and seamless workload portability with Google Kubernetes Engine (GKE)."
-    },
-    {
-      "title": "Google Cloud Vertex AI Platform",
-      "url": "https://cloud.google.com/vertex-ai",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CLOUD-AI]",
-        "[DE FACTO STANDARD]",
-        "[DOCUMENTATION]"
-      ],
-      "summary": "Google Cloud's flagship enterprise AI platform unifying Model Garden (offering 200+ models including Gemini, Claude, and Llama), Vertex AI Agent Builder, Ray on Vertex AI, and automated evaluation guardrails. Provides seamless portability between managed cloud runtimes and Google Kubernetes Engine (GKE)."
     },
     {
       "title": "IBM watsonx",
@@ -305,23 +257,6 @@
         "[SOVEREIGN-EU]"
       ],
       "summary": "Official engineering and operations documentation for Red Hat OpenShift AI (RHOAI) self-managed deployments. Covers architectural topology, NVIDIA/AMD GPU operator prerequisites, OpenDataHub pipeline configurations, KServe model mesh serving, distributed Ray/Kueue training, and air-gapped sovereign cloud installation."
-    },
-    {
-      "title": "Google Cloud Generative AI and Vertex AI Reference Architectures",
-      "url": "https://github.com/GoogleCloudPlatform/generative-ai",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 17847,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[AI]",
-        "[CLOUD-AI]",
-        "[DE FACTO STANDARD]",
-        "[GUIDE]",
-        "[LLM]"
-      ],
-      "summary": "Curator Insight: Official Google Cloud repository of production notebooks, sample apps, and architectural workflows for Gemini on Vertex AI. Live Grounding: Covers Vertex AI Agent Engine, RAG grounding, function calling, multimodal pipelines, evaluation frameworks, and hybrid GKE AI inference deployments."
     },
     {
       "title": "Strands Agents SDK",
@@ -537,6 +472,34 @@
         "[MLOPS]"
       ],
       "summary": "Curator Insight: Upstream open-source Kubernetes operator that powers Red Hat OpenShift AI (RHOAI). Live Grounding: Orchestrates the full lifecycle of enterprise AI/ML components on OpenShift and Kubernetes, including KServe model serving, vLLM inference runtimes, Data Science Pipelines, KubeRay distributed computing, Kueue quota scheduling, and TrustyAI observability."
+    },
+    {
+      "title": "Google Cloud Vertex AI and Gemini Enterprise Agent Platform",
+      "url": "https://cloud.google.com/gemini/platform",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Google Cloud's unified enterprise AI platform featuring Model Garden, Vertex AI Agent Builder, managed Agent Engine runtime, Grounding with Google Search, and seamless portability to GKE."
+    },
+    {
+      "title": "Microsoft Foundry Agent Service Overview",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Managed control plane for deploying hosted, RBAC-governed enterprise agents integrated with Foundry IQ, tools, and telemetry."
     }
   ]
 }

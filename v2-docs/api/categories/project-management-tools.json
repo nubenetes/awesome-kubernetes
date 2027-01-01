@@ -198,19 +198,6 @@
       "summary": "Efficiency shortcut (`zoom.new`) routing enterprise authenticated sessions straight to instantly active online conference rooms."
     },
     {
-      "title": "openproject.org: How to create, configure and manage your projects with OpenProject",
-      "url": "https://www.openproject.org/blog/create-configure-manage-projects-openproject",
-      "year": "2023",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Configuration reference outlining project structures in OpenProject, combined with deployment walk-throughs for hosting the platform using PostgreSQL databases containerized within Kubernetes clusters."
-    },
-    {
       "title": "Podium",
       "url": "https://github.com/sa-mw-dach/podium",
       "year": "2020",
@@ -222,6 +209,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A developer tool designed to orchestrate server-side-rendered micro-frontends (podlets) in modular architectures, ensuring fast composition and high decoupling of user interfaces."
+    },
+    {
+      "title": "openproject.org: How to create, configure and manage your projects with OpenProject",
+      "url": "https://www.openproject.org/blog/create-configure-manage-projects-openproject",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Configuration reference outlining project structures in OpenProject, combined with deployment walk-throughs for hosting the platform using PostgreSQL databases containerized within Kubernetes clusters."
     },
     {
       "title": "btw.so: Open Source Alternatives 🌟",

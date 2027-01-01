@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Machine Learning Ops (MLOps) and Data Science"
 dimension: "AI"
-resource_count: 153
-fresh_2025_2026_count: 81
+resource_count: 154
+fresh_2025_2026_count: 82
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/mlops.md"
@@ -15,7 +15,7 @@ search:
 # Machine Learning Ops (MLOps) and Data Science
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>153</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>81</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-agentic-mlops-with-kubeflow-mcp-server-v02">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 153 Links ↓</a><a class="v2-intel-v1" href="/v1/mlops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>154</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>82</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-agentic-mlops-with-kubeflow-mcp-server-v02">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 154 Links ↓</a><a class="v2-intel-v1" href="/v1/mlops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -249,9 +249,6 @@ spec:
 ### Education
 
   - **(2023)** [**dair-ai/ML-Course-Notes: ML Course Notes 🌟**](https://github.com/dair-ai/ML-Course-Notes) <span class='md-tag md-tag--info'>⭐ 6.7k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-05-16'>🕒 2024</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A comprehensive collection of study notes, mathematical backgrounds, and algorithmic outlines covering modern machine learning. It is an exceptional resource for developers transitioning to production AI, offering clear reviews of model structures and deep learning theory.
-### Information Retrieval
-
-  - **(2024)** [github.com/decodingml: Real-time news search engine using Upstash Kafka and Vector DB](https://github.com/decodingai-magazine/articles-code/tree/main/articles/ml_system_design/real_time_news_search_with_upstash_kafka_and_vector_db) <span class='md-tag md-tag--info'>⭐ 142</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-03-06'>🟢 2025-03</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A hands-on repository and architecture blueprint illustrating a real-time semantic news search engine. Combining Upstash managed Kafka for event streaming with a Vector Database for indexing, it shows how to build low-latency RAG systems.
 ### Foundations
 
   - **(2021)** [dafriedman97.github.io: Machine Learning from Scratch](https://dafriedman97.github.io/mlbook/content/introduction.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An interactive digital textbook covering foundational machine learning algorithms implemented entirely from scratch in Python. Ideal for engineers seeking underlying model math.
@@ -542,6 +539,11 @@ spec:
 ## Robotics And Embodied AI
 
   - **(2026)** [**Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets**](https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag v2-tag-hidden' hidden>[DATA-ENGINEERING]</span> <span class='md-tag v2-tag-hidden' hidden>[ROBOTICS]</span> <span class='md-tag v2-tag-hidden' hidden>[STORAGE]</span> — Live analysis shows that Amazon's integration of Strands Agents, LeRobot, and Xet-backed Hugging Face Storage Buckets creates a continuous data loop that deduplicates robot telemetry at the byte level. The system streams datasets directly from the hub for training, eliminating intermediary downloads. *Curator Insight*: By leveraging cloud-native storage patterns for embodied AI, this architecture drastically reduces the time-to-deployment for new robotic policies, establishing a modern standard for edge-to-cloud data loops.
+## Other Tools
+
+  - **(2026)** [github.com/decodingml: Real-time news search engine using Upstash Kafka and Vector DB](https://github.com/itsdecodingai/articles-code/tree/main/articles/ml_system_design/real_time_news_search_with_upstash_kafka_and_vector_db) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — github.com/decodingml: Real-time news search engine using Upstash Kafka and Vector DB: Curated technical resource in MLOps.
+  - **(2026)** [Run Forking Now Available in Weights and Biases Models](https://builders.coreweave.com/blog/run-forking-is-now-generally-available-in-weights-biases-models-builder-resource-center) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — General availability of step-level experiment branching in W&B Models for non-destructive hyperparameter exploration and training recovery.
+  - [blog.devgenius.io: Training model with Jenkins using docker: MLOPS](https://blog.devgenius.io/training-model-with-jenkins-using-docker-mlops-b18579ddb677) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Technical documentation and implementation reference for blog.devgenius.io: Training model with Jenkins using docker: MLOPS covering Other Tools in MLOps (blog.devgenius.io).
 ## AWS ML
 
   - **(2026)** [Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod](https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag v2-tag-hidden' hidden>[DRP-RESILIENCE]</span> — Pinpoint straggler GPUs, XID/ECC faults, and EFA network bottlenecks across EKS and Slurm training clusters using CloudWatch DetectGroupOutliers and DCGM telemetry.
@@ -567,10 +569,10 @@ spec:
 ## Workshops
 
   - **(2022)** [**ML Platform Workshop**](https://github.com/aporia-ai/mlplatform-workshop) <span class='md-tag md-tag--info'>⭐ 445</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — A hands-on technical workshop repository showcasing the design of an end-to-end Machine Learning Platform. Demonstrates real-world integration of model registries, tracking servers, and deployment mechanisms under production-like conditions. Excellent educational resource for learning the architectural glue of modern MLOps frameworks.
-## Other Tools
+## Introduction. MLOps
 
-  - **(2026)** [Run Forking Now Available in Weights and Biases Models](https://wf.coreweave.com/blog/run-forking-is-now-generally-available-in-weights-biases-models-builder-resource-center) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — General availability of step-level experiment branching in W&B Models for non-destructive hyperparameter exploration and training recovery.
-  - [blog.devgenius.io: Training model with Jenkins using docker: MLOPS](https://blog.devgenius.io/training-model-with-jenkins-using-docker-mlops-b18579ddb677) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Technical documentation and implementation reference for blog.devgenius.io: Training model with Jenkins using docker: MLOPS covering Other Tools in MLOps (blog.devgenius.io).
+  - **(2026)** [swirlai.substack.com: SAI #08: Request-Response Model Deployment - The MLOps Way, Spark - Executor Memory Structure and more... 🌟](https://www.newsletter.swirlai.com/p/sai-08-request-response-model-deployment) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — swirlai.substack.com: SAI #08: Request-Response Model Deployment - The MLOps Way, Spark - Executor Memory Structure and more... 🌟: Curated technical resource in MLOps.
+  - [cd.foundation: Announcing the CD Foundation MLOps SIG](https://cd.foundation/blog/2020/02/11/announcing-the-cd-foundation-mlops-sig)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Technical documentation and implementation reference for cd.foundation: Announcing the CD Foundation MLOps SIG covering Introduction. MLOps in MLOps (cd.foundation).
 ## Debugging ML Jobs
 
   - **(2026)** [Diagnose Distributed AI Workload Failures with NVIDIA Attribution](https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Introduction to NVIDIA Attribution, an open-source diagnostic engine that correlates distributed GPU logs, telemetry, and scheduler state into structured root-cause verdicts.
@@ -605,9 +607,6 @@ spec:
 ## Flyte (1)
 
   - [stackoverflow.com: How is Flyte tailored to "Data and Machine Learning"?](https://stackoverflow.com/questions/72657318/how-is-flyte-tailored-to-data-and-machine-learning)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Technical documentation and implementation reference for stackoverflow.com: How is Flyte tailored to "Data and Machine Learning"? covering Flyte in MLOps (stackoverflow.com).
-## Introduction. MLOps
-
-  - [cd.foundation: Announcing the CD Foundation MLOps SIG](https://cd.foundation/blog/2020/02/11/announcing-the-cd-foundation-mlops-sig)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Technical documentation and implementation reference for cd.foundation: Announcing the CD Foundation MLOps SIG covering Introduction. MLOps in MLOps (cd.foundation).
 ## Kubeflow (1)
 
   - [blog.devgenius.io: Kubeflow Cloud Deployment (AWS)](https://blog.devgenius.io/kubeflow-cloud-deployment-aws-46f739ccbb32) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Technical documentation and implementation reference for blog.devgenius.io: Kubeflow Cloud Deployment (AWS) covering Kubeflow in MLOps (blog.devgenius.io).

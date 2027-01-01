@@ -123,5 +123,5 @@ description: "Curated, AI-ranked Networking resources for the 2026 Cloud Native 
 ---
 💡 **Explore Related:** [Kubernetes Networking](./kubernetes-networking.md) | [Service Mesh](./servicemesh.md) | [Istio](./istio.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Ansible](./ansible.md)
 

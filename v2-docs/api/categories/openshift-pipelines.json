@@ -232,6 +232,19 @@
       "summary": "The official Jenkins specification document clarifying Scripted (Groovy DSL) and Declarative pipeline syntaxes. Essential reference material for engineers looking to configure reliable, version-controlled execution steps within enterprise environments."
     },
     {
+      "title": "github.com/siamaksade/jenkins-blueocean",
+      "url": "https://github.com/siamaksade/jenkins-blueocean",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": 11,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Public demonstration repository providing configured manifests for launching Jenkins Blue Ocean on OpenShift clusters. Acts as a blueprint for visualizing pipeline stages in Red Hat environments."
+    },
+    {
       "title": "Tekton",
       "url": "https://nubenetes.com/tekton",
       "year": "2023",
@@ -244,19 +257,6 @@
         "[GUIDE]"
       ],
       "summary": "Deep-dive review of Tekton, a Kubernetes-native open-source framework for building continuous integration and delivery (CI/CD) pipelines. It structures pipeline blocks using standard CRDs (Tasks, Pipelines, PipelineRuns), eliminating VM-based runner dependencies. Live validation establishes Tekton as the standard engine powering modern cloud-native container build environments like OpenShift Pipelines."
-    },
-    {
-      "title": "github.com/siamaksade/jenkins-blueocean",
-      "url": "https://github.com/siamaksade/jenkins-blueocean",
-      "year": "2020",
-      "stars": 0,
-      "gh_stars": 11,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Public demonstration repository providing configured manifests for launching Jenkins Blue Ocean on OpenShift clusters. Acts as a blueprint for visualizing pipeline stages in Red Hat environments."
     },
     {
       "title": "openshift.com: Using OpenShift Pipelines to Automate Red Hat Advanced Cluster Security for Kubernetes",

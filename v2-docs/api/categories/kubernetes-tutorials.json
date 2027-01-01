@@ -398,19 +398,6 @@
       "summary": "An structured analytical review of high-performing cloud education resources. Evaluates programs based on practice exam quality, physical lab setups, and compliance with CNCF certification paths."
     },
     {
-      "title": "katacoda.com 🌟",
-      "url": "https://www.katacoda.com",
-      "year": "2022",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Katacoda was a widely used interactive browser platform for practicing Kubernetes and container administration. The platform was officially terminated by O'Reilly in 2022. Platform engineers in 2026 utilize alternatives like Killercoda for sandbox exercises."
-    },
-    {
       "title": "Automating Kubernetes Deployments with Helm Charts",
       "url": "https://blog.devops.dev/automating-kubernetes-deployments-with-helm-charts-baaec0e6fbc5?gi=c9d378207430",
       "year": "N/A",
@@ -424,9 +411,9 @@
       "summary": "Technical documentation and implementation reference for Automating Kubernetes Deployments with Helm Charts covering CICD Pipelines With Kubernetes in CI/CD (blog.devops.dev)."
     },
     {
-      "title": "educative.io/courses/the-kubernetes-course: Pods",
-      "url": "https://www.educative.io/courses/learn-kubernetes/RMmq5M6Gp8R",
-      "year": "N/A",
+      "title": "katacoda.com 🌟",
+      "url": "https://www.katacoda.com",
+      "year": "2022",
       "stars": 1,
       "gh_stars": null,
       "gh_license": null,
@@ -434,7 +421,7 @@
       "tags": [
         "[COMMUNITY-TOOL]"
       ],
-      "summary": "Technical documentation and implementation reference for educative.io/courses/the-kubernetes-course: Pods covering Introduction in Kubernetes Tutorials (educative.io)."
+      "summary": "Katacoda was a widely used interactive browser platform for practicing Kubernetes and container administration. The platform was officially terminated by O'Reilly in 2022. Platform engineers in 2026 utilize alternatives like Killercoda for sandbox exercises."
     },
     {
       "title": "AKS Labs - Introduction",
@@ -686,6 +673,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for Kubernetes Troubleshooting: A Step-by-Step Guide covering Debugging Techniques and Strategies. Debugging with ephemeral containers in Kubernetes Troubleshooting (cncf.io)."
+    },
+    {
+      "title": "Pods",
+      "url": "https://www.educative.io/courses/learn-kubernetes/pods",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for Pods in the Kubernetes Tutorials ecosystem (educative.io)."
     }
   ]
 }

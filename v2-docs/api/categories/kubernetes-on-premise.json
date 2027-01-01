@@ -4,15 +4,15 @@
   "title": "Kubernetes On Premise",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubernetes-on-premise/",
-  "resource_count": 77,
-  "fresh_2025_2026_count": 25,
+  "resource_count": 80,
+  "fresh_2025_2026_count": 28,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[HYPERVISOR]",
     "[LEGACY]",
+    "[EMERGING]",
     "[GPU]",
-    "[SOVEREIGN-EU]",
     "[DRP-RESILIENCE]",
     "[EBPF]"
   ],
@@ -164,19 +164,6 @@
       "summary": "A lightweight Kubernetes distribution (k8e, standing for \"k8s easy\") modeled after K3s but strictly adhering to standard upstream components. It is tailored for low-resource edge architectures, CI environments, and hobbyist networks requiring low memory profiles and simple setups."
     },
     {
-      "title": "github.com/bluxmit: Kubespray Workspace",
-      "url": "https://github.com/bluxmit/alnoda-workspaces",
-      "year": "2024",
-      "stars": 5,
-      "gh_stars": 1361,
-      "gh_license": "AGPL-3.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "A containerized development sandbox and workspace designed to streamline the execution of Kubespray and Ansible playbooks, ensuring dependency insulation and tool consistency across local machine environments."
-    },
-    {
       "title": "Ansible Role - Kubernetes (Jeff Geerling)",
       "url": "https://github.com/geerlingguy/ansible-role-kubernetes",
       "year": "2026",
@@ -188,6 +175,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Jeff Geerling's highly popular, community-standard Ansible role designed to automate core system dependencies, swap disabling, package installations, and initial Kubeadm commands on Debian and RedHat distributions, simplifying playbooks deployment."
+    },
+    {
+      "title": "github.com/bluxmit: Kubespray Workspace",
+      "url": "https://github.com/bluxmit/alnoda-workspaces",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 1361,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A containerized development sandbox and workspace designed to streamline the execution of Kubespray and Ansible playbooks, ensuring dependency insulation and tool consistency across local machine environments."
     },
     {
       "title": "**k8s-tew**",
@@ -314,6 +314,58 @@
       "summary": "NVIDIA DSX POD is a factory-built reference design that pre-integrates rack-scale AI infrastructure into shipping containers for exhaustive validation prior to site delivery. Aligning with the NVIDIA Vera Rubin platform, it defines coordinated requirements across compute, networking, liquid cooling, and 800V DC power delivery. This containerized approach accelerates AI factory deployments by moving complex integration into controlled environments, allowing operators to rapidly expand capacity with predictable software optimization."
     },
     {
+      "title": "cncf.io webinar: Deploying Kubernetes to bare metal using cluster API",
+      "url": "https://www.cncf.io/online-programs/deploying-kubernetes-to-bare-metal-using-cluster-api",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight details cluster bootstrapping mechanics. Live Grounding analyzes the utilization of the Cluster API (CAPI) declarative model to manage bare-metal infrastructure. Highly strategic for on-premises hybrid-cloud operations."
+    },
+    {
+      "title": "blog.kubecost.com: Kubernetes kOps: Step-By-Step Example & Alternatives",
+      "url": "https://community.ibm.com/community/user/blogs/dee-zeis/2022/01/27/kubernetes-kops?src=kc-blog",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "blog.kubecost.com: Kubernetes kOps: Step-By-Step Example & Alternatives: Curated technical resource in Kubernetes On Premise."
+    },
+    {
+      "title": "blog.tobias-huebner.org: Low-budget self-hosted Kubernetes 🌟",
+      "url": "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "blog.tobias-huebner.org: Low-budget self-hosted Kubernetes 🌟: Curated technical resource in Kubernetes On Premise."
+    },
+    {
+      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
+      "url": "https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary 1](https://devops.com/google-dora-report-shows-modest-devops-gains) - [dzone: summary 2](https://dzone.com/articles/googles-state-of-devops-2021-report-what-sres-need)"
+    },
+    {
       "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
       "url": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt",
       "year": "2026",
@@ -393,20 +445,6 @@
         "[EMERGING]"
       ],
       "summary": "Technical documentation and implementation reference for itnext.io: Multi-Cloud and Multi-Cluster Declarative Kubernetes Cluster Creation and Management with Cluster API (CAPI — v1alpha3) covering ClusterAPI in Kubernetes On Premise (itnext.io)."
-    },
-    {
-      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
-      "url": "https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com)."
     },
     {
       "title": "**Conjure up**",
@@ -647,45 +685,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A step-by-step workflow focused on configuring a single-node Kubernetes cluster on Ubuntu 20.04 using Kubeadm. Outlines how to untaint the control plane node to enable single-node scheduling for development and resource-constrained test beds."
-    },
-    {
-      "title": "containerjournal.com: When Kubernetes-as-a-Service Doesn’t Cut It",
-      "url": "https://cloudnativenow.com/features/when-kubernetes-as-a-service-doesnt-cut-it",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Analyzes the operational and economic conditions where off-the-shelf Kubernetes-as-a-Service platforms fall short. Highlights constraints around custom hardware drivers, performance requirements, data sovereignty, and custom routing options that force organizations toward self-managed bare-metal solutions."
-    },
-    {
-      "title": "Kubernetes GitOps with Azure Arc and Charmed Kubernetes",
-      "url": "https://canonical.com/blog/gitops-with-azure-arc-and-charmed-kubernetes",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A technical case study showcasing hybrid cloud management by linking Canonical's Charmed Kubernetes clusters with Microsoft Azure Arc. It details how Azure Arc acts as an overlay management plane, allowing administrators to push unified GitOps policies, access controls, and application resources to on-premises Charmed clusters."
-    },
-    {
-      "title": "Kubernetes productivity tips and tricks 🌟",
-      "url": "https://www.theodo.com/en-fr/blog",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A practitioner's guide to enhancing CLI-based Kubernetes productivity. It explores advanced setups such as custom shell autocompletion, kubectx/kubens utilities, smart aliases, and log-tailing helpers designed to reduce cognitive overhead during real-time incident responses."
     }
   ]
 }

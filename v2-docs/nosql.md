@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "NoSQL Databases and NewSQL"
 dimension: "Data & Advanced Analytics"
-resource_count: 34
-fresh_2025_2026_count: 9
+resource_count: 36
+fresh_2025_2026_count: 12
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/nosql.md"
@@ -13,7 +13,7 @@ description: "Top NoSQL resources for 2026, AI-ranked: MongoDB and Kubernetes, M
 # NoSQL Databases and NewSQL
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>34</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>9</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 34 Links ↓</a><a class="v2-intel-v1" href="/v1/nosql/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>36</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>12</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 36 Links ↓</a><a class="v2-intel-v1" href="/v1/nosql/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -99,22 +99,21 @@ description: "Top NoSQL resources for 2026, AI-ranked: MongoDB and Kubernetes, M
 ### Database Design
 
   - **(2021)** [dev.to: NoSQL Database Design for E-Commerce Apps in 2021](https://dev.to/danielkolb/nosql-database-design-for-e-commerce-apps-in-2021-390e) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Pragmatic application of document-oriented schemas to modern digital commerce platforms. Discusses design patterns for cart state retention, product catalog nesting, and denormalization workflows optimized for low-latency retrieval.
+## Mongodb Tools And Mongodb As A Service
+
+  - **(2026)** [Connecting to your MongoDB at MongoLab](https://studio3t.com/knowledge-base/3t-build/3t-desktop-ide/connect-to-mongodb-atlas) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Connecting to your MongoDB at MongoLab: Curated technical resource in NoSQL.
+  - **(2026)** [MongoLab: Fully managed MongoDB-as-a-Service](https://www.mongodb.com/products/platform/atlas-database) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — MongoLab: Fully managed MongoDB-as-a-Service: Curated technical resource in NoSQL.
+  - [code.likeagirl.io: Docker: Setup Simple Application with MongoDB for Data Storage](https://code.likeagirl.io/docker-setup-simple-application-with-mongodb-for-data-storage-272bdb3036ad) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for code.likeagirl.io: Docker: Setup Simple Application with MongoDB for Data Storage covering MongoDB Tools and MongoDB as a Service in NoSQL (code.likeagirl.io).
+  - **(2015)** [MongoDB Tutorial – A Scalable NoSQL DB](https://www.javacodegeeks.com/2015/09/mongodb-a-scalable-nosql-db.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for MongoDB Tutorial – A Scalable NoSQL DB covering MongoDB Tools and MongoDB as a Service in NoSQL (javacodegeeks.com).
 ## Cassandra
 
   - **(2026)** [The Evolution of Cassandra Data Movement at Netflix](https://netflixtechblog.com/the-evolution-of-cassandra-data-movement-at-netflix-6e13329c80a1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Technical documentation and implementation reference for The Evolution of Cassandra Data Movement at Netflix covering Cassandra in NoSQL (netflixtechblog.com).
-## Mongodb Tools And Mongodb As A Service
-
-  - [code.likeagirl.io: Docker: Setup Simple Application with MongoDB for Data Storage](https://code.likeagirl.io/docker-setup-simple-application-with-mongodb-for-data-storage-272bdb3036ad) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for code.likeagirl.io: Docker: Setup Simple Application with MongoDB for Data Storage covering MongoDB Tools and MongoDB as a Service in NoSQL (code.likeagirl.io).
-  - **(2015)** [MongoDB Tutorial – A Scalable NoSQL DB](https://www.javacodegeeks.com/2015/09/mongodb-a-scalable-nosql-db.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for MongoDB Tutorial – A Scalable NoSQL DB covering MongoDB Tools and MongoDB as a Service in NoSQL (javacodegeeks.com).
 ## Couchbase
 
   - [Query JSON Using SQL With Couchbase Query Workbench](https://dzone.com/articles/query-json-using-sql-with-couchbase-query-workbenc)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Query JSON Using SQL With Couchbase Query Workbench covering Couchbase in NoSQL (dzone.com).
 ## Data Management
 
   - **(2012)** [Youtube: Introduction to NoSQL by Martin Fowler](https://www.youtube.com/watch?v=qI_g07C_Q5I) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/qI_g07C_Q5I' data-yt-raw='https://www.youtube.com/watch?v=qI_g07C_Q5I' data-yt-short='0' data-yt-title='Youtube: Introduction to NoSQL by Martin Fowler'>▶ Watch</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Martin Fowler’s classic presentation detailing NoSQL database paradigms. Analyzes key-value, document, column-family, and graph databases, clarifying aggregate-oriented modeling and performance trade-offs against relational databases.
-## Databases
-
-  - **(2023)** [Connecting to your MongoDB at MongoLab](https://studio3t.com/knowledge-base/desktop-ide/connect-to-mongodb-atlas) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[DB]</span> — A technical tutorial detailing secure connection paradigms for MongoDB deployments hosted on Atlas or legacy MongoLab configurations. It emphasizes connection string validation, authentication credential management, and TLS/SSL certificate enforcement from desktop IDEs. This document serves as a baseline reference for secure database perimeter navigation.
 ## Infrastructure
 
   - **(2023)** [Redis](https://redis.io) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The documentation portal for Redis, an in-memory data store used as a cache, database, and message broker. It highlights key features like replication, clustering, and data structures (such as Streams and Sorted Sets) that power real-time apps.
@@ -123,6 +122,7 @@ description: "Top NoSQL resources for 2026, AI-ranked: MongoDB and Kubernetes, M
   - **(2021)** [github.com/oslabs-beta: Odin's Eye](https://github.com/oslabs-beta/OdinsEye) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Open-source developer utility designed to monitor distributed microservices architecture patterns, tracking internal query metrics and communication flows. Primarily active within the community sandbox.
 ## Standard Reference
 
+  - **(2026)** [NoSQL Databases: 4 Game-Changing Use Cases](https://www.smartdatacollective.com/nosql-databases-4-game-changing-use-cases) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — NoSQL Databases: 4 Game-Changing Use Cases: Curated technical resource in NoSQL.
   - **(2015)** [NoSQL vs. SQL: Choosing a Data Management Solution](https://www.javacodegeeks.com/2015/10/nosql-vs-sql.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for NoSQL vs. SQL: Choosing a Data Management Solution in the NoSQL ecosystem (javacodegeeks.com).
   - [Diferencias entre SQL y NoSQL ¿Sabes cuál usar?](https://www.blog.facilcloud.com/noticias/sql-vs-nosql-which-one-should-i-use/?lang=es_ES)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Diferencias entre SQL y NoSQL ¿Sabes cuál usar? in the NoSQL ecosystem (blog.facilcloud.com).
 

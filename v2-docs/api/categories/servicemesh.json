@@ -4,16 +4,16 @@
   "title": "Service Mesh",
   "dimension": "Networking & Service Mesh",
   "url": "https://nubenetes.com/servicemesh/",
-  "resource_count": 69,
-  "fresh_2025_2026_count": 11,
+  "resource_count": 68,
+  "fresh_2025_2026_count": 14,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
+    "[EMERGING]",
     "[LEGACY]",
     "[EBPF]",
     "[GUIDE]",
-    "[EMERGING]",
     "[SERVICE-MESH]"
   ],
   "resources": [
@@ -140,19 +140,6 @@
       "summary": "The CNCF multi-mesh manager Meshery. Enables performance benchmarking, conformance checks, and dynamic designing across meshes like Istio, Linkerd, and Consul, using the Service Mesh Performance (SMP) standard."
     },
     {
-      "title": "learn.hashicorp.com: Consul Service Mesh on Kubernetes Design Patterns",
-      "url": "https://developer.hashicorp.com/consul/tutorials/archive/kubernetes-consul-design-patterns",
-      "year": "2023",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "Presents design patterns for running Consul Service Mesh on Kubernetes. Details transit gateways, multi-datacenter federated sync, and secure token and certificate integration with HashiCorp Vault."
-    },
-    {
       "title": "Kubernetes Gateway API",
       "url": "https://github.com/kubernetes-sigs/gateway-api",
       "year": "2023",
@@ -166,9 +153,9 @@
       "summary": "Official GitHub repository for the standard Kubernetes Gateway API. This next-generation specification supersedes standard Ingress, offering expressive, role-oriented, and extensible routing APIs (Gateway, GatewayClass, and Route resources)."
     },
     {
-      "title": "buoyant.io: Multi-Cluster, Multi-Region Setup using Linkerd Service Mesh",
-      "url": "https://www.buoyant.io/blog/multi-cluster-multi-region-setup-using-linkerd-service-mesh",
-      "year": "2022",
+      "title": "learn.hashicorp.com: Consul Service Mesh on Kubernetes Design Patterns",
+      "url": "https://developer.hashicorp.com/consul/tutorials/archive/kubernetes-consul-design-patterns",
+      "year": "2023",
       "stars": 4,
       "gh_stars": null,
       "gh_license": null,
@@ -176,7 +163,7 @@
       "tags": [
         "[ENTERPRISE-STABLE]"
       ],
-      "summary": "An in-depth guide to multi-region architectures with Linkerd. Focuses on setting up secure communication boundaries across regions, setting up multi-region failovers, and keeping latency low."
+      "summary": "Presents design patterns for running Consul Service Mesh on Kubernetes. Details transit gateways, multi-datacenter federated sync, and secure token and certificate integration with HashiCorp Vault."
     },
     {
       "title": "containerjournal.com: When Is Service Mesh Worth It?",
@@ -426,6 +413,32 @@
       "summary": "Explores sidecarless service meshes using Google Traffic Director and gRPC. Integrating gRPC libraries directly with the xDS v3 API eliminates sidecar resource and latency overhead while keeping full routing and security features."
     },
     {
+      "title": "buoyant.io: Go directly to namespace jail: Locking down network traffic between Kubernetes namespaces",
+      "url": "https://buoyant.io/blog/locking-down-network-traffic-between-kubernetes-namespaces",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "buoyant.io: Go directly to namespace jail: Locking down network traffic between Kubernetes namespaces: Curated technical resource in Service Mesh."
+    },
+    {
+      "title": "buoyant.io: Upgrading to Linkerd 2.12: Zero-trust-ready route-based policy, Gateway API, access logging",
+      "url": "https://buoyant.io/the-runbook",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "In this webinar, you'll hear all about the Linkerd 2.12 release and what you need to know to upgrade. This massive release introduces route-based policy to Linkerd, allowing users to define and enforce authorization policies based on HTTP paths or gRPC methods in a fully zero-trust way. It also introduces support for iptables-nft and Apache-style access logging, authorizes all probes by default (even in default-deny clusters), and includes a host of other improvements and performance enhancements."
+    },
+    {
       "title": "Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications",
       "url": "https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica",
       "year": "2026",
@@ -439,6 +452,19 @@
       "summary": "Consul 2.1.0 modernizes transparent-proxy redirection with atomic nftables, adds localized DNS resilience, expands API Gateway HTTP/2/gRPC support, and introduces Agentic Runtime Fabric."
     },
     {
+      "title": "medianova.com: Service Mesh vs. API Gateway",
+      "url": "https://www.medianova.com/en/blog/service-mesh-vs-api-gateway",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "medianova.com: Service Mesh vs. API Gateway: Curated technical resource in Service Mesh."
+    },
+    {
       "title": "Traffic Director overview",
       "url": "https://docs.cloud.google.com/service-mesh/docs",
       "year": "2024",
@@ -450,19 +476,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Google's Traffic Director offered a managed service mesh control plane. Modern GCP architectures have integrated Traffic Director directly into Cloud Service Mesh (Anthos Service Mesh) to unify managed networks."
-    },
-    {
-      "title": "buoyant.io: Go directly to namespace jail: Locking down network traffic between Kubernetes namespaces",
-      "url": "https://www.buoyant.io/blog/locking-down-network-traffic-between-kubernetes-namespaces",
-      "year": "2021",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Illustrates zero-trust isolation on Kubernetes using Linkerd. Focuses on setting up strict cross-namespace network boundaries and enforcing default-deny rules across security zones."
     },
     {
       "title": "containerjournal.com: Linkerd’s CNCF Graduation Due to its Simplicity",
@@ -528,19 +541,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Traces the historical genesis of service meshes back to early monolithic networking libraries (Finagle, Hystrix). Illustrates how the deployment pattern migrated to container-based sidecars alongside Kubernetes' rapid adoption."
-    },
-    {
-      "title": "medianova.com: Service Mesh vs. API Gateway",
-      "url": "https://www.medianova.com/service-mesh-vs-api-gateway",
-      "year": "2021",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Contrasts the architectural functions of edge API Gateways with Service Meshes. Provides a comparative breakdown of north-south and east-west routing topologies, performance limits, and security enforcement zones."
     },
     {
       "title": "opensource.com: Why you should care about service mesh",

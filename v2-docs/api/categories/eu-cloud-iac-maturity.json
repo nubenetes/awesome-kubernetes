@@ -93,6 +93,33 @@
       "summary": "Universal open-source IaC provider enabling write-once infrastructure modules across European OpenStack sovereign clouds (Cleura, Elastx, Stackscale, City Cloud, OVH/STACKIT OpenStack layers)."
     },
     {
+      "title": "Cluster API Provider VMware Cloud Director (CAPVCD)",
+      "url": "https://github.com/vmware-archive/cluster-api-provider-cloud-director",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Declarative Cluster API lifecycle driver for Spanish and European sovereign MSPs running VMware Cloud Director."
+    },
+    {
+      "title": "Kube-Hetzner: Production Talos/K3s Terraform Module",
+      "url": "https://github.com/mysticaltech/terraform-hcloud-kube-hetzner",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Battle-tested OpenTofu/Terraform module deploying HA auto-upgrading Kubernetes clusters with MicroOS/k3s on Hetzner Cloud at a fraction of hyperscaler EKS/AKS cost."
+    },
+    {
       "title": "Cluster API Provider OpenStack (CAPO)",
       "url": "https://github.com/kubernetes-sigs/cluster-api-provider-openstack",
       "year": "2026",
@@ -120,33 +147,6 @@
         "[SOVEREIGN-EU]"
       ],
       "summary": "Official OpenTofu/Terraform provider automating OVHcloud Public Cloud, Managed Kubernetes (MKS), vRack networking, KMS, IAM, Object Storage, and dedicated servers."
-    },
-    {
-      "title": "Cluster API Provider VMware Cloud Director (CAPVCD)",
-      "url": "https://github.com/vmware/cluster-api-provider-cloud-director",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": 0,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Declarative Cluster API lifecycle driver for Spanish and European sovereign MSPs running VMware Cloud Director."
-    },
-    {
-      "title": "Kube-Hetzner: Production Talos/K3s Terraform Module",
-      "url": "https://github.com/kube-hetzner/terraform-hcloud-kube-hetzner",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": 0,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "Battle-tested OpenTofu/Terraform module deploying HA auto-upgrading Kubernetes clusters with MicroOS/k3s on Hetzner Cloud at a fraction of hyperscaler EKS/AKS cost."
     },
     {
       "title": "Scaleway Official Terraform Provider",

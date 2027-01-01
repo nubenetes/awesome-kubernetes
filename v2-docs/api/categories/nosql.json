@@ -4,17 +4,16 @@
   "title": "NoSQL",
   "dimension": "Data & Advanced Analytics",
   "url": "https://nubenetes.com/nosql/",
-  "resource_count": 34,
-  "fresh_2025_2026_count": 9,
+  "resource_count": 36,
+  "fresh_2025_2026_count": 12,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
-    "[LEGACY]",
-    "[DB]",
+    "[EMERGING]",
     "[GPU]",
-    "[GUIDE]",
-    "[HYPERVISOR]"
+    "[HYPERVISOR]",
+    "[LEGACY]"
   ],
   "resources": [
     {
@@ -240,18 +239,42 @@
     },
     {
       "title": "Connecting to your MongoDB at MongoLab",
-      "url": "https://studio3t.com/knowledge-base/desktop-ide/connect-to-mongodb-atlas",
-      "year": "2023",
+      "url": "https://studio3t.com/knowledge-base/3t-build/3t-desktop-ide/connect-to-mongodb-atlas",
+      "year": "2026",
       "stars": 3,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DB]",
-        "[GUIDE]",
-        "[LEGACY]"
+        "[EMERGING]"
       ],
-      "summary": "A technical tutorial detailing secure connection paradigms for MongoDB deployments hosted on Atlas or legacy MongoLab configurations. It emphasizes connection string validation, authentication credential management, and TLS/SSL certificate enforcement from desktop IDEs. This document serves as a baseline reference for secure database perimeter navigation."
+      "summary": "Connecting to your MongoDB at MongoLab: Curated technical resource in NoSQL."
+    },
+    {
+      "title": "MongoLab: Fully managed MongoDB-as-a-Service",
+      "url": "https://www.mongodb.com/products/platform/atlas-database",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "MongoLab: Fully managed MongoDB-as-a-Service: Curated technical resource in NoSQL."
+    },
+    {
+      "title": "NoSQL Databases: 4 Game-Changing Use Cases",
+      "url": "https://www.smartdatacollective.com/nosql-databases-4-game-changing-use-cases",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "NoSQL Databases: 4 Game-Changing Use Cases: Curated technical resource in NoSQL."
     },
     {
       "title": "intellipaat.com: NoSQL vs. SQL - Difference between SQL and NoSQL",

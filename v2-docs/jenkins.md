@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Jenkins and CloudBees"
 dimension: "Engineering Pipeline"
-resource_count: 312
-fresh_2025_2026_count: 85
+resource_count: 313
+fresh_2025_2026_count: 87
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/jenkins.md"
@@ -15,7 +15,7 @@ search:
 # Jenkins and CloudBees
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>312</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>85</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 312 Links ↓</a><a class="v2-intel-v1" href="/v1/jenkins/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>313</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>87</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 313 Links ↓</a><a class="v2-intel-v1" href="/v1/jenkins/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLPVp_aWNumcM">GitOps CI/CD (Jenkins &amp; ArgoCD)</a> · <a href="https://www.youtube.com/playlist?list=PLMiMCcgzkPpw">Jenkins Pure GitOps</a> · <a href="https://www.youtube.com/playlist?list=PLaqfcvWjZHso">Jenkins Git Parameter Automation</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -1067,8 +1067,8 @@ search:
   - [jrebel.com: Top 10 Jenkins Plugins and Features (2014)](https://www.jrebel.com/blog/top-10-jenkins-plugins-and-features)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for jrebel.com: Top 10 Jenkins Plugins and Features (2014) covering Jenkins Plugins in Jenkins (jrebel.com).
 ## Jenkins Security
 
+  - **(2026)** [owasp.org: OWASP Jenkins Security Assessment](https://owasp.org/projects/integration-standards) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Threat modeling and vulnerability checks to secure CI/CD pipelines.
   - [jenkins.io/doc/book/security: Jenkins Security Guide](https://www.jenkins.io/doc/book/security) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for jenkins.io/doc/book/security: Jenkins Security Guide covering Jenkins Security in Jenkins (jenkins.io).
-  - [owasp.org: OWASP Jenkins Security Assessment](https://owasp.org/www-project-integration-standards/writeups/jenkins) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for owasp.org: OWASP Jenkins Security Assessment covering Jenkins Security in Jenkins (owasp.org).
 ## Jenkins X Serverless
 
   - [itnext.io/tagged/jenkins-x](https://itnext.io/all?topic=jenkins-x) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io/tagged/jenkins-x covering Jenkins X Serverless in Jenkins (itnext.io).
@@ -1224,6 +1224,7 @@ search:
 ## Standard Reference
 
   - [**itnext.io: Jenkins Tutorial — Part 1 — Pipelines 🌟**](https://itnext.io/jenkins-tutorial-part-1-pipelines-bd1397cf5509) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — [itnext.io: Jenkins Tutorial — Part 2 — Pipeline Variables 🌟](https://itnext.io/jenkins-tutorial-part-2-pipeline-variables-5e4783aa2c07?gi=f693c558a03a) [itnext.io: Jenkins Tutorial — Part 3 — Parameterized Pipeline 🌟](https://itnext.io/jenkins-tutorial-part-3-parameterized-pipeline-3898643ac6ad?gi=8139b93da62c) [itnext.io: Jenkins Tutorial — Part 7 — Interactive Pipelines 🌟](https://itnext.io/jenkins-tutorial-part-7-interactive-pipelines-a739b23ac41c?gi=248d3a073994)
+  - **(2026)** [blog.executeautomation.com: Running Jenkins Build Agent within Docker container – Part A](https://executeautomation.com/blog/running-jenkins-build-agent-within-docker-container-part-a) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Jenkins is one of the most popular CI/CD open source tool without any doubt. It has evolved so much in recent past that, the tool can be utilised with many modern way approach to build the application and deploy the application. Jenkins can be scaled with not just by installing different build agents in different machines, rather we can use the power of Docker containers to install agent and perform build operations effortlessly.
   - [blog.devops.dev: Blue-Green Deployment (CI/CD) Pipelines with Docker, GitHub, Jenkins and SonarQube](https://blog.devops.dev/blue-green-deployment-ci-cd-pipelines-with-docker-github-and-jenkins-6a262b2994c6) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for blog.devops.dev: Blue-Green Deployment (CI/CD) Pipelines with Docker, GitHub, Jenkins and SonarQube in the Jenkins ecosystem (blog.devops.dev).
   - [blog.searce.com: Jenkins Distributed Cluster Using Dynamic Build Agents On GKE](https://blog.searce.com/jenkins-distributed-cluster-using-dynamic-build-agents-on-gke-e2262a59dcb3) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for blog.searce.com: Jenkins Distributed Cluster Using Dynamic Build Agents On GKE in the Jenkins ecosystem (blog.searce.com).
   - [itnext.io: Accelerate Development with Jenkins Pipelines and Continuous Integration](https://itnext.io/accelerate-development-with-jenkins-pipelines-and-continuous-integration-9a6c7857ccd2) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for itnext.io: Accelerate Development with Jenkins Pipelines and Continuous Integration in the Jenkins ecosystem (itnext.io).

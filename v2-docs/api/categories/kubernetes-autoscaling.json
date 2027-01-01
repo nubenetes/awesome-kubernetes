@@ -4,8 +4,8 @@
   "title": "Kubernetes Autoscaling",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubernetes-autoscaling/",
-  "resource_count": 67,
-  "fresh_2025_2026_count": 9,
+  "resource_count": 68,
+  "fresh_2025_2026_count": 11,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
@@ -131,6 +131,19 @@
       "summary": "How the HPA scaling algorithm works and the five metric types (Resource, ContainerResource, Pods, Object, External) with YAML examples. Explains why memory-based HPA rarely tracks load (JVM and Go runtime behaviour, request misconfiguration), when CPU-based scaling works, and better signals such as RPS, queue depth and latency. Covers stabilization windows, PodDisruptionBudgets, HPA/VPA conflicts and a decision framework for choosing between HPA, VPA and KEDA."
     },
     {
+      "title": "cloudnatively.com: Understanding Horizontal Pod Autoscaling",
+      "url": "https://www.cncf.io/blog/2019/10/29/kubernetes-autoscaling-101-cluster-autoscaler-horizontal-autoscaler-and-vertical-pod-autoscaler",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "cloudnatively.com: Understanding Horizontal Pod Autoscaling: Curated technical resource in Kubernetes Autoscaling."
+    },
+    {
       "title": "Fast, self-service GKE scaling to 5,000 nodes",
       "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes",
       "year": "2026",
@@ -142,6 +155,19 @@
         "[EMERGING]"
       ],
       "summary": "GKE control-plane and Cluster Autoscaler engineering enhancements enabling self-service burst scaling to 5,000 nodes in under five minutes without support tickets."
+    },
+    {
+      "title": "openai.com: Scaling Kubernetes to 7,500 Nodes",
+      "url": "https://openai.com/index/scaling-kubernetes-to-7500-nodes",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "openai.com: Scaling Kubernetes to 7,500 Nodes: Curated technical resource in Kubernetes Autoscaling."
     },
     {
       "title": "github.com/jthomperoo: Predictive Horizontal Pod Autoscaler",
@@ -576,19 +602,6 @@
       "summary": "Implementation guide for configuring the managed Cluster Autoscaler on DigitalOcean Kubernetes (DOKS). Simplifies cluster expansion and reduction, automating droplet lifecycle management based on pending workloads."
     },
     {
-      "title": "infracloud.io: 3 Autoscaling Projects to Optimise Kubernetes Costs",
-      "url": "https://www.infracloud.io/blogs/3-autoscaling-projects-optimising-kubernetes-costs",
-      "year": "2023",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An analytical study investigating Kubernetes Event-driven Autoscaling (KEDA), Karpenter, and standard Cluster Autoscalers. Focuses on orchestrating cost-efficient clusters through optimized spot instance utilization and proactive node provisioning."
-    },
-    {
       "title": "kedify.io: Prometheus and Kubernetes Horizontal Pod Autoscaler don’t talk, KEDA does",
       "url": "https://www.kedify.io/resources/blog/prometheus-and-kubernetes-horizontal-pod-autoscaler-dont-talk-keda-does",
       "year": "2023",
@@ -666,19 +679,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "The official Helm chart for deploying Kubernetes Cluster Autoscaler. Dynamically adjusts the size of the Kubernetes cluster by provisioning or terminating nodes based on pending pod requirements and node utilization. Serves as a fundamental operations standard across cloud provider runtimes."
-    },
-    {
-      "title": "opcito.com: A guide to mastering autoscaling in Kubernetes with KEDA",
-      "url": "https://www.opcito.com/blogs/a-guide-to-mastering-autoscaling-in-kubernetes-with-keda",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Comprehensive guide on mastering KEDA autoscaling. Details architectural components like Scalers, Metrics Adapter, and Controller. Explains how KEDA intercepts traffic and translates complex telemetry into HPA scaling decisions."
     }
   ]
 }

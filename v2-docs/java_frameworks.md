@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Java and Java Programming Models. Open Source Microservices Frameworks"
 dimension: "Developer Ecosystem"
-resource_count: 169
-fresh_2025_2026_count: 25
+resource_count: 168
+fresh_2025_2026_count: 28
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/java_frameworks.md"
@@ -15,7 +15,7 @@ search:
 # Java and Java Programming Models. Open Source Microservices Frameworks
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>169</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>25</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 169 Links ↓</a><a class="v2-intel-v1" href="/v1/java_frameworks/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>168</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>28</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 168 Links ↓</a><a class="v2-intel-v1" href="/v1/java_frameworks/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -218,9 +218,6 @@ search:
 ### Interoperability
 
   - **(2018)** [developers.redhat.com: Eclipse MicroProfile for Spring Boot developers](https://developers.redhat.com/blog/2018/11/21/eclipse-microprofile-for-spring-boot-developers)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A mapping reference designed to help Spring Boot developers translate standard Spring concepts into Eclipse MicroProfile equivalents. It details how CDI annotation-driven injection patterns align with Spring's dependency injection mechanisms, easing cross-framework platform migrations.
-### Packaging
-
-  - **(2018)** [Spring Boot: ¿war o jar? Ambos](https://adictosaltrabajo.com/2018/12/13/spring-boot-war-o-jar-ambos)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes the trade-offs of packaging Spring Boot applications as standard executable JARs versus traditional deployable WAR files. While cloud-native architectures heavily dictate self-contained executable JARs, it shows how to build dual-compatible artifacts for application server environments.
 ### Security
 
   - **(2013)** [javarevisited.blogspot.com: Role based Access control using Spring Security and MVC, Mapping LDAP Groups to Authorities for Authorization](https://javarevisited.blogspot.com/2013/07/role-based-access-control-using-spring-security-ldap-authorities-mapping-mvc.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A historical implementation guide detailing role-based access control (RBAC) mapping LDAP directory groups onto Spring Security authorities. While LDAP remains common, modern 2026 architectures heavily prefer stateless, OAuth2/OIDC and JWT-based validation models.
@@ -278,11 +275,9 @@ search:
   - **(2021)** [Oracle Java](https://www.oracle.com/java/technologies/java-se-glance.html) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Details Oracle's licensing pivot with the introduction of the No-Fee Terms and Conditions (NFTC) license for JDK 17. The analysis explains how this license permits free production usage, easing previous compliance friction for enterprise environments.
   - **(2018)** [Oracle's Java 11 trap - Use OpenJDK instead! 🌟](https://blog.joda.org/2018/09/do-not-fall-into-oracles-java-11-trap.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly discussed warning article regarding the commercial risks associated with using Oracle JDK 11 without a paid subscription. The piece strongly urges teams to migrate standard JVM deployments to community OpenJDK distributions to maintain licensing compliance.
   - **(2021)** [tecmint.com: How to Install Java 17 on RHEL-based Linux Distributions](https://www.tecmint.com/install-java-on-centos-rhel-fedora)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — A command-line installation guide detailing how to install OpenJDK 17 on Red Hat Enterprise Linux (RHEL), Rocky Linux, and Fedora. This operational documentation covers package manager configuration, alternatives tracking, and environment variable exports.
-  - **(2020)** [GitHub Welcomes the OpenJDK Project!](https://github.blog/news-insights/company-news/github-welcomes-the-openjdk-project)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An industry milestone announcement detailing the successful migration of the OpenJDK source code and development infrastructure to GitHub under Project Skara. This transition streamlined pull requests, code reviews, and developer collaboration models.
   - **(2020)** [redhat.com: The history and future of OpenJDK](https://www.redhat.com/en/blog/history-and-future-openjdk)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A historical retrospective and future-looking roadmap of the OpenJDK project. It charts the progression from a closed-source ecosystem to a highly vibrant, open-source community, highlighting key architectural enhancements that modernized the JVM for scalable container execution.
   - **(2019)** [javarevisited.blogspot.com: The 2020 Java Developer RoadMap 🌟](https://javarevisited.blogspot.com/2019/10/the-java-developer-roadmap.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive developer roadmap outlining the tools, frameworks, and foundational concepts required to master modern Java development. This curriculum includes coverage of JVM internals, MVC frameworks, container integration, concurrency models, and cloud native microservice patterns.
   - **(2018)** [developers.redhat.com: The future of Java and OpenJDK updates without Oracle support](https://developers.redhat.com/blog/2018/09/24/the-future-of-java-and-openjdk-updates-without-oracle-support)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Red Hat's strategic statement on taking over the stewardship of OpenJDK updates (specifically JDK 8 and JDK 11) after Oracle's support cycles. It outlines Red Hat's commitment to community-driven, enterprise-grade, open-source Java runtimes suitable for cloud native microservices.
-  - **(2016)** [adictosaltrabajo.com: Cómo reducir el código repetitivo con Lombok](https://adictosaltrabajo.com/2016/02/03/como-reducir-el-codigo-repetitivo-con-lombok)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An informative tutorial detailing how Project Lombok reduces boilerplate Java code by auto-generating getters, setters, constructors, and builders at compile-time. Serves as an essential productivity baseline for developing lightweight domain models.
 ### Java Language
 
 #### Syntax And Features
@@ -361,12 +356,18 @@ search:
 ### Spring Cloud (1)
 
   - [dzone: Spring Cloud Config Server on Kubernetes (Part 1)](https://dzone.com/articles/spring-cloud-config-server-on-kubernetes-part-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Spring Cloud Config Server on Kubernetes (Part 1) covering Spring Cloud in Java_Frameworks (dzone.com).
-### Springboot Tools
+## Lombok
 
-  - [Dekorate](https://gavangtvttbde.tv) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dekorate covering SpringBoot Tools in Java_Frameworks (gavangtvttbde.tv).
+  - **(2026)** [adictosaltrabajo.com: Cómo reducir el código repetitivo con Lombok](https://beyondtechnotes.com/2016/02/03/como-reducir-el-codigo-repetitivo-con-lombok) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — adictosaltrabajo.com: Cómo reducir el código repetitivo con Lombok: Curated technical resource in Java Frameworks.
 ## Spring Cloud (2)
 
   - **(2026)** [Project Theseus: Thwart removes template injection from Java web apps](https://www.chainguard.dev/unchained/project-theseus-thwart-removes-template-injection-from-java-web-apps) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Introduction of Thwart, a build-time Java template compiler for Spring applications that eliminates Server-Side Template Injection by design while improving rendering throughput.
+## Springboot (1)
+
+  - **(2026)** [Spring Boot: ¿war o jar? Ambos](https://beyondtechnotes.com/2018/12/13/spring-boot-war-o-jar-ambos) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Spring Boot: ¿war o jar? Ambos: Curated technical resource in Java Frameworks.
+## Springboot Tools
+
+  - **(2026)** [Dekorate](https://gavang18.tv) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Java library, has a Spring Boot support
 ## Kubernetes and Cloud Native
 
 ### CICD

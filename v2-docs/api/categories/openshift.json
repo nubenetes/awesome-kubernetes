@@ -4,8 +4,8 @@
   "title": "OpenShift",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/openshift/",
-  "resource_count": 75,
-  "fresh_2025_2026_count": 33,
+  "resource_count": 76,
+  "fresh_2025_2026_count": 34,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
@@ -395,6 +395,32 @@
       "summary": "Curator Insight: Upstream open-source Kubernetes operator that powers Red Hat OpenShift AI (RHOAI). Live Grounding: Orchestrates the full lifecycle of enterprise AI/ML components on OpenShift and Kubernetes, including KServe model serving, vLLM inference runtimes, Data Science Pipelines, KubeRay distributed computing, Kueue quota scheduling, and TrustyAI observability."
     },
     {
+      "title": "IBM Cloud Pak Playbook: cloudpak8s.io",
+      "url": "https://www.ibm.com/products/cloud-paks",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "IBM Cloud Pak Playbook: cloudpak8s.io: Curated technical resource in IBM Cloud."
+    },
+    {
+      "title": "Rcarrata's blog",
+      "url": "https://rcarrata.github.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Rcarrata's blog: Curated technical resource in Demos."
+    },
+    {
       "title": "twitch.tv/redhatopenshift",
       "url": "https://www.twitch.tv/redhatopenshift",
       "year": "2026",
@@ -578,19 +604,6 @@
       "summary": "The official SCLOrg MariaDB container image optimized specifically for Kubernetes platforms. Includes integrated security scripts, support for arbitrary non-root UID execution, and custom database initialization configurations."
     },
     {
-      "title": "katacoda.com 🌟",
-      "url": "https://www.katacoda.com",
-      "year": "2022",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Katacoda was a widely used interactive browser platform for practicing Kubernetes and container administration. The platform was officially terminated by O'Reilly in 2022. Platform engineers in 2026 utilize alternatives like Killercoda for sandbox exercises."
-    },
-    {
       "title": "itnext.io: Adding security layers to your App on OpenShift — Part 1: Deployment and TLS Ingress 🌟",
       "url": "https://itnext.io/adding-security-layers-to-your-app-on-openshift-part-1-deployment-and-tls-ingress-9ef752835599?gi=140333d6ee28",
       "year": "N/A",
@@ -630,6 +643,19 @@
       "summary": "Community script repository designed to install CentOS-based OKD 3.10 on local workstations. These routines are entirely non-functional for modern platform operations in 2026, where local development is managed via OpenShift Local (CRC) or single-node (SNO) profiles."
     },
     {
+      "title": "katacoda.com 🌟",
+      "url": "https://www.katacoda.com",
+      "year": "2022",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Katacoda was a widely used interactive browser platform for practicing Kubernetes and container administration. The platform was officially terminated by O'Reilly in 2022. Platform engineers in 2026 utilize alternatives like Killercoda for sandbox exercises."
+    },
+    {
       "title": "Awesome Openshift 2",
       "url": "https://github.com/oscp/awesome-openshift3",
       "year": "2020",
@@ -667,33 +693,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Alternative entry point for the SCLOrg software development group, driving standardization of the Source-to-Image (S2I) build methodology inside Red Hat container engines, abstracting Dockerfile creation for frontend and backend developers."
-    },
-    {
-      "title": "hub.docker.com/r/sonatype/nexus3/",
-      "url": "https://hub.docker.com/r/sonatype/nexus3",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Official Docker repository containing Sonatype Nexus Repository Manager 3. Essential for hosting private software artifacts, dependency proxy caches (npm, NuGet, Maven), and localized container registries in enterprise platforms."
-    },
-    {
-      "title": "OKD",
-      "url": "https://okd.io",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "The community-backed, open-source upstream counterpart to Red Hat OpenShift. OKD integrates Kubernetes with core Linux container tools (like Fedora CoreOS) to offer a complete self-managing, multi-tenant container platform designed for declarative applications, CI/CD, and simplified enterprise operations."
     }
   ]
 }

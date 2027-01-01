@@ -158,7 +158,7 @@ description: "Top QA resources for 2026, AI-ranked: Awesome Test Automation, JUn
   - **(2021)** [meetup.com: A single open-source security scanner for most languages on Jenkins](https://www.meetup.com/es-es/jenkins-online-meetup/events/276135789)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed talk recording and presentation outline exploring the integration of unified open-source security static analysis tools within classic Jenkins automation pipelines.
 ## Blogs
 
-  - **(2026)** [Your alt text passes automated checks. That doesn't mean it's any good.](https://github.blog/engineering/user-experience/your-alt-text-passes-automated-checks-that-doesnt-mean-its-any-good) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Your alt text passes automated checks. That doesn't mean it's any good. covering Blogs in QA (github.blog).
+  - **(2026)** [Your alt text passes automated checks. That doesn't mean it's any good.](https://blog.github.com/engineering/user-experience/your-alt-text-passes-automated-checks-that-doesnt-mean-its-any-good) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Building a plugin for the GitHub Accessibility Scanner to ensure qualitative alt text evaluation.
 ## Qa
 
   - **(2026)** [itnext.io: How to run distributed performance tests in Kubernetes with K6](https://itnext.io/how-to-run-distributed-performance-tests-in-kubernetes-with-k6-and-elasticsearch-4ff8142bc774) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — you'll learn how to perform load testing natively on a Kubernetes cluster using multiple pods simulating real-world traffic to test an ElasticSearch cluster deployed using the ECK Operator

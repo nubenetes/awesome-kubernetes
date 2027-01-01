@@ -5,13 +5,14 @@
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/test-automation-frameworks/",
   "resource_count": 47,
-  "fresh_2025_2026_count": 1,
+  "fresh_2025_2026_count": 2,
   "top_tags": [
     "[GUIDE]",
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
+    "[EMERGING]",
     "[HYPERVISOR]"
   ],
   "resources": [
@@ -344,6 +345,19 @@
       "summary": "Provides a comprehensive architectural mapping of features deprecated or completely removed in Selenium 4 (such as DesiredCapabilities, Actions class modifications, and the legacy Grid). Explains the technical motivation behind transitioning to modern, type-safe alternatives aligned with W3C standards. Vital for engineering teams modernizing their testing codebases."
     },
     {
+      "title": "Monitor your Azure cloud estate - Cloud Adoption Framework",
+      "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "This Microsoft Learn article outlines how to plan, configure, and optimize monitoring for Azure cloud environments. It covers integrating data from other clouds, on-premises, and edge locations, and details monitoring responsibilities based on deployment models (IaaS, PaaS, SaaS). The article emphasizes defining a monitoring strategy to detect, diagnose, and predict issues."
+    },
+    {
       "title": "lambdatest.com: Debunking The Top 8 Selenium Testing Myths",
       "url": "https://www.testmuai.com/blog/debunking-selenium-testing-myths",
       "year": "2023",
@@ -465,19 +479,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Official web portal for Selenium, the industry-standard cross-browser web testing suite. Outlines standard frameworks like Selenium WebDriver, Selenium Grid, and Selenium IDE."
-    },
-    {
-      "title": "Monitor your Azure cloud estate - Cloud Adoption Framework",
-      "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/monitor",
-      "year": "2024",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Microsoft's official framework for implementing enterprise-wide monitoring strategies across Azure subscription models. It details Azure Monitor integrations, Log Analytics configurations, and service-level baseline configurations. Curator Insight: Strategic enterprise adoption guide. Live Grounding: Focuses heavily on mapping technical telemetry directly to business outcomes and platform compliance frameworks."
     },
     {
       "title": "intellipaat.com: Selenium Tutorial – Learn Selenium from Experts",

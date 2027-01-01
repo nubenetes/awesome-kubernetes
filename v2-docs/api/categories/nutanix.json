@@ -7,14 +7,14 @@
   "resource_count": 21,
   "fresh_2025_2026_count": 21,
   "top_tags": [
-    "[DE FACTO STANDARD]",
     "[HYPERVISOR]",
+    "[DE FACTO STANDARD]",
     "[NUTANIX]",
     "[VIRTUALIZATION]",
     "[IAC]",
     "[KUBERNETES]",
-    "[AI]",
-    "[CAPI]"
+    "[CAPI]",
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -185,23 +185,6 @@
       "summary": "Official source repository for the Nutanix Terraform provider supporting declarative Nutanix Cloud Platform v4 APIs and drift-free infrastructure delivery."
     },
     {
-      "title": "Nutanix Acropolis Operating System (AOS) Distributed Storage",
-      "url": "https://www.nutanix.com/products/acropolis",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]",
-        "[HYPERVISOR]",
-        "[NUTANIX]",
-        "[STORAGE]",
-        "[VIRTUALIZATION]"
-      ],
-      "summary": "Core Nutanix hyperconverged storage and compute fabric running Controller VMs (CVMs) with RF2/RF3 redundancy, NVMe data locality, inline deduplication, and self-healing recovery."
-    },
-    {
       "title": "Nutanix AHV Enterprise Hypervisor",
       "url": "https://www.nutanix.com/products/ahv",
       "year": "2026",
@@ -265,24 +248,6 @@
         "[NUTANIX]"
       ],
       "summary": "Hybrid DBaaS control plane automating provisioning, patching, copy-data clones, and snapshots for PostgreSQL, SQL Server, Oracle, MySQL, and MongoDB on AHV and NC2."
-    },
-    {
-      "title": "Nutanix Enterprise AI (NAI)",
-      "url": "https://www.nutanix.com/enterprise-ai",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[AI]",
-        "[DE FACTO STANDARD]",
-        "[GPU]",
-        "[HYPERVISOR]",
-        "[LLM]",
-        "[NUTANIX]"
-      ],
-      "summary": "Private, sovereign GenAI inference platform deploying open-weight LLMs securely across Kubernetes (NKP, EKS, AKS, GKE) and GPU-accelerated AHV clusters with OpenAI-compatible endpoints and RBAC governance."
     },
     {
       "title": "Nutanix Flow Virtual Networking and Network Security",
@@ -367,6 +332,36 @@
         "[TERRAFORM]"
       ],
       "summary": "Canonical Terraform and OpenTofu docs covering v4/v3 resources for AHV VMs, subnets, VPCs, Flow security policies, storage containers, Prism categories, and NDB automation."
+    },
+    {
+      "title": "Nutanix Acropolis Operating System (AOS) Distributed Storage",
+      "url": "https://www.nutanix.com/products/nutanix-cloud-infrastructure?utm_medium=redirect",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Core hyperconverged storage and compute fabric running Controller VMs (CVMs) across cluster nodes with RF2/RF3 redundancy, NVMe data locality, inline deduplication/compression, and self-healing recovery."
+    },
+    {
+      "title": "Nutanix Enterprise AI (NAI)",
+      "url": "https://www.nutanix.com/solutions/ai?utm_medium=redirect",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[HYPERVISOR]",
+        "[LLM]"
+      ],
+      "summary": "Private, sovereign GenAI inference platform deploying open-weight LLMs securely across Kubernetes (`NKP`, EKS, AKS, GKE) and GPU-accelerated AHV clusters with OpenAI-compatible endpoints and RBAC governance."
     }
   ]
 }
