@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft-Managed Conditional Access Policy: Block High-Risk Service Principals</title>
+  <desc id="desc">Nubenetes architecture blueprint illustrating Microsoft Entra ID Protection workload identity risk detection, the Microsoft-managed Conditional Access policy Block high-risk service principals rolling from Report-only to Auto-On (week of Jan 21, 2027), Entra Admin Center policies and Report-only sign-in log verification, coverage blind spots (multitenant service principals), and a 4-step pre-enforcement readiness playbook.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0C1527"/>
+      <stop offset="100%" stop-color="#080D18"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#101D35"/>
+      <stop offset="55%" stop-color="#1D1A33"/>
+      <stop offset="100%" stop-color="#101B31"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#18253F" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#F87171"/>
+    </marker>
+    <style>
+      text { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#grid)"/>
+
+  <!-- BAND 1: Header Banner (y=24..116) -->
+  <rect x="32" y="24" width="1536" height="92" rx="14" fill="url(#headerGrad)" stroke="#25385A" stroke-width="1.4"/>
+  <rect x="52" y="39" width="496" height="22" rx="11" fill="#0B2D48" stroke="#38BDF8" stroke-width="1"/>
+  <text x="68" y="54" fill="#7DD3FC" font-size="11.2" font-weight="700" letter-spacing="0.9">NUBENETES ARCHITECTURE BLUEPRINT · TRACK 1 · MICROSOFT ENTRA CONDITIONAL ACCESS</text>
+  <text x="52" y="83" fill="#F8FAFC" font-size="25.5" font-weight="800" letter-spacing="-0.3">Microsoft-Managed Policy: Block High-Risk Service Principals</text>
+  <text x="52" y="104" fill="#94A3B8" font-size="13.5" font-weight="500">Preventing Stolen App Secret Abuse &amp; Preparing Workloads Before Report-Only Auto-Enablement (Week of Jan 21, 2027)</text>
+
+  <!-- Right Alert Pill -->
+  <rect x="1256" y="42" width="290" height="56" rx="10" fill="#2A1E0A" stroke="#FBBF24" stroke-width="1.3"/>
+  <polygon points="1283,59 1295,81 1271,81" fill="#452E0A" stroke="#FBBF24" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="1283" y1="67" x2="1283" y2="74" stroke="#FDE68A" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="1283" cy="77.5" r="1.2" fill="#FDE68A"/>
+  <text x="1308" y="64" fill="#FDE68A" font-size="10.5" font-weight="700" letter-spacing="0.7">ROLLOUT SCHEDULE</text>
+  <text x="1308" y="85" fill="#FFFBEB" font-size="15.8" font-weight="800">AUTO-ON: WK OF JAN 21, 2027</text>
+
+  <!-- BAND 2: Threat & Token-Block Decision Flow (y=134..378) -->
+  <rect x="32" y="134" width="1536" height="244" rx="14" fill="#0C1526" stroke="#25385A" stroke-width="1.2"/>
+  <text x="54" y="158" fill="#7DD3FC" font-size="11.2" font-weight="700" letter-spacing="0.9">HOW BLOCK HIGH-RISK SERVICE PRINCIPALS EVALUATES &amp; STOPS COMPROMISED WORKLOAD TOKENS</text>
+
+  <!-- Stage 1: Legacy Automation App -->
+  <rect x="52" y="176" width="268" height="182" rx="11" fill="#0F172A" stroke="#60A5FA" stroke-width="1.4"/>
+  <circle cx="78" cy="202" r="13" fill="#3B82F6"/>
+  <text x="78" y="206.5" text-anchor="middle" fill="#EFF6FF" font-size="12" font-weight="800">1</text>
+  <text x="100" y="206.5" fill="#93C5FD" font-size="11" font-weight="700">AUTOMATION APP</text>
+  <text x="70" y="238" fill="#F8FAFC" font-size="15.5" font-weight="800">App Registration</text>
+  <text x="70" y="256" fill="#94A3B8" font-size="11.5">+ unrotated client secret</text>
+  <rect x="68" y="272" width="236" height="70" rx="8" fill="#1E1828" stroke="#F87171" stroke-width="1"/>
+  <text x="82" y="294" fill="#FCA5A5" font-size="11" font-weight="700">Silent Exposure Risk</text>
+  <text x="82" y="313" fill="#FECACA" font-size="10.8">If a static secret leaks, anyone</text>
+  <text x="82" y="329" fill="#FECACA" font-size="10.8">with it authenticates as the app.</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="322" y1="266" x2="358" y2="266" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+
+  <!-- Stage 2: Entra ID Protection -->
+  <rect x="364" y="176" width="278" height="182" rx="11" fill="#0F172A" stroke="#FBBF24" stroke-width="1.4"/>
+  <circle cx="390" cy="202" r="13" fill="#F59E0B"/>
+  <text x="390" y="206.5" text-anchor="middle" fill="#1A1102" font-size="12" font-weight="800">2</text>
+  <text x="412" y="206.5" fill="#FDE68A" font-size="11" font-weight="700">RISK DETECTION</text>
+  <text x="382" y="238" fill="#F8FAFC" font-size="15.5" font-weight="800">Entra ID Protection</text>
+  <text x="382" y="256" fill="#94A3B8" font-size="11.5">Workload identity risk engine</text>
+  <rect x="380" y="272" width="246" height="70" rx="8" fill="#231D0F" stroke="#FBBF24" stroke-width="1"/>
+  <text x="394" y="294" fill="#FDE68A" font-size="11" font-weight="700">Risk Signals Evaluated</text>
+  <text x="394" y="313" fill="#E2E8F0" font-size="10.8">• Leaked credentials</text>
+  <text x="394" y="329" fill="#E2E8F0" font-size="10.8">• Suspicious / anomalous sign-ins</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="644" y1="266" x2="680" y2="266" stroke="#FBBF24" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+
+  <!-- Stage 3: Microsoft-Managed CA Policy -->
+  <rect x="686" y="176" width="388" height="182" rx="11" fill="#13162B" stroke="#F87171" stroke-width="1.6"/>
+  <circle cx="712" cy="202" r="13" fill="#EF4444"/>
+  <text x="712" y="206.5" text-anchor="middle" fill="#FEF2F2" font-size="12" font-weight="800">3</text>
+  <text x="734" y="206.5" fill="#FCA5A5" font-size="11" font-weight="700">MICROSOFT-MANAGED CA POLICY</text>
+  <text x="704" y="236" fill="#F8FAFC" font-size="15.2" font-weight="800">Block High-Risk Service Principals</text>
+  <text x="704" y="254" fill="#CBD5E1" font-size="11">All resources &amp; client apps · Single-tenant SPNs only</text>
+
+  <!-- State Lifecycle Strip -->
+  <rect x="704" y="269" width="128" height="36" rx="7" fill="#2A210D" stroke="#FBBF24" stroke-width="1"/>
+  <text x="768" y="285" text-anchor="middle" fill="#FDE68A" font-size="10.5" font-weight="800">Report-only</text>
+  <text x="768" y="298" text-anchor="middle" fill="#CBD5E1" font-size="9.2">Logs only (no block)</text>
+
+  <text x="844" y="291" text-anchor="middle" fill="#FBBF24" font-size="14" font-weight="800">→</text>
+
+  <rect x="856" y="269" width="104" height="36" rx="7" fill="#3B1520" stroke="#F87171" stroke-width="1"/>
+  <text x="908" y="285" text-anchor="middle" fill="#FEE2E2" font-size="10.5" font-weight="800">Auto-On</text>
+  <text x="908" y="298" text-anchor="middle" fill="#FCA5A5" font-size="9.2">Wk Jan 21, 2027</text>
+
+  <text x="971" y="291" text-anchor="middle" fill="#F87171" font-size="14" font-weight="800">→</text>
+
+  <rect x="982" y="269" width="76" height="36" rx="7" fill="#7F1D1D" stroke="#FCA5A5" stroke-width="1.1"/>
+  <text x="1020" y="285" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">BLOCK</text>
+  <text x="1020" y="298" text-anchor="middle" fill="#FECACA" font-size="9">Token req.</text>
+
+  <text x="704" y="328" fill="#CBD5E1" font-size="10.5">Editable: <tspan font-weight="700" fill="#F8FAFC">State</tspan> &amp; <tspan font-weight="700" fill="#F8FAFC">Exclusions</tspan> (SPN or custom security attrs).</text>
+  <text x="704" y="344" fill="#94A3B8" font-size="10.2">Duplicate policy if deeper Conditional Access rules are needed.</text>
+
+  <!-- Stage 4: Scope & Blind-Spot Guard Panel -->
+  <rect x="1096" y="176" width="450" height="182" rx="11" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.4"/>
+  <text x="1116" y="203" fill="#5EEAD4" font-size="11.5" font-weight="800" letter-spacing="0.6">COVERAGE SCOPE &amp; CRITICAL BLIND SPOTS</text>
+
+  <rect x="1116" y="216" width="410" height="38" rx="6" fill="#0D2F2A" stroke="#2DD4BF" stroke-width="0.9"/>
+  <text x="1130" y="232" fill="#5EEAD4" font-size="10.6" font-weight="800">✓ COVERED</text>
+  <text x="1130" y="246" fill="#E2E8F0" font-size="10.6">Single-tenant service principals registered in your tenant</text>
+
+  <rect x="1116" y="262" width="410" height="50" rx="6" fill="#2B141D" stroke="#F87171" stroke-width="0.9"/>
+  <text x="1130" y="279" fill="#FCA5A5" font-size="10.6" font-weight="800">✕ NOT COVERED (BLIND SPOTS)</text>
+  <text x="1130" y="294" fill="#FECACA" font-size="10.4">• Multitenant SPNs (even if flagged High Risk!)</text>
+  <text x="1130" y="307" fill="#FECACA" font-size="10.4">• Managed Identities · Microsoft apps · User accounts</text>
+
+  <rect x="1116" y="320" width="410" height="28" rx="6" fill="#172033" stroke="#60A5FA" stroke-width="0.9"/>
+  <text x="1130" y="338" fill="#BFDBFE" font-size="10.2"><tspan font-weight="700" fill="#93C5FD">ⓘ Companion:</tspan> Block all high-risk agents (Preview) covers Agent IDs</text>
+
+  <!-- BAND 3: Entra Admin Center Policies & Audit Verification View (y=396..796) -->
+  <!-- Left Sub-Panel: Policies Console Recreation -->
+  <rect x="32" y="396" width="948" height="400" rx="14" fill="#0D1629" stroke="#25385A" stroke-width="1.3"/>
+  <text x="54" y="423" fill="#F8FAFC" font-size="14.5" font-weight="800">Entra ID &gt; Conditional Access &gt; Policies</text>
+  <text x="366" y="423" fill="#94A3B8" font-size="11.5">(Admin Center Overview — illustrative tenant view)</text>
+
+  <!-- Amber Warning Banner -->
+  <rect x="52" y="436" width="908" height="36" rx="7" fill="#2A200D" stroke="#FBBF24" stroke-width="1"/>
+  <text x="68" y="458" fill="#FDE68A" font-size="11">⚠  Microsoft-managed policies in Report-only state will auto-enable with advance email &amp; M365 Message Center notices.</text>
+
+  <!-- 3 Summary Metric Cards -->
+  <rect x="52" y="484" width="292" height="66" rx="9" fill="#111C33" stroke="#2D3F61" stroke-width="1"/>
+  <text x="68" y="506" fill="#93C5FD" font-size="10.8" font-weight="700">CA Optimization Agent</text>
+  <text x="68" y="534" fill="#F8FAFC" font-size="22" font-weight="800">6</text>
+  <text x="92" y="531" fill="#94A3B8" font-size="10">created</text>
+  <text x="166" y="534" fill="#F8FAFC" font-size="22" font-weight="800">12</text>
+  <text x="200" y="531" fill="#94A3B8" font-size="10">suggestions</text>
+
+  <rect x="360" y="484" width="292" height="66" rx="9" fill="#151D36" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="376" y="506" fill="#FDE68A" font-size="10.8" font-weight="800">Microsoft-managed policies</text>
+  <text x="376" y="534" fill="#FFFBEB" font-size="22" font-weight="800">4+</text>
+  <text x="412" y="531" fill="#FCD34D" font-size="10">managed baseline set</text>
+
+  <rect x="668" y="484" width="292" height="66" rx="9" fill="#111C33" stroke="#2D3F61" stroke-width="1"/>
+  <text x="684" y="506" fill="#7DD3FC" font-size="10.8" font-weight="700">User created policies</text>
+  <text x="684" y="534" fill="#F8FAFC" font-size="22" font-weight="800">Custom</text>
+  <text x="774" y="531" fill="#94A3B8" font-size="10">tenant-authored</text>
+
+  <!-- Policy Table Header -->
+  <rect x="52" y="564" width="908" height="28" rx="5" fill="#132038"/>
+  <text x="66" y="582" fill="#CBD5E1" font-size="11" font-weight="700">Policy name</text>
+  <text x="530" y="582" fill="#FCA5A5" font-size="11" font-weight="800">Created by</text>
+  <text x="662" y="582" fill="#CBD5E1" font-size="11" font-weight="700">State</text>
+  <text x="794" y="582" fill="#CBD5E1" font-size="11" font-weight="700">Action / Alert</text>
+
+  <!-- Red Highlight Box Around Created by: MICROSOFT Rows -->
+  <rect x="518" y="562" width="118" height="190" rx="6" fill="none" stroke="#F87171" stroke-width="2"/>
+
+  <!-- Table Rows -->
+  <!-- Row 1: Block high-risk service principals (highlighted) -->
+  <rect x="52" y="596" width="908" height="36" rx="4" fill="#1E1B2F"/>
+  <text x="66" y="618" fill="#FDE68A" font-size="11.2" font-weight="700">Block high-risk service principals</text>
+  <rect x="528" y="604" width="98" height="20" rx="4" fill="#2A344B"/>
+  <text x="577" y="618" text-anchor="middle" fill="#F8FAFC" font-size="9.5" font-weight="800">MICROSOFT</text>
+  <text x="662" y="618" fill="#FDE68A" font-size="10.8" font-weight="700">Report-only</text>
+  <text x="794" y="618" fill="#FCA5A5" font-size="10.5" font-weight="700">⚠ Auto-on wk Jan 21</text>
+
+  <!-- Row 2 -->
+  <line x1="52" y1="636" x2="960" y2="636" stroke="#1E2F4D" stroke-width="1"/>
+  <text x="66" y="657" fill="#7DD3FC" font-size="11">MFA for admins accessing Microsoft Admin Portal</text>
+  <rect x="528" y="643" width="98" height="20" rx="4" fill="#2A344B"/>
+  <text x="577" y="657" text-anchor="middle" fill="#F8FAFC" font-size="9.5" font-weight="800">MICROSOFT</text>
+  <text x="662" y="657" fill="#CBD5E1" font-size="10.8">Report-only</text>
+  <text x="794" y="657" fill="#94A3B8" font-size="10.2">Exclude break-glass</text>
+
+  <!-- Row 3 -->
+  <line x1="52" y1="673" x2="960" y2="673" stroke="#1E2F4D" stroke-width="1"/>
+  <text x="66" y="694" fill="#7DD3FC" font-size="11">Block legacy authentication</text>
+  <rect x="528" y="680" width="98" height="20" rx="4" fill="#2A344B"/>
+  <text x="577" y="694" text-anchor="middle" fill="#F8FAFC" font-size="9.5" font-weight="800">MICROSOFT</text>
+  <text x="662" y="694" fill="#94A3B8" font-size="10.8">Off / Managed</text>
+  <text x="794" y="694" fill="#94A3B8" font-size="10.2">Blocks IMAP/SMTP/POP</text>
+
+  <!-- Row 4 -->
+  <line x1="52" y1="710" x2="960" y2="710" stroke="#1E2F4D" stroke-width="1"/>
+  <text x="66" y="731" fill="#7DD3FC" font-size="11">Phishing-resistant MFA for admins</text>
+  <rect x="528" y="717" width="98" height="20" rx="4" fill="#2A344B"/>
+  <text x="577" y="731" text-anchor="middle" fill="#F8FAFC" font-size="9.5" font-weight="800">MICROSOFT</text>
+  <text x="662" y="731" fill="#CBD5E1" font-size="10.8">Report-only</text>
+  <text x="794" y="731" fill="#FDE68A" font-size="10.2">⚠ Action required</text>
+
+  <!-- Row 5 (USER) -->
+  <line x1="52" y1="749" x2="960" y2="749" stroke="#1E2F4D" stroke-width="1"/>
+  <text x="66" y="772" fill="#E2E8F0" font-size="11">Allow only approved agents to access resources</text>
+  <rect x="528" y="758" width="60" height="20" rx="4" fill="#172A40"/>
+  <text x="558" y="772" text-anchor="middle" fill="#93C5FD" font-size="9.5" font-weight="700">USER</text>
+  <text x="662" y="772" fill="#5EEAD4" font-size="10.8" font-weight="700">On</text>
+  <text x="794" y="772" fill="#94A3B8" font-size="10.2">Custom tenant policy</text>
+
+  <!-- Right Sub-Panel: Pre-Enforcement Impact Verification -->
+  <rect x="1002" y="396" width="566" height="400" rx="14" fill="#0D1629" stroke="#2DD4BF" stroke-width="1.3"/>
+  <text x="1024" y="423" fill="#5EEAD4" font-size="14.5" font-weight="800">Pre-Enforcement Impact Verification</text>
+  <text x="1024" y="442" fill="#94A3B8" font-size="11.2">Service Principal Sign-in Logs → Report-only tab &amp; Policy Impact</text>
+
+  <!-- Simulated Sign-in Log Card 1 -->
+  <rect x="1024" y="458" width="522" height="72" rx="9" fill="#1B1829" stroke="#F87171" stroke-width="1.1"/>
+  <text x="1040" y="479" fill="#FCA5A5" font-size="10.8" font-weight="800">REPORT-ONLY: FAILURE (WOULD BLOCK)</text>
+  <text x="1530" y="479" text-anchor="end" fill="#FDE68A" font-size="10.2" font-weight="700" class="mono">Risk: HIGH</text>
+  <text x="1040" y="499" fill="#F8FAFC" font-size="11.6" font-weight="700">spn-legacy-billing-sync</text>
+  <text x="1220" y="499" fill="#94A3B8" font-size="10.5" class="mono">AppId: 11111111-...-0001</text>
+  <text x="1040" y="517" fill="#FECACA" font-size="10.3">Detection: Leaked client secret · Action: Rotate secret &amp; migrate to OIDC</text>
+
+  <!-- Simulated Sign-in Log Card 2 -->
+  <rect x="1024" y="540" width="522" height="68" rx="9" fill="#122130" stroke="#38BDF8" stroke-width="1"/>
+  <text x="1040" y="560" fill="#7DD3FC" font-size="10.8" font-weight="800">REPORT-ONLY: SUCCESS (NO IMPACT)</text>
+  <text x="1530" y="560" text-anchor="end" fill="#5EEAD4" font-size="10.2" font-weight="700" class="mono">Risk: NONE</text>
+  <text x="1040" y="580" fill="#F8FAFC" font-size="11.6" font-weight="700">spn-github-actions-deploy</text>
+  <text x="1244" y="580" fill="#94A3B8" font-size="10.5" class="mono">OIDC Federated Cred</text>
+  <text x="1040" y="596" fill="#CBD5E1" font-size="10.2">Zero static secrets · Normal token issuance unaffected</text>
+
+  <!-- Log Analytics KQL Box -->
+  <rect x="1024" y="622" width="522" height="92" rx="9" fill="#0A111F" stroke="#1E3A5F" stroke-width="1.1"/>
+  <text x="1040" y="643" fill="#38BDF8" font-size="10.6" font-weight="800" class="mono">LOG ANALYTICS KQL (PRE-CUTOVER CHECK)</text>
+  <text x="1040" y="664" fill="#E2E8F0" font-size="10.3" class="mono">AADServicePrincipalSignInLogs</text>
+  <text x="1040" y="681" fill="#E2E8F0" font-size="10.3" class="mono">| where TimeGenerated &gt; ago(30d)</text>
+  <text x="1040" y="698" fill="#5EEAD4" font-size="10.3" class="mono">| where ConditionalAccessStatus == "reportOnlyFailure"</text>
+
+  <!-- Audit Log Note -->
+  <rect x="1024" y="726" width="522" height="50" rx="8" fill="#132038" stroke="#2D3F61" stroke-width="1"/>
+  <text x="1040" y="747" fill="#FDE68A" font-size="10.5" font-weight="700">Entra Audit Logs Filter:</text>
+  <text x="1040" y="764" fill="#CBD5E1" font-size="10.3">Service = <tspan class="mono" fill="#7DD3FC">Conditional Access</tspan> · Target starts with <tspan class="mono" fill="#5EEAD4">"Microsoft-managed:"</tspan></text>
+
+  <!-- BAND 4: 4-Step Pre-Enforcement Readiness Playbook (y=816..1094) -->
+  <rect x="32" y="816" width="1536" height="278" rx="14" fill="#0D1629" stroke="#25385A" stroke-width="1.3"/>
+  <rect x="52" y="833" width="468" height="22" rx="11" fill="#0B2D48" stroke="#38BDF8" stroke-width="1"/>
+  <text x="68" y="848" fill="#7DD3FC" font-size="10.8" font-weight="700" letter-spacing="0.8">4-STEP PRE-ENFORCEMENT READINESS PLAYBOOK (BEFORE JAN 21, 2027)</text>
+  <text x="1548" y="848" text-anchor="end" fill="#94A3B8" font-size="10.5" font-weight="600">learn.microsoft.com/en-us/entra/identity/conditional-access/managed-policies</text>
+
+  <!-- Card 01 -->
+  <rect x="52" y="870" width="360" height="202" rx="11" fill="#111C33" stroke="#38BDF8" stroke-width="1.2"/>
+  <rect x="52" y="870" width="360" height="5" rx="3" fill="#38BDF8"/>
+  <text x="72" y="902" fill="#7DD3FC" font-size="12.5" font-weight="800">01 · LOCATE &amp; REVIEW</text>
+  <text x="72" y="929" fill="#E2E8F0" font-size="11.8">Open <tspan class="mono" fill="#7DD3FC">Conditional Access &gt; Policies</tspan></text>
+  <text x="72" y="948" fill="#CBD5E1" font-size="11.5">and filter <tspan font-weight="700" fill="#F8FAFC">Created by: MICROSOFT</tspan>.</text>
+  <text x="72" y="974" fill="#CBD5E1" font-size="11.5">Check the <tspan font-weight="700" fill="#F8FAFC">Policy impact</tspan> blade and</text>
+  <text x="72" y="993" fill="#CBD5E1" font-size="11.5">verify tenant rollout date in M365</text>
+  <text x="72" y="1012" fill="#CBD5E1" font-size="11.5">Message Center notifications.</text>
+  <rect x="72" y="1028" width="320" height="28" rx="6" fill="#0B2238"/>
+  <text x="84" y="1046" fill="#BAE6FD" font-size="10.2" font-weight="700">Role: Conditional Access Administrator</text>
+
+  <!-- Card 02 -->
+  <rect x="430" y="870" width="360" height="202" rx="11" fill="#111C33" stroke="#FBBF24" stroke-width="1.2"/>
+  <rect x="430" y="870" width="360" height="5" rx="3" fill="#FBBF24"/>
+  <text x="450" y="902" fill="#FDE68A" font-size="12.5" font-weight="800">02 · AUDIT REPORT-ONLY LOGS</text>
+  <text x="450" y="929" fill="#E2E8F0" font-size="11.8">Review <tspan font-weight="700" fill="#F8FAFC">Service Principal Sign-ins</tspan></text>
+  <text x="450" y="948" fill="#CBD5E1" font-size="11.5">→ <tspan font-weight="700" fill="#FDE68A">Report-only tab</tspan> (last 30 days).</text>
+  <text x="450" y="974" fill="#CBD5E1" font-size="11.5">Run the <tspan class="mono" fill="#5EEAD4">AADServicePrincipalSignInLogs</tspan></text>
+  <text x="450" y="993" fill="#CBD5E1" font-size="11.5">KQL query to pinpoint every app</text>
+  <text x="450" y="1012" fill="#CBD5E1" font-size="11.5">that would fail token issuance.</text>
+  <rect x="450" y="1028" width="320" height="28" rx="6" fill="#2A200D"/>
+  <text x="462" y="1046" fill="#FDE68A" font-size="10.2" font-weight="700">Role: Reports Reader / Security Reader</text>
+
+  <!-- Card 03 -->
+  <rect x="808" y="870" width="360" height="202" rx="11" fill="#111C33" stroke="#F87171" stroke-width="1.2"/>
+  <rect x="808" y="870" width="360" height="5" rx="3" fill="#F87171"/>
+  <text x="828" y="902" fill="#FCA5A5" font-size="12.5" font-weight="800">03 · REMEDIATE OR EXCLUDE</text>
+  <text x="828" y="929" fill="#E2E8F0" font-size="11.8">Partner with app owners to <tspan font-weight="700" fill="#F8FAFC">rotate</tspan></text>
+  <text x="828" y="948" fill="#CBD5E1" font-size="11.5"><tspan font-weight="700" fill="#F8FAFC">leaked secrets</tspan> &amp; review detections.</text>
+  <text x="828" y="974" fill="#CBD5E1" font-size="11.5">Time-box temporary exclusions via</text>
+  <text x="828" y="993" fill="#CBD5E1" font-size="11.5">custom security attributes — never</text>
+  <text x="828" y="1012" fill="#CBD5E1" font-size="11.5">leave permanent blind exclusions.</text>
+  <rect x="828" y="1028" width="320" height="28" rx="6" fill="#3B1520"/>
+  <text x="840" y="1046" fill="#FECACA" font-size="10.2" font-weight="700">Edit: State + Exclusions (or duplicate)</text>
+
+  <!-- Card 04 -->
+  <rect x="1186" y="870" width="362" height="202" rx="11" fill="#111C33" stroke="#2DD4BF" stroke-width="1.2"/>
+  <rect x="1186" y="870" width="362" height="5" rx="3" fill="#2DD4BF"/>
+  <text x="1206" y="902" fill="#5EEAD4" font-size="12.5" font-weight="800">04 · ELIMINATE STATIC SECRETS</text>
+  <text x="1206" y="929" fill="#E2E8F0" font-size="11.8">Replace long-lived client secrets</text>
+  <text x="1206" y="948" fill="#CBD5E1" font-size="11.5">permanently with zero-secret auth:</text>
+  <text x="1206" y="974" fill="#CBD5E1" font-size="11.5">• <tspan font-weight="700" fill="#5EEAD4">Managed Identities</tspan> in Azure</text>
+  <text x="1206" y="993" fill="#CBD5E1" font-size="11.5">• <tspan font-weight="700" fill="#7DD3FC">OIDC Federation</tspan> in CI/CD</text>
+  <text x="1206" y="1012" fill="#CBD5E1" font-size="11.5">• Track multitenant SPNs separately</text>
+  <rect x="1206" y="1028" width="322" height="28" rx="6" fill="#0D3431"/>
+  <text x="1218" y="1046" fill="#99F6E4" font-size="10.2" font-weight="700">Target: Zero static app secrets</text>
+</svg>

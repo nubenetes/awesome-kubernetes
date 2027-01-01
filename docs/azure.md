@@ -568,6 +568,14 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 > **Architectural Blueprint ([V2 Azure Hub — AuthN vs. AuthZ, RBAC Triad, CLI/Bicep & Pitfalls](/azure/#architectural-blueprint-azure-authentication-vs-authorization-and-the-azure-rbac-triad-control-plane-vs-data-plane-scope-hierarchy-and-least-privilege) · [Azure RBAC Overview](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview) · [Azure RBAC Best Practices](https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices) · [Managed Identities](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)):** Separates **Authentication** (`az login`, Service Principal with `OIDC`, Managed Identity) from **Authorization** (`WHO × WHAT × WHERE`), distinguishing **Control Plane (`actions`)** from **Data Plane (`dataActions`)**, 4-level scope inheritance, `allowSharedKeyAccess: false`, Entra Groups + PIM, and ABAC conditions.
 
+<center markdown="1">
+
+[![Microsoft-Managed Conditional Access: Block High-Risk Service Principals by Nubenetes](/images/nubenetes_entra_block_high_risk_service_principals_ca.svg)](/images/nubenetes_entra_block_high_risk_service_principals_ca.svg)
+
+</center>
+
+> **Architectural Blueprint ([V2 Azure Hub — Block High-Risk Service Principals, KQL/Graph Audits & Pitfalls](/azure/#architectural-blueprint-microsoft-managed-conditional-access-block-high-risk-service-principals-and-pre-enforcement-workload-identity-readiness) · [Microsoft-Managed CA Policies](https://learn.microsoft.com/en-us/entra/identity/conditional-access/managed-policies) · [Workload Identity Risk](https://learn.microsoft.com/en-us/entra/id-protection/concept-workload-identity-risk)):** Tracks Microsoft's auto-enabling **`Block high-risk service principals`** Conditional Access policy (`Report-only` → `On`, week of **Jan 21, 2027**), covering single-tenant SPNs only (**multitenant SPNs excluded**), `AADServicePrincipalSignInLogs` KQL impact audits, secret rotation, and migration to **Managed Identities / OIDC federation**.
+
 ### Register applications in Azure AD. Authenticate apps and services
 
 - [==agrenpoint.com: Azure AD & Microsoft Graph permission scopes, with Azure CLI==](https://www.agrenpoint.com/azcli-adscope) In this small post, we will look at a scenario where we want to register an Azure AD Application using specific scopes. When adding scopes for service principals using the Azure CLI we need to use the internal Ids. And one way would be to manually create one registration, get that app and then print out the scopes and then copy and paste.

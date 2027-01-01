@@ -909,6 +909,79 @@ resource blobReaderAssignment 'Microsoft.Authorization/roleAssignments@2022-04-0
 
 *Cross-Linked Hubs: [Active Directory vs. Microsoft Entra ID](azure.md#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls) · [Secretless Cross-Tenant Azure Auth](azure.md#architectural-blueprint-secretless-cross-tenant-authentication-on-azure-managed-identities-multitenant-app-registrations-workload-identity-federation-and-azure-container-apps) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Azure Blob Storage Top-to-Bottom](azure.md#architectural-blueprint-azure-blob-storage-top-to-bottom-hierarchy-storage-account-containers-block-vs-append-vs-page-blobs-access-tiers-and-zero-trust-non-negotiables) · [Zero-Trust Workload Identity and PKI](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire).*
 
+## Architectural Blueprint: Microsoft-Managed Conditional Access — Block High-Risk Service Principals and Pre-Enforcement Workload Identity Readiness
+
+!!! info "Auto-Enabling Protection Against Compromised App Secrets — Review Report-Only Sign-Ins Before Enforcement (Week of Jan 21, 2027)"
+    Many long-lived Azure automations still run on App Registrations backed by unrotated client secrets — if leaked, an attacker authenticates directly as the application. Microsoft's managed Conditional Access policy **`Block high-risk service principals`** blocks token requests from **single-tenant service principals** rated **High Risk** by **Microsoft Entra ID Protection**. It rolls out in **`Report-only`** mode and **auto-enables from `Report-only` to `On`** according to the tenant's communicated rollout schedule (week of **January 21, 2027**) unless modified — making pre-enforcement auditing essential to avoid surprise automation outages.
+
+<center markdown="1">
+
+[![Microsoft-Managed Conditional Access: Block High-Risk Service Principals by Nubenetes](/images/nubenetes_entra_block_high_risk_service_principals_ca.svg)](/images/nubenetes_entra_block_high_risk_service_principals_ca.svg)
+
+</center>
+
+### 1. Policy Scope, Editability and Coverage Blind Spots
+
+| Policy Dimension | Official Microsoft Specification | Operational Implication |
+| :--- | :--- | :--- |
+| **Target Identities** | **Single-tenant service principals** for applications registered in your tenant (minus exclusions) | Protects in-tenant app registrations &amp; automation SPNs |
+| **Resources and Client Apps** | **All resources** and **all client app types** | Blocks risky token acquisition across ARM, Graph, Storage &amp; APIs |
+| **Risk Signal Evaluated** | **Service principal risk** = High (leaked credentials, suspicious sign-ins via Entra ID Protection) | Does **not** evaluate user risk or sign-in risk |
+| **Editable Controls** | Policy **state** (`On`, `Report-only`, `Off`) and **exclusions** (individual SPNs or custom security attribute filters) | Duplicate the policy if you require custom grant or scoping conditions |
+| **Explicit Blind Spots (Not Covered)** | **Multitenant service principals** (even if High Risk), **Managed Identities**, Microsoft apps, and user accounts | Build separate monitoring &amp; CA controls for multitenant SaaS/ISV SPNs |
+| **Companion Managed Policies** | Sibling policies include `MFA for admins`, `Phishing-resistant MFA for admins`, `Block legacy authentication`, and *Block all high-risk agents (Preview)* | Exclude emergency break-glass accounts on user-targeting managed policies |
+
+### 2. Four-Step Pre-Enforcement Readiness Playbook (Before Auto-Enablement)
+
+| Step | Action | Entra Admin Center Path / Tool | Least-Privilege Role |
+| :--- | :--- | :--- | :--- |
+| **1. Locate Managed Policies** | Filter `Created by: MICROSOFT`, open `Block high-risk service principals`, and inspect the **Policy impact** tab &amp; M365 Message Center date | `Entra ID > Conditional Access > Policies` | `Conditional Access Administrator` |
+| **2. Audit `Report-only` Impact** | Check simulated `reportOnlyFailure` events over the last 30 days to list every automation app that would be blocked | `Sign-in logs > Service principal sign-ins > Report-only` (or KQL below) | `Reports Reader` / `Security Reader` |
+| **3. Remediate or Time-Box Exclude** | Contact app owners to rotate/revoke leaked secrets &amp; resolve detections; only use custom security attribute exclusions temporarily | App Registration owners + CA policy exclusions | `Application Administrator` / `CA Admin` |
+| **4. Retire Static Client Secrets** | Eliminate secret-leak risk permanently on Azure apps and CI/CD pipelines | **Managed Identities** (Azure) · **Workload Identity Federation (`OIDC`)** (CI/CD) | Platform &amp; IAM Engineering |
+
+### 3. Pre-Enforcement KQL and Microsoft Graph Audit Queries (Placeholder-Only)
+
+```kusto
+// Log Analytics KQL: find single-tenant service principals impacted in Report-only mode
+AADServicePrincipalSignInLogs
+| where TimeGenerated > ago(30d)
+| where ConditionalAccessStatus == "reportOnlyFailure"
+| mv-expand ca = ConditionalAccessPolicies
+| where ca.result == "reportOnlyFailure"
+| where tostring(ca.displayName) has "high-risk service principals"
+| summarize WouldBlockCount = count(), LastSeen = max(TimeGenerated)
+    by ServicePrincipalName, AppId, ServicePrincipalId
+| order by WouldBlockCount desc
+```
+
+```bash
+# List Microsoft-managed Conditional Access policies via Microsoft Graph (read-only)
+az rest --method GET \
+  --url "https://graph.microsoft.com/v1.0/identity/conditionalAccess/policies?\$select=displayName,state,templateId" \
+  --query "value[?templateId!=null].[displayName,state,templateId]" \
+  --output table
+```
+
+### 4. What to Notice: 5 Production Pitfalls
+
+1. **Assuming Multitenant Service Principals Are Protected:** Microsoft explicitly scopes `Block high-risk service principals` to **single-tenant** apps registered in your tenant — high-risk **multitenant** service principals are **not** blocked by this managed policy.
+2. **Ignoring `Report-only` Until Auto-On Breaks Production Automation:** Untouched `Report-only` policies automatically turn `On` on Microsoft's communicated rollout schedule (week of Jan 21, 2027). Review `Policy impact` and `AADServicePrincipalSignInLogs` well before cutover.
+3. **Leaving Permanent Exclusions Instead of Rotating Leaked Secrets:** Excluding a flagged service principal just to keep CI/CD green leaves an exposed credential active. Rotate immediately and tie any temporary exclusion to an expiring custom security attribute.
+4. **Forgetting Break-Glass Exclusions on Sibling Managed Policies:** Although `Block high-risk service principals` skips user accounts, sibling Microsoft-managed policies (`MFA for admins`, `Phishing-resistant MFA for admins`, `Block legacy authentication`) must exclude emergency-access break-glass accounts.
+5. **Treating Token Blocking as a Substitute for Secretless Identity:** Automated risk blocking is a safety net, not the end state. Migrate Azure workloads to **Managed Identities** and CI/CD pipelines to **Workload Identity Federation (`OIDC`)** so there are zero static secrets left to leak.
+
+### Official Documentation and References
+
+- **[Microsoft-Managed Conditional Access Policies](https://learn.microsoft.com/en-us/entra/identity/conditional-access/managed-policies)** *(Primary Reference)* — Authoritative specification of `Block high-risk service principals`, `Report-only` auto-enablement, scope limits, `Policy impact`, sign-in/audit logs, and companion managed policies.
+- **[Conditional Access for Workload Identities](https://learn.microsoft.com/en-us/entra/identity/conditional-access/workload-identity)** — Targeting service principals, exclusions, and custom security attribute filters in Conditional Access.
+- **[Workload Identity Risk Detections](https://learn.microsoft.com/en-us/entra/id-protection/concept-workload-identity-risk)** &amp; **[Microsoft Entra ID Protection Overview](https://learn.microsoft.com/en-us/entra/id-protection/overview-identity-protection)** — How leaked credentials and suspicious sign-ins trigger High Risk detections on service principals.
+- **[Conditional Access Report-Only Mode](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-report-only)** &amp; **[Microsoft Entra Sign-In Logs](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins)** — Evaluating simulated policy impact safely before enforcement.
+- **[Microsoft Entra Conditional Access Overview](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview)** — Core Conditional Access architecture and break-glass best practices.
+- **[Workload Identities Overview](https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-overview)**, **[Workload Identity Federation (`OIDC`)](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)** &amp; **[Managed Identities for Azure Resources](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)** — Eliminating static client secrets permanently.
+
+*Cross-Linked Hubs: [Azure AuthN vs. AuthZ and RBAC Triad](azure.md#architectural-blueprint-azure-authentication-vs-authorization-and-the-azure-rbac-triad-control-plane-vs-data-plane-scope-hierarchy-and-least-privilege) · [Secretless Cross-Tenant Azure Auth](azure.md#architectural-blueprint-secretless-cross-tenant-authentication-on-azure-managed-identities-multitenant-app-registrations-workload-identity-federation-and-azure-container-apps) · [Active Directory vs. Microsoft Entra ID](azure.md#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls) · [Microsoft CAF for AI Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance) · [Zero-Trust Workload Identity and PKI](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire).*
+
 ## Architectural Blueprint: Azure App Service vs. Azure Container Apps vs. AKS — Choose by What Your Team Can Operate
 
 !!! info "Three Ways to Run the Exact Same Container Image — Ordered From Most Managed to Most Control"
