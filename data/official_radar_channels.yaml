@@ -7,8 +7,9 @@
 # - Strictly excludes @nubenetes (UCnrc0CFnNJSG2Kt4Ohdr3UA) and any pinned video ID.
 # - Focused on Kubernetes (cloud & on-prem), IaC, Observability, DevOps, and SRE,
 #   prioritizing Agentic AI Platforms on Kubernetes / cloud & on-prem infrastructure.
-# - Auto-rotates monthly on the 1st (30-day rolling window, 45-day fallback only
-#   if a language falls short of 9 qualified videos) and refreshes stats weekly.
+# - Auto-rotates monthly on the 1st (30-day rolling window, progressive 45d -> 90d
+#   fallback and up to 2 per vendor_group only if a language falls short of 9
+#   qualified videos) and refreshes stats weekly.
 # - Two clearly separated subsections (English FIRST, then Spanish):
 #     * 9 English Official Verified US/Global Corporate & CNCF channels (3 visible + 6 expandable)
 #     * 9 Spanish High-Value DevOps / K8s / Cloud / Agentic-AI channels (3 visible + 6 expandable)
@@ -20,7 +21,9 @@ config:
   visible_per_language: 3
   window_days: 30
   fallback_window_days: 45
+  extended_fallback_window_days: 90
   max_per_vendor_group: 1
+  fallback_max_per_vendor_group: 2
   min_duration_seconds: 180
   default_min_views_en: 500
   default_min_views_es: 2000

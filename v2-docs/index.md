@@ -1477,12 +1477,28 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="video-spotlight-section video-spotlight-section--radar">
 <div class="video-radar-header">
 <span class="video-radar-header__title">📡 Monthly Auto-Refresh Radar · Kubernetes, Agentic AI Platforms (Cloud/On-Prem), IaC, Observability &amp; SRE</span>
-<span class="video-radar-header__meta">Cycle Jan 2027 · Updated 2027-01-01 · Auto-rotates 2027-01-31 · 9 EN Official + 6 ES</span>
+<span class="video-radar-header__meta">Cycle Jan 2027 · Updated 2027-01-01 · Auto-rotates 2027-01-31 · 9 EN Official + 9 ES</span>
 </div>
 <div class="video-radar-group video-radar-group--en">
 <div class="video-radar-subhead">🌐 English Official Channels · 9 Picks (US / Global Verified)</div>
 <input type="checkbox" id="official-radar-en-expand-more" class="video-spotlight-toggle">
 <div class="video-spotlight-grid">
+<div class="video-spotlight-card">
+<a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo">
+  <img src="https://i.ytimg.com/vi/nrBZwPj3Rr0/hqdefault.jpg" alt="OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">CNCF ✓</span>
+  <span class="video-spotlight-card__duration">7:54</span>
+  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-spotlight-card__body">
+  <div class="video-spotlight-card__meta">CNCF · 2026-12-16 · 2.7k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer">OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo</a></div>
+  <p class="video-spotlight-card__summary">OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…</p>
+  <div class="video-spotlight-card__actions">
+    <a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+  </div>
+</div>
+</div>
 <div class="video-spotlight-card">
 <a href="https://www.youtube.com/watch?v=-Qmmi5t2E0A" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Mastering AI Inference: Beyond vLLM serve">
   <img src="https://i.ytimg.com/vi/-Qmmi5t2E0A/hqdefault.jpg" alt="Mastering AI Inference: Beyond vLLM serve" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
@@ -1500,26 +1516,10 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card">
-<a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo">
-  <img src="https://i.ytimg.com/vi/nrBZwPj3Rr0/hqdefault.jpg" alt="OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">CNCF ✓</span>
-  <span class="video-spotlight-card__duration">7:55</span>
-  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">CNCF · 2026-12-16 · 2.7k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer">OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo</a></div>
-  <p class="video-spotlight-card__summary">OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…</p>
-  <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
-  </div>
-</div>
-</div>
-<div class="video-spotlight-card">
 <a href="https://www.youtube.com/watch?v=Kn3ngqw96ZM" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Beyond Agentic Reasoning with Calibrated Decisions | GenerAIly Speaking">
   <img src="https://i.ytimg.com/vi/Kn3ngqw96ZM/hqdefault.jpg" alt="Beyond Agentic Reasoning with Calibrated Decisions | GenerAIly Speaking" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
   <span class="video-spotlight-card__badge">AWS ✓</span>
-  <span class="video-spotlight-card__duration">9:58</span>
+  <span class="video-spotlight-card__duration">9:57</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
@@ -1535,7 +1535,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <a href="https://www.youtube.com/watch?v=jiMTU8y0sJ8" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron">
   <img src="https://i.ytimg.com/vi/jiMTU8y0sJ8/hqdefault.jpg" alt="Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
   <span class="video-spotlight-card__badge">NVIDIA ✓</span>
-  <span class="video-spotlight-card__duration">49:09</span>
+  <span class="video-spotlight-card__duration">49:08</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
@@ -1551,7 +1551,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <a href="https://www.youtube.com/watch?v=q5T_ED1zvIQ" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="AWS re:Invent, Bits, Datadog Apps, OpenTelemetry, and more | This Month in Datadog">
   <img src="https://i.ytimg.com/vi/q5T_ED1zvIQ/hqdefault.jpg" alt="AWS re:Invent, Bits, Datadog Apps, OpenTelemetry, and more | This Month in Datadog" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
   <span class="video-spotlight-card__badge">DATADOG ✓</span>
-  <span class="video-spotlight-card__duration">6:22</span>
+  <span class="video-spotlight-card__duration">6:21</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
@@ -1567,7 +1567,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <a href="https://www.youtube.com/watch?v=CkHcZ-rwULw" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Inside the AI agents speeding up specialty insurance at Hiscox — and the A2A protocol behind them">
   <img src="https://i.ytimg.com/vi/CkHcZ-rwULw/hqdefault.jpg" alt="Inside the AI agents speeding up specialty insurance at Hiscox — and the A2A protocol behind them" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
   <span class="video-spotlight-card__badge">GOOGLE CLOUD ✓</span>
-  <span class="video-spotlight-card__duration">3:29</span>
+  <span class="video-spotlight-card__duration">3:28</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
@@ -1583,7 +1583,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <a href="https://www.youtube.com/watch?v=9KntbclXQDs" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="AI Robotics and Edge AI | How Azure and Intel Xeon Power Physical AI">
   <img src="https://i.ytimg.com/vi/9KntbclXQDs/hqdefault.jpg" alt="AI Robotics and Edge AI | How Azure and Intel Xeon Power Physical AI" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
   <span class="video-spotlight-card__badge">AZURE ✓</span>
-  <span class="video-spotlight-card__duration">10:16</span>
+  <span class="video-spotlight-card__duration">10:15</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
@@ -1599,7 +1599,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <a href="https://www.youtube.com/watch?v=TYL6oKhUDLY" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Human Review for AI Agents: Catch What LLM Judges Miss with Agent Observability">
   <img src="https://i.ytimg.com/vi/TYL6oKhUDLY/hqdefault.jpg" alt="Human Review for AI Agents: Catch What LLM Judges Miss with Agent Observability" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
   <span class="video-spotlight-card__badge">GRAFANA ✓</span>
-  <span class="video-spotlight-card__duration">4:46</span>
+  <span class="video-spotlight-card__duration">4:45</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
@@ -1634,7 +1634,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </label>
 </div>
 <div class="video-radar-group video-radar-group--es">
-<div class="video-radar-subhead">🇪🇸 Spanish Ecosystem Picks · 6 Picks (DevOps, K8s &amp; Agentic AI)</div>
+<div class="video-radar-subhead">🇪🇸 Spanish Ecosystem Picks · 9 Picks (DevOps, K8s &amp; Agentic AI)</div>
 <input type="checkbox" id="official-radar-es-expand-more" class="video-spotlight-toggle">
 <div class="video-spotlight-grid">
 <div class="video-spotlight-card">
@@ -1642,11 +1642,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <img src="https://i.ytimg.com/vi/jutth8sGD-I/hqdefault.jpg" alt="MCP, CLI, llms.txt y más: 7 conceptos que casi nadie está usando" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
   <span class="video-spotlight-card__badge">ES · FAZT CODE</span>
   <span class="video-spotlight-card__lang">ES</span>
-  <span class="video-spotlight-card__duration">17:46</span>
+  <span class="video-spotlight-card__duration">17:45</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Fazt Code · 2026-12-30 · 22.1k views</div>
+  <div class="video-spotlight-card__meta">Fazt Code · 2026-12-30 · 22.2k views</div>
   <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=jutth8sGD-I" target="_blank" rel="noopener noreferrer">MCP, CLI, llms.txt y más: 7 conceptos que casi nadie está usando</a></div>
   <p class="video-spotlight-card__summary">Si estás creando aplicaciones, ya no basta con el login, el panel y la base de datos: eso hoy lo hace cualquiera con una IA.</p>
   <div class="video-spotlight-card__actions">
@@ -1710,7 +1710,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <img src="https://i.ytimg.com/vi/MYMNTd8mv90/hqdefault.jpg" alt="Nix y Flakes: entornos reproducibles sin contenedores" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
   <span class="video-spotlight-card__badge">ES · RETURN(GIS)</span>
   <span class="video-spotlight-card__lang">ES</span>
-  <span class="video-spotlight-card__duration">15:39</span>
+  <span class="video-spotlight-card__duration">15:38</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
@@ -1739,9 +1739,60 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 </div>
+<div class="video-spotlight-card video-spotlight-card--extra">
+<a href="https://www.youtube.com/watch?v=lKXgcjdhUWY" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Hermes en mi servidor: mi configuración y mis usos reales">
+  <img src="https://i.ytimg.com/vi/lKXgcjdhUWY/hqdefault.jpg" alt="Hermes en mi servidor: mi configuración y mis usos reales" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">ES · CARLOS AZAUSTRE</span>
+  <span class="video-spotlight-card__lang">ES</span>
+  <span class="video-spotlight-card__duration">9:16</span>
+  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-spotlight-card__body">
+  <div class="video-spotlight-card__meta">Carlos Azaustre · 2026-11-04 · 2.5k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=lKXgcjdhUWY" target="_blank" rel="noopener noreferrer">Hermes en mi servidor: mi configuración y mis usos reales</a></div>
+  <p class="video-spotlight-card__summary">Te enseño cómo tengo configurado Hermes en Dharma, mi servidor doméstico, y cómo lo uso desde Telegram para desarrollar y depurar herramientas para casa.</p>
+  <div class="video-spotlight-card__actions">
+    <a href="https://www.youtube.com/watch?v=lKXgcjdhUWY" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+  </div>
+</div>
+</div>
+<div class="video-spotlight-card video-spotlight-card--extra">
+<a href="https://www.youtube.com/watch?v=rG69bWsIL10" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Adiós al código sin documentar: así uso Archify con mis agentes">
+  <img src="https://i.ytimg.com/vi/rG69bWsIL10/hqdefault.jpg" alt="Adiós al código sin documentar: así uso Archify con mis agentes" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">ES · RETURN(GIS)</span>
+  <span class="video-spotlight-card__lang">ES</span>
+  <span class="video-spotlight-card__duration">17:16</span>
+  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-spotlight-card__body">
+  <div class="video-spotlight-card__meta">return(GiS); · 2026-12-09 · 5.0k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=rG69bWsIL10" target="_blank" rel="noopener noreferrer">Adiós al código sin documentar: así uso Archify con mis agentes</a></div>
+  <p class="video-spotlight-card__summary">¡Hola developer 👋🏻! Esta semana toca combo: te enseño Archify, una herramienta open source con dos skills para tu agente que te pintan la arquitectura de…</p>
+  <div class="video-spotlight-card__actions">
+    <a href="https://www.youtube.com/watch?v=rG69bWsIL10" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+  </div>
+</div>
+</div>
+<div class="video-spotlight-card video-spotlight-card--extra">
+<a href="https://www.youtube.com/watch?v=3UPv1g7jLNk" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Agent Harness en 15 minutos">
+  <img src="https://i.ytimg.com/vi/3UPv1g7jLNk/hqdefault.jpg" alt="Agent Harness en 15 minutos" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">ES · CODELYTV</span>
+  <span class="video-spotlight-card__lang">ES</span>
+  <span class="video-spotlight-card__duration">16:08</span>
+  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-spotlight-card__body">
+  <div class="video-spotlight-card__meta">CodelyTV · 2026-11-24 · 24.8k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=3UPv1g7jLNk" target="_blank" rel="noopener noreferrer">Agent Harness en 15 minutos</a></div>
+  <p class="video-spotlight-card__summary">El Agent Harness es una de las piezas más importantes de nuestros agentes.</p>
+  <div class="video-spotlight-card__actions">
+    <a href="https://www.youtube.com/watch?v=3UPv1g7jLNk" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+  </div>
+</div>
+</div>
 </div>
 <label for="official-radar-es-expand-more" class="video-shorts-showmore video-spotlight-showmore">
-  <span class="video-shorts-showmore__more">▼ Show 3 more Spanish Picks (6 total)</span>
+  <span class="video-shorts-showmore__more">▼ Show 6 more Spanish Picks (9 total)</span>
   <span class="video-shorts-showmore__less">▲ Collapse Spanish Picks</span>
 </label>
 </div>
@@ -1751,7 +1802,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <span class="video-spotlight-note">🔄 Auto-refreshes monthly (30-day rolling window) from <code>data/official_radar_channels.yaml</code> · Strictly excludes <code>@nubenetes</code> · 0 iframes</span>
 </div>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Nubenetes Official Ecosystem Video Radar","numberOfItems":15,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VideoObject","name":"Mastering AI Inference: Beyond vLLM serve","description":"Quantization and speculative decoding are the two fastest wins you can get when deploying an large language models (LLMs), and in this session, Red Hat…","thumbnailUrl":["https://i.ytimg.com/vi/-Qmmi5t2E0A/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/-Qmmi5t2E0A","contentUrl":"https://www.youtube.com/watch?v=-Qmmi5t2E0A","uploadDate":"2026-12-16T00:00:00Z","duration":"PT37M41S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1879}}},{"@type":"ListItem","position":2,"item":{"@type":"VideoObject","name":"OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo","description":"OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…","thumbnailUrl":["https://i.ytimg.com/vi/nrBZwPj3Rr0/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/nrBZwPj3Rr0","contentUrl":"https://www.youtube.com/watch?v=nrBZwPj3Rr0","uploadDate":"2026-12-16T00:00:00Z","duration":"PT7M55S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":2674}}},{"@type":"ListItem","position":3,"item":{"@type":"VideoObject","name":"Beyond Agentic Reasoning with Calibrated Decisions | GenerAIly Speaking","description":"Decisions, decisions, decisions. In this clip from GenerAIly Speaking, Jay and Bharathi are joined by Michael Reinhold as he explains what Decision…","thumbnailUrl":["https://i.ytimg.com/vi/Kn3ngqw96ZM/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Kn3ngqw96ZM","contentUrl":"https://www.youtube.com/watch?v=Kn3ngqw96ZM","uploadDate":"2027-01-01T00:00:00Z","duration":"PT9M58S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":20358}}},{"@type":"ListItem","position":4,"item":{"@type":"VideoObject","name":"Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron","description":"Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for…","thumbnailUrl":["https://i.ytimg.com/vi/jiMTU8y0sJ8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/jiMTU8y0sJ8","contentUrl":"https://www.youtube.com/watch?v=jiMTU8y0sJ8","uploadDate":"2026-12-16T00:00:00Z","duration":"PT49M9S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":3254}}},{"@type":"ListItem","position":5,"item":{"@type":"VideoObject","name":"AWS re:Invent, Bits, Datadog Apps, OpenTelemetry, and more | This Month in Datadog","description":"In the final This Month in Datadog episode of 2026, we take a closer look at Datadog announcements from AWS re:Invent.","thumbnailUrl":["https://i.ytimg.com/vi/q5T_ED1zvIQ/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/q5T_ED1zvIQ","contentUrl":"https://www.youtube.com/watch?v=q5T_ED1zvIQ","uploadDate":"2026-12-21T00:00:00Z","duration":"PT6M22S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":508}}},{"@type":"ListItem","position":6,"item":{"@type":"VideoObject","name":"Inside the AI agents speeding up specialty insurance at Hiscox — and the A2A protocol behind them","description":"*Challenge:* Historically, London insurance brokers and carriers relied on fragmented, manual workflows to evaluate high-value specialty risks and…","thumbnailUrl":["https://i.ytimg.com/vi/CkHcZ-rwULw/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/CkHcZ-rwULw","contentUrl":"https://www.youtube.com/watch?v=CkHcZ-rwULw","uploadDate":"2026-12-16T00:00:00Z","duration":"PT3M29S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1676}}},{"@type":"ListItem","position":7,"item":{"@type":"VideoObject","name":"AI Robotics and Edge AI | How Azure and Intel Xeon Power Physical AI","description":"Discover how Microsoft Azure and Intel Xeon processors can run the AI behind a robot arm that follows plain-language commands.","thumbnailUrl":["https://i.ytimg.com/vi/9KntbclXQDs/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/9KntbclXQDs","contentUrl":"https://www.youtube.com/watch?v=9KntbclXQDs","uploadDate":"2026-12-10T00:00:00Z","duration":"PT10M16S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1083}}},{"@type":"ListItem","position":8,"item":{"@type":"VideoObject","name":"Human Review for AI Agents: Catch What LLM Judges Miss with Agent Observability","description":"Learn how the human review feature in Agent Observability in Grafana Cloud lets domain experts check real agent conversations next to LLM judge scores…","thumbnailUrl":["https://i.ytimg.com/vi/TYL6oKhUDLY/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/TYL6oKhUDLY","contentUrl":"https://www.youtube.com/watch?v=TYL6oKhUDLY","uploadDate":"2026-12-09T00:00:00Z","duration":"PT4M46S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":817}}},{"@type":"ListItem","position":9,"item":{"@type":"VideoObject","name":"Agentic work is moving to the cloud | GitHub Copilot Day","description":"Keep building while GitHub Copilot handles development tasks outside your local environment.","thumbnailUrl":["https://i.ytimg.com/vi/88iUjrr3LQo/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/88iUjrr3LQo","contentUrl":"https://www.youtube.com/watch?v=88iUjrr3LQo","uploadDate":"2026-12-27T00:00:00Z","duration":"PT10M28S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":6986}}},{"@type":"ListItem","position":10,"item":{"@type":"VideoObject","name":"MCP, CLI, llms.txt y más: 7 conceptos que casi nadie está usando","description":"Si estás creando aplicaciones, ya no basta con el login, el panel y la base de datos: eso hoy lo hace cualquiera con una IA.","thumbnailUrl":["https://i.ytimg.com/vi/jutth8sGD-I/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/jutth8sGD-I","contentUrl":"https://www.youtube.com/watch?v=jutth8sGD-I","uploadDate":"2026-12-30T00:00:00Z","duration":"PT17M46S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":22130}}},{"@type":"ListItem","position":11,"item":{"@type":"VideoObject","name":"Qué es el context rot y la ingeniería de contexto en agentes","description":"Qué es el context rot, cómo funciona la ingeniería de contexto en agentes y por qué delegar en subagentes aunque tu agente tenga un millón de tokens de…","thumbnailUrl":["https://i.ytimg.com/vi/dQZQOSHqdCc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/dQZQOSHqdCc","contentUrl":"https://www.youtube.com/watch?v=dQZQOSHqdCc","uploadDate":"2026-12-19T00:00:00Z","duration":"PT12M2S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":14650}}},{"@type":"ListItem","position":12,"item":{"@type":"VideoObject","name":"Estas son las mejores skills y MCP que existen ahora","description":"Skills y servidores MCP que SÍ vale la pena instalar (y por qué menos es más) Seguro ya instalaste un montón de skills y servidores MCP, y aun así tu…","thumbnailUrl":["https://i.ytimg.com/vi/sQRZcQ493Dc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/sQRZcQ493Dc","contentUrl":"https://www.youtube.com/watch?v=sQRZcQ493Dc","uploadDate":"2026-12-31T00:00:00Z","duration":"PT14M32S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":21617}}},{"@type":"ListItem","position":13,"item":{"@type":"VideoObject","name":"n8n Cloud te limita. Tu propio servidor NO 🚀","description":"En este video aprenderás ✔ Administrar tu instancia de n8n desde el servidor ✔ Conectar tu propio dominio y gestionar el DNS ✔ Configurar HTTPS para tu…","thumbnailUrl":["https://i.ytimg.com/vi/TnEy2v-HanE/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/TnEy2v-HanE","contentUrl":"https://www.youtube.com/watch?v=TnEy2v-HanE","uploadDate":"2026-12-06T00:00:00Z","duration":"PT41M7S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":144849}}},{"@type":"ListItem","position":14,"item":{"@type":"VideoObject","name":"Nix y Flakes: entornos reproducibles sin contenedores","description":"¡Hola developer 👋🏻! En este vídeo te enseño Nix, un gestor de paquetes que funciona en Mac y Linux (gratis y open source), y sobre todo sus Flakes: un…","thumbnailUrl":["https://i.ytimg.com/vi/MYMNTd8mv90/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/MYMNTd8mv90","contentUrl":"https://www.youtube.com/watch?v=MYMNTd8mv90","uploadDate":"2026-12-02T00:00:00Z","duration":"PT15M39S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":3318}}},{"@type":"ListItem","position":15,"item":{"@type":"VideoObject","name":"Cómo crear un producto usando una Software Factory: Yarrtube #laFunción 11x03","description":"Estamos con Sergi en directo analizando cómo usa su Software Factory para crear Yarrtube.","thumbnailUrl":["https://i.ytimg.com/vi/Z3QJjVkY13s/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Z3QJjVkY13s","contentUrl":"https://www.youtube.com/watch?v=Z3QJjVkY13s","uploadDate":"2026-12-16T00:00:00Z","duration":"PT1H5M33S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":14266}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Nubenetes Official Ecosystem Video Radar","numberOfItems":18,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VideoObject","name":"OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo","description":"OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…","thumbnailUrl":["https://i.ytimg.com/vi/nrBZwPj3Rr0/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/nrBZwPj3Rr0","contentUrl":"https://www.youtube.com/watch?v=nrBZwPj3Rr0","uploadDate":"2026-12-16T00:00:00Z","duration":"PT7M54S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":2674}}},{"@type":"ListItem","position":2,"item":{"@type":"VideoObject","name":"Mastering AI Inference: Beyond vLLM serve","description":"Quantization and speculative decoding are the two fastest wins you can get when deploying an large language models (LLMs), and in this session, Red Hat…","thumbnailUrl":["https://i.ytimg.com/vi/-Qmmi5t2E0A/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/-Qmmi5t2E0A","contentUrl":"https://www.youtube.com/watch?v=-Qmmi5t2E0A","uploadDate":"2026-12-16T00:00:00Z","duration":"PT37M41S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1879}}},{"@type":"ListItem","position":3,"item":{"@type":"VideoObject","name":"Beyond Agentic Reasoning with Calibrated Decisions | GenerAIly Speaking","description":"Decisions, decisions, decisions. In this clip from GenerAIly Speaking, Jay and Bharathi are joined by Michael Reinhold as he explains what Decision…","thumbnailUrl":["https://i.ytimg.com/vi/Kn3ngqw96ZM/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Kn3ngqw96ZM","contentUrl":"https://www.youtube.com/watch?v=Kn3ngqw96ZM","uploadDate":"2027-01-01T00:00:00Z","duration":"PT9M57S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":20358}}},{"@type":"ListItem","position":4,"item":{"@type":"VideoObject","name":"Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron","description":"Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for…","thumbnailUrl":["https://i.ytimg.com/vi/jiMTU8y0sJ8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/jiMTU8y0sJ8","contentUrl":"https://www.youtube.com/watch?v=jiMTU8y0sJ8","uploadDate":"2026-12-16T00:00:00Z","duration":"PT49M8S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":3254}}},{"@type":"ListItem","position":5,"item":{"@type":"VideoObject","name":"AWS re:Invent, Bits, Datadog Apps, OpenTelemetry, and more | This Month in Datadog","description":"In the final This Month in Datadog episode of 2026, we take a closer look at Datadog announcements from AWS re:Invent.","thumbnailUrl":["https://i.ytimg.com/vi/q5T_ED1zvIQ/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/q5T_ED1zvIQ","contentUrl":"https://www.youtube.com/watch?v=q5T_ED1zvIQ","uploadDate":"2026-12-21T00:00:00Z","duration":"PT6M21S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":508}}},{"@type":"ListItem","position":6,"item":{"@type":"VideoObject","name":"Inside the AI agents speeding up specialty insurance at Hiscox — and the A2A protocol behind them","description":"*Challenge:* Historically, London insurance brokers and carriers relied on fragmented, manual workflows to evaluate high-value specialty risks and…","thumbnailUrl":["https://i.ytimg.com/vi/CkHcZ-rwULw/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/CkHcZ-rwULw","contentUrl":"https://www.youtube.com/watch?v=CkHcZ-rwULw","uploadDate":"2026-12-16T00:00:00Z","duration":"PT3M28S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1675}}},{"@type":"ListItem","position":7,"item":{"@type":"VideoObject","name":"AI Robotics and Edge AI | How Azure and Intel Xeon Power Physical AI","description":"Discover how Microsoft Azure and Intel Xeon processors can run the AI behind a robot arm that follows plain-language commands.","thumbnailUrl":["https://i.ytimg.com/vi/9KntbclXQDs/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/9KntbclXQDs","contentUrl":"https://www.youtube.com/watch?v=9KntbclXQDs","uploadDate":"2026-12-10T00:00:00Z","duration":"PT10M15S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1083}}},{"@type":"ListItem","position":8,"item":{"@type":"VideoObject","name":"Human Review for AI Agents: Catch What LLM Judges Miss with Agent Observability","description":"Learn how the human review feature in Agent Observability in Grafana Cloud lets domain experts check real agent conversations next to LLM judge scores…","thumbnailUrl":["https://i.ytimg.com/vi/TYL6oKhUDLY/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/TYL6oKhUDLY","contentUrl":"https://www.youtube.com/watch?v=TYL6oKhUDLY","uploadDate":"2026-12-09T00:00:00Z","duration":"PT4M45S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":817}}},{"@type":"ListItem","position":9,"item":{"@type":"VideoObject","name":"Agentic work is moving to the cloud | GitHub Copilot Day","description":"Keep building while GitHub Copilot handles development tasks outside your local environment.","thumbnailUrl":["https://i.ytimg.com/vi/88iUjrr3LQo/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/88iUjrr3LQo","contentUrl":"https://www.youtube.com/watch?v=88iUjrr3LQo","uploadDate":"2026-12-27T00:00:00Z","duration":"PT10M28S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":6988}}},{"@type":"ListItem","position":10,"item":{"@type":"VideoObject","name":"MCP, CLI, llms.txt y más: 7 conceptos que casi nadie está usando","description":"Si estás creando aplicaciones, ya no basta con el login, el panel y la base de datos: eso hoy lo hace cualquiera con una IA.","thumbnailUrl":["https://i.ytimg.com/vi/jutth8sGD-I/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/jutth8sGD-I","contentUrl":"https://www.youtube.com/watch?v=jutth8sGD-I","uploadDate":"2026-12-30T00:00:00Z","duration":"PT17M45S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":22179}}},{"@type":"ListItem","position":11,"item":{"@type":"VideoObject","name":"Qué es el context rot y la ingeniería de contexto en agentes","description":"Qué es el context rot, cómo funciona la ingeniería de contexto en agentes y por qué delegar en subagentes aunque tu agente tenga un millón de tokens de…","thumbnailUrl":["https://i.ytimg.com/vi/dQZQOSHqdCc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/dQZQOSHqdCc","contentUrl":"https://www.youtube.com/watch?v=dQZQOSHqdCc","uploadDate":"2026-12-19T00:00:00Z","duration":"PT12M2S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":14650}}},{"@type":"ListItem","position":12,"item":{"@type":"VideoObject","name":"Estas son las mejores skills y MCP que existen ahora","description":"Skills y servidores MCP que SÍ vale la pena instalar (y por qué menos es más) Seguro ya instalaste un montón de skills y servidores MCP, y aun así tu…","thumbnailUrl":["https://i.ytimg.com/vi/sQRZcQ493Dc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/sQRZcQ493Dc","contentUrl":"https://www.youtube.com/watch?v=sQRZcQ493Dc","uploadDate":"2026-12-31T00:00:00Z","duration":"PT14M32S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":21617}}},{"@type":"ListItem","position":13,"item":{"@type":"VideoObject","name":"n8n Cloud te limita. Tu propio servidor NO 🚀","description":"En este video aprenderás ✔ Administrar tu instancia de n8n desde el servidor ✔ Conectar tu propio dominio y gestionar el DNS ✔ Configurar HTTPS para tu…","thumbnailUrl":["https://i.ytimg.com/vi/TnEy2v-HanE/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/TnEy2v-HanE","contentUrl":"https://www.youtube.com/watch?v=TnEy2v-HanE","uploadDate":"2026-12-06T00:00:00Z","duration":"PT41M7S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":144857}}},{"@type":"ListItem","position":14,"item":{"@type":"VideoObject","name":"Nix y Flakes: entornos reproducibles sin contenedores","description":"¡Hola developer 👋🏻! En este vídeo te enseño Nix, un gestor de paquetes que funciona en Mac y Linux (gratis y open source), y sobre todo sus Flakes: un…","thumbnailUrl":["https://i.ytimg.com/vi/MYMNTd8mv90/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/MYMNTd8mv90","contentUrl":"https://www.youtube.com/watch?v=MYMNTd8mv90","uploadDate":"2026-12-02T00:00:00Z","duration":"PT15M38S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":3318}}},{"@type":"ListItem","position":15,"item":{"@type":"VideoObject","name":"Cómo crear un producto usando una Software Factory: Yarrtube #laFunción 11x03","description":"Estamos con Sergi en directo analizando cómo usa su Software Factory para crear Yarrtube.","thumbnailUrl":["https://i.ytimg.com/vi/Z3QJjVkY13s/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Z3QJjVkY13s","contentUrl":"https://www.youtube.com/watch?v=Z3QJjVkY13s","uploadDate":"2026-12-16T00:00:00Z","duration":"PT1H5M33S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":14266}}},{"@type":"ListItem","position":16,"item":{"@type":"VideoObject","name":"Hermes en mi servidor: mi configuración y mis usos reales","description":"Te enseño cómo tengo configurado Hermes en Dharma, mi servidor doméstico, y cómo lo uso desde Telegram para desarrollar y depurar herramientas para casa.","thumbnailUrl":["https://i.ytimg.com/vi/lKXgcjdhUWY/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/lKXgcjdhUWY","contentUrl":"https://www.youtube.com/watch?v=lKXgcjdhUWY","uploadDate":"2026-11-04T00:00:00Z","duration":"PT9M16S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":2480}}},{"@type":"ListItem","position":17,"item":{"@type":"VideoObject","name":"Adiós al código sin documentar: así uso Archify con mis agentes","description":"¡Hola developer 👋🏻! Esta semana toca combo: te enseño Archify, una herramienta open source con dos skills para tu agente que te pintan la arquitectura de…","thumbnailUrl":["https://i.ytimg.com/vi/rG69bWsIL10/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/rG69bWsIL10","contentUrl":"https://www.youtube.com/watch?v=rG69bWsIL10","uploadDate":"2026-12-09T00:00:00Z","duration":"PT17M16S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":4966}}},{"@type":"ListItem","position":18,"item":{"@type":"VideoObject","name":"Agent Harness en 15 minutos","description":"El Agent Harness es una de las piezas más importantes de nuestros agentes.","thumbnailUrl":["https://i.ytimg.com/vi/3UPv1g7jLNk/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/3UPv1g7jLNk","contentUrl":"https://www.youtube.com/watch?v=3UPv1g7jLNk","uploadDate":"2026-11-24T00:00:00Z","duration":"PT16M8S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":24821}}}]}</script>
 
 <!-- OFFICIAL_RADAR_END -->
 

@@ -128,6 +128,42 @@ class TestOfficialVideoRadar(unittest.TestCase):
         self.assertNotIn("old00000007", [v["video_id"] for v in grouped["en"]])
         self.assertTrue(all(v["expires_at"] == "2027-01-22" for v in grouped["en"] + grouped["es"]))
 
+    def test_progressive_fallback_fills_shortfall_during_holiday_lull(self):
+        cfg, _ = load_radar_config(OFFICIAL_RADAR_CHANNELS_PATH)
+        ref = date(2027, 1, 1)
+        cands = [
+            # 6 distinct ES vendors inside the primary 30d window
+            _cand("es_fazt_001", "UCf", "fazt", "MCP, CLI, llms.txt para agentes", "2026-12-30", 22000, lang="es"),
+            _cand("es_gent_001", "UCg", "gentleman", "Qué es el context rot en agentes", "2026-12-19", 14600, lang="es"),
+            _cand("es_hola_001", "UCh", "holamundo", "Las mejores skills y MCP ahora", "2026-12-31", 21600, lang="es"),
+            _cand("es_prgx_001", "UCp", "programadorx", "n8n Cloud vs tu propio servidor", "2026-12-06", 144000, lang="es"),
+            _cand("es_rtng_001", "UCr", "returngis", "Nix y Flakes: entornos reproducibles sin contenedores", "2026-12-02", 3300, lang="es"),
+            _cand("es_cdly_001", "UCc", "codelytv", "Cómo crear un producto usando una Software Factory", "2026-12-16", 14200, lang="es"),
+            # 7th distinct ES vendor at 58d (within extended 90d fallback window)
+            _cand("es_azau_001", "UCa", "azaustre", "Hermes en mi servidor: configuración real", "2026-11-04", 2500, lang="es"),
+            # Two extra <=45d videos from existing ES vendors (23d and 38d)
+            _cand("es_rtng_002", "UCr", "returngis", "Adiós al código sin documentar: Archify con agentes", "2026-12-09", 4900, lang="es"),
+            _cand("es_cdly_002", "UCc", "codelytv", "Agent Harness en 15 minutos", "2026-11-24", 24800, lang="es"),
+            # One extra 56d video from an existing ES vendor (should lose to the two <=45d second picks)
+            _cand("es_hola_002", "UCh", "holamundo", "Así desarrollo aplicaciones con agentes de IA", "2026-11-06", 146000, lang="es"),
+            # Stale video at 110d (>90d) must stay excluded
+            _cand("es_old_0001", "UCo", "stale_es", "Agentes de IA en Kubernetes en producción", "2026-09-13", 500000, lang="es"),
+        ]
+        grouped = select_monthly_radar(cands, cfg, reference_date=ref)
+        es = grouped["es"]
+        es_ids = [v["video_id"] for v in es]
+        self.assertEqual(len(es), 9)
+        self.assertEqual(len({v["vendor_group"] for v in es}), 7)
+        self.assertIn("es_azau_001", es_ids)
+        self.assertIn("es_rtng_002", es_ids)
+        self.assertIn("es_cdly_002", es_ids)
+        self.assertNotIn("es_hola_002", es_ids)
+        self.assertNotIn("es_old_0001", es_ids)
+        counts: dict[str, int] = {}
+        for v in es:
+            counts[v["vendor_group"]] = counts.get(v["vendor_group"], 0) + 1
+        self.assertTrue(all(c <= 2 for c in counts.values()))
+
     def test_clean_video_summary_strips_links_sponsors_and_cta_boilerplate(self):
         raw_google = (
             "Google Antigravity → https://g.dev/ai/antigravity-gcs\n"

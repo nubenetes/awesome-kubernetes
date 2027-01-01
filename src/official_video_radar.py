@@ -130,7 +130,9 @@ def load_radar_config(channels_path: str = OFFICIAL_RADAR_CHANNELS_PATH) -> tupl
     cfg.setdefault("visible_per_language", 3)
     cfg.setdefault("window_days", 30)
     cfg.setdefault("fallback_window_days", 45)
+    cfg.setdefault("extended_fallback_window_days", 90)
     cfg.setdefault("max_per_vendor_group", 1)
+    cfg.setdefault("fallback_max_per_vendor_group", 2)
     cfg.setdefault("min_duration_seconds", 180)
     cfg.setdefault("default_min_views_en", 500)
     cfg.setdefault("default_min_views_es", 2000)
@@ -365,7 +367,9 @@ def select_monthly_radar(
     es_total = int(config.get("es_total", 9))
     window_days = int(config.get("window_days", 30))
     fallback_window_days = int(config.get("fallback_window_days", 45))
+    extended_fallback_days = max(int(config.get("extended_fallback_window_days", 90)), fallback_window_days)
     max_per_vendor = int(config.get("max_per_vendor_group", 1))
+    fallback_max_per_vendor = max(int(config.get("fallback_max_per_vendor_group", 2)), max_per_vendor)
     min_dur = int(config.get("min_duration_seconds", 180))
     min_views_en = int(config.get("default_min_views_en", 500))
     min_views_es = int(config.get("default_min_views_es", 2000))
@@ -440,6 +444,7 @@ def select_monthly_radar(
         picked: list[dict[str, Any]],
         picked_vids: set[str],
         vendor_counts: dict[str, int],
+        vendor_cap: int,
     ) -> None:
         for c in items:
             if len(picked) >= target:
@@ -447,7 +452,7 @@ def select_monthly_radar(
             if c["language"] != lang or c["video_id"] in picked_vids:
                 continue
             vg = str(c.get("vendor_group") or c.get("channel_id")).lower()
-            if vendor_counts.get(vg, 0) >= max_per_vendor:
+            if vendor_counts.get(vg, 0) >= vendor_cap:
                 continue
             picked.append(c)
             picked_vids.add(c["video_id"])
@@ -461,15 +466,45 @@ def select_monthly_radar(
     en_vendors: dict[str, int] = {}
     es_vendors: dict[str, int] = {}
 
-    _fill_lang(pool, "en", en_total, en_picked, en_vids, en_vendors)
-    _fill_lang(pool, "es", es_total, es_picked, es_vids, es_vendors)
+    # Pass 1: primary rolling window (30d), strict 1/vendor cap
+    _fill_lang(pool, "en", en_total, en_picked, en_vids, en_vendors, max_per_vendor)
+    _fill_lang(pool, "es", es_total, es_picked, es_vids, es_vendors, max_per_vendor)
 
+    fallback_pool: list[dict[str, Any]] | None = None
+    extended_pool: list[dict[str, Any]] | None = None
+
+    # Pass 2: fallback window (45d), strict 1/vendor cap
     if (len(en_picked) < en_total or len(es_picked) < es_total) and fallback_window_days > window_days:
         fallback_pool = _eligible(fallback_window_days)
         if len(en_picked) < en_total:
-            _fill_lang(fallback_pool, "en", en_total, en_picked, en_vids, en_vendors)
+            _fill_lang(fallback_pool, "en", en_total, en_picked, en_vids, en_vendors, max_per_vendor)
         if len(es_picked) < es_total:
-            _fill_lang(fallback_pool, "es", es_total, es_picked, es_vids, es_vendors)
+            _fill_lang(fallback_pool, "es", es_total, es_picked, es_vids, es_vendors, max_per_vendor)
+
+    # Pass 3: extended window (90d), still strict 1/vendor cap to maximize channel diversity
+    if (len(en_picked) < en_total or len(es_picked) < es_total) and extended_fallback_days > fallback_window_days:
+        extended_pool = _eligible(extended_fallback_days)
+        if len(en_picked) < en_total:
+            _fill_lang(extended_pool, "en", en_total, en_picked, en_vids, en_vendors, max_per_vendor)
+        if len(es_picked) < es_total:
+            _fill_lang(extended_pool, "es", es_total, es_picked, es_vids, es_vendors, max_per_vendor)
+
+    # Pass 4: relaxed vendor cap (2/vendor), fresh-first (45d pool before 90d pool)
+    if (len(en_picked) < en_total or len(es_picked) < es_total) and fallback_max_per_vendor > max_per_vendor:
+        if fallback_pool is None:
+            fallback_pool = _eligible(fallback_window_days)
+        if len(en_picked) < en_total:
+            _fill_lang(fallback_pool, "en", en_total, en_picked, en_vids, en_vendors, fallback_max_per_vendor)
+        if len(es_picked) < es_total:
+            _fill_lang(fallback_pool, "es", es_total, es_picked, es_vids, es_vendors, fallback_max_per_vendor)
+
+        if (len(en_picked) < en_total or len(es_picked) < es_total) and extended_fallback_days > fallback_window_days:
+            if extended_pool is None:
+                extended_pool = _eligible(extended_fallback_days)
+            if len(en_picked) < en_total:
+                _fill_lang(extended_pool, "en", en_total, en_picked, en_vids, en_vendors, fallback_max_per_vendor)
+            if len(es_picked) < es_total:
+                _fill_lang(extended_pool, "es", es_total, es_picked, es_vids, es_vendors, fallback_max_per_vendor)
 
     return {"en": en_picked[:en_total], "es": es_picked[:es_total]}
 
@@ -529,6 +564,67 @@ async def _fetch_channel_atom(
                     "min_views": channel.get("min_views"),
                 })
         except Exception:
+            return items
+    return items
+
+
+async def _fetch_channel_uploads_playlist(
+    client: httpx.AsyncClient,
+    sem: asyncio.Semaphore,
+    channel: dict[str, Any],
+    api_key: str,
+    max_results: int = 30,
+) -> list[dict[str, Any]]:
+    cid = str(channel["channel_id"]).strip()
+    if not api_key or not cid.startswith("UC"):
+        return []
+    playlist_id = f"UU{cid[2:]}"
+    items: list[dict[str, Any]] = []
+    async with sem:
+        try:
+            resp = await client.get(
+                "https://www.googleapis.com/youtube/v3/playlistItems",
+                params={
+                    "part": "snippet,contentDetails",
+                    "playlistId": playlist_id,
+                    "maxResults": max_results,
+                    "key": api_key,
+                },
+            )
+            if resp.status_code != 200:
+                return items
+            data = resp.json()
+            for entry in data.get("items") or []:
+                cd = entry.get("contentDetails") or {}
+                sn = entry.get("snippet") or {}
+                res_id = sn.get("resourceId") or {}
+                vid = str(cd.get("videoId") or res_id.get("videoId") or "").strip()
+                if not vid:
+                    continue
+                pub_raw = str(cd.get("videoPublishedAt") or sn.get("publishedAt") or "").strip()
+                items.append({
+                    "video_id": vid,
+                    "url": f"https://www.youtube.com/watch?v={vid}",
+                    "title": str(sn.get("title") or "").strip(),
+                    "description": str(sn.get("description") or "").strip(),
+                    "published_at": pub_raw[:10],
+                    "views": 0,
+                    "likes": 0,
+                    "comments": 0,
+                    "duration_sec": 0,
+                    "live_broadcast_content": "",
+                    "channel_id": cid,
+                    "channel_handle": str(channel.get("handle") or ""),
+                    "channel_name": str(channel.get("name") or sn.get("channelTitle") or ""),
+                    "badge": str(channel.get("badge") or channel.get("name") or ""),
+                    "vendor_group": str(channel.get("vendor_group") or cid),
+                    "language": str(channel.get("language") or "en"),
+                    "tier": str(channel.get("tier") or "official_vendor"),
+                    "min_views": channel.get("min_views"),
+                })
+        except Exception as e:
+            from src.logger import log_event
+            log_event(f"[WARN] official_video_radar playlistItems failed for {cid}: {str(e)[:100]}")
             return items
     return items
 
@@ -648,14 +744,75 @@ async def _discover_and_refresh_async(
     # Full monthly refresh (or auto-rotate on expiration).
     sem = asyncio.Semaphore(8)
     pinned_ids = load_pinned_video_ids()
+    excluded_ids = set(cfg.get("excluded_channel_ids") or [])
+    ch_map = {str(c["channel_id"]).strip(): c for c in channels}
     async with httpx.AsyncClient(
         headers=_HTTP_HEADERS, cookies=_HTTP_COOKIES, follow_redirects=True, timeout=15.0
     ) as client:
         batches = await asyncio.gather(*(_fetch_channel_atom(client, sem, ch) for ch in channels))
-        raw_candidates = [it for batch in batches for it in batch]
+        raw_candidates: list[dict[str, Any]] = []
+        seen_raw_vids: set[str] = set()
+        for batch in batches:
+            for it in batch:
+                vid = str(it.get("video_id") or "").strip()
+                if vid and vid not in seen_raw_vids:
+                    raw_candidates.append(it)
+                    seen_raw_vids.add(vid)
 
-        excluded_ids = set(cfg.get("excluded_channel_ids") or [])
-        max_age = int(cfg.get("fallback_window_days", 45))
+        # Supplement Atom feeds (capped at 15 latest items) with YouTube Data API v3 uploads playlist.
+        if api_key:
+            pl_batches = await asyncio.gather(
+                *(_fetch_channel_uploads_playlist(client, sem, ch, api_key, max_results=30) for ch in channels)
+            )
+            for batch in pl_batches:
+                for it in batch:
+                    vid = str(it.get("video_id") or "").strip()
+                    if vid and vid not in seen_raw_vids:
+                        raw_candidates.append(it)
+                        seen_raw_vids.add(vid)
+
+        # Carry forward still-valid candidates from the prior snapshot when pushed off the 15-item Atom feed.
+        if os.path.exists(snapshot_path):
+            try:
+                with open(snapshot_path, "r", encoding="utf-8") as f:
+                    prev_snap = yaml.safe_load(f) or {}
+                for prev in list(prev_snap.get("english_videos") or []) + list(prev_snap.get("spanish_videos") or []):
+                    if not isinstance(prev, dict):
+                        continue
+                    vid = str(prev.get("video_id") or "").strip()
+                    cid = str(prev.get("channel_id") or "").strip()
+                    if not vid or vid in seen_raw_vids or vid in pinned_ids:
+                        continue
+                    if not cid or cid in excluded_ids or cid not in ch_map:
+                        continue
+                    ch = ch_map[cid]
+                    raw_candidates.append({
+                        "video_id": vid,
+                        "url": str(prev.get("url") or f"https://www.youtube.com/watch?v={vid}").strip(),
+                        "title": str(prev.get("title") or "").strip(),
+                        "description": str(prev.get("summary") or "").strip(),
+                        "summary": str(prev.get("summary") or "").strip(),
+                        "published_at": str(prev.get("published_at") or "")[:10],
+                        "views": int(prev.get("views") or 0),
+                        "likes": int(prev.get("likes") or 0),
+                        "comments": int(prev.get("comments") or 0),
+                        "duration_sec": int(prev.get("duration_sec") or 0),
+                        "live_broadcast_content": "",
+                        "channel_id": cid,
+                        "channel_handle": str(ch.get("handle") or prev.get("channel_handle") or ""),
+                        "channel_name": str(ch.get("name") or prev.get("channel_name") or ""),
+                        "badge": str(ch.get("badge") or ch.get("name") or prev.get("badge") or ""),
+                        "vendor_group": str(ch.get("vendor_group") or cid),
+                        "language": str(ch.get("language") or prev.get("language") or "en"),
+                        "tier": str(ch.get("tier") or "official_vendor"),
+                        "min_views": ch.get("min_views"),
+                    })
+                    seen_raw_vids.add(vid)
+            except Exception as e:
+                from src.logger import log_event
+                log_event(f"[WARN] official_video_radar prior snapshot seed failed: {str(e)[:100]}")
+
+        max_age = max(int(cfg.get("extended_fallback_window_days", 90)), int(cfg.get("fallback_window_days", 45)))
         shortlist: list[dict[str, Any]] = []
         for it in raw_candidates:
             if it["channel_id"] in excluded_ids or it["video_id"] in pinned_ids:
@@ -673,9 +830,22 @@ async def _discover_and_refresh_async(
         if api_key:
             await _enrich_with_youtube_api(client, shortlist, api_key)
         else:
-            shortlist.sort(key=lambda x: (-int(x.get("views") or 0), x["published_at"]))
+            en_short = sorted(
+                (it for it in shortlist if str(it.get("language") or "en").lower() != "es"),
+                key=lambda x: (-int(x.get("views") or 0), x["published_at"]),
+            )[:60]
+            es_short = sorted(
+                (it for it in shortlist if str(it.get("language") or "en").lower() == "es"),
+                key=lambda x: (-int(x.get("views") or 0), x["published_at"]),
+            )[:40]
+            dur_targets: list[dict[str, Any]] = []
+            seen_dur_vids: set[str] = set()
+            for it in en_short + es_short:
+                if it["video_id"] not in seen_dur_vids:
+                    dur_targets.append(it)
+                    seen_dur_vids.add(it["video_id"])
             dur_sem = asyncio.Semaphore(8)
-            await asyncio.gather(*(_fetch_watch_duration_fallback(client, dur_sem, it) for it in shortlist[:60]))
+            await asyncio.gather(*(_fetch_watch_duration_fallback(client, dur_sem, it) for it in dur_targets))
 
     grouped = select_monthly_radar(shortlist, cfg, reference_date=ref_date, excluded_video_ids=pinned_ids)
 
