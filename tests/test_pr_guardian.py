@@ -2541,6 +2541,65 @@ class TestPRGuardianGates(unittest.TestCase):
         self.assertIn("NUBENETES_POLICY_BLOCK", agents_txt)
         self.assertIn("NUB-SEC-03", agents_txt)
 
+    def test_shared_ssrf_client_hook_and_paywall_guard(self):
+        from src.pr_guardian import (
+            _build_ssrf_safe_async_client,
+            check_external_commercial_paywall,
+        )
+
+        # 1. Shared SSRF client enforces DNS/IP guard inside verify_url_and_extract_ground_truth
+        async def run_ssrf():
+            async with _build_ssrf_safe_async_client(timeout=5.0) as client:
+                self.assertTrue(getattr(client, "_nubenetes_ssrf_guarded", False))
+                with patch(
+                    "src.pr_guardian.socket.getaddrinfo",
+                    return_value=[(2, 1, 6, "", ("169.254.169.254", 0))],
+                ):
+                    ok, msg, _ = await verify_url_and_extract_ground_truth(
+                        "https://metadata-bounce.example/latest",
+                        http_client=client,
+                    )
+                    self.assertFalse(ok)
+                    self.assertIn("ssrf", msg.lower())
+
+        asyncio.run(run_ssrf())
+
+        # 2. Commercial/paywall self-admission detector (NUB-SEC-08)
+        paywall_samples = [
+            ("Depot Registry", "https://depot.example/docs", "Hosted private registry (commercial) for OCI images."),
+            ("K8s Deep Dive", "https://course.example/k8s", "Chapter 1 is free; the rest needs a membership."),
+            ("CKA Drilling", "https://cka.example/labs", "The first lab is free; the other labs and the mock exams are paid."),
+            ("Zipline", "https://runners.example/", "Billed by the millisecond at $0.001 per vCPU-minute."),
+        ]
+        for title, url, desc in paywall_samples:
+            ok, reasons = check_external_commercial_paywall([{"title": title, "url": url, "description": desc}])
+            self.assertFalse(ok, f"Expected paywall detection on: {desc}")
+            self.assertTrue(reasons)
+
+        # Exempt OSS GitHub repo and free/open web docs must NOT be flagged
+        self.assertTrue(
+            check_external_commercial_paywall(
+                [
+                    {
+                        "title": "OSS Repo",
+                        "url": "https://github.com/org/repo",
+                        "description": "Compare with hosted (commercial) offerings.",
+                    },
+                    {
+                        "title": "Open Guide",
+                        "url": "https://open-guide.example/k8s",
+                        "description": "Open-source Kubernetes admission control best practices.",
+                    },
+                ]
+            )[0]
+        )
+
+        # Confirm Mandate 63 & AGENTS.md include NUB-SEC-08
+        with open("GEMINI.md", "r", encoding="utf-8") as f:
+            self.assertIn("NUB-SEC-08", f.read())
+        with open("AGENTS.md", "r", encoding="utf-8") as f:
+            self.assertIn("NUB-SEC-08", f.read())
+
 
 if __name__ == "__main__":
     unittest.main()

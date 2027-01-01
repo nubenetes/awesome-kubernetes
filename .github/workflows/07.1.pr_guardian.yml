@@ -33,7 +33,6 @@ permissions:
   contents: write
   pull-requests: write
   issues: write
-  models: read
 
 # Serialize PR Gatekeeper merge operations so concurrent PR merges never race on master.
 concurrency:
