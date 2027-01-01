@@ -186,6 +186,15 @@
 ## Kubernetes DNS
 
 ## Kubernetes Services and Load Balancing
+
+> **Visual Architecture Blueprint (Load Balancer vs. Reverse Proxy):** A **load balancer** spreads traffic across healthy backend replicas for **capacity and availability**, while a **reverse proxy** hides private backend IPs, terminates TLS, routes by path/host, and enforces edge policies. Production stacks pair an L4 VIP with dual-role L7 engines (**[NGINX](https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/)**, **[HAProxy](https://www.haproxy.org/)**, **[Envoy](https://www.envoyproxy.io/docs/envoy/latest/intro/what_is_envoy)**, **[Gateway API](https://gateway-api.sigs.k8s.io/)**). Full guide: **[V2 Load Balancer vs. Reverse Proxy Deep Dive](/kubernetes-networking/#architectural-blueprint-load-balancer-vs-reverse-proxy-traffic-distribution-edge-control-and-when-one-engine-does-both)**.
+
+<center markdown="1">
+
+[![Load Balancer vs. Reverse Proxy: Spreading Load vs. Fronting Private Backends and Dual-Role Production Architecture by Nubenetes](/images/nubenetes_load_balancer_vs_reverse_proxy_architecture.svg)](/images/nubenetes_load_balancer_vs_reverse_proxy_architecture.svg)
+
+</center>
+
   - [Application Gateway for Containers with AKS Overlay Networking and VNet Flow Logs](https://blog.cloudtrooper.net/2025/04/02/application-gateway-for-containers-a-not-so-gentle-intro-4) 🌟 - This post delves into the integration of Azure Application Gateway for Containers (AGC) with Azure Kubernetes Service (AKS) when using the overlay network option. It explores how AGC interacts with pods using non-routable IP addresses and examines the feasibility of using VNet Flow Logs to monitor traffic between AGC and AKS.
   - [Introduction to Azure Application Gateway for Containers (AGC)](https://blog.cloudtrooper.net/2025/02/28/application-gateway-for-containers-a-not-so-gentle-intro-1) - *(Related to azure topic)*
   - [Kubernetes Services and Load Balancing Explained](https://learnkube.com/kubernetes-services-and-load-balancing) 🌟 - An in-depth exploration of Kubernetes networking, focusing on Services, kube-proxy, and load balancing mechanisms. The article details how pods communicate within a cluster, the role of Services in directing traffic, and managing external access. It covers ClusterIP, NodePort, and LoadBalancer service types, their implementation via iptables, and advanced topics like preserving source IPs, handling terminating endpoints, and integrating with cloud load balancers. The content is illustrated with a practical example of deploying a two-tier application.

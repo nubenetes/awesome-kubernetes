@@ -5760,6 +5760,138 @@ spec:
 </center>
 
 *Cross-Linked Hubs: **Reference Repos [`nubenetes/traefik-fqdn-management-poc-openshift-aws`](https://github.com/nubenetes/traefik-fqdn-management-poc-openshift-aws) · [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)** · [Shared Multi-Tenant AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+
+## Architectural Blueprint: Load Balancer vs. Reverse Proxy — Traffic Distribution, Edge Control and When One Engine Does Both
+
+!!! info "Load Balancer Spreads Capacity Across Healthy Backends — Reverse Proxy Hides Private Backends and Controls the Edge"
+    Both a **load balancer** and a **reverse proxy** sit in front of your servers, yet they solve distinct architectural problems. A **load balancer** focuses on **capacity and availability** — distributing traffic across a pool of healthy backends (`round robin`, `least connections`, consistent hashing) and pulling failing nodes out of rotation automatically. A **reverse proxy** focuses on **control at the edge** — terminating TLS, routing by path or hostname (`/` vs. `/api` vs. `/pay`), caching responses, enforcing headers/WAF rules, and keeping backend IPs strictly private. In production, engines like **[NGINX](https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/)**, **[HAProxy](https://www.haproxy.org/)**, **[Envoy Proxy](https://www.envoyproxy.io/docs/envoy/latest/intro/what_is_envoy)**, **[Traefik Proxy v3](https://doc.traefik.io/traefik/)**, and **[Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/)** routinely perform **both roles in the same tier** behind a cloud L4 VIP.
+
+<center markdown="1">
+
+[![Load Balancer vs. Reverse Proxy: Spreading Load vs. Fronting Private Backends and Dual-Role Production Architecture by Nubenetes](/images/nubenetes_load_balancer_vs_reverse_proxy_architecture.svg)](/images/nubenetes_load_balancer_vs_reverse_proxy_architecture.svg)
+
+</center>
+
+### 1. Load Balancer vs. Reverse Proxy — Side-by-Side Architecture Matrix
+
+| Dimension | Load Balancer | Reverse Proxy |
+| :--- | :--- | :--- |
+| **Primary Job** | **Capacity and availability** — spread requests so no single backend melts and add/remove servers horizontally | **Control at the edge** — present one front door, hide private backend IPs, and mediate every client request |
+| **OSI Layer** | **L4 (`TCP`/`UDP`)** or **L7 (`HTTP`/`HTTPS`/`gRPC`)** | Typically **L7 (`HTTP`/`HTTPS`/`HTTP/2`/`gRPC`)** (protocol-aware) |
+| **Backend Visibility** | Targets a **pool of equivalent backends** (replicas of the same service) | Fronts **one or multiple distinct services** (`web`, `api`, `pay`) inside a private network |
+| **Routing Logic** | `round robin`, `least_conn`, weighted pools, IP/consistent hash, zone affinity | Hostname, URL path (`/api` → `api-svc`), headers, cookies, canary weights |
+| **Health and Failover** | Active/passive health checks auto-drain dead nodes and shift traffic to healthy replicas | Optional upstream health checks (often inherited when also acting as an LB) |
+| **Edge Controls** | Minimal on pure L4 (connection tracking, DDoS, cross-AZ VIP) | **TLS termination/mTLS**, response caching, compression, rate limits, WAF, header rewriting |
+| **Typical Tools and Cloud Services** | AWS NLB, Azure Load Balancer, GCP Passthrough NLB, LVS/IPVS, K8s `Service`/`EndpointSlice` | NGINX, HAProxy, Envoy, Traefik, Caddy, Cloudflare, AWS ALB, Azure App GW/AGC, K8s Gateway API |
+
+### 2. How Modern Proxies, Cloud Services and Kubernetes Combine Both Roles
+
+| Platform / Engine | Reverse Proxy Role (Edge Control) | Load Balancer Role (Distribution and Failover) |
+| :--- | :--- | :--- |
+| **[NGINX](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/)** | `server` + `location` blocks: TLS termination, `/api` routing, caching, `X-Forwarded-*` headers | `upstream` pools: `least_conn`, weights, `keepalive`, `max_fails`/`fail_timeout` |
+| **[HAProxy](https://www.haproxy.org/)** | `frontend` ACLs, TLS offload, header sanitization, rate limiting, stick tables | `backend` pools, active HTTP/TCP health checks, graceful drain, `leastconn` |
+| **[Envoy Proxy](https://www.envoyproxy.io/docs/envoy/latest/intro/what_is_envoy) / [Gateway API](https://gateway-api.sigs.k8s.io/)** | `Listener` + `HTTPRoute` matching, mTLS, retries, circuit breaking, WASM/ext_authz | Per-request L7 HTTP/2 &amp; gRPC balancing, outlier detection, locality-aware EDS |
+| **[Traefik Proxy v3](https://doc.traefik.io/traefik/)** | Dynamic `IngressRoute`/Gateway rules, ACME TLS, security `Middleware` chains | Weighted round-robin across Kubernetes `EndpointSlices` with health checks |
+| **[AWS NLB + ALB](https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html)** | **ALB (L7)** terminates TLS, routes paths/hosts, attaches AWS WAF &amp; Cognito OIDC | **NLB (L4)** spreads ultra-high-PPS TCP/UDP across AZs with static Anycast/EIP |
+| **[Azure Load Balancer + App GW / AGC](https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/load-balancing-overview)** | **App Gateway / AGC (L7)** handles TLS, WAF, path routing, and Gateway API | **Azure Load Balancer (L4)** distributes non-HTTP/TCP flows and private ILB VIPs |
+| **[Google Cloud Load Balancing](https://cloud.google.com/load-balancing/docs/load-balancing-overview)** | **Application LB (L7)** terminates TLS, Cloud Armor WAF, URL maps &amp; CDN | **Passthrough NLB (L4)** preserves client IPs and spreads raw TCP/UDP globally/regionally |
+
+### 3. Placeholder-Only Dual-Role Examples (`NGINX` and Kubernetes `Gateway API`)
+
+```nginx
+# Dual-role NGINX: Reverse Proxy (TLS + path routing) + Load Balancer (least_conn + health checks)
+upstream api_pool {
+    least_conn;
+    server 10.0.4.11:8080 max_fails=3 fail_timeout=15s;
+    server 10.0.4.12:8080 max_fails=3 fail_timeout=15s;
+    keepalive 32;
+}
+
+upstream web_pool {
+    server 10.0.3.11:3000 max_fails=3 fail_timeout=15s;
+    server 10.0.3.12:3000 max_fails=3 fail_timeout=15s;
+    keepalive 32;
+}
+
+server {
+    listen 443 ssl http2;
+    server_name app.example.com;
+
+    ssl_certificate     /etc/tls/app.example.com.crt;
+    ssl_certificate_key /etc/tls/app.example.com.key;
+
+    location /api/ {
+        proxy_http_version 1.1;
+        proxy_set_header Connection "";
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_pass http://api_pool;
+    }
+
+    location / {
+        proxy_http_version 1.1;
+        proxy_set_header Connection "";
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_pass http://web_pool;
+    }
+}
+```
+
+```yaml
+# Kubernetes Gateway API (L7 reverse proxy routing) feeding Service / EndpointSlice load balancing
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: platform-edge-routes
+  namespace: platform-ingress
+spec:
+  parentRefs:
+    - name: edge-gateway
+  hostnames:
+    - app.example.com
+  rules:
+    - matches:
+        - path:
+            type: PathPrefix
+            value: /api
+      backendRefs:
+        - name: api-svc
+          port: 8080
+    - matches:
+        - path:
+            type: PathPrefix
+            value: /pay
+      backendRefs:
+        - name: pay-svc
+          port: 8443
+    - matches:
+        - path:
+            type: PathPrefix
+            value: /
+      backendRefs:
+        - name: web-svc
+          port: 3000
+```
+
+*What to Notice (Production Pitfalls and Guardrails):*
+
+1. **L4 Load Balancing Pins Long-Lived HTTP/2 and gRPC Streams:** An L4 load balancer balances TCP *connections*, not individual RPCs or HTTP/2 requests. When one client multiplexes 10,000 requests over one TCP socket, one Pod absorbs 100% of the traffic. Put an **L7 proxy** (`Envoy`, `NGINX`, `Gateway API`) or client-side load balancing in front of gRPC/HTTP/2 services.
+2. **Trusting Unsanitized `X-Forwarded-For` Headers:** If your outer reverse proxy blindly appends to a client-supplied `X-Forwarded-For`, attackers can spoof source IPs to bypass rate limits and IP allow-lists. Overwrite or strip untrusted headers at the perimeter; use **`PROXY Protocol`** or Kubernetes **`externalTrafficPolicy: Local`** when true L4 source IP preservation is required.
+3. **Shallow TCP Health Checks Keep Hung Apps in Rotation:** Port-8080 TCP checks succeed even when thread pools are deadlocked or database pools are exhausted. Use lightweight **L7 `/readyz`** checks paired with graceful connection draining (`preStop` sleep) during rolling deployments.
+4. **Single Reverse-Proxy Instance Becomes a SPOF:** Running one NGINX or HAProxy VM for TLS and routing trades backend overload for a single point of failure. Front at least two stateless L7 proxy replicas with an active-active **L4 load balancer / VIP** across availability zones.
+5. **Keep-Alive Timeout Races Trigger Random `502`/`504` Spikes:** When a backend server closes an idle keep-alive socket *before* the reverse proxy removes it from its pool, the next request collides with a reset connection. Always keep the **backend HTTP keep-alive idle timeout longer** than the reverse proxy's upstream idle timeout.
+
+### Official Documentation and References
+
+- **[NGINX HTTP Load Balancing](https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/)** · **[NGINX Reverse Proxy Guide](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/)** — Official configuration guides for `upstream` pools, algorithms, health checks, and proxy headers.
+- **[HAProxy Official Documentation](https://www.haproxy.org/)** · **[Envoy Proxy Overview](https://www.envoyproxy.io/docs/envoy/latest/intro/what_is_envoy)** · **[Traefik Proxy Documentation](https://doc.traefik.io/traefik/)** — Production L4/L7 proxy and load-balancing engines.
+- **[Kubernetes Services](https://kubernetes.io/docs/concepts/services-networking/service/)** · **[Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/)** — Declarative service load balancing (`EndpointSlice`) and portable L7 ingress/routing APIs.
+- **[AWS Elastic Load Balancing (NLB / ALB)](https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html)** · **[Azure Load-Balancing Options Overview](https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/load-balancing-overview)** · **[Google Cloud Load Balancing Overview](https://cloud.google.com/load-balancing/docs/load-balancing-overview)** — Cloud-managed L4 and L7 pairings and decision frameworks.
+
+*Cross-Linked Hubs:* [Traefik Proxy v3 vs. Kubernetes Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Kubernetes CNI and eBPF Data Planes](kubernetes-networking.md#architectural-blueprint-kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis) · [Azure Application Gateway for Containers (AGC) on AKS](kubernetes-networking.md#architectural-blueprint-azure-application-gateway-for-containers-agc-on-aks-managed-gateway-api-data-plane-vs-agic-and-in-cluster-proxies) · [Unified FQDN and 6-Engine Ingress and Service Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown).
 """,
     "jenkins.md": """## Architectural Blueprint: Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Without Click-Ops
 
