@@ -64,7 +64,7 @@ Ultimately, an enterprise serverless architecture is not merely a collection of 
 
 </center>
 
-> **Architectural Blueprint — Mutual TLS (`mTLS`) With Azure Functions ([V2 Serverless Hub](/serverless/#architectural-blueprint-mutual-tls-mtls-authentication-with-azure-functions-and-cloud-apis))**: Unlike 1-way HTTPS, **[Mutual TLS (RFC 8446)](https://www.rfc-editor.org/rfc/rfc8446)** verifies both client and server X.509 certificates during the TLS handshake. Configure **`clientCertEnabled: true` / `clientCertMode: Required`** on **[Azure Functions](https://learn.microsoft.com/en-us/azure/app-service/app-service-web-configure-tls-mutual-auth)** (supporting CA-issued or explicitly trusted self-signed certs), validate **`X-ARR-ClientCert`** (`X509Certificate2` trust chain, thumbprint/SAN, and `NotBefore`/`NotAfter`) inside `.NET` code or APIM, and manage rotation/expiry cleanly through **[Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/certificates/about-certificates)**.
+> **Architectural Blueprint — Mutual TLS (`mTLS`) With Azure Functions ([V2 Serverless Hub](/serverless/#architectural-blueprint-mutual-tls-mtls-authentication-with-azure-functions-and-cloud-apis))**: Unlike 1-way HTTPS, **[Mutual TLS (RFC 8446)](https://www.rfc-editor.org/info/rfc8446)** verifies both client and server X.509 certificates during the TLS handshake. Configure **`clientCertEnabled: true` / `clientCertMode: Required`** on **[Azure Functions](https://learn.microsoft.com/en-us/azure/app-service/app-service-web-configure-tls-mutual-auth)** (supporting CA-issued or explicitly trusted self-signed certs), validate **`X-ARR-ClientCert`** (`X509Certificate2` trust chain, thumbprint/SAN, and `NotBefore`/`NotAfter`) inside `.NET` code or APIM, and manage rotation/expiry cleanly through **[Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/certificates/about-certificates)**.
 
 - [martinfowler.com: Serverless Architectures](https://martinfowler.com/articles/serverless.html)
 - [developers.redhat.com: Serverless Architecture](https://developers.redhat.com/topics/serverless-architecture)
@@ -145,7 +145,7 @@ Ultimately, an enterprise serverless architecture is not merely a collection of 
   - [Azure Functions Cost Considerations and Optimization](https://build5nines.com/azure-functions-cost-considerations-and-optimization) - A comprehensive guide to understanding and optimizing costs for Azure Functions. It covers different pricing models (Consumption, Premium, Dedicated), key cost drivers (execution time, memory, invocations, network traffic), and strategies for cost reduction (optimizing execution time, batching events, right-sizing resources, reducing cold starts). The article also discusses hidden costs and tools for cost management and budgeting.
 
 - [epsagon.com: Serverless Open-Source Frameworks: **OpenFaaS**, **Knative**, & More 🌟](https://epsagon.com/blog/serverless-open-source-frameworks-openfaas-knative-more)
-- [winderresearch.com: A Comparison of Serverless Frameworks for Kubernetes: OpenFaas, OpenWhisk, Fission, Kubeless and more](https://winder.ai/a-comparison-of-serverless-frameworks-for-kubernetes-openfaas-openwhisk-fission-kubeless-and-more)
+- [winderresearch.com: A Comparison of Serverless Frameworks for Kubernetes: OpenFaas, OpenWhisk, Fission, Kubeless and more](https://winder.ai/a-comparison-of-serverless-frameworks-for-kubernetes)
 - [vshn.ch: A (Very!) Quick Comparison of Kubernetes Serverless Frameworks](https://www.vshn.ch/en/blog/a-very-quick-comparison-of-kubernetes-serverless-frameworks)
 
 ### OpenFaaS
@@ -178,7 +178,6 @@ Ultimately, an enterprise serverless architecture is not merely a collection of 
 
 ### Kubeless
 
-- [kubeless.io](https://kubeless.io)
 - [medium.com: Serverless - Build a Serverless Simple Flask Application with Kubeless on top of Kubernetes](https://medium.com/@peiruwang/serverless-build-a-serverless-simple-flask-application-with-kubeless-on-top-of-kubernetes-95c6682c3750)
 
 ### OpenWhisk
