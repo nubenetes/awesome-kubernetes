@@ -77,8 +77,8 @@
 ## AWS Partner Network (APN)
 
 - [AWS Partner Network](https://aws.amazon.com/partners)
-    - [APN Technology Partners](https://aws.amazon.com/partners/paths)
-    - [APN Consulting Partners](https://aws.amazon.com/partners/paths)
+    - [APN Technology Partners](https://aws.amazon.com/partners)
+    - [APN Consulting Partners](https://aws.amazon.com/partners)
 - [AWS Partner Network (APN) blog](https://aws.amazon.com/blogs/apn)
     - [Active Directory Single Sign-On (SSO) on AWS with Bitium](https://aws.amazon.com/blogs/apn/active-directory-single-sign-on-sso-on-aws-with-bitium)
     - [How to Deploy a High Availability Web Service on AWS Using Spotinst](https://aws.amazon.com/blogs/apn/how-to-deploy-a-high-availability-web-service-on-aws-using-spotinst)
@@ -130,7 +130,6 @@
 ## Cloud Development Kit CDK
 
 - [CDK](https://aws.amazon.com/cdk)
-- [bbvanexttechnologies.com: Cómo definir infraestructura como código en AWS con CDK](https://www.bbvanexttechnologies.com/como-definir-infraestructura-como-codigo-en-aws-con-cdk)
 - [itnext.io: AWS CDK for EKS — Handling Helm Charts](https://itnext.io/aws-cdk-for-eks-handling-helm-charts-aa002afedde4?gi=0a62c978230b)
 - [==freecodecamp.org: AWS CDK v2 Tutorial – How to Create a Three-Tier Serverless Application==](https://www.freecodecamp.org/news/aws-cdk-v2-three-tier-serverless-application)
 - [medium.com/contino-engineering: We’ve begun to move towards the AWS CDK and here’s why](https://medium.com/contino-engineering/weve-begun-to-move-towards-the-aws-cdk-and-here-s-why-69c8fad688b3)
