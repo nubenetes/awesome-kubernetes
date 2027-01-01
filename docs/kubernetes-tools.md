@@ -1284,16 +1284,6 @@ elastic quotas - Effortless optimization at its finest!
 
     </center>
 
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-168051035-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-168051035-1');
-</script>
-
 ## kubernetes-tools
   - [tanka](https://github.com/grafana/tanka) - Flexible, reusable and concise configuration for Kubernetes
   - [kubevirt](https://github.com/kubevirt/kubevirt) - Kubernetes Virtualization API and runtime in order to define and manage virtual machines.

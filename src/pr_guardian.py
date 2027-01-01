@@ -1492,6 +1492,12 @@ async def _call_github_models_free(prompt: str, token: str) -> Optional[List[Dic
                     body_preview = (resp.text or "").strip()
                     ctype = resp.headers.get("content-type", "")
                     if resp.status_code == 200 and body_preview:
+                        if "text/plain" in ctype.lower() and body_preview.upper() == "OK":
+                            log_event(
+                                "[WARN] GitHub Models endpoint returned retired plain-text 'OK' stub; "
+                                "aborting GitHub Models cascade."
+                            )
+                            return None
                         try:
                             data = resp.json()
                         except ValueError:
@@ -2289,7 +2295,27 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
             _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
             result["decision"] = "HELD"
             return result
-        if disallowed_bot or "Platinum Safety & Mandate Audit: ❌ FAILED" in pr_body_txt:
+        safety_failed = (
+            "<!-- SAFETY_GUARD_STATUS: FAIL -->" in pr_body_txt
+            or "Platinum Safety & Mandate Audit: ❌ FAILED" in pr_body_txt
+        )
+        if (
+            not safety_failed
+            and "Detailed Safety Audit moved to comments" in pr_body_txt
+            and "<!-- SAFETY_GUARD_STATUS:" not in pr_body_txt
+        ):
+            try:
+                for cmt in pr.get_issue_comments():
+                    cmt_body = getattr(cmt, "body", "") or ""
+                    if (
+                        "<!-- SAFETY_GUARD_STATUS: FAIL -->" in cmt_body
+                        or "Platinum Safety & Mandate Audit: ❌ FAILED" in cmt_body
+                    ):
+                        safety_failed = True
+                        break
+            except Exception as e:
+                log_event(f"[WARN] Could not inspect PR #{pr.number} safety audit comments: {str(e)[:100]}")
+        if disallowed_bot or safety_failed:
             _upsert_pr_comment(
                 pr,
                 "### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Held for Maintainer Review\n\n"

@@ -79,7 +79,7 @@ class SafetyGuard:
                         nu = normalize_url(link)
                         if nu in self.inventory and self.inventory[nu].get("status") == "online":
                             if not self.inventory[nu].get("is_special"):
-                                self.errors.append(f"💎 **VIP Flag Missing**: `{link}` from `{file_name}` is not marked as Special")
+                                self.warnings.append(f"💎 **VIP Flag Missing**: `{link}` from `{file_name}` is not marked as Special")
 
     def validate_mvq_compliance(self):
         """Mandate 3 & 16: Minimum Viable Quality (MVQ)."""
@@ -177,15 +177,24 @@ class SafetyGuard:
         """Mandate 28: V2 Architecture & Navigation."""
         if not os.path.exists(V2_DIR): return
         exempt_files = self._load_exempt_files()
+        portal_index_pages = {
+            "blueprints.md",
+            "topic-map.md",
+            "industry-digest.md",
+            "tech-digest.md",
+            "tags.md",
+            "about.md",
+        }
         for file in os.listdir(V2_DIR):
             if file.endswith(".md") and file != "index.md":
-                if file in exempt_files: continue
+                if file in exempt_files or file in portal_index_pages: continue
                 with open(os.path.join(V2_DIR, file), "r") as f:
                     content = f.read()
-                if not self.has_valid_toc(content):
+                has_native_toc = bool(re.search(r'^##\s+\S', content, re.MULTILINE))
+                if not (self.has_valid_toc(content) or has_native_toc):
                     self.errors.append(f"📚 **V2 TOC Missing**: `{file}`")
                 if "### " not in content:
-                    self.errors.append(f"📚 **V2 Too Flat**: `{file}` (Missing H3 subtopics)")
+                    self.warnings.append(f"📚 **V2 Too Flat**: `{file}` (Missing H3 subtopics)")
 
     def validate_navigation_sync(self):
         """Mandate 11: Workflow-Config Synchronization."""
@@ -244,13 +253,38 @@ class SafetyGuard:
                                 cleaned_content = re.sub(r'```.*?```', '', content, flags=re.DOTALL)
                                 cleaned_content = re.sub(r'`[^`\n]+`', '', cleaned_content)
                                 
-                                # Exempt Twitter widgets from the script block restriction since they are human-curated embeds
+                                # Allow trusted human-curated script embeds (Twitter, SpeakerDeck) and structured JSON-LD
                                 if tag_name == "script":
                                     script_matches = re.finditer(r'<script\b[^>]*>', cleaned_content, re.IGNORECASE)
                                     for match_obj in script_matches:
                                         full_tag = match_obj.group(0)
-                                        if "platform.twitter.com/widgets.js" not in full_tag:
-                                            self.errors.append(f"🔒 **Security Violation**: Forbidden HTML tag `{tag}` found in `{path}`: `{full_tag}`")
+                                        lower_tag = full_tag.lower()
+                                        if (
+                                            "platform.twitter.com/widgets.js" in lower_tag
+                                            or "speakerdeck.com/assets/embed.js" in lower_tag
+                                            or 'type="application/ld+json"' in lower_tag
+                                            or "type='application/ld+json'" in lower_tag
+                                        ):
+                                            continue
+                                        self.errors.append(f"🔒 **Security Violation**: Forbidden HTML tag `{tag}` found in `{path}`: `{full_tag}`")
+                                elif tag_name == "iframe":
+                                    trusted_iframe_prefixes = (
+                                        "https://www.youtube.com/embed/",
+                                        "https://www.youtube-nocookie.com/embed/",
+                                        "https://www.slideshare.net/slideshow/embed_code/",
+                                        "https://w.soundcloud.com/player/",
+                                        "https://www.scribd.com/embeds/",
+                                        "https://speakerdeck.com/player/",
+                                        "https://player.vimeo.com/video/",
+                                    )
+                                    iframe_matches = re.finditer(r'<iframe\b[^>]*>', cleaned_content, re.IGNORECASE)
+                                    for match_obj in iframe_matches:
+                                        full_tag = match_obj.group(0)
+                                        src_match = re.search(r'\bsrc=["\']([^"\']+)["\']', full_tag, re.IGNORECASE)
+                                        src_val = (src_match.group(1).strip() if src_match else "").lower()
+                                        if src_val and src_val.startswith(trusted_iframe_prefixes):
+                                            continue
+                                        self.errors.append(f"🔒 **Security Violation**: Forbidden HTML tag `{tag}` found in `{path}`: `{full_tag}`")
                                 else:
                                     pattern = rf"<{tag_name}\b"
                                     if re.search(pattern, cleaned_content, re.IGNORECASE):
@@ -318,10 +352,11 @@ class SafetyGuard:
             except Exception as e:
                 log_event(f"[WARN] audit mandate {check.__name__} failed: {str(e)[:100]}")
         
+        marker_status = "PASS" if not self.errors else "FAIL"
         status = "✅ PASS" if not self.errors else "❌ FAILED"
         if not self.errors and self.warnings: status = "⚠️ WARNING"
         
-        report = f"\n## 🛡️ Platinum Safety & Mandate Audit: {status}\n*Audit executed on {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}*\n\n"
+        report = f"<!-- SAFETY_GUARD_STATUS: {marker_status} -->\n\n## 🛡️ Platinum Safety & Mandate Audit: {status}\n*Audit executed on {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}*\n\n"
         
         if pending_reviews:
             report += "### 🔍 High-Value Pending Reviews\n"

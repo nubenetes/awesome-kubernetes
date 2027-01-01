@@ -272,7 +272,10 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: curation-visual-report
-          path: report.html
+          path: |
+            report.html
+            audit_matrix_report.md
+            safety_audit_report.md
           retention-days: 7
           if-no-files-found: ignore
 

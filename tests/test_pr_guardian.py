@@ -2029,6 +2029,135 @@ class TestPRGuardianGates(unittest.TestCase):
         self.assertIn("github.event.pull_request.head.repo.full_name == github.repository", lint_if)
         self.assertIn("startsWith(github.head_ref, 'bot/')", lint_if)
 
+    def test_safety_guard_forbidden_tags_allowlist_and_blocks(self):
+        import os
+        import tempfile
+        from src.safety_guard import SafetyGuard
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            v1_dir = os.path.join(tmpdir, "docs")
+            os.makedirs(v1_dir)
+            sample_md = os.path.join(v1_dir, "sample.md")
+            with open(sample_md, "w", encoding="utf-8") as f:
+                f.write(
+                    '<script type="application/ld+json">{"@context":"https://schema.org"}</script>\n'
+                    '<script async src="https://platform.twitter.com/widgets.js"></script>\n'
+                    '<script async class="speakerdeck-embed" src="https://speakerdeck.com/assets/embed.js"></script>\n'
+                    '<iframe src="https://www.youtube.com/embed/abc123"></iframe>\n'
+                    '<iframe src="https://www.youtube-nocookie.com/embed/xyz789"></iframe>\n'
+                    "<script>alert(1)</script>\n"
+                    '<iframe src="https://evil.example/x"></iframe>\n'
+                )
+            with (
+                patch("src.safety_guard.V1_DIR", v1_dir),
+                patch("src.safety_guard.V2_DIR", os.path.join(tmpdir, "v2-docs")),
+                patch("src.safety_guard.load_inventory", return_value={}),
+            ):
+                guard = SafetyGuard()
+                guard.validate_forbidden_tags()
+
+        self.assertEqual(len(guard.errors), 2, f"Expected exactly 2 violations, got: {guard.errors}")
+        self.assertTrue(any("alert" in e or "<script>" in e for e in guard.errors))
+        self.assertTrue(any("evil.example" in e for e in guard.errors))
+
+    def test_internal_bot_pr_honors_safety_guard_status_marker(self):
+        from types import SimpleNamespace
+        from unittest.mock import AsyncMock
+        from src.pr_guardian import HOLD_LABEL, evaluate_single_pr
+
+        def make_bot_pr(body, comments=None):
+            return SimpleNamespace(
+                number=920,
+                state="open",
+                draft=False,
+                mergeable=True,
+                title="💎 Knowledge Update",
+                body=body,
+                user=SimpleNamespace(login="github-actions[bot]", type="Bot"),
+                head=SimpleNamespace(
+                    sha="d" * 40,
+                    ref="bot/knowledge-update-test",
+                    label="nubenetes:bot/knowledge-update-test",
+                    repo=SimpleNamespace(full_name="nubenetes/awesome-kubernetes"),
+                ),
+                base=SimpleNamespace(ref="master"),
+                get_files=lambda: [SimpleNamespace(filename="docs/kubernetes.md", status="modified", additions=1, deletions=0, patch="")],
+                get_labels=lambda: [],
+                get_reviews=lambda: [],
+                get_issue_comments=lambda: comments or [],
+                create_issue_comment=lambda msg: None,
+                add_to_labels=lambda lbl: None,
+                remove_from_labels=lambda lbl: None,
+            )
+
+        fake_repo = SimpleNamespace(
+            full_name="nubenetes/awesome-kubernetes",
+            get_commit=lambda sha: SimpleNamespace(get_check_runs=lambda check_name="lint": [SimpleNamespace(id=1, status="completed", conclusion="success")]),
+        )
+
+        # Case 1: explicit FAIL marker in body holds PR even when detailed audit moved to comments
+        pr_fail = make_bot_pr("<!-- SAFETY_GUARD_STATUS: FAIL -->\n⚠️ Detailed Safety Audit moved to comments.")
+        with patch("src.pr_guardian._sync_labels") as mock_sync, patch("src.pr_guardian._approve_and_merge_pr") as mock_merge:
+            res = asyncio.run(evaluate_single_pr(fake_repo, pr_fail, linter_conclusion="success"))
+        self.assertEqual(res["decision"], "HELD")
+        mock_merge.assert_not_called()
+        mock_sync.assert_called_once()
+        self.assertEqual(mock_sync.call_args.args[2], HOLD_LABEL)
+
+        # Case 2: legacy PR without marker falls back to inspecting comments
+        pr_legacy_fail = make_bot_pr(
+            "⚠️ **Detailed Safety Audit moved to comments due to scale.**",
+            comments=[SimpleNamespace(body="## 🛡️ Platinum Safety & Mandate Audit: ❌ FAILED")],
+        )
+        with patch("src.pr_guardian._sync_labels") as mock_sync, patch("src.pr_guardian._approve_and_merge_pr") as mock_merge:
+            res = asyncio.run(evaluate_single_pr(fake_repo, pr_legacy_fail, linter_conclusion="success"))
+        self.assertEqual(res["decision"], "HELD")
+        mock_merge.assert_not_called()
+
+        # Case 3: explicit PASS marker merges normally
+        pr_pass = make_bot_pr("<!-- SAFETY_GUARD_STATUS: PASS -->\nAll checks passed.")
+        with patch("src.pr_guardian._sync_labels"), patch("src.pr_guardian._approve_and_merge_pr", return_value=True) as mock_merge:
+            res = asyncio.run(evaluate_single_pr(fake_repo, pr_pass, linter_conclusion="success"))
+        self.assertEqual(res["decision"], "MERGED")
+        mock_merge.assert_called_once()
+
+    def test_github_models_fast_aborts_on_retired_ok_stub_and_workflow_disables_it(self):
+        from unittest.mock import AsyncMock
+        import yaml
+
+        seen_calls = []
+
+        class _StubClient:
+            def __init__(self, *args, **kwargs):
+                pass
+
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *args):
+                return False
+
+            async def post(self, url, headers=None, json=None):
+                seen_calls.append((json or {}).get("model"))
+                return httpx.Response(200, headers={"content-type": "text/plain"}, text="OK")
+
+        mock_sleep = AsyncMock()
+        with (
+            patch("src.pr_guardian.httpx.AsyncClient", _StubClient),
+            patch("src.pr_guardian.asyncio.sleep", new=mock_sleep),
+        ):
+            res = asyncio.run(_call_github_models_free("prompt", "gh-token"))
+
+        self.assertIsNone(res)
+        self.assertEqual(len(seen_calls), 1)
+        mock_sleep.assert_not_awaited()
+
+        with open(".github/workflows/07.1.pr_guardian.yml", "r", encoding="utf-8") as f:
+            wf = yaml.safe_load(f)
+        steps = wf["jobs"]["agentic-presubmit"]["steps"]
+        gk_step = next(s for s in steps if s.get("id") == "gatekeeper")
+        self.assertEqual(str(gk_step["env"].get("DISABLE_GITHUB_MODELS")), "true")
+
 
 if __name__ == "__main__":
     unittest.main()

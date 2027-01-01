@@ -117,6 +117,17 @@ jobs:
             fi
           fi
 
+      - name: Upload Audit & Safety Reports Artifact
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: link-cleaner-audit-reports
+          path: |
+            audit_matrix_report.md
+            safety_audit_report.md
+          retention-days: 14
+          if-no-files-found: ignore
+
       - name: Ensure Cache Files Exist
         if: always()
         run: |
