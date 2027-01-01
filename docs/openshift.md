@@ -346,6 +346,15 @@ The other SCCs provide intermediate levels of constraint for various use cases. 
   - [Automated Disaster Recovery failover and failback with Red Hat OpenShift](https://www.youtube.com/watch?si=YBt3LmBRNNq-GrqL&v=OPKVKPfJrRA&feature=youtu.be) 🌟 - Este video demuestra cómo configurar la recuperación ante desastres automatizada con failover y failback en Red Hat OpenShift.
 
 ## Red Hat OpenShift AI
+
+> **Visual Architecture Blueprint (Self-Hosted AI Software Factory v1.1.0):** Run a 100% in-cluster issue-to-PR factory on **OpenShift / Kubernetes** combining **Tekton Triggers**, **OpenCode**, **vLLM** on GPU nodes, and **OpenShell** default-deny sandboxes (`1` persistent sandbox pod + shared `/sandbox` PVC per Epic issue, GitHub blocked from agent pods). Repositories: **[`piomin/ai-software-factory`](https://github.com/piomin/ai-software-factory)** · **[`piomin/ai-software-factory-showcase`](https://github.com/piomin/ai-software-factory-showcase)** · **[V2 Deep Dive](/openshift/#architectural-blueprint-self-hosted-ai-software-factory-on-kubernetes-and-openshift-per-epic-agent-sandboxes-openshell-egress-policy-tekton-and-vllm)**.
+
+<center markdown="1">
+
+[![Self-Hosted AI Software Factory v1.1.0 on Kubernetes and OpenShift: Per-Epic Persistent Sandboxes, OpenShell Egress Policy, Tekton and vLLM by Nubenetes](/images/nubenetes_ai_software_factory_k8s_openshift_openshell_tekton_vllm.svg)](/images/nubenetes_ai_software_factory_k8s_openshift_openshell_tekton_vllm.svg)
+
+</center>
+
   - **(2026)** [Red Hat OpenShift AI (RHOAI)](https://www.redhat.com/en/products/ai/openshift-ai) 🌟 - Enterprise Kubernetes-native AI and MLOps platform built on Red Hat OpenShift, integrating vLLM, KServe, Kubeflow, Ray, Kueue, and InstructLab for hybrid cloud and disconnected on-premise GPU deployments.
   - **(2026)** [Open Data Hub Operator](https://github.com/opendatahub-io/opendatahub-operator) 🌟 - Upstream Kubernetes operator powering Red Hat OpenShift AI, orchestrating the full lifecycle of model serving, distributed training, and data science pipelines on OpenShift.
   - **(2026)** [llm-d: Kubernetes-Native Distributed LLM Inference](https://github.com/llm-d/llm-d) 🌟 - Open-source distributed inference framework co-created by Red Hat, Google, IBM, and CoreWeave leveraging vLLM, KV-cache-aware routing, and disaggregated prefill/decode on Kubernetes and OpenShift.

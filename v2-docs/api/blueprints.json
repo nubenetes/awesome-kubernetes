@@ -2,7 +2,7 @@
   "okf_version": "0.3",
   "portal": "Nubenetes V2 Visual Architecture Blueprints",
   "gallery_url": "https://nubenetes.com/blueprints/",
-  "count": 124,
+  "count": 125,
   "blueprints": [
     {
       "id": "bp-01",
@@ -3867,6 +3867,45 @@
     },
     {
       "id": "bp-116",
+      "title": "Self-Hosted AI Software Factory on Kubernetes and OpenShift: Per-Epic Persistent Sandboxes, OpenShell Egress Policy, Tekton and vLLM",
+      "anchor": "self-hosted-ai-software-factory-on-kubernetes-and-openshift-per-epic-persistent-sandboxes-openshell-egress-policy-tekton-and-vllm",
+      "home_url": "https://nubenetes.com/blueprints/#self-hosted-ai-software-factory-on-kubernetes-and-openshift-per-epic-persistent-sandboxes-openshell-egress-policy-tekton-and-vllm",
+      "track_number": 8,
+      "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
+      "is_flagship_open": false,
+      "on_homepage": false,
+      "badge": "OpenShift & K8s · AI Software Factory v1.1.0 · Per-Epic Sandbox & PVC · OpenShell Policy · Tekton · vLLM · OpenCode",
+      "category_slug": "openshift",
+      "category_title": "OpenShift",
+      "primary_svg": "/images/nubenetes_ai_software_factory_k8s_openshift_openshell_tekton_vllm.svg",
+      "svg_urls": [
+        "/images/nubenetes_ai_software_factory_k8s_openshift_openshell_tekton_vllm.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/openshift/#architectural-blueprint-self-hosted-ai-software-factory-on-kubernetes-and-openshift-per-epic-agent-sandboxes-openshell-egress-policy-tekton-and-vllm",
+      "repo_urls": [
+        "https://github.com/piomin/ai-software-factory",
+        "https://github.com/piomin/ai-software-factory-showcase"
+      ],
+      "personal_repo_urls": [
+        "https://github.com/piomin/ai-software-factory",
+        "https://github.com/piomin/ai-software-factory-showcase"
+      ],
+      "medium_article_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "EU Sovereign & On-Prem",
+        "Kubernetes & CNCF"
+      ],
+      "roles": [
+        "Platform & IaC",
+        "Kubernetes & SRE",
+        "AI & MLOps"
+      ],
+      "summary": "ai-software-factory v1.1.0 (showcase repo) turns GitHub issues/comments/PR reviews into PRs inside Kubernetes / OpenShift with Tekton Triggers, OpenCode, in-cluster vLLM, and OpenShell sandboxes. v1.1.0 introduces one persistent sandbox pod + shared..."
+    },
+    {
+      "id": "bp-117",
       "title": "Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)",
       "anchor": "career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack",
       "home_url": "https://nubenetes.com/#career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack",
@@ -3908,7 +3947,7 @@
       "summary": "Software Engineers and AI Engineers share roughly 70–80% of the same engineering core (Python/TypeScript, APIs, databases, Docker/Kubernetes, CI/CD, security, and system design). The true boundary is deterministic code vs. probabilistic systems: AI..."
     },
     {
-      "id": "bp-117",
+      "id": "bp-118",
       "title": "Career and Architecture Blueprint: AI Engineer vs. ML Engineer",
       "anchor": "career-and-architecture-blueprint-ai-engineer-vs-ml-engineer",
       "home_url": "https://nubenetes.com/blueprints/#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer",
@@ -3942,7 +3981,7 @@
       "summary": "ML Engineers build and optimize the model and GPU compute layer (PyTorch, Hugging Face Transformers, PEFT, Kubeflow Trainer, KubeRay, vLLM, KServe), whereas AI Engineers build the product and agentic layer (LlamaIndex, Qdrant, LangGraph, Google ADK, MCP,..."
     },
     {
-      "id": "bp-118",
+      "id": "bp-119",
       "title": "Role and Architecture Blueprint: The MLOps Engineer and Production MLOps and LLMOps Platform",
       "anchor": "role-and-architecture-blueprint-the-mlops-engineer-and-production-mlops-and-llmops-platform",
       "home_url": "https://nubenetes.com/blueprints/#role-and-architecture-blueprint-the-mlops-engineer-and-production-mlops-and-llmops-platform",
@@ -3977,7 +4016,7 @@
       "summary": "The MLOps Engineer builds and operates the cloud platform that turns ML and GenAI experiments into reproducible, deployable, observable, secure, and cost-aware production systems. Aligned with Azure MLOps v2, Google Cloud MLOps CD/CT, AWS SageMaker..."
     },
     {
-      "id": "bp-119",
+      "id": "bp-120",
       "title": "Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE",
       "anchor": "forward-deployed-engineering-fde-and-ai-assisted-field-workflows-embedded-delivery-upstream-productization-and-azure-fde",
       "home_url": "https://nubenetes.com/blueprints/#forward-deployed-engineering-fde-and-ai-assisted-field-workflows-embedded-delivery-upstream-productization-and-azure-fde",
@@ -4019,7 +4058,7 @@
       "summary": "A forward deployed engineer (FDE) embeds directly with a client to scope, customize, integrate, and ship a product into production — closing the gap between raw capabilities and messy enterprise environments while feeding lessons back upstream. Pair the..."
     },
     {
-      "id": "bp-120",
+      "id": "bp-121",
       "title": "Human-in-the-Loop PR Review With GitHub Copilot CLI: Agents Review First, Humans Verify Last",
       "anchor": "human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last",
       "home_url": "https://nubenetes.com/blueprints/#human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last",
@@ -4051,7 +4090,7 @@
       "summary": "Clear accumulating PR queues directly from the terminal with GitHub Copilot CLI: let the agent perform the first-pass diff review against .github/copilot-instructions.md and AGENTS.md, mount the PR branch locally (gh pr checkout ), verify the live..."
     },
     {
-      "id": "bp-121",
+      "id": "bp-122",
       "title": "Git Workflow Discipline: 5 Common Git Mistakes to Avoid and Recovery Guardrails",
       "anchor": "git-workflow-discipline-5-common-git-mistakes-to-avoid-and-recovery-guardrails",
       "home_url": "https://nubenetes.com/blueprints/#git-workflow-discipline-5-common-git-mistakes-to-avoid-and-recovery-guardrails",
@@ -4081,7 +4120,7 @@
       "summary": "Prevent the five everyday Git anti-patterns that slow reviews, break git bisect, leak stray files, and corrupt shared branches: keep commits atomic (git add -p + git diff --staged), protect main with GitHub Rulesets, use git revert on shared history..."
     },
     {
-      "id": "bp-122",
+      "id": "bp-123",
       "title": "AI-Era Delivery Blueprint: Microsoft Engineering Productivity Ecosystem Across 8 SDLC Workflows and MCP Governance",
       "anchor": "ai-era-delivery-blueprint-microsoft-engineering-productivity-ecosystem-across-8-sdlc-workflows-and-mcp-governance",
       "home_url": "https://nubenetes.com/blueprints/#ai-era-delivery-blueprint-microsoft-engineering-productivity-ecosystem-across-8-sdlc-workflows-and-mcp-governance",
@@ -4114,7 +4153,7 @@
       "summary": "Cut through Microsoft's overlapping AI developer tooling by mapping 25+ capabilities across 8 workflows: GitHub Copilot (App, CLI, Code Review, SDK), Coding Agents (Cloud Agent, Jira, Linear), IDEs (VS Code, Visual Studio 2026, Codespaces), Code Security..."
     },
     {
-      "id": "bp-123",
+      "id": "bp-124",
       "title": "Engineering Culture and Hiring Blueprint: Beyond Culture Fit — Avoiding Yes-Men Teams and the Dead Sea Effect",
       "anchor": "engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect",
       "home_url": "https://nubenetes.com/blueprints/#engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect",
@@ -4144,7 +4183,7 @@
       "summary": "Hiring someone just because they feel familiar breeds echo chambers — especially in IT consulting and enterprise engineering, where \"culture fit\" often quietly translates to \"don't challenge leadership or client SOWs.\" Grounded in Lauren Rivera's Kellogg..."
     },
     {
-      "id": "bp-124",
+      "id": "bp-125",
       "title": "Engineering Leadership Blueprint: Silent Talent Attrition — Protecting Maker Flow, Autonomy and Authentic Recognition",
       "anchor": "engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition",
       "home_url": "https://nubenetes.com/blueprints/#engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition",
