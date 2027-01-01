@@ -2848,6 +2848,117 @@ agent_governance:
 
 *Cross-Linked Hubs: [Microsoft CAF for AI Agents (Azure Landing Zones and Governance)](#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance) · [Microsoft Foundry Prompt vs. Hosted Agents](#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps) · [Microsoft Foundry Hosted Agents on BYO AKS (Kata + Private MCP)](#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance) · [Permission-Aware Enterprise RAG (Foundry IQ)](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq).*
 
+## Architectural Blueprint: Top 20 Microsoft Foundry Components (Complete Enterprise AI Stack Capability Map)
+
+!!! info "The Model Is Only One Piece — Group All 20 Foundry Capabilities Into 6 Composable Domains"
+    At first glance, **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry)** reads like a sprawling checklist of models, agents, toolboxes, evaluations, guardrails, and governance services. Grouping all **20 core components** into **6 architectural domains** clarifies how the **[Foundry architecture](https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture)** turns isolated LLM prompts into governed, observable, production enterprise AI systems — because **the real engineering work is connecting everything around the model properly**.
+
+<center markdown="1">
+
+[![Top 20 Microsoft Foundry Components — Complete Enterprise AI Stack Capability Map by Nubenetes](/images/nubenetes_microsoft_foundry_top_20_components_capability_map.svg)](/images/nubenetes_microsoft_foundry_top_20_components_capability_map.svg)
+
+</center>
+
+### 1. Complete 6-Domain, 20-Component Microsoft Foundry Matrix
+
+| Domain | `#` | Component | Enterprise Production Role | Official Reference |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Model Supply and Inference** | `01` | **Foundry Models** | Access first-party, partner, open, reasoning, multimodal &amp; specialized AI models | [Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure) |
+| **1. Model Supply and Inference** | `02` | **Model Catalog** | Discover, benchmark &amp; compare Microsoft, OpenAI, Anthropic, Meta &amp; partner models | [Model Catalog](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/foundry-models-overview) |
+| **1. Model Supply and Inference** | `03` | **Model Deployments and Inference** | Managed production endpoints with Global Standard, Data Zone &amp; PTU throughput tiers | [Deployment Types](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types) · [Deploy Guide](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/deploy-foundry-models) |
+| **2. Agent Runtime and Hosting** | `04` | **Foundry Agent Service** | Build &amp; operate managed AI agents with threads, tools, identity &amp; enterprise controls | [Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) |
+| **2. Agent Runtime and Hosting** | `05` | **Hosted Agents** | Run custom-code agents (LangGraph, MAF, CrewAI) in managed enterprise containers | [Hosted Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents) |
+| **3. Tools, Memory, Orchestration and IQ** | `06` | **Agent Tools and MCP Integration** | Connect agents to APIs, functions, enterprise systems &amp; MCP-compatible servers | [MCP Integration](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/model-context-protocol) |
+| **3. Tools, Memory, Orchestration and IQ** | `07` | **Toolboxes** | Package, discover &amp; govern reusable tools behind one unified MCP endpoint | [Toolboxes](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/toolbox-overview) |
+| **3. Tools, Memory, Orchestration and IQ** | `08` | **Agent Memory** | Persist procedural, user &amp; session context across interactions with TTL retention | [Agent Memory](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/memory-usage) |
+| **3. Tools, Memory, Orchestration and IQ** | `09` | **Agent Orchestration, Routines and Workflows** | Coordinate multi-agent handoffs, deterministic steps, approvals &amp; scheduled runs | [Workflows](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow) |
+| **3. Tools, Memory, Orchestration and IQ** | `10` | **Foundry IQ** | Unified enterprise knowledge layer for permission-aware agentic retrieval | [Foundry IQ](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-foundry-iq) |
+| **4. Enterprise Knowledge and Retrieval** | `11` | **Knowledge Bases and RAG** | Ground responses in trusted SharePoint, Azure SQL, Fabric &amp; enterprise documents | [Foundry IQ](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-foundry-iq) |
+| **4. Enterprise Knowledge and Retrieval** | `12` | **Hybrid and Vector Retrieval** | Combine keyword (`BM25`), vector, hybrid, semantic reranking &amp; agentic retrieval | [Hybrid Search](https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview) · [Agentic Retrieval](https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-overview) |
+| **5. Workspaces, Connections and Prototyping** | `13` | **Foundry Projects** | Organize agents, models, files, evaluations, connections &amp; workload-scoped RBAC | [Create Projects](https://learn.microsoft.com/en-us/azure/foundry/how-to/create-projects) |
+| **5. Workspaces, Connections and Prototyping** | `14` | **Connections and Secrets** | Keyless Entra ID &amp; Key Vault connections to Azure resources, data &amp; external APIs | [Add Connections](https://learn.microsoft.com/en-us/azure/foundry/how-to/connections-add) |
+| **5. Workspaces, Connections and Prototyping** | `15` | **Playgrounds and Prototyping** | Rapidly test models, prompts, agents &amp; parameters before CI/CD promotion | [What Is Foundry](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry) |
+| **6. Observability, Safety and Governance** | `16` | **Evaluations** | Measure quality, groundedness, safety, tool use, task completion &amp; compliance | [Observability](https://learn.microsoft.com/en-us/azure/foundry/concepts/observability) |
+| **6. Observability, Safety and Governance** | `17` | **Tracing** | Capture OpenTelemetry spans across model calls, tool actions, retries &amp; latency | [Trace Agents SDK](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/develop/trace-agents-sdk) |
+| **6. Observability, Safety and Governance** | `18` | **Monitoring and AI Operations** | Track production usage, latency, failures, quality drift &amp; AI Ops health signals | [Monitor Apps](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/monitor-applications) |
+| **6. Observability, Safety and Governance** | `19` | **Guardrails, Content Safety and Red Teaming** | Apply prompt/output filtering, policy checks &amp; automated adversarial scans | [Guardrails](https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview) · [Content Safety](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview) · [Red Teaming](https://learn.microsoft.com/en-us/azure/foundry/concepts/ai-red-teaming-agent) |
+| **6. Observability, Safety and Governance** | `20` | **Management, Governance and Control Plane** | Unify projects, deployments, Entra identity, RBAC, policies &amp; private networking | [Control Plane](https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview) · [RBAC](https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry) |
+
+### 2. Prototype Playground vs. Enterprise Production Topology
+
+| Domain | Prototype / Playground Setup | Enterprise Production Topology |
+| :--- | :--- | :--- |
+| **Models and Inference (`01–03`)** | Single pay-as-you-go model tested ad-hoc in Playground | Compared in **Model Catalog**, pinned to **Data Zone / PTU** deployments with failover |
+| **Agent Hosting (`04–05`)** | Manual prompt agent with inline instructions | Versioned **Foundry Agent Service** or VNet-injected **Hosted Agents** in CI/CD |
+| **Tools, Memory and IQ (`06–10`)** | Hardcoded REST calls &amp; unbounded session history | Governed **MCP Toolboxes**, TTL-scoped **Agent Memory**, **Workflows** &amp; **Foundry IQ** |
+| **Knowledge and Retrieval (`11–12`)** | Single vector-only index without user ACLs | Permission-aware **Hybrid (`BM25` + vector) + semantic reranking** &amp; agentic retrieval |
+| **Workspaces and Secrets (`13–15`)** | Shared sandbox project with static API keys | Isolated **Foundry Projects** per workload using **Entra ID / Key Vault** connections |
+| **Safety, Evals and Ops (`16–20`)** | Manual spot checks; console log debugging | Automated **Evaluations**, **OTel Tracing**, **Guardrails**, **Red Teaming** &amp; **Control Plane RBAC** |
+
+### 3. Placeholder-Only Hardening Snippet (`bicep` and Capability Wiring YAML)
+
+```bicep
+// Domain 5 & 6 baseline: Foundry Project with keyless Entra ID auth & private network posture
+resource foundryAccount 'Microsoft.CognitiveServices/accounts@2025-04-01-preview' = {
+  name: 'ai-foundry-hub-example'
+  location: 'swedencentral'
+  kind: 'AIServices'
+  properties: {
+    disableLocalAuth: true              // Enforce Entra ID / RBAC across Projects & Connections
+    publicNetworkAccess: 'Disabled'     // Private Endpoint access only
+    allowProjectManagement: true
+  }
+}
+
+resource foundryProject 'Microsoft.CognitiveServices/accounts/projects@2025-04-01-preview' = {
+  parent: foundryAccount
+  name: 'proj-support-agent-example'
+  location: 'swedencentral'
+  identity: { type: 'SystemAssigned' }
+  properties: {}
+}
+```
+
+```yaml
+# Illustrative 6-domain Microsoft Foundry capability wiring contract (placeholder-only)
+foundry_workload:
+  project: "proj-support-agent-example"
+  model_deployment:
+    tier: "data-zone-standard"          # Domain 1: pin residency & quota tier
+    model_family: "reasoning-default"
+  agent_runtime:
+    mode: "hosted-agent"                # Domain 2: custom code inside managed VNet runtime
+  capabilities:                         # Domain 3 & 4: governed tools, memory & IQ
+    toolbox_mcp_endpoint: "https://toolbox.internal.example.com/mcp"
+    memory_store:
+      scope: "per-user-session"
+      ttl_days: 30
+    foundry_iq_knowledge_base: "kb-enterprise-policies-example"
+    retrieval_mode: "hybrid-agentic-semantic"
+  quality_and_safety:                   # Domain 6: CI/CD gates & continuous ops
+    otel_tracing: "azure-monitor-insights"
+    pre_release_evals: ["groundedness", "tool-call-accuracy", "task-completion"]
+    guardrails_profile: "enterprise-strict"
+    red_team_schedule: "weekly"
+```
+
+*What to Notice (5 Production Pitfalls):*
+
+1. **Treating the Model Catalog as the Whole Architecture:** Picking a stronger LLM (`01–03`) never compensates for missing **Toolboxes (`07`)**, **Foundry IQ (`10`)**, **Evaluations (`16`)**, or **Control Plane (`20`)** governance. Architect all 6 domains together from Day 1.
+2. **Promoting Playground Prompts Straight to Production:** Prototypes built in **Playgrounds (`15`)** lack regression baselines. Gate every prompt, tool, and model upgrade behind automated **Evaluations (`16`)** and scheduled **AI Red Teaming (`19`)**.
+3. **Storing Static API Keys in Connections:** Hardcoded secrets inside **Connections (`14`)** bypass auditability and rotation. Enforce **Entra ID** managed identities, **Key Vault** references, and `disableLocalAuth: true`.
+4. **Running Unbounded Agent Memory:** Persisting everything forever in **Agent Memory (`08`)** leaks stale preferences across users and inflates prompt costs. Partition strictly by user/session scope and enforce explicit **TTL eviction**.
+5. **Using Vector-Only RAG Without Permissions:** Skipping **Hybrid + Agentic Retrieval (`12`)** (`BM25` + vector + semantic reranking) hurts exact-match recall on IDs/clauses, and omitting **Foundry IQ (`10–11`)** permission trimming risks exposing unauthorized enterprise documents.
+
+### Official Documentation and References
+
+- **Platform and Models:** **[What Is Microsoft Foundry?](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry)** · **[Foundry Architecture](https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture)** · **[Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure)** · **[Model Catalog](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/foundry-models-overview)** · **[Deployment Types](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types)** · **[Deploy Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/deploy-foundry-models)**.
+- **Agents, Tools, Memory and Workflows:** **[Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)** · **[Hosted Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents)** · **[MCP Tool Integration](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/model-context-protocol)** · **[Toolboxes Overview](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/toolbox-overview)** · **[Agent Memory Usage](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/memory-usage)** · **[Agent Workflows](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow)**.
+- **Foundry IQ and Retrieval:** **[What Is Foundry IQ?](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-foundry-iq)** · **[Azure AI Search Hybrid Search](https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview)** · **[Agentic Retrieval Overview](https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-overview)**.
+- **Projects, Connections, Observability and Governance:** **[Create Projects](https://learn.microsoft.com/en-us/azure/foundry/how-to/create-projects)** · **[Add Connections](https://learn.microsoft.com/en-us/azure/foundry/how-to/connections-add)** · **[Observability Concepts](https://learn.microsoft.com/en-us/azure/foundry/concepts/observability)** · **[Trace Agents SDK](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/develop/trace-agents-sdk)** · **[Monitor Applications](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/monitor-applications)** · **[Guardrails Overview](https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview)** · **[Azure AI Content Safety](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview)** · **[AI Red Teaming Agent](https://learn.microsoft.com/en-us/azure/foundry/concepts/ai-red-teaming-agent)** · **[Foundry Control Plane](https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview)** · **[Foundry RBAC](https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry)**.
+
+*Cross-Linked Hubs: [Microsoft Foundry End-to-End Agent Runtime](#architectural-blueprint-how-enterprise-ai-agents-run-end-to-end-on-microsoft-foundry-control-plane-services-security-and-opentelemetry) · [Microsoft CAF for AI Agents (Azure Landing Zones and Governance)](#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance) · [Microsoft Foundry Prompt vs. Hosted Agents](#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps) · [Microsoft Foundry Hosted Agents on BYO AKS (Kata + Private MCP)](#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance) · [Permission-Aware Enterprise RAG (Foundry IQ)](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq) · [Google Cloud Enterprise AI Agent Architecture](#architectural-blueprint-enterprise-ai-agent-architecture-on-google-cloud).*
+
 ## Architectural Blueprint: Enterprise AI Agent Architecture on Google Cloud
 
 !!! info "The Model Was the Easy Part — The 8 Production Layers Behind Enterprise Agents (Gemini Enterprise Agent Platform, Dec 2026)"

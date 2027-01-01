@@ -636,6 +636,14 @@ While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](ht
 
 </center>
 
+> **Visual Architecture Blueprint (Top 20 Microsoft Foundry Components):** Group all **20 core Microsoft Foundry capabilities** into **6 composable enterprise domains** — Models/Catalog/Inference, Agent Service/Hosted Agents, MCP Tools/Toolboxes/Memory/Workflows, **Foundry IQ** / Hybrid Retrieval, Projects/Connections/Playgrounds, and Evaluations/Tracing/Guardrails/Control Plane. Explore the full capability matrix and hardening baseline in the **[V2 Top 20 Foundry Components Deep Dive](/ai-agents-mcp/#architectural-blueprint-top-20-microsoft-foundry-components-complete-enterprise-ai-stack-capability-map)** and **[official Microsoft Foundry architecture docs](https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture)**.
+
+<center markdown="1">
+
+[![Top 20 Microsoft Foundry Components — Complete Enterprise AI Stack Capability Map by Nubenetes](/images/nubenetes_microsoft_foundry_top_20_components_capability_map.svg)](/images/nubenetes_microsoft_foundry_top_20_components_capability_map.svg)
+
+</center>
+
   - **(2026)** [OpenAI Frontier Governance Framework](https://openai.com/index/openai-frontier-governance-framework) 🌟 - OpenAI's formal Frontier Governance Framework outlining processes for systemic risk assessment, model reporting, incident response, and regulatory alignment.
   - **(2026)** [Election information and safeguards in 2026](https://openai.com/index/election-safeguards-2026) 🌟 - Ahead of global elections, we're helping people access information, supporting cyber defenders, and increasing AI transparency.
   - **(2026)** [Introducing OpenAI for Singapore](https://openai.com/index/introducing-openai-for-singapore) 🌟 - Today at the ATx Summit in Singapore, we're launching OpenAI for Singapore, a partnership with the Ministry of Digital Development and Information (MDDI) to support Singapore's National AI strategy.
