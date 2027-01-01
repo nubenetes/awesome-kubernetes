@@ -65,6 +65,14 @@
 
 > **Visual Blueprint — From Agile SDLC to ADLC (5-Level Progression, Artifact Chain &amp; Risk-Tiered Autonomy):** Moving from **Level 1 Agile SDLC** (`6` sprint phases) to **Level 5 ADLC** (`3` merged continuous loops, low-risk auto-deploy only) is a progression through **AI-Assisted (`L2`)**, **AI-Built (`L3`)**, and **AI-Led (`L4`)** — held together by the 6-stage closed-loop artifact chain (**`Intent → Spec → Plan → Code + Tests → Review Evidence → Production Signal → Next Intent`**). Phases merge, accountability does not, and risk decides whether a system targets `L5` or stays permanently at `L4`. Explore the [full V2 matrix &amp; governance YAML](/project-management-methodology/#architectural-blueprint-from-agile-sdlc-to-agentic-development-lifecycle-adlc-the-5-level-progression-closed-loop-artifact-chain-and-risk-tiered-autonomy), [Anthropic's AI-Native SDLC Playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook), and [AWS AI-DLC](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/).
 
+<center markdown="1">
+
+[![Spec-Driven Development (SDD): Fixing the Missing Engineering Layer in AI-DLC — GitHub Spec Kit, BMAD Method, OpenSpec and Anti-Drift Guardrails by Nubenetes](/images/nubenetes_spec_driven_development_sdd_aidlc_frameworks.svg)](/images/nubenetes_spec_driven_development_sdd_aidlc_frameworks.svg)
+
+</center>
+
+> **Visual Blueprint — Spec-Driven Development (SDD) in AI-DLC:** Move beyond ephemeral chat prompting (`Prompt → Generate → Review → Fix → Repeat`) to a version-controlled **7-stage SDD pipeline** (`Intent → Requirements → Specification → Design → Tasks → Implementation → Validation`). Compare **[GitHub Spec Kit](https://github.com/github/spec-kit)**, **[BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD)**, and **[OpenSpec](https://github.com/Fission-AI/OpenSpec)** — backed by executable schemas, requirement-linked tests, and same-PR spec updates to prevent drift and avoid *"Waterfall in a hoodie"*. Explore the **[full V2 matrix &amp; CI anti-drift contract](/project-management-methodology/#architectural-blueprint-spec-driven-development-sdd-fixing-the-missing-engineering-layer-in-ai-dlc)**.
+
 - [dzone: Project Management Methodology: A Beginner's Guide](https://dzone.com/articles/best-emerging-project-management-methodologies-in) Using a specific methodology can help a Project Manager steer a project in the right direction and work in a structured manner.
 - [dzone: A Complete Guide to the Project Management Lifecycle](https://dzone.com/articles/a-complete-guide-to-project-management-life-cycle) If you know about the product management lifecycle but aren't familiar with each of its phases, take a look at how they break down.
 - [dzone: Top 40 Project Management Terms and Concepts of 2019](https://dzone.com/articles/top-40-project-management-terms-and-concepts-of-20)

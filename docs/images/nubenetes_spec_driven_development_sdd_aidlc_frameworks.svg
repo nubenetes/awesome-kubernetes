@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0D1426"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="52%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+
+  <!-- HEADER BANNER (y=24..128) -->
+  <rect x="36" y="24" width="1528" height="104" rx="14" fill="url(#hdr)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="36" y="24" width="1528" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="66" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#D8B4FE">NUBENETES ARCHITECTURE BLUEPRINT · AI-DLC · SPEC-DRIVEN DEVELOPMENT (SDD)</text>
+  <text x="66" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-size="30.5" font-weight="800" fill="#F8FAFC">Spec-Driven Development: The Missing Engineering Layer in AI-DLC</text>
+  <text x="66" y="113" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#CBD5E1">Stop just prompting AI to code. Preserve WHY, WHAT and constraints in version-controlled specs shared by humans and agents.</text>
+
+  <rect x="1238" y="42" width="296" height="28" rx="14" fill="#3B0764" stroke="#C084FC" stroke-width="1.2"/>
+  <text x="1386" y="60" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F3E8FF">7-Stage SDD Pipeline (Repo-Bound)</text>
+  <rect x="1238" y="78" width="296" height="28" rx="14" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1386" y="96" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#A7F3D0">Spec Kit · BMAD Method · OpenSpec</text>
+
+  <!-- BAND 1: CHAT PROMPT LOOP VS 7-STAGE SDD PIPELINE (y=146..288) -->
+  <rect x="36" y="146" width="1528" height="142" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Top ephemeral loop bar -->
+  <rect x="58" y="160" width="1484" height="32" rx="16" fill="#2A0F14" stroke="#EF4444" stroke-width="1.1"/>
+  <text x="800" y="180" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FCA5A5">✕  Ephemeral Chat-Only Loop:   Prompt  →  Generate  →  Review  →  Fix  →  Repeat   (context &amp; rationale disappear when the session closes)</text>
+
+  <!-- 7 Connected SDD Stage Nodes -->
+  <text x="58" y="212" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.2" fill="#7DD3FC">✓  SPEC-DRIVEN DEVELOPMENT (SDD) — 7 VERSION-CONTROLLED STAGES:</text>
+
+  <!-- Node 1 -->
+  <rect x="58" y="222" width="184" height="54" rx="9" fill="#172554" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="150" y="245" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#E0F2FE">1. Intent</text>
+  <text x="150" y="264" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#93C5FD">Business goal &amp; why</text>
+  <line x1="242" y1="249" x2="268" y2="249" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+
+  <!-- Node 2 -->
+  <rect x="274" y="222" width="184" height="54" rx="9" fill="#172554" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="366" y="245" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#E0F2FE">2. Requirements</text>
+  <text x="366" y="264" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#93C5FD">Constraints &amp; rules</text>
+  <line x1="458" y1="249" x2="484" y2="249" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+
+  <!-- Node 3 -->
+  <rect x="490" y="222" width="184" height="54" rx="9" fill="#3B0764" stroke="#C084FC" stroke-width="1.4"/>
+  <text x="582" y="245" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#F3E8FF">3. Specification</text>
+  <text x="582" y="264" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#D8B4FE">Versioned spec in Git</text>
+  <line x1="674" y1="249" x2="700" y2="249" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+
+  <!-- Node 4 -->
+  <rect x="706" y="222" width="184" height="54" rx="9" fill="#3B0764" stroke="#C084FC" stroke-width="1.4"/>
+  <text x="798" y="245" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#F3E8FF">4. Design</text>
+  <text x="798" y="264" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#D8B4FE">ADRs &amp; API contracts</text>
+  <line x1="890" y1="249" x2="916" y2="249" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+
+  <!-- Node 5 -->
+  <rect x="922" y="222" width="184" height="54" rx="9" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="1014" y="245" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#E0F2FE">5. Tasks</text>
+  <text x="1014" y="264" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#7DD3FC">Atomic reviewable slices</text>
+  <line x1="1106" y1="249" x2="1132" y2="249" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+
+  <!-- Node 6 -->
+  <rect x="1138" y="222" width="184" height="54" rx="9" fill="#064E3B" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1230" y="245" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#ECFDF5">6. Implementation</text>
+  <text x="1230" y="264" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#A7F3D0">Agent + human code</text>
+  <line x1="1322" y1="249" x2="1348" y2="249" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+
+  <!-- Node 7 -->
+  <rect x="1354" y="222" width="188" height="54" rx="9" fill="#065F46" stroke="#34D399" stroke-width="1.6"/>
+  <text x="1448" y="245" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#ECFDF5">7. Validation</text>
+  <text x="1448" y="264" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#6EE7B7">Tests, schemas &amp; CI gates</text>
+
+  <!-- BAND 2: AI ASSISTANT VS SPEC-DRIVEN DEVELOPMENT (y=306..576) -->
+  <!-- Left Panel: AI Assistant Development -->
+  <rect x="36" y="306" width="752" height="270" rx="14" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <rect x="36" y="306" width="752" height="42" rx="14" fill="#451A03"/>
+  <rect x="36" y="334" width="752" height="14" fill="#451A03"/>
+  <text x="62" y="333" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#FEF3C7">AI Assistant Development  (Chat-Bound)</text>
+  <text x="762" y="333" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#FCD34D">LOW PERSISTENCE</text>
+
+  <rect x="60" y="364" width="704" height="34" rx="7" fill="#1C1917"/>
+  <text x="78" y="386" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#FDE68A">1.  Context trapped in individual chat windows</text>
+
+  <rect x="60" y="405" width="704" height="34" rx="7" fill="#1C1917"/>
+  <text x="78" y="427" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#FDE68A">2.  Architectural decisions &amp; trade-offs lost between sessions</text>
+
+  <rect x="60" y="446" width="704" height="34" rx="7" fill="#1C1917"/>
+  <text x="78" y="468" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#FDE68A">3.  Ad-hoc prompts drive implementation directly</text>
+
+  <rect x="60" y="487" width="704" height="34" rx="7" fill="#1C1917"/>
+  <text x="78" y="509" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#FDE68A">4.  Repeated context re-explaining for every engineer or agent</text>
+
+  <rect x="60" y="528" width="704" height="34" rx="7" fill="#1C1917"/>
+  <text x="78" y="550" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#FDE68A">5.  Limited traceability from business intent to tests</text>
+
+  <!-- Right Panel: Spec-Driven Development -->
+  <rect x="812" y="306" width="752" height="270" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <rect x="812" y="306" width="752" height="42" rx="14" fill="#064E3B"/>
+  <rect x="812" y="334" width="752" height="14" fill="#064E3B"/>
+  <text x="838" y="333" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#ECFDF5">Spec-Driven Development  (Repository-Bound)</text>
+  <text x="1538" y="333" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#A7F3D0">SHARED SOURCE OF TRUTH</text>
+
+  <rect x="836" y="364" width="704" height="34" rx="7" fill="#052E24"/>
+  <text x="854" y="386" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#D1FAE5">✓  1.  Context persisted in version-controlled Git repository</text>
+
+  <rect x="836" y="405" width="704" height="34" rx="7" fill="#052E24"/>
+  <text x="854" y="427" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#D1FAE5">✓  2.  Architectural decisions, assumptions &amp; trade-offs documented</text>
+
+  <rect x="836" y="446" width="704" height="34" rx="7" fill="#052E24"/>
+  <text x="854" y="468" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#D1FAE5">✓  3.  Structured specifications guide humans and AI agents alike</text>
+
+  <rect x="836" y="487" width="704" height="34" rx="7" fill="#052E24"/>
+  <text x="854" y="509" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#D1FAE5">✓  4.  Reusable engineering context across sessions, tools &amp; teams</text>
+
+  <rect x="836" y="528" width="704" height="34" rx="7" fill="#052E24"/>
+  <text x="854" y="550" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#D1FAE5">✓  5.  Requirement IDs linked directly to executable tests &amp; CI</text>
+
+  <!-- BAND 3: THREE POPULAR OPEN-SOURCE SDD FRAMEWORKS (y=594..826) -->
+  <text x="42" y="616" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.4" fill="#CBD5E1">POPULAR OPEN-SOURCE SDD FRAMEWORKS — PICK BY CODEBASE &amp; WORKFLOW FIT</text>
+
+  <!-- Card 1: GitHub Spec Kit -->
+  <rect x="36" y="630" width="492" height="196" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="1.8"/>
+  <rect x="36" y="630" width="492" height="42" rx="14" fill="#064E3B"/>
+  <rect x="36" y="658" width="492" height="14" fill="#064E3B"/>
+  <text x="60" y="657" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#ECFDF5">GitHub Spec Kit</text>
+  <rect x="336" y="640" width="172" height="22" rx="11" fill="#047857" stroke="#6EE7B7" stroke-width="1"/>
+  <text x="422" y="655" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#D1FAE5">STRUCTURED WORKFLOW</text>
+  <text x="60" y="698" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#6EE7B7">github.com/github/spec-kit</text>
+  <text x="60" y="726" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E2E8F0">Workflow:</text>
+  <text x="60" y="747" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#A7F3D0">Constitution → Specify → Plan → Tasks → Implement</text>
+  <text x="60" y="778" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" fill="#CBD5E1">• Reusable templates, guardrails &amp; extensions</text>
+  <text x="60" y="800" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" fill="#CBD5E1">• Works across multiple AI coding agents</text>
+
+  <!-- Card 2: BMAD Method -->
+  <rect x="554" y="630" width="492" height="196" rx="14" fill="#0F172A" stroke="#A855F7" stroke-width="1.8"/>
+  <rect x="554" y="630" width="492" height="42" rx="14" fill="#3B0764"/>
+  <rect x="554" y="658" width="492" height="14" fill="#3B0764"/>
+  <text x="578" y="657" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F3E8FF">BMAD Method</text>
+  <rect x="854" y="640" width="172" height="22" rx="11" fill="#6B21A8" stroke="#D8B4FE" stroke-width="1"/>
+  <text x="940" y="655" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#F3E8FF">ROLE-BASED AGENTS</text>
+  <text x="578" y="698" font-family="DejaVu Sans Mono, monospace" font-size="11.6" font-weight="700" fill="#D8B4FE">github.com/bmad-code-org/BMAD-METHOD</text>
+  <text x="578" y="726" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E2E8F0">Specialist Roles:</text>
+  <text x="578" y="747" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#E9D5FF">Product · Architecture · Developer · QA · Facilitation</text>
+  <text x="578" y="778" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" fill="#CBD5E1">• Adaptive Agile AI-Driven Development flows</text>
+  <text x="578" y="800" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" fill="#CBD5E1">• Best for complex, multi-role greenfield products</text>
+
+  <!-- Card 3: OpenSpec -->
+  <rect x="1072" y="630" width="492" height="196" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="1072" y="630" width="492" height="42" rx="14" fill="#0C4A6E"/>
+  <rect x="1072" y="658" width="492" height="14" fill="#0C4A6E"/>
+  <text x="1096" y="657" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#E0F2FE">OpenSpec</text>
+  <rect x="1372" y="640" width="172" height="22" rx="11" fill="#0369A1" stroke="#7DD3FC" stroke-width="1"/>
+  <text x="1458" y="655" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#E0F2FE">BROWNFIELD-READY</text>
+  <text x="1096" y="698" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#7DD3FC">github.com/Fission-AI/OpenSpec</text>
+  <text x="1096" y="726" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E2E8F0">Workflow:</text>
+  <text x="1096" y="747" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#BAE6FD">Proposal → Spec → Design → Tasks → Implement</text>
+  <text x="1096" y="778" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" fill="#CBD5E1">• Lightweight change folders (openspec/changes/)</text>
+  <text x="1096" y="800" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" fill="#CBD5E1">• Built for incremental edits on existing codebases</text>
+
+  <!-- BAND 4: REALITY CHECK & ANTI-DRIFT GUARDRAILS (y=848..1054) -->
+  <rect x="36" y="848" width="492" height="206" rx="12" fill="#1C1917" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="60" y="882" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#FDE68A">⚠  Reality Check: Not a Silver Bullet</text>
+  <text x="60" y="914" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E7E5E4">• Poor specifications still produce poor code &amp; products.</text>
+  <text x="60" y="940" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E7E5E4">• More documentation does not mean better engineering.</text>
+  <text x="60" y="966" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E7E5E4">• AI code still needs human review, tests &amp; security checks.</text>
+  <rect x="60" y="990" width="444" height="44" rx="8" fill="#451A03"/>
+  <text x="282" y="1016" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FCD34D">Humans remain accountable at the end of the day.</text>
+
+  <rect x="554" y="848" width="492" height="206" rx="12" fill="#172554" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="578" y="882" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#7DD3FC">⚙  Prevent Spec Drift: Executable Contracts</text>
+  <text x="578" y="914" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E2E8F0">• Markdown prose alone rots like a stale wiki page.</text>
+  <text x="578" y="940" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E2E8F0">• Pair specs with schemas, types, invariant tests &amp; evals.</text>
+  <text x="578" y="966" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E2E8F0">• Require spec updates in the same PR (including hotfixes).</text>
+  <rect x="578" y="990" width="444" height="44" rx="8" fill="#0C4A6E"/>
+  <text x="800" y="1016" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#BAE6FD">Fail CI when code diverges from declared requirement IDs.</text>
+
+  <rect x="1072" y="848" width="492" height="206" rx="12" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="1096" y="882" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#DDD6FE">◈  Avoid "Waterfall in a Hoodie"</text>
+  <text x="1096" y="914" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E0E7FF">• Do not document everything upfront before learning.</text>
+  <text x="1096" y="940" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E0E7FF">• Keep change specs concise &amp; scoped to real constraints.</text>
+  <text x="1096" y="966" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E0E7FF">• Regulated domains: effective-date rules + sign-off.</text>
+  <rect x="1096" y="990" width="444" height="44" rx="8" fill="#3B0764"/>
+  <text x="1318" y="1016" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#E9D5FF">Preserve the WHY, WHAT &amp; constraints that matter.</text>
+
+  <!-- FOOTER BAR (y=1068..1096) -->
+  <rect x="36" y="1068" width="1528" height="28" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1086" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8">Nubenetes Architecture Blueprint  ·  Spec-Driven Development (SDD)  ·  GitHub Spec Kit · BMAD Method · OpenSpec · Anti-Drift Contracts</text>
+  <text x="1544" y="1086" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#38BDF8">nubenetes.com/blueprints/</text>
+</svg>
