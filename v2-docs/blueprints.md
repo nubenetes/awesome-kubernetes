@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 120 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
+description: "Interactive visual catalog of all 121 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "120 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
-    Browse and filter all **120 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "121 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
+    Browse and filter all **121 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -27,7 +27,7 @@ search:
 <label for="nb-bp-track" class="v2-sort-label">Track</label>
 <select id="nb-bp-track" class="v2-sort-select">
 <option value="all" selected>All 8 Tracks</option>
-<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (16)</option>
+<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (17)</option>
 <option value="2">2. Autoscaling, Cloud Container Platforms and Kubernetes Networking (11)</option>
 <option value="3">3. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (16)</option>
 <option value="4">4. AI Engineering, Agentic Architectures and RAG (20)</option>
@@ -41,8 +41,8 @@ search:
 <label for="nb-bp-category" class="v2-sort-label">Category</label>
 <select id="nb-bp-category" class="v2-sort-select">
 <option value="all" selected>All 51 Category Hubs</option>
+<option value="azure">Azure (11)</option>
 <option value="ai-agents-mcp">AI Agents &amp; MCP (10)</option>
-<option value="azure">Azure (10)</option>
 <option value="monitoring">Monitoring (7)</option>
 <option value="message-queue">Message Queue (5)</option>
 <option value="ai-engineering">AI Engineering Roadmap (3)</option>
@@ -101,20 +101,20 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">120</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">121</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">86</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">55</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">56</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">27</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">27</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">28</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">17</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Cloud &amp; Agnostic" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Multi-Cloud &amp; Agnostic</span><span class="v2-pill-count">6</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">88</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">89</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">76</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">69</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">70</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">53</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">31</span></button>
 </div>
@@ -130,7 +130,7 @@ search:
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">120</strong> of <strong>120</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">121</strong> of <strong>121</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -141,7 +141,7 @@ search:
 </div>
 <div id="nb-bp-toc" class="nb-bp-toc" hidden>
 <div class="nb-bp-toc__header">
-<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">120</span></span>
+<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">121</span></span>
 <div class="nb-bp-toc__tools">
 <button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>
 <button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>
@@ -151,10 +151,10 @@ search:
 <div class="nb-bp-toc__group is-open" data-toc-track-group="1">
 <div class="nb-bp-toc__track-row">
 <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="1" aria-expanded="true" aria-controls="nb-bp-toc-cats-1" aria-label="Toggle Track 1 category hubs">&#9656;</button>
-<a href="#track-1" class="nb-bp-toc__track-link" data-bp-toc-track="1"><span class="nb-bp-toc__num">1.</span><span class="nb-bp-toc__label">Foundations, Kubernetes and Multi-Cloud Security</span><span class="nb-bp-toc__count" data-toc-track-count="1">16</span></a>
+<a href="#track-1" class="nb-bp-toc__track-link" data-bp-toc-track="1"><span class="nb-bp-toc__num">1.</span><span class="nb-bp-toc__label">Foundations, Kubernetes and Multi-Cloud Security</span><span class="nb-bp-toc__count" data-toc-track-count="1">17</span></a>
 </div>
 <ul id="nb-bp-toc-cats-1" class="nb-bp-toc__cats" data-toc-cats="1">
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="azure" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Azure (5)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-cat-count="1:azure">5</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="azure" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Azure (6)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-cat-count="1:azure">6</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="kubernetes-releases" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Kubernetes Releases (3)"><span class="nb-bp-toc__cat-label">Kubernetes Releases</span><span class="nb-bp-toc__count" data-toc-cat-count="1:kubernetes-releases">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="kubernetes" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Kubernetes (2)"><span class="nb-bp-toc__cat-label">Kubernetes</span><span class="nb-bp-toc__count" data-toc-cat-count="1:kubernetes">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="kubernetes-security" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Kubernetes Security (2)"><span class="nb-bp-toc__cat-label">Kubernetes Security</span><span class="nb-bp-toc__count" data-toc-cat-count="1:kubernetes-security">2</span></button></li>
@@ -277,8 +277,8 @@ search:
 <details class="nb-bp-toc__all-hubs">
 <summary class="nb-bp-toc__all-summary">All 51 Category Hubs</summary>
 <ul class="nb-bp-toc__cats nb-bp-toc__cats--global">
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="azure" aria-pressed="false" title="Filter all tracks by Azure (11)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-global-cat-count="azure">11</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-agents-mcp" aria-pressed="false" title="Filter all tracks by AI Agents &amp; MCP (10)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-agents-mcp">10</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="azure" aria-pressed="false" title="Filter all tracks by Azure (10)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-global-cat-count="azure">10</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="monitoring" aria-pressed="false" title="Filter all tracks by Monitoring (7)"><span class="nb-bp-toc__cat-label">Monitoring</span><span class="nb-bp-toc__count" data-toc-global-cat-count="monitoring">7</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="message-queue" aria-pressed="false" title="Filter all tracks by Message Queue (5)"><span class="nb-bp-toc__cat-label">Message Queue</span><span class="nb-bp-toc__count" data-toc-global-cat-count="message-queue">5</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-engineering" aria-pressed="false" title="Filter all tracks by AI Engineering Roadmap (3)"><span class="nb-bp-toc__cat-label">AI Engineering Roadmap</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-engineering">3</span></button></li>
@@ -332,7 +332,7 @@ search:
 </details>
 </div>
 <section id="track-1" class="nb-bp-track-section" data-track-section="1" tabindex="-1">
-<h2>Track 1: Foundations, Kubernetes and Multi-Cloud Security <span class="nb-bp-track-count">16</span></h2>
+<h2>Track 1: Foundations, Kubernetes and Multi-Cloud Security <span class="nb-bp-track-count">17</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="the-devops-big-picture-from-ls-to-kubectl" data-track="1" data-cat="devops" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|Security &amp; Governance|Flagship Open|Homepage Showcase" data-svgs="/images/devops-big-picture.svg" data-bp-title="The DevOps Big Picture: From ls to kubectl" data-deep-url="/devops/" data-home-url="/#the-devops-big-picture-from-ls-to-kubectl" data-search="The DevOps Big Picture: From ls to kubectl Provider-Agnostic · 5 Production Layers Every DevOps journey starts with ls — and before you know it, you are debugging pod events with kubectl at scale. Most engineers jump straight into Kubernetes without mastering the layers underneath, yet in production every layer builds on the one before... Foundations, Kubernetes and Multi-Cloud Security DevOps devops Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE Security &amp; Governance Flagship Open Homepage Showcase ">
 <a class="nb-bp-card__visual" href="/images/devops-big-picture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: The DevOps Big Picture: From ls to kubectl"><img class="nb-bp-card__img" src="/images/devops-big-picture.svg" alt="The DevOps Big Picture: From ls to kubectl" width="1164" height="1216" /></a>
@@ -537,6 +537,27 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/azure/#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="hybrid-identity-sync-blueprint-microsoft-entra-connect-sync-vs-entra-cloud-sync-architecture-verified-parity-and-migration" data-track="1" data-cat="azure" data-tags="Azure|EU Sovereign &amp; On-Prem|Kubernetes &amp; SRE|Security &amp; Governance" data-svgs="/images/nubenetes_entra_connect_sync_vs_cloud_sync.svg" data-bp-title="Hybrid Identity Sync Blueprint: Microsoft Entra Connect Sync vs. Entra Cloud Sync (Architecture, Verified Parity and Migration)" data-deep-url="/azure/#architectural-blueprint-microsoft-entra-connect-sync-vs-entra-cloud-sync-hybrid-identity-architecture-verified-feature-parity-and-migration-criteria" data-home-url="/#foundations-kubernetes-and-multi-cloud-security" data-search="Hybrid Identity Sync Blueprint: Microsoft Entra Connect Sync vs. Entra Cloud Sync (Architecture, Verified Parity and Migration) Microsoft Entra ID · Active Directory · Entra Connect Sync · Entra Cloud Sync · Multi-Agent HA · Disconnected Forests · SSPR Writeback · Cloud-to-AD Groups Microsoft Entra Cloud Sync is Microsoft&#x27;s strategic hybrid-identity sync engine with lightweight multi-agent active-active failover, auto-updates, disconnected M&amp;A forest support, SSPR Password Writeback, and Cloud-to-AD Group Provisioning — while Entra... Foundations, Kubernetes and Multi-Cloud Security Azure azure Azure EU Sovereign &amp; On-Prem Kubernetes &amp; SRE Security &amp; Governance ">
+<a class="nb-bp-card__visual" href="/images/nubenetes_entra_connect_sync_vs_cloud_sync.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Hybrid Identity Sync Blueprint: Microsoft Entra Connect Sync vs. Entra Cloud Sync (Architecture, Verified Parity and Migration)"><img class="nb-bp-card__img" src="/images/nubenetes_entra_connect_sync_vs_cloud_sync.svg" alt="Hybrid Identity Sync Blueprint: Microsoft Entra Connect Sync vs. Entra Cloud Sync (Architecture, Verified Parity and Migration)" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="azure" title="Filter blueprints in Azure">📂 Azure</button>
+<span class="nb-bp-card__badge">Microsoft Entra ID · Active Directory · Entra Connect Sync · Entra Cloud Sync · Multi-Agent HA · Disconnected Forests · SSPR Writeback · Cloud-to-AD Groups</span>
+</div>
+<h3 class="nb-bp-card__title">Hybrid Identity Sync Blueprint: Microsoft Entra Connect Sync vs. Entra Cloud Sync (Architecture, Verified Parity and Migration)</h3>
+<p class="nb-bp-card__summary">Microsoft Entra Cloud Sync is Microsoft&#x27;s strategic hybrid-identity sync engine with lightweight multi-agent active-active failover, auto-updates, disconnected M&amp;A forest support, SSPR Password Writeback, and Cloud-to-AD Group Provisioning — while Entra...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Azure" title="Toggle filter: Azure">Azure</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="EU Sovereign &amp; On-Prem" title="Toggle filter: EU Sovereign &amp; On-Prem">EU Sovereign &amp; On-Prem</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; SRE" title="Toggle filter: Kubernetes &amp; SRE">Kubernetes &amp; SRE</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Security &amp; Governance" title="Toggle filter: Security &amp; Governance">Security &amp; Governance</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/azure/#architectural-blueprint-microsoft-entra-connect-sync-vs-entra-cloud-sync-hybrid-identity-architecture-verified-feature-parity-and-migration-criteria">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_entra_connect_sync_vs_cloud_sync.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

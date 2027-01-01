@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft Entra Connect Sync vs. Entra Cloud Sync</title>
+  <desc id="desc">Nubenetes architecture blueprint comparing server-based Microsoft Entra Connect Sync and cloud-managed multi-agent Microsoft Entra Cloud Sync across architecture, high availability, disconnected AD forests, domain and group scale limits, device sync, SSPR password writeback, Cloud-to-AD group provisioning, PTA/AD FS, sync rules, and migration criteria.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0C1527"/>
+      <stop offset="100%" stop-color="#080D18"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#101D35"/>
+      <stop offset="55%" stop-color="#151D38"/>
+      <stop offset="100%" stop-color="#101B31"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#18253F" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#A78BFA"/>
+    </marker>
+    <style>
+      text { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#grid)"/>
+
+  <!-- BAND 1: Header & Mini Hybrid Flow (y=24..128) -->
+  <rect x="32" y="24" width="1536" height="104" rx="14" fill="url(#headerGrad)" stroke="#25385A" stroke-width="1.4"/>
+  <rect x="52" y="39" width="474" height="22" rx="11" fill="#0B2D48" stroke="#38BDF8" stroke-width="1"/>
+  <text x="68" y="54" fill="#7DD3FC" font-size="11.2" font-weight="700" letter-spacing="0.9">NUBENETES ARCHITECTURE BLUEPRINT · TRACK 1 · MICROSOFT ENTRA HYBRID IDENTITY</text>
+  <text x="52" y="86" fill="#F8FAFC" font-size="27" font-weight="800" letter-spacing="-0.3">Microsoft Entra Connect Sync vs. Entra Cloud Sync</text>
+  <text x="52" y="109" fill="#94A3B8" font-size="13.5" font-weight="500">Two Ways to Bridge On-Premises Active Directory &amp; Microsoft Entra ID — Verified Feature Parity, Limits &amp; Migration Criteria</text>
+
+  <!-- Mini Hybrid Topology Pill on Right -->
+  <rect x="1152" y="39" width="394" height="74" rx="11" fill="#0A1324" stroke="#334E7B" stroke-width="1.1"/>
+  <rect x="1282" y="30" width="134" height="18" rx="9" fill="#231D42" stroke="#A78BFA" stroke-width="0.9"/>
+  <text x="1349" y="42.5" text-anchor="middle" fill="#DDD6FE" font-size="9.2" font-weight="800" letter-spacing="0.5">HYBRID IDENTITY SYNC</text>
+  <!-- AD Node -->
+  <rect x="1174" y="58" width="124" height="42" rx="7" fill="#11223B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1236" y="76" text-anchor="middle" fill="#F8FAFC" font-size="11" font-weight="700">Active Directory</text>
+  <text x="1236" y="91" text-anchor="middle" fill="#7DD3FC" font-size="9.5">(On-Premises)</text>
+  <!-- Double Arrow -->
+  <line x1="1303" y1="79" x2="1393" y2="79" stroke="#A78BFA" stroke-width="2" marker-start="url(#arrowPurple)" marker-end="url(#arrowPurple)"/>
+  <text x="1348" y="71" text-anchor="middle" fill="#C4B5FD" font-size="8.6" font-weight="700">Sync / WB</text>
+  <!-- Entra Node -->
+  <rect x="1398" y="58" width="128" height="42" rx="7" fill="#18173A" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="1462" y="76" text-anchor="middle" fill="#F8FAFC" font-size="11" font-weight="700">Microsoft Entra</text>
+  <text x="1462" y="91" text-anchor="middle" fill="#C4B5FD" font-size="9.5">ID (Cloud Tenant)</text>
+
+  <!-- BAND 2: Two Architecture Cards Side-by-Side (y=144..294) -->
+  <!-- Left Card: Connect Sync -->
+  <rect x="32" y="144" width="756" height="150" rx="13" fill="#0E1A2E" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="52" y="162" width="46" height="46" rx="10" fill="#0C2D4C" stroke="#38BDF8" stroke-width="1.4"/>
+  <!-- Server Stack Icon -->
+  <rect x="63" y="171" width="24" height="7" rx="1.5" fill="#7DD3FC"/>
+  <rect x="63" y="181" width="24" height="7" rx="1.5" fill="#38BDF8"/>
+  <rect x="63" y="191" width="24" height="7" rx="1.5" fill="#0EA5E9"/>
+  <text x="114" y="182" fill="#F8FAFC" font-size="18" font-weight="800">Microsoft Entra Connect Sync</text>
+  <text x="114" y="201" fill="#7DD3FC" font-size="11.5" font-weight="600">Server-Based Synchronization Engine (formerly Azure AD Connect)</text>
+  <text x="52" y="232" fill="#CBD5E1" font-size="12.2">• On-premises Windows Server + SQL database, local Sync Rules Editor &amp; manual upgrades.</text>
+  <text x="52" y="253" fill="#CBD5E1" font-size="12.2">• High availability requires a separately provisioned <tspan font-weight="700" fill="#F8FAFC">Staging Server</tspan> with manual cutover.</text>
+  <text x="52" y="274" fill="#93C5FD" font-size="12.2">• Best for: <tspan font-weight="700" fill="#F8FAFC">&gt;150K objects/domain</tspan>, <tspan font-weight="700" fill="#F8FAFC">&gt;50K group members</tspan>, attribute merge &amp; complex rules.</text>
+
+  <!-- Right Card: Cloud Sync -->
+  <rect x="812" y="144" width="756" height="150" rx="13" fill="#13162D" stroke="#A78BFA" stroke-width="1.6"/>
+  <rect x="832" y="162" width="46" height="46" rx="10" fill="#231D42" stroke="#A78BFA" stroke-width="1.4"/>
+  <!-- Cloud Icon -->
+  <path d="M 843 192 C 838 192 837 184 843 182 C 844 176 854 174 858 179 C 864 177 870 182 868 187 C 872 188 872 192 866 192 Z" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linejoin="round"/>
+  <text x="894" y="182" fill="#F8FAFC" font-size="18" font-weight="800">Microsoft Entra Cloud Sync</text>
+  <rect x="1310" y="164" width="236" height="22" rx="11" fill="#0D3431" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="1428" y="179" text-anchor="middle" fill="#5EEAD4" font-size="9.8" font-weight="800">STRATEGIC MICROSOFT DIRECTION</text>
+  <text x="894" y="201" fill="#C4B5FD" font-size="11.5" font-weight="600">Cloud-Managed, Lightweight Multi-Agent Provisioning Service</text>
+  <text x="832" y="232" fill="#CBD5E1" font-size="12.2">• Config &amp; monitoring stored in <tspan font-weight="700" fill="#F8FAFC">Entra admin center</tspan> — manage from anywhere (no VPN).</text>
+  <text x="832" y="253" fill="#CBD5E1" font-size="12.2">• Built-in <tspan font-weight="700" fill="#5EEAD4">multi-agent active-active HA</tspan> with automatic failover &amp; Microsoft auto-updates.</text>
+  <text x="832" y="274" fill="#DDD6FE" font-size="12.2">• Best for: new deployments, <tspan font-weight="700" fill="#F8FAFC">disconnected M&amp;A forests</tspan>, &amp; <tspan font-weight="700" fill="#5EEAD4">Cloud-to-AD Group Provisioning</tspan>.</text>
+
+  <!-- BAND 3: Verified 10-Row Architectural Comparison Matrix (y=310..816) -->
+  <rect x="32" y="310" width="1536" height="506" rx="14" fill="#0C1526" stroke="#25385A" stroke-width="1.3"/>
+
+  <!-- Table Header (y=310..356) -->
+  <rect x="32" y="310" width="1536" height="46" rx="12" fill="#13223B"/>
+  <rect x="32" y="344" width="1536" height="12" fill="#13223B"/>
+  <text x="56" y="339" fill="#E2E8F0" font-size="13.2" font-weight="800">ARCHITECTURAL DIMENSION</text>
+  <line x1="380" y1="310" x2="380" y2="816" stroke="#1E304F" stroke-width="1.1"/>
+  <text x="404" y="339" fill="#7DD3FC" font-size="13.2" font-weight="800">ENTRA CONNECT SYNC (SERVER-BASED)</text>
+  <line x1="974" y1="310" x2="974" y2="816" stroke="#1E304F" stroke-width="1.1"/>
+  <text x="998" y="339" fill="#C4B5FD" font-size="13.2" font-weight="800">ENTRA CLOUD SYNC (CLOUD-MANAGED AGENTS)</text>
+  <line x1="32" y1="356" x2="1568" y2="356" stroke="#2B4268" stroke-width="1.3"/>
+
+  <!-- Row 1: y=356..402 -->
+  <text x="56" y="384" fill="#F8FAFC" font-size="12.2" font-weight="700">1. Architecture &amp; Management</text>
+  <text x="404" y="384" fill="#CBD5E1" font-size="11.8">Single on-prem Windows Server + local config console</text>
+  <text x="998" y="384" fill="#5EEAD4" font-size="11.8" font-weight="600">✓ Cloud-managed in Entra admin center + lightweight agents</text>
+  <line x1="32" y1="402" x2="1568" y2="402" stroke="#182742" stroke-width="1"/>
+
+  <!-- Row 2: y=402..448 -->
+  <rect x="33" y="403" width="1534" height="44" fill="#0F192D" fill-opacity="0.55"/>
+  <text x="56" y="430" fill="#F8FAFC" font-size="12.2" font-weight="700">2. High Availability &amp; Updates</text>
+  <text x="404" y="430" fill="#CBD5E1" font-size="11.8">Manual Staging Server + manual server upgrades</text>
+  <text x="998" y="430" fill="#5EEAD4" font-size="11.8" font-weight="600">✓ Built-in multi-agent active-active failover + auto-updates</text>
+  <line x1="32" y1="448" x2="1568" y2="448" stroke="#182742" stroke-width="1"/>
+
+  <!-- Row 3: y=448..494 -->
+  <text x="56" y="476" fill="#F8FAFC" font-size="12.2" font-weight="700">3. Disconnected Forests (M&amp;A)</text>
+  <text x="404" y="476" fill="#FCA5A5" font-size="11.8">✕ Not supported (requires forest connectivity / trusts)</text>
+  <text x="998" y="476" fill="#5EEAD4" font-size="11.8" font-weight="600">✓ Native support across disconnected AD forests</text>
+  <line x1="32" y1="494" x2="1568" y2="494" stroke="#182742" stroke-width="1"/>
+
+  <!-- Row 4: y=494..540 -->
+  <rect x="33" y="495" width="1534" height="44" fill="#0F192D" fill-opacity="0.55"/>
+  <text x="56" y="522" fill="#F8FAFC" font-size="12.2" font-weight="700">4. Scale &amp; Large Group Limits</text>
+  <text x="404" y="522" fill="#5EEAD4" font-size="11.8" font-weight="600">✓ Unlimited objects/domain · 250K members/group</text>
+  <text x="998" y="522" fill="#FDE68A" font-size="11.8" font-weight="600">⚠ Up to 150K objects/domain · 50K members/group</text>
+  <line x1="32" y1="540" x2="1568" y2="540" stroke="#182742" stroke-width="1"/>
+
+  <!-- Row 5: y=540..586 -->
+  <text x="56" y="568" fill="#F8FAFC" font-size="12.2" font-weight="700">5. Objects &amp; Device Sync</text>
+  <text x="404" y="568" fill="#CBD5E1" font-size="11.8">✓ Users, groups, contacts &amp; devices (Entra hybrid join)</text>
+  <text x="998" y="568" fill="#CBD5E1" font-size="11.8">✓ Users, groups, contacts &amp; devices <tspan fill="#FDE68A">(enable separately*)</tspan></text>
+  <line x1="32" y1="586" x2="1568" y2="586" stroke="#182742" stroke-width="1"/>
+
+  <!-- Row 6: y=586..632 -->
+  <rect x="33" y="587" width="1534" height="44" fill="#0F192D" fill-opacity="0.55"/>
+  <text x="56" y="614" fill="#F8FAFC" font-size="12.2" font-weight="700">6. Password Hash Sync &amp; SSO</text>
+  <text x="404" y="614" fill="#5EEAD4" font-size="11.8">✓ Supported (PHS + Seamless Single Sign-On)</text>
+  <text x="998" y="614" fill="#5EEAD4" font-size="11.8">✓ Supported (PHS + Seamless Single Sign-On)</text>
+  <line x1="32" y1="632" x2="1568" y2="632" stroke="#182742" stroke-width="1"/>
+
+  <!-- Row 7: y=632..678 (Myth-busting highlight!) -->
+  <rect x="33" y="633" width="1534" height="44" fill="#0D2625" fill-opacity="0.65"/>
+  <text x="56" y="660" fill="#5EEAD4" font-size="12.2" font-weight="800">7. Writeback &amp; Cloud-to-AD</text>
+  <text x="404" y="660" fill="#CBD5E1" font-size="11.6">✓ SSPR Password WB · Group WB V1 · Legacy Device WB</text>
+  <text x="998" y="660" fill="#5EEAD4" font-size="11.6" font-weight="700">✓ SSPR Password WB · Group WB V1 · Cloud-to-AD Groups</text>
+  <line x1="32" y1="678" x2="1568" y2="678" stroke="#182742" stroke-width="1"/>
+
+  <!-- Row 8: y=678..724 -->
+  <rect x="33" y="679" width="1534" height="44" fill="#0F192D" fill-opacity="0.55"/>
+  <text x="56" y="706" fill="#F8FAFC" font-size="12.2" font-weight="700">8. Pass-Through Auth / AD FS</text>
+  <text x="404" y="706" fill="#5EEAD4" font-size="11.8">✓ Configured directly via Connect Sync wizard</text>
+  <text x="998" y="706" fill="#FDE68A" font-size="11.8">⚠ Separate config (existing PTA/SSO persists post-migration)</text>
+  <line x1="32" y1="724" x2="1568" y2="724" stroke="#182742" stroke-width="1"/>
+
+  <!-- Row 9: y=724..770 -->
+  <text x="56" y="752" fill="#F8FAFC" font-size="12.2" font-weight="700">9. Sync Rules &amp; Attribute Merge</text>
+  <text x="404" y="752" fill="#5EEAD4" font-size="11.8" font-weight="600">✓ Full sync rule engine, cross-forest refs &amp; merging</text>
+  <text x="998" y="752" fill="#CBD5E1" font-size="11.8">Expression builder + OU scoping (no cross-forest merge)</text>
+  <line x1="32" y1="770" x2="1568" y2="770" stroke="#182742" stroke-width="1"/>
+
+  <!-- Row 10: y=770..816 -->
+  <rect x="33" y="771" width="1534" height="44" fill="#0F192D" fill-opacity="0.55"/>
+  <text x="56" y="798" fill="#F8FAFC" font-size="12.2" font-weight="700">10. Testing &amp; Exchange Hybrid</text>
+  <text x="404" y="798" fill="#CBD5E1" font-size="11.8">✓ Exchange Hybrid · 30-min delta sync cycle</text>
+  <text x="998" y="798" fill="#5EEAD4" font-size="11.8" font-weight="600">✓ Exchange Hybrid · On-Demand Provisioning + 2-min cycle</text>
+
+  <!-- Vertical lines re-drawn neatly above row fills -->
+  <line x1="380" y1="356" x2="380" y2="816" stroke="#1E304F" stroke-width="1.1"/>
+  <line x1="974" y1="356" x2="974" y2="816" stroke="#1E304F" stroke-width="1.1"/>
+
+  <!-- BAND 4: Decision Cards & Bottom Verdict Bar (y=834..1094) -->
+  <!-- Left Card: Choose Cloud Sync -->
+  <rect x="32" y="834" width="756" height="168" rx="13" fill="#0D2329" stroke="#2DD4BF" stroke-width="1.5"/>
+  <text x="54" y="863" fill="#5EEAD4" font-size="13.2" font-weight="800" letter-spacing="0.5">✓ WHEN TO CHOOSE ENTRA CLOUD SYNC (DEFAULT STRATEGIC PATH)</text>
+  <text x="54" y="891" fill="#E2E8F0" font-size="12.2">• New hybrid deployments or modernizing standard single/multi-forest AD estates.</text>
+  <text x="54" y="914" fill="#E2E8F0" font-size="12.2">• M&amp;A / <tspan font-weight="700" fill="#5EEAD4">disconnected AD forests</tspan> where trusts or VPN bridges are unavailable.</text>
+  <text x="54" y="937" fill="#E2E8F0" font-size="12.2">• Want <tspan font-weight="700" fill="#F8FAFC">active-active multi-agent HA</tspan>, auto-updates, &amp; <tspan font-weight="700" fill="#5EEAD4">Cloud-to-AD Group Provisioning</tspan>.</text>
+  <text x="54" y="960" fill="#CBD5E1" font-size="12">• Domain scale fits <tspan class="mono" fill="#FDE68A">&lt;= 150K objects</tspan> &amp; groups fit <tspan class="mono" fill="#FDE68A">&lt;= 50K members</tspan>.</text>
+  <text x="54" y="985" fill="#94A3B8" font-size="10.4">*Device sync is supported separately; verify current guided migration tool blockers before cutover.</text>
+
+  <!-- Right Card: Keep Connect Sync -->
+  <rect x="812" y="834" width="756" height="168" rx="13" fill="#0E1A2E" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="834" y="863" fill="#7DD3FC" font-size="13.2" font-weight="800" letter-spacing="0.5">⚙ WHEN TO KEEP ENTRA CONNECT SYNC (OR COEXIST SIDE-BY-SIDE)</text>
+  <text x="834" y="891" fill="#E2E8F0" font-size="12.2">• Very large domains (<tspan class="mono" fill="#7DD3FC">&gt;150K objects</tspan>) or large groups (<tspan class="mono" fill="#7DD3FC">&gt;50K members</tspan>).</text>
+  <text x="834" y="914" fill="#E2E8F0" font-size="12.2">• Complex custom sync rules, cross-forest references, or multi-domain attribute merging.</text>
+  <text x="834" y="937" fill="#E2E8F0" font-size="12.2">• Out-of-band reconciliation requirements or legacy AD FS / PTA wizard management.</text>
+  <text x="834" y="960" fill="#CBD5E1" font-size="12">• <tspan font-weight="700" fill="#F8FAFC">Phased coexistence:</tspan> run Connect + Cloud Sync on non-overlapping OUs during migration.</text>
+  <text x="834" y="985" fill="#94A3B8" font-size="10.4">Legacy Device Writeback is discontinued — migrate to Cloud Kerberos Trust for hybrid auth.</text>
+
+  <!-- Bottom Conclusion Bar (y=1018..1094) -->
+  <rect x="32" y="1018" width="1536" height="76" rx="13" fill="#0E1729" stroke="#A78BFA" stroke-width="1.3"/>
+  <rect x="52" y="1036" width="234" height="40" rx="9" fill="#231D42" stroke="#A78BFA" stroke-width="1"/>
+  <text x="169" y="1061" text-anchor="middle" fill="#DDD6FE" font-size="12.2" font-weight="800" letter-spacing="0.5">ARCHITECTURAL VERDICT</text>
+  <text x="308" y="1052" fill="#F8FAFC" font-size="13.8" font-weight="700">Default to <tspan fill="#5EEAD4">Entra Cloud Sync</tspan> for cloud-managed HA, disconnected forests, SSPR writeback &amp; Cloud-to-AD groups —</text>
+  <text x="308" y="1072" fill="#CBD5E1" font-size="12.6">keep <tspan fill="#7DD3FC" font-weight="700">Entra Connect Sync</tspan> strictly for &gt;150K scale, &gt;50K groups, or complex cross-forest sync rules. Verified against Microsoft Learn.</text>
+</svg>
