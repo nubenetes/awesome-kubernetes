@@ -704,7 +704,213 @@ INVALID_REDIRECT_SUBSTRINGS = (
     "yellow-scope.com",
     "frontdeskchat.com",
     "uniquedresses.nl",
+    "liveslot168-rtpp.cyou",
+    "gavang18.tv",
+    "gavangtvttbde.tv",
+    "xoilac11.me",
+    "xoilacvae.cc",
+    "tintucbongda.biz",
+    "utsuwafd.com",
 )
+
+HIJACKED_SPAM_HOST_RE = re.compile(
+    r"(?:"
+    r"xoilac|gavang|bongda|tintucbongda|liveslot|pgslot|"
+    r"slot\d+|slot(?:gacor|online|vip|88|168|777)|"
+    r"gacor|togel|judol|sbobet|maxwin|casino|baccarat|jackpot|"
+    r"[a-z0-9]+(?:88|168|777|888)(?:bet|slot|toto|win|vip)"
+    r")",
+    re.IGNORECASE,
+)
+
+HIJACKED_SPAM_TLDS_UNCONDITIONAL = (".cyou", ".cfd", ".sbs")
+HIJACKED_SPAM_TLDS = (
+    ".cyou",
+    ".cfd",
+    ".sbs",
+    ".icu",
+    ".quest",
+    ".rest",
+    ".bond",
+    ".hair",
+    ".skin",
+    ".beauty",
+)
+
+HIJACKED_CONTENT_INDICATORS = (
+    # Thai gambling / slot sites
+    "เว็บสล็อต",
+    "สล็อตออนไลน์",
+    "สล็อตเว็บตรง",
+    "คาสิโนออนไลน์",
+    "แทงบอลออนไลน์",
+    "บาคาร่าออนไลน์",
+    # Indonesian gambling / slot sites
+    "slot gacor",
+    "situs slot",
+    "judi online",
+    "togel online",
+    "bandar togel",
+    "agen sbobet",
+    "rtp slot",
+    "maxwin",
+    # Vietnamese gambling / pirated sports streaming
+    "trực tiếp bóng đá",
+    "xem bóng đá trực tuyến",
+    "nhà cái uy tín",
+    "cá cược bóng đá",
+    "kèo nhà cái",
+    "xoilac",
+    "gà vàng tv",
+    # English gambling / casino spam
+    "online slot games",
+    "real money casino",
+    "online gambling site",
+    "sports betting odds",
+)
+
+TRUSTED_CROSS_DOMAIN_DESTINATIONS = {
+    "github.com",
+    "gitlab.com",
+    "codeberg.org",
+    "bitbucket.org",
+    "github.io",
+    "gitlab.io",
+    "kubernetes.io",
+    "cncf.io",
+    "linuxfoundation.org",
+    "apache.org",
+    "google.com",
+    "microsoft.com",
+    "amazon.com",
+    "redhat.com",
+    "ibm.com",
+    "cisco.com",
+    "vmware.com",
+    "docker.com",
+    "hashicorp.com",
+    "cloudflare.com",
+    "oracle.com",
+    "nvidia.com",
+    "siderolabs.com",
+    "tigera.io",
+    "puppet.com",
+    "pluralsight.com",
+    "eset.com",
+    "howtogeek.com",
+    "dnsimple.com",
+    "claude.com",
+    "anthropic.com",
+    "openai.com",
+    "meta.ai",
+    "grok.com",
+    "readthedocs.io",
+    "readthedocs.org",
+    "youtube.com",
+    "youtu.be",
+    "wikipedia.org",
+    "archive.org",
+}
+
+_TWO_LABEL_CCTLDS = {
+    "co.uk",
+    "org.uk",
+    "gov.uk",
+    "ac.uk",
+    "com.au",
+    "net.au",
+    "org.au",
+    "com.br",
+    "com.mx",
+    "com.ar",
+    "com.es",
+    "com.vn",
+    "co.jp",
+    "ne.jp",
+    "or.jp",
+    "co.in",
+    "co.nz",
+    "co.za",
+    "co.kr",
+    "com.sg",
+    "com.tw",
+    "com.hk",
+}
+
+_AFFINITY_STOPWORDS = {
+    "docs",
+    "blog",
+    "home",
+    "index",
+    "http",
+    "https",
+    "html",
+    "site",
+    "page",
+    "info",
+    "official",
+    "welcome",
+    "cloud",
+    "tech",
+    "tool",
+    "tools",
+    "free",
+    "best",
+    "online",
+    "guide",
+    "learn",
+    "intro",
+    "mini",
+    "with",
+    "from",
+    "that",
+    "this",
+    "your",
+    "using",
+    "getting",
+    "started",
+    "overview",
+}
+
+
+def _extract_registrable_domain(host: str) -> str:
+    """Best-effort eTLD+1 extraction without external dependencies."""
+    h = (host or "").strip().lower().split(":", 1)[0].rstrip(".")
+    if h.startswith("www."):
+        h = h[4:]
+    parts = [p for p in h.split(".") if p]
+    if len(parts) <= 2:
+        return ".".join(parts)
+    if ".".join(parts[-2:]) in _TWO_LABEL_CCTLDS and len(parts) >= 3:
+        return ".".join(parts[-3:])
+    return ".".join(parts[-2:])
+
+
+def _domain_stem(registrable_domain: str) -> str:
+    parts = [p for p in (registrable_domain or "").split(".") if p]
+    if not parts:
+        return ""
+    if len(parts) >= 3 and ".".join(parts[-2:]) in _TWO_LABEL_CCTLDS:
+        return parts[-3]
+    return parts[0]
+
+
+def _extract_html_title_and_meta(response_text: str) -> str:
+    """Extract <title>, og:title, and meta description from the head chunk of HTML."""
+    head = (response_text or "")[:15000]
+    snippets = []
+    m_title = re.search(r"<title[^>]*>(.*?)</title>", head, re.IGNORECASE | re.DOTALL)
+    if m_title:
+        snippets.append(m_title.group(1))
+    for pat in (
+        r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)["\']',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:title["\']',
+        r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)["\']',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']description["\']',
+    ):
+        for m in re.finditer(pat, head, re.IGNORECASE):
+            snippets.append(m.group(1))
+    return re.sub(r"\s+", " ", " ".join(snippets)).strip().lower()
 
 PARKING_TEXT_INDICATORS = (
     "buy this domain",
@@ -732,11 +938,17 @@ GENERIC_REDIRECT_PATH_RE = re.compile(
 )
 
 
-def is_invalid_or_generic_redirect(original_url: str, final_url: str, response_text: str = "") -> Tuple[bool, str]:
+def is_invalid_or_generic_redirect(
+    original_url: str,
+    final_url: str,
+    response_text: str = "",
+    expected_title: str = "",
+    is_ai_rescue: bool = False,
+) -> Tuple[bool, str]:
     """
     Validates whether a redirect from `original_url` to `final_url` (or `final_url` itself)
-    is a soft-404, login wall, domain-parking/spam page, or a precision-destroying
-    generic homepage/hub redirect.
+    is a soft-404, login wall, domain-parking/spam/hijacked page, or a precision-destroying
+    generic homepage/hub or unrelated cross-domain redirect.
     Returns (is_invalid: bool, reason: str).
     """
     from urllib.parse import urlparse
@@ -747,17 +959,27 @@ def is_invalid_or_generic_redirect(original_url: str, final_url: str, response_t
     for bad_sub in INVALID_REDIRECT_SUBSTRINGS:
         if bad_sub in f_lower:
             return True, f"soft_404_or_login_redirect ({bad_sub})"
-    if re.search(r"(?:^|/)(?:404(?:\.html?|\.php|\.aspx)?)(?:/|$|\?)", urlparse(final_url).path.lower()):
+    p_final = urlparse(final_url)
+    final_host = p_final.netloc.lower().split(":", 1)[0].rstrip(".")
+    if re.search(r"(?:^|/)(?:404(?:\.html?|\.php|\.aspx)?)(?:/|$|\?)", p_final.path.lower()):
         return True, "soft_404_or_login_redirect (/404)"
 
+    # Layer 1: Deterministic gambling/spam host & burner TLD checks
+    if HIJACKED_SPAM_HOST_RE.search(final_host):
+        return True, "hijacked_spam_host"
+    if final_host.endswith(HIJACKED_SPAM_TLDS_UNCONDITIONAL):
+        return True, "hijacked_spam_tld"
+
+    # Layer 2: Multilingual parking, gambling, and pirated-streaming HTML signatures
     if response_text:
         t_lower = response_text[:15000].lower()
         if any(pk in t_lower for pk in PARKING_TEXT_INDICATORS):
             return True, "parked_domain"
+        if any(hc in t_lower for hc in HIJACKED_CONTENT_INDICATORS):
+            return True, "hijacked_spam_content"
 
-    p_final = urlparse(final_url)
     # Reject missing-slash domain corruption like https://blog.openshift.comintroduction-...
-    if re.search(r"\.(com|io|org|net|dev)[a-z0-9]{3,}-", p_final.netloc.lower()):
+    if re.search(r"\.(com|io|org|net|dev)[a-z0-9]{3,}-", final_host):
         return True, "corrupted_domain_missing_slash"
 
     if not original_url:
@@ -769,6 +991,7 @@ def is_invalid_or_generic_redirect(original_url: str, final_url: str, response_t
         return False, "OK"
 
     p_orig = urlparse(u_clean)
+    orig_host = p_orig.netloc.lower().split(":", 1)[0].rstrip(".")
     orig_path = p_orig.path.rstrip("/")
     final_path = p_final.path.rstrip("/")
 
@@ -783,6 +1006,57 @@ def is_invalid_or_generic_redirect(original_url: str, final_url: str, response_t
             return True, "generic_redirect_loss"
         if any(kw in final_path.lower() for kw in ("/training/browse", "/page-removed", "/page-not-found", "/login")):
             return True, "generic_redirect_loss"
+
+    # Layer 3: Cross-domain affinity guard (blocks silent expired-domain takeovers)
+    orig_reg = _extract_registrable_domain(orig_host)
+    final_reg = _extract_registrable_domain(final_host)
+    if not is_ai_rescue and orig_reg and final_reg and orig_reg != final_reg:
+        if final_host.endswith(HIJACKED_SPAM_TLDS):
+            return True, "hijacked_spam_tld"
+        if (
+            response_text
+            and final_reg not in TRUSTED_CROSS_DOMAIN_DESTINATIONS
+            and (len(orig_segs) == 0 or len(final_segs) <= 1)
+        ):
+            orig_stem = _domain_stem(orig_reg)
+            final_stem = _domain_stem(final_reg)
+            orig_stem_compact = re.sub(r"[^a-z0-9]", "", orig_stem)
+            final_stem_compact = re.sub(r"[^a-z0-9]", "", final_stem)
+
+            orig_host_no_tld = orig_host
+            if orig_reg in orig_host_no_tld:
+                prefix = orig_host_no_tld[: -len(orig_reg)].rstrip(".")
+                orig_host_no_tld = f"{prefix} {orig_stem}".strip()
+
+            raw_sources = f"{orig_host_no_tld} {orig_path} {expected_title}".lower()
+            orig_tokens = {
+                tok
+                for tok in re.findall(r"[a-z0-9]{4,}", raw_sources)
+                if tok not in _AFFINITY_STOPWORDS
+            }
+            if len(orig_stem_compact) >= 4:
+                orig_tokens.add(orig_stem_compact)
+
+            final_surface = f"{final_host} {final_path} {_extract_html_title_and_meta(response_text)}".lower()
+            final_surface_compact = re.sub(r"[^a-z0-9]", "", final_surface)
+
+            stem_affiliated = False
+            if len(orig_stem_compact) >= 4:
+                if orig_stem_compact in final_surface_compact:
+                    stem_affiliated = True
+                elif len(final_stem_compact) >= 4 and (
+                    final_stem_compact in orig_stem_compact
+                    or (
+                        len(orig_stem_compact) >= 5
+                        and len(final_stem_compact) >= 5
+                        and orig_stem_compact[:4] == final_stem_compact[:4]
+                    )
+                ):
+                    stem_affiliated = True
+
+            token_affiliated = any(tok in final_surface for tok in orig_tokens)
+            if orig_tokens and not stem_affiliated and not token_affiliated:
+                return True, "cross_domain_hijack_suspect"
 
     return False, "OK"
 

@@ -251,7 +251,14 @@ class IntelligentLinkCleaner:
                                             if resp_new.status_code < 400:
                                                 from src.gemini_utils import sanitize_trailing_slashes, is_invalid_or_generic_redirect
                                                 final_new = sanitize_trailing_slashes(str(resp_new.url))
-                                                is_bad, bad_reason = is_invalid_or_generic_redirect(u, final_new, resp_new.text)
+                                                u_entry = self.inventory.get(nu, {})
+                                                is_bad, bad_reason = is_invalid_or_generic_redirect(
+                                                    u,
+                                                    final_new,
+                                                    resp_new.text,
+                                                    expected_title=u_entry.get("title", ""),
+                                                    is_ai_rescue=True,
+                                                )
                                                 if is_bad:
                                                     log_event(f"  [⚠️] AI proposed an invalid/generic redirect for {u} -> {final_new} ({bad_reason}). Rejecting.")
                                                 else:
@@ -374,7 +381,12 @@ class IntelligentLinkCleaner:
                     from src.gemini_utils import sanitize_trailing_slashes, is_invalid_or_generic_redirect
                     final_url = sanitize_trailing_slashes(str(resp.url))
                     
-                    is_bad, bad_reason = is_invalid_or_generic_redirect(url, final_url, resp.text)
+                    is_bad, bad_reason = is_invalid_or_generic_redirect(
+                        url,
+                        final_url,
+                        resp.text,
+                        expected_title=entry.get("title", ""),
+                    )
                     if is_bad:
                         return False, bad_reason, None
                     

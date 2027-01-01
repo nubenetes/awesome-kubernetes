@@ -2009,6 +2009,147 @@ class TestPipelineInvariants(unittest.TestCase):
         for s in samples:
             self.assertEqual(_slugify_toc_heading(s, "-"), md_slugify(s, "-"), f"Mismatch for {s!r}")
 
+    def test_hijacked_redirect_guard_three_layers(self):
+        from src.gemini_utils import is_invalid_or_generic_redirect
+
+        # Layer 1a: Previously confirmed hijacked domains are explicitly blocked
+        for bad_url in (
+            "https://liveslot168-rtpp.cyou/ls168-fld",
+            "https://gavang18.tv",
+            "https://gavangtvttbde.tv",
+            "https://xoilac11.me",
+            "https://xoilacvae.cc",
+            "https://tintucbongda.biz",
+            "https://utsuwafd.com",
+        ):
+            is_bad, reason = is_invalid_or_generic_redirect("", bad_url)
+            self.assertTrue(is_bad, f"Expected confirmed hijacked URL to be blocked: {bad_url}")
+            self.assertTrue(reason)
+
+        # Layer 1b: Unseen gambling/pirated-sports host patterns & burner TLDs
+        for bad_url in (
+            "https://slot88.xyz",
+            "https://situsgacor.com",
+            "https://xoilac99.tv",
+            "https://gavang24.tv",
+            "https://bongda88.net",
+            "https://casino777.org",
+            "https://totallynew.cyou/promo",
+            "https://totallynew.cfd",
+            "https://totallynew.sbs",
+        ):
+            is_bad, reason = is_invalid_or_generic_redirect("", bad_url)
+            self.assertTrue(is_bad, f"Expected spam host/TLD to be blocked: {bad_url}")
+            self.assertIn(reason, ("hijacked_spam_host", "hijacked_spam_tld"))
+
+        # Layer 1c: Cross-domain redirect onto secondary burner spam TLD
+        is_bad, reason = is_invalid_or_generic_redirect(
+            "https://dead-k8s-app.io",
+            "https://new-promo.icu",
+            "<html><head><title>Promo</title></head></html>",
+        )
+        self.assertTrue(is_bad)
+        self.assertEqual(reason, "hijacked_spam_tld")
+
+        # Layer 1d: Legitimate tech domains must NEVER be false-positived
+        for good_url in (
+            "https://github.com/slok/sloth",
+            "https://bitbucket.org/workspace/repo",
+            "https://www.cyberciti.biz/faq/linux-ip-command-examples-usage-syntax",
+            "https://tech.buzzfeed.com/continuous-deployments-at-buzzfeed-d171f76c1ac4",
+            "https://medium.com/@ScrumPokerPro/cloud-native-architecture-with-kubernetes-and-argocd-ebecda7784b8",
+        ):
+            is_bad, reason = is_invalid_or_generic_redirect("", good_url)
+            self.assertFalse(is_bad, f"False positive on legitimate URL {good_url}: {reason}")
+
+        # Layer 2: Multilingual gambling / pirated-streaming HTML even on innocuous .com hosts
+        for html in (
+            "<html><head><title>asia99 เว็บสล็อตออนไลน์ มาแรงมากที่สุดในประเทศไทย</title></head></html>",
+            "<html><head><title>Situs Slot Gacor Hari Ini</title></head></html>",
+            "<html><head><title>Xem trực tiếp bóng đá HD</title></head></html>",
+            "<html><head><title>Best online slot games 2027</title></head></html>",
+        ):
+            is_bad, reason = is_invalid_or_generic_redirect(
+                "https://old-tool.io",
+                "https://innocuous-domain.com",
+                html,
+                expected_title="Old Tool",
+            )
+            self.assertTrue(is_bad, f"Expected multilingual spam HTML to be blocked: {html}")
+            self.assertEqual(reason, "hijacked_spam_content")
+
+        # Layer 3: Unrelated cross-domain root takeover without brand/title affinity
+        is_bad, reason = is_invalid_or_generic_redirect(
+            "https://old-k8s-tool.io",
+            "https://randomnewbuyer.com/",
+            "<html><head><title>Best Dentists in Ohio</title></head></html>",
+            expected_title="Old K8s Tool",
+        )
+        self.assertTrue(is_bad)
+        self.assertEqual(reason, "cross_domain_hijack_suspect")
+
+        # Layer 3 legitimate migrations must be allowed
+        legit_cases = [
+            (
+                "https://cloud.google.com/vpc/docs/shared-vpc",
+                "https://docs.cloud.google.com/vpc/docs/shared-vpc",
+                "<html><head><title>Shared VPC</title></head></html>",
+                "Shared VPC",
+                False,
+            ),
+            (
+                "https://k8spatterns.io",
+                "https://k8spatterns.com",
+                "<html><head><title>Kubernetes Patterns</title></head></html>",
+                "k8spatterns.io",
+                False,
+            ),
+            (
+                "https://docs.confident-ai.com",
+                "https://deepeval.com",
+                "<html><head><title>DeepEval by Confident AI</title></head></html>",
+                "DeepEval Docs",
+                False,
+            ),
+            (
+                "https://admiralty.io",
+                "https://github.com/admiraltyio/admiralty",
+                "<html><head><title>admiraltyio/admiralty</title></head></html>",
+                "Admiralty",
+                False,
+            ),
+            (
+                "https://adictosaltrabajo.com/2016/10/26/monitorizacion-dynatrace",
+                "https://beyondtechnotes.com/2016/10/26/monitorizacion-dynatrace",
+                "<html><head><title>Monitorizacion con Dynatrace</title></head></html>",
+                "Monitorizacion con Dynatrace",
+                False,
+            ),
+            (
+                "https://kubestone.io",
+                "https://github.com/kubestone/kubestone",
+                "<html><head><title>kubestone/kubestone</title></head></html>",
+                "kubestone.io",
+                True,
+            ),
+        ]
+        for orig, final, html, title, ai_rescue in legit_cases:
+            is_bad, reason = is_invalid_or_generic_redirect(
+                orig, final, html, expected_title=title, is_ai_rescue=ai_rescue
+            )
+            self.assertFalse(is_bad, f"Legitimate move rejected ({orig} -> {final}): {reason}")
+
+        # AI rescue must STILL reject gambling/spam content
+        is_bad, reason = is_invalid_or_generic_redirect(
+            "https://kubestone.io",
+            "https://neutral-domain.com",
+            "<html><head><title>Slot Gacor Maxwin</title></head></html>",
+            expected_title="kubestone.io",
+            is_ai_rescue=True,
+        )
+        self.assertTrue(is_bad)
+        self.assertEqual(reason, "hijacked_spam_content")
+
 
 if __name__ == "__main__":
     unittest.main()
