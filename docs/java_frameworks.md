@@ -51,7 +51,7 @@
 - [marcobehler.com: Java Versions and Features 🌟](https://www.marcobehler.com/guides/a-guide-to-java-versions-and-features)
 - [advancedweb.hu: A categorized list of all Java and JVM features since JDK 8 to 14](https://advancedweb.hu/a-categorized-list-of-all-java-and-jvm-features-since-jdk-8-to-14)
 - [JDK 15: The new features in Java 15](https://www.infoworld.com/article/2256828/jdk-15-the-new-features-in-java-15.html) Just-arrived update to standard Java features text blocks, hidden classes, the Z Garbage Collector, and previews of pattern matching and records.
-- [GitHub Welcomes the OpenJDK Project!](https://github.blog/news-insights/company-news/github-welcomes-the-openjdk-project)
+- [GitHub Welcomes the OpenJDK Project!](https://blog.github.com/news-insights/company-news/github-welcomes-the-openjdk-project)
 - [advancedweb.hu: A categorized list of all Java and JVM features since JDK 8 to 16](https://advancedweb.hu/a-categorized-list-of-all-java-and-jvm-features-since-jdk-8-to-16)
 - [javaconceptoftheday.com: Java 9 Interface Private Methods](https://javaconceptoftheday.com/java-9-interface-private-methods)
 - [javatechonline.com: Making Java easy to learn - Microservices In Java 🌟](https://javatechonline.com/microservices-in-java) The __top five languages that are using Microservices are Java, Python, C++, Ruby and Golang__. Although this data is based on the number of companies using it. Again __Microservices in Java is leading the table__.
@@ -189,7 +189,7 @@ optimizing Enterprise Java for the microservices architecture.
 - [dzone: All About Spring Boot (Tutorials and Articles)](https://dzone.com/articles/spring-boot-framework-tutorials)
 - [jaxenter.com: CI/CD for Spring Boot Microservices: Part 1](https://devm.io/microservices/cicd-microservices-docker-162408)
 - [dzone: Deploying Spring Boot App to JBoss Wildfly](https://dzone.com/articles/deploying-spring-boot-app-to-jboss-wildfly)
-- [Spring Boot: ¿war o jar? Ambos](https://adictosaltrabajo.com/2018/12/13/spring-boot-war-o-jar-ambos)
+- [Spring Boot: ¿war o jar? Ambos](https://beyondtechnotes.com/2018/12/13/spring-boot-war-o-jar-ambos)
 - [javatutorial.net: Spring vs. Java EE](https://javatutorial.net/spring-vs-java-ee)
 - [10 Free Spring Boot Courses and Tutorials for Java Developers](https://medium.com/javarevisited/10-free-spring-boot-tutorials-and-courses-for-java-developers-53dfe084587e)
 - [__Spring Boot Istio library__: Spring Boot library for integration with Istio](https://piotrminkowski.com/2020/06/10/spring-boot-library-for-integration-with-istio)
@@ -233,10 +233,10 @@ optimizing Enterprise Java for the microservices architecture.
 
 - High-level abstractions/tools to run SpringBoot application on kubernetes without having to write 10,000 lines YAML. Tools that can automate the generation of Kubernetes manifests, so you concentrate only on building your business logic. Dekorate even supports annotations spring-like `@KubernetesApplication(name="my-app")` in your code, that generates your deployment manifest yml:
 - [odo](https://odo.dev) CLI tool
-- [Dekorate](https://gavangtvttbde.tv) Java library, has a Spring Boot support
+- [Dekorate](https://gavang18.tv) Java library, has a Spring Boot support
 - [JKube](https://eclipse.dev/jkube) Maven plugin
 - [Skaffold --generate-manifests](https://skaffold.dev/docs/pipeline-stages/init)
-- [Spring Cloud Kubernetes](https://spring.io/projects/spring-cloud/-kubernetes)
+- [Spring Cloud Kubernetes](https://spring.io/projects/spring-cloud-kubernetes)
 - [testcontainers-spring-boot 🌟](https://github.com/PlaytikaOSS/testcontainers-spring-boot) Container auto-configurations for spring-boot based integration tests. If you use Testcontainers with Spring Boot Hoja balanceándose en el viento you may be interested in the Playtika_Ltd Testcontainers library that provides auto-configurations for springboot based integration tests. It contains modules e.g. for kafka rabbitmq mongodb
 - [github.com/piomin/spring-boot-logging](https://github.com/piomin/spring-boot-logging) A library for logging HTTP request/response for Spring Boot application and integration with Elastic Stack
 
@@ -376,7 +376,7 @@ optimizing Enterprise Java for the microservices architecture.
 ## Lombok
 
 - https://projectlombok.org
-- [adictosaltrabajo.com: Cómo reducir el código repetitivo con Lombok](https://adictosaltrabajo.com/2016/02/03/como-reducir-el-codigo-repetitivo-con-lombok)
+- [adictosaltrabajo.com: Cómo reducir el código repetitivo con Lombok](https://beyondtechnotes.com/2016/02/03/como-reducir-el-codigo-repetitivo-con-lombok)
 - [reflectoring.io: When Should I Use Project Lombok?](https://reflectoring.io/when-to-use-lombok) Lombok is a loved and hated library in the Java world. It removes the need for boilerplate code but it may also introduce some subtle issues. This article shows some pros and cons so you can decide for yourself whether to use it.
 
 ## Project Helidon
