@@ -16,12 +16,22 @@ import {
 
 const RESERVE_CEILING_MODEL = "gemini-flash-latest";
 const FALLBACK_MODELS = [
+  "gemini-3.5-flash-lite",
   "gemini-flash-lite-latest",
-  "gemini-3.8-flash-lite",
+  "gemini-3.1-flash-lite",
   "gemini-2.5-flash-lite",
+  "gemini-helium",
   "gemini-flash-latest",
-  "gemini-2.5-flash",
 ];
+const DEPRECATED_ADVISOR_MODELS = new Set([
+  "gemini-2.5-flash",
+  "gemini-3.5-flash",
+  "gemini-3.7-flash",
+  "gemini-2.0-flash",
+  "gemini-2.0-flash-001",
+  "gemini-2.0-flash-lite",
+  "gemini-2.0-flash-lite-001",
+]);
 const MODEL_CACHE_TTL_MS = 3_600_000;
 const _discoveredModelsCache = new Map(); // keyPrefix -> { expiresAt, models }
 
@@ -67,6 +77,7 @@ async function discoverAllowedModels(apiKey) {
         const methods = m.supportedGenerationMethods || [];
         if (!methods.includes("generateContent")) continue;
         const cleanName = String(m.name || "").replace(/^models\//, "");
+        if (DEPRECATED_ADVISOR_MODELS.has(cleanName.toLowerCase())) continue;
         try {
           resolveModelRates(cleanName);
           valid.push(cleanName);
@@ -605,6 +616,7 @@ export default {
       const candidates = (await discoverAllowedModels(apiKey)).slice(0, 4);
       let lastResp = null;
       let lastModel = candidates[0] || RESERVE_CEILING_MODEL;
+      let rateLimitRetries = 0;
 
       for (const modelId of candidates) {
         lastModel = modelId;
@@ -646,6 +658,11 @@ export default {
         if (resp.status === 404) {
           continue;
         }
+        // Per-model rate limit (429) -> try 1 alternate allowed model bucket before breaking
+        if (resp.status === 429 && rateLimitRetries < 1) {
+          rateLimitRetries += 1;
+          continue;
+        }
         break;
       }
       return { resp: lastResp, status: lastResp ? lastResp.status : 502, modelUsed: lastModel };
@@ -683,7 +700,7 @@ export default {
         upstreamStatus = 502;
       }
 
-      if (upstreamResp && !upstreamResp.ok && (upstreamStatus === 429 || upstreamStatus === 503) && hasPaidKey) {
+      if (upstreamResp && !upstreamResp.ok && (upstreamStatus === 429 || upstreamStatus === 503 || upstreamStatus === 404) && hasPaidKey) {
         // Free quota exhausted — settle free slot at €0.00 and transparently cascade to paid €3.00-guarded key
         await settleSlot(activeReservationId, true, upstreamStatus, null, activeModelUsed);
         activeReservationId = null;

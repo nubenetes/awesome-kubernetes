@@ -28,17 +28,30 @@ export const IP_RATE_LIMIT_PER_MIN = 6;
 export const IP_RATE_LIMIT_PER_DAY = 35;
 
 export const ALLOWED_MODELS = Object.freeze({
+  "gemini-flash-lite-latest": Object.freeze({
+    inMicrosPer1k: 350, // €0.35 / 1M input tokens (conservative Gen-3.5/4+ Lite cap)
+    outMicrosPer1k: 2500, // €2.50 / 1M output tokens (incl. thinking)
+  }),
+  "gemini-3.5-flash-lite": Object.freeze({
+    inMicrosPer1k: 350,
+    outMicrosPer1k: 2500,
+  }),
   "gemini-2.5-flash-lite": Object.freeze({
-    inMicrosPer1k: 250, // €0.25 / 1M input tokens (conservative Gen-2.5/3/4 Lite cap)
+    inMicrosPer1k: 250, // €0.25 / 1M input tokens (conservative legacy Gen-2.5 Lite cap)
     outMicrosPer1k: 1000, // €1.00 / 1M output tokens (incl. thinking)
   }),
-  "gemini-flash-latest": Object.freeze({
-    inMicrosPer1k: 1500, // €1.50 / 1M input tokens (conservative Flash/Hydrogen cap)
+  "gemini-helium": Object.freeze({
+    inMicrosPer1k: 1500, // €1.50 / 1M input tokens (conservative Fast/Helium/Hydrogen cap)
     outMicrosPer1k: 7500, // €7.50 / 1M output tokens (incl. thinking)
+  }),
+  "gemini-flash-latest": Object.freeze({
+    inMicrosPer1k: 1500,
+    outMicrosPer1k: 7500,
   }),
 });
 
-const LITE_RATES = Object.freeze({ inMicrosPer1k: 250, outMicrosPer1k: 1000 });
+const LEGACY_25_LITE_RATES = Object.freeze({ inMicrosPer1k: 250, outMicrosPer1k: 1000 });
+const MODERN_LITE_RATES = Object.freeze({ inMicrosPer1k: 350, outMicrosPer1k: 2500 });
 const FAST_RATES = Object.freeze({ inMicrosPer1k: 1500, outMicrosPer1k: 7500 });
 const FORBIDDEN_MODEL_SUBSTRINGS = [
   "pro", "ultra", "carbon", "argon", "neon", "omni", "image", "imagen",
@@ -66,9 +79,9 @@ export function resolveModelRates(modelName) {
     }
   }
   if (tokens.includes("lite") || tokens.includes("nano") || tokens.includes("micro")) {
-    return LITE_RATES;
+    return name.includes("gemini-2.") ? LEGACY_25_LITE_RATES : MODERN_LITE_RATES;
   }
-  if (tokens.includes("flash") || tokens.includes("hydrogen")) {
+  if (tokens.includes("flash") || tokens.includes("helium") || tokens.includes("hydrogen")) {
     return FAST_RATES;
   }
   const err = new Error(`Model not allowed: ${modelName}`);

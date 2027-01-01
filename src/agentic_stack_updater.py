@@ -727,6 +727,8 @@ async def _fetch_readme_snippet(slug: str, client: httpx.AsyncClient) -> str:
 
 
 async def _call_free_github_models(prompt: str) -> Optional[List[Dict[str, Any]]]:
+    if os.getenv("DISABLE_GITHUB_MODELS", "true").lower() == "true":
+        return None
     token = os.getenv("GITHUB_MODELS_TOKEN") or GH_TOKEN or ""
     if not token:
         return None
@@ -743,7 +745,11 @@ async def _call_free_github_models(prompt: str) -> Optional[List[Dict[str, Any]]
                     },
                 )
             if resp.status_code == 200:
-                raw = resp.json()["choices"][0]["message"]["content"]
+                try:
+                    raw = resp.json()["choices"][0]["message"]["content"]
+                except (ValueError, KeyError, IndexError, TypeError):
+                    log_event(f"[WARN] GitHub Models ({model}) returned non-JSON or retired stub HTTP 200.")
+                    return None
                 m = re.search(r"\[.*\]", raw, re.DOTALL)
                 if m:
                     return json.loads(m.group(0))
@@ -808,14 +814,22 @@ async def editorial_review_candidates(
         try:
             from src.gemini_utils import call_gemini_with_retry
 
-            raw = await call_gemini_with_retry(prompt, use_lite=True)
+            raw = await call_gemini_with_retry(
+                prompt,
+                response_format="json",
+                prefer_flash=True,
+                prefer_lite=True,
+                use_grounding=False,
+                allow_free_tier=True,
+                role="Stack-Editorial-Lite",
+            )
             if isinstance(raw, list):
                 decisions = raw
             elif isinstance(raw, str):
                 m = re.search(r"\[.*\]", raw, re.DOTALL)
                 if m:
                     decisions = json.loads(m.group(0))
-            provider = "Gemini Flash-Lite fallback"
+            provider = "Gemini Flash-Lite (Free-First / Cost-Optimal)"
         except Exception as e:
             log_event(f"[WARN] Gemini fallback editorial review failed: {str(e)[:120]}")
 

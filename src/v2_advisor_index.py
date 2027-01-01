@@ -308,7 +308,7 @@ def build_advisor_index_payload(
             "max_monthly_eur": 3.0,
             "default_daily_eur": 0.15,
             "currency": "EUR",
-            "allowed_model": "gemini-2.5-flash-lite",
+            "allowed_model": "gemini-flash-lite-latest",
             "grounding_enabled": False,
             "thinking_budget": 0,
             "fail_mode": "graceful_local_advisor",

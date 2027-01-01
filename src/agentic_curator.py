@@ -170,7 +170,6 @@ async def evaluate_extracted_assets(raw_assets: List[Dict]) -> Dict[str, Dict]:
                 evaluations[url] = {**cached, "status": "REVIEW_PENDING"}
                 continue
             if cached.get("title") and cached.get("hierarchy"):
-                from src.gemini_utils import SESSION_TRACKER
                 SESSION_TRACKER.track_cache_hit(est_tokens=2200)
                 evaluations[url] = {**cached, "status": "INCLUDED"}
                 continue

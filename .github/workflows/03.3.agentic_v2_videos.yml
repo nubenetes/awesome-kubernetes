@@ -144,9 +144,9 @@ jobs:
           GEMINI_FREE_PR_KEY: ${{ secrets.GEMINI_FREE_PR_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           FORCE_ENRICH: ${{ github.event.inputs.force_enrich || 'false' }}
+          DISABLE_GITHUB_MODELS: 'true'
           GEMINI_FREE_FIRST: 'true'
-          GEMINI_FAST_MODEL: 'gemini-2.5-flash'
-          GEMINI_LITE_MODEL: 'gemini-2.5-flash-lite'
+          GEMINI_COST_OPTIMAL: 'true'
           GEMINI_MAX_COST_EUR: '0.50'
           GEMINI_MAX_CALLS: '100'
           GEMINI_MAX_GROUNDED_CALLS: '10'

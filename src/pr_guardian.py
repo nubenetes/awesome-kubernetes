@@ -1894,7 +1894,15 @@ async def _call_gemini_free_key(
         return None
     env_model = (os.getenv("GEMINI_FREE_PR_MODEL") or "").strip()
     candidate_models: List[str] = []
-    for m in (env_model, "gemini-flash-lite-latest", "gemini-flash-latest", "gemini-2.5-flash-lite", "gemini-2.5-flash"):
+    for m in (
+        env_model,
+        "gemini-flash-lite-latest",
+        "gemini-flash-latest",
+        "gemini-3.5-flash-lite",
+        "gemini-helium",
+        "gemini-3.8-flash",
+        "gemini-2.5-flash-lite",
+    ):
         if m and m not in candidate_models:
             candidate_models.append(m)
 
@@ -1955,6 +1963,8 @@ async def _call_gemini_free_key(
                         f"[WARN] GEMINI_FREE_PR_KEY ({model_id}) HTTP {resp.status_code} "
                         f"(attempt {attempt}/2, preview={body_preview[:120]!r})."
                     )
+                    if resp.status_code == 404:
+                        break
                     if resp.status_code in (429, 500, 502, 503, 504):
                         if attempt < 2:
                             await asyncio.sleep(2.0 * attempt)

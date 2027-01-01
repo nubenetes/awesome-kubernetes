@@ -202,12 +202,18 @@ class TestGeminiRetryResilience(unittest.TestCase):
         gemini_utils.THROTTLED_MODELS.clear()
         gemini_utils.NO_THINKING_CONFIG_MODELS.clear()
         gemini_utils._FREE_TIER_COOLDOWN.clear()
+        gemini_utils.DISCOVERED_FREE_MODELS.clear()
+        gemini_utils._FREE_DISCOVERY_KEY_ID = None
+        gemini_utils._FREE_KEY_UNAVAILABLE_MODELS.clear()
         gemini_utils.SESSION_TRACKER.reset()
 
     def tearDown(self):
         gemini_utils.THROTTLED_MODELS.clear()
         gemini_utils.NO_THINKING_CONFIG_MODELS.clear()
         gemini_utils._FREE_TIER_COOLDOWN.clear()
+        gemini_utils.DISCOVERED_FREE_MODELS.clear()
+        gemini_utils._FREE_DISCOVERY_KEY_ID = None
+        gemini_utils._FREE_KEY_UNAVAILABLE_MODELS.clear()
         gemini_utils.SESSION_TRACKER.reset()
 
     def _run_call(self, post_side_effect, sleep_side_effect=None, max_retries=1, prefer_flash=False, catalog_entries=None):
@@ -348,6 +354,10 @@ class TestGeminiRetryResilience(unittest.TestCase):
             self.assertEqual(gemini_utils.get_model_rates_eur("gemini-4-neon"), (2.85, 14.25))
             self.assertEqual(gemini_utils.get_model_rates_eur("gemini-5-mystery"), (3.80, 19.00))
             self.assertEqual(gemini_utils.get_model_rates_eur("github-models/openai/gpt-4.1-mini"), (0.0, 0.0))
+            self.assertEqual(gemini_utils.get_model_rates_eur("gemini-2.5-flash-lite"), (0.12, 0.45))
+            self.assertEqual(gemini_utils.get_model_rates_eur("gemini-3.1-flash-lite"), (0.25, 1.45))
+            self.assertEqual(gemini_utils.get_model_rates_eur("gemini-3.5-flash-lite"), (0.30, 2.40))
+            self.assertEqual(gemini_utils.get_model_rates_eur("gemini-helium"), (1.45, 7.15))
 
             tracker = gemini_utils.GeminiSessionTracker()
             # Includes toolUsePromptTokenCount (500k) + totalTokenCount delta safety net (100k unaccounted -> output)
@@ -384,13 +394,13 @@ class TestGeminiRetryResilience(unittest.TestCase):
             self.assertIn("**Grounded Search Queries**: 1", report)
             self.assertIn("**Tier Token Breakdown**:", report)
             self.assertIn("Est. Cost (EUR)", report)
-            # Token cost: (1.45 + 0.5*7.15) + 19.00 + (0.12 + 0.45) = 5.025 + 19.00 + 0.57 = 24.595 EUR
-            # Grounding cost: 1 query * 14.00 / 1000 = 0.014 EUR -> Total = 24.609 -> €24.61
-            self.assertAlmostEqual(tracker.token_cost_eur(), 24.595, places=4)
+            # Token cost: (1.45 + 0.5*7.15) + 19.00 + (0.30 + 2.40) = 5.025 + 19.00 + 2.70 = 26.725 EUR
+            # Grounding cost: 1 query * 14.00 / 1000 = 0.014 EUR -> Total = 26.739 -> €26.74
+            self.assertAlmostEqual(tracker.token_cost_eur(), 26.725, places=4)
             self.assertAlmostEqual(tracker.grounding_cost_eur(), 0.014, places=4)
             self.assertIn("€5.03", report)
             self.assertIn("€19.00", report)
-            self.assertIn("€24.61", report)
+            self.assertIn("€26.74", report)
 
     def test_cached_input_and_batch_discounts(self):
         fake_keys = [{"key": "k1", "type": "PAY-AS-YOU-GO", "label": "Test Key"}]
@@ -445,7 +455,7 @@ class TestGeminiRetryResilience(unittest.TestCase):
                 return _FakeResp(200, {"choices": [{"message": {"content": '{"ok": "gh"}'}}]})
             raise AssertionError(f"Unexpected paid call {url}")
 
-        with patch.dict(os.environ, {"GEMINI_FREE_FIRST": "true", "GITHUB_MODELS_TOKEN": "gh_tok", "GEMINI_FREE_PR_KEY": "free_k"}), \
+        with patch.dict(os.environ, {"GEMINI_FREE_FIRST": "true", "DISABLE_GITHUB_MODELS": "false", "GITHUB_MODELS_TOKEN": "gh_tok", "GEMINI_FREE_PR_KEY": "free_k"}), \
              patch.object(gemini_utils, "GEMINI_API_KEYS", ["paid_k"]), \
              patch.object(gemini_utils, "GEMINI_API_KEYS_DATA", [{"key": "paid_k", "type": "PAY-AS-YOU-GO", "label": "Paid"}]), \
              patch("src.gemini_utils.httpx.AsyncClient", side_effect=lambda *a, **kw: _make_client(_post_gh_ok)):
@@ -454,20 +464,21 @@ class TestGeminiRetryResilience(unittest.TestCase):
         self.assertEqual(gemini_utils.SESSION_TRACKER.free_tier_calls, 1)
         self.assertEqual(gemini_utils.SESSION_TRACKER.estimated_cost_eur(), 0.0)
 
-        # Case 2: GitHub Models returns 429 -> cascades to GEMINI_FREE_PR_KEY at €0.00
+        # Case 2: GitHub Models returns 429 -> cascades to GEMINI_FREE_PR_KEY at €0.00 (key in header, not URL)
         gemini_utils.SESSION_TRACKER.reset()
         gemini_utils._FREE_TIER_COOLDOWN.clear()
         calls.clear()
 
         def _post_free_key_ok(url, **kwargs):
-            calls.append(url)
+            hdrs = kwargs.get("headers") or {}
+            calls.append((url, hdrs))
             if "models.github.ai" in url:
                 return _FakeResp(429, {"error": "rate limit"})
-            if "key=free_k" in url:
+            if hdrs.get("x-goog-api-key") == "free_k":
                 return _FakeResp(200, {"candidates": [{"content": {"parts": [{"text": '{"ok": "free_gemini"}'}]}}], "usageMetadata": {"promptTokenCount": 100, "candidatesTokenCount": 10}})
             raise AssertionError(f"Unexpected paid call {url}")
 
-        with patch.dict(os.environ, {"GEMINI_FREE_FIRST": "true", "GITHUB_MODELS_TOKEN": "gh_tok", "GEMINI_FREE_PR_KEY": "free_k"}), \
+        with patch.dict(os.environ, {"GEMINI_FREE_FIRST": "true", "DISABLE_GITHUB_MODELS": "false", "GITHUB_MODELS_TOKEN": "gh_tok", "GEMINI_FREE_PR_KEY": "free_k"}), \
              patch.object(gemini_utils, "GEMINI_API_KEYS", ["paid_k"]), \
              patch.object(gemini_utils, "GEMINI_API_KEYS_DATA", [{"key": "paid_k", "type": "PAY-AS-YOU-GO", "label": "Paid"}]), \
              patch("src.gemini_utils.httpx.AsyncClient", side_effect=lambda *a, **kw: _make_client(_post_free_key_ok)):
@@ -475,6 +486,156 @@ class TestGeminiRetryResilience(unittest.TestCase):
         self.assertEqual(res, {"ok": "free_gemini"})
         self.assertEqual(gemini_utils.SESSION_TRACKER.free_tier_calls, 1)
         self.assertEqual(gemini_utils.SESSION_TRACKER.estimated_cost_eur(), 0.0)
+        self.assertTrue(all("key=" not in u for u, _ in calls))
+
+    def test_free_tier_default_skips_retired_github_models_and_self_heals_404_and_429(self):
+        post_calls = []
+
+        class _FakeResp:
+            def __init__(self, code, payload):
+                self.status_code = code
+                self._payload = payload
+                self.text = json.dumps(payload)
+
+            def json(self):
+                return self._payload
+
+        def _make_client(get_fn, post_fn):
+            class _FakeClient:
+                async def __aenter__(self):
+                    return self
+
+                async def __aexit__(self, *args):
+                    return False
+
+                async def get(self, url, **kwargs):
+                    return get_fn(url, **kwargs)
+
+                async def post(self, url, **kwargs):
+                    return post_fn(url, **kwargs)
+
+            return _FakeClient()
+
+        free_catalog = {
+            "models": [
+                {"name": "models/gemini-2.5-flash-lite", "supportedGenerationMethods": ["generateContent"], "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+                {"name": "models/gemini-3.5-flash-lite", "supportedGenerationMethods": ["generateContent"], "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+                {"name": "models/gemini-helium", "supportedGenerationMethods": ["generateContent"], "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+                {"name": "models/gemini-4-carbon", "supportedGenerationMethods": ["generateContent"], "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            ]
+        }
+
+        def _get(url, **kwargs):
+            return _FakeResp(200, free_catalog)
+
+        def _post(url, **kwargs):
+            post_calls.append(url)
+            if "models.github.ai" in url:
+                raise AssertionError("Retired GitHub Models must be skipped by default")
+            if "gemini-2.5-flash-lite" in url:
+                return _FakeResp(404, {"error": {"code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users."}})
+            if "gemini-3.5-flash-lite" in url:
+                if len(post_calls) == 2:
+                    return _FakeResp(200, {"candidates": [{"content": {"parts": [{"text": '{"ok": "healed_35"}'}]}}], "usageMetadata": {"promptTokenCount": 50, "candidatesTokenCount": 10}})
+                return _FakeResp(429, {"error": {"code": 429, "message": "Quota exceeded for requests per minute"}})
+            if "gemini-helium" in url:
+                return _FakeResp(200, {"candidates": [{"content": {"parts": [{"text": '{"ok": "rotated_helium"}'}]}}], "usageMetadata": {"promptTokenCount": 50, "candidatesTokenCount": 10}})
+            raise AssertionError(f"Unexpected call {url}")
+
+        env = {"GEMINI_FREE_FIRST": "true", "GITHUB_MODELS_TOKEN": "gh_tok", "GEMINI_FREE_PR_KEY": "free_k1", "GEMINI_FREE_MODEL": "gemini-2.5-flash-lite"}
+        with patch.dict(os.environ, env, clear=False), \
+             patch.object(gemini_utils, "GEMINI_API_KEYS", ["paid_k"]), \
+             patch.object(gemini_utils, "GEMINI_API_KEYS_DATA", [{"key": "paid_k", "type": "PAY-AS-YOU-GO", "label": "Paid"}]), \
+             patch("src.gemini_utils.httpx.AsyncClient", side_effect=lambda *a, **kw: _make_client(_get, _post)):
+            # First call: 2.5-flash-lite 404 evicted -> succeeds on 3.5-flash-lite (€0.00)
+            res1 = asyncio.run(call_gemini_with_retry.__wrapped__("hello", response_format="json", prefer_flash=True, role="Triage-Lite"))
+            self.assertEqual(res1, {"ok": "healed_35"})
+            self.assertIn("gemini-2.5-flash-lite", gemini_utils._FREE_KEY_UNAVAILABLE_MODELS)
+            self.assertNotIn("gemini-4-carbon", gemini_utils.DISCOVERED_FREE_MODELS)
+
+            # Second call: skips evicted 2.5-flash-lite, hits 429 on 3.5-flash-lite, rotates to gemini-helium (€0.00)
+            res2 = asyncio.run(call_gemini_with_retry.__wrapped__("hello again", response_format="json", prefer_flash=True, role="Triage-Lite"))
+            self.assertEqual(res2, {"ok": "rotated_helium"})
+            self.assertEqual(sum(1 for u in post_calls if "gemini-2.5-flash-lite" in u), 1)
+            self.assertEqual(gemini_utils.SESSION_TRACKER.estimated_cost_eur(), 0.0)
+            self.assertEqual(gemini_utils.SESSION_TRACKER.free_tier_calls, 2)
+
+    def test_cost_optimal_mode_evolves_across_generations_and_deprecations(self):
+        pool, meta = _build_catalog([
+            {"name": "models/gemini-4-carbon", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            {"name": "models/gemini-helium", "displayName": "Gemini Helium", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            {"name": "models/gemini-4-hydrogen", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            {"name": "models/gemini-3.8-flash", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            {"name": "models/gemini-3.5-flash-lite", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            {"name": "models/gemini-3.1-flash-lite", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            {"name": "models/gemini-2.5-flash-lite", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            {"name": "models/gemini-flash-lite-latest", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            {"name": "models/gemini-flash-latest", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            {"name": "models/gemini-5-mystery", "description": "Gemini 5 Mystery", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+        ])
+        self.assertEqual(meta["gemini-helium"]["major"], 4)
+        self.assertFalse(meta["gemini-helium"]["is_evergreen"])
+        self.assertEqual(meta["gemini-helium"]["tier"], "fast")
+
+        with patch.dict(os.environ, {"GEMINI_COST_OPTIMAL": "true", "GEMINI_FAST_MODEL": "gemini-2.5-flash"}, clear=False):
+            fast_remapped = select_models_for_task(pool, meta, prefer_flash=True)
+            self.assertEqual(fast_remapped[0], "gemini-3.5-flash-lite")
+
+        with patch.dict(os.environ, {"GEMINI_COST_OPTIMAL": "true"}, clear=False):
+            lite_order = select_models_for_task(pool, meta, prefer_flash=True, prefer_lite=True)
+            self.assertEqual(lite_order[0], "gemini-2.5-flash-lite")
+            self.assertEqual(lite_order[1], "gemini-3.5-flash-lite")
+            self.assertGreater(lite_order.index("gemini-5-mystery"), lite_order.index("gemini-helium"))
+
+            fast_order = select_models_for_task(pool, meta, prefer_flash=True, prefer_lite=False)
+            self.assertEqual(fast_order[0], "gemini-3.5-flash-lite")
+            self.assertIn("gemini-helium", fast_order)
+            self.assertLess(fast_order.index("gemini-helium"), fast_order.index("gemini-4-hydrogen"))
+            self.assertGreater(fast_order.index("gemini-5-mystery"), fast_order.index("gemini-3.8-flash"))
+
+            # Future generation: 2.5 & 3.x removed, gemini-5.0-flash-lite appears -> auto-promoted to #1
+            future_pool, future_meta = _build_catalog([
+                {"name": "models/gemini-helium", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+                {"name": "models/gemini-5.0-flash-lite", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+                {"name": "models/gemini-flash-lite-latest", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            ])
+            self.assertEqual(select_models_for_task(future_pool, future_meta, prefer_flash=True)[0], "gemini-5.0-flash-lite")
+            self.assertEqual(select_models_for_task(future_pool, future_meta, prefer_flash=True, prefer_lite=True)[0], "gemini-5.0-flash-lite")
+
+        # discover_optimal_models filters deprecated endpoints
+        class _FakeResp:
+            status_code = 200
+
+            def json(self):
+                return {
+                    "models": [
+                        {"name": "models/gemini-4-argon", "supportedGenerationMethods": ["generateContent"], "inputTokenLimit": 1048576},
+                        {"name": "models/gemini-2.5-flash", "supportedGenerationMethods": ["generateContent"], "inputTokenLimit": 1048576},
+                        {"name": "models/gemini-3.5-flash-lite", "supportedGenerationMethods": ["generateContent"], "inputTokenLimit": 1048576},
+                        {"name": "models/gemini-helium", "supportedGenerationMethods": ["generateContent"], "inputTokenLimit": 1048576},
+                    ]
+                }
+
+        class _FakeClient:
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *args):
+                return False
+
+            async def get(self, *args, **kwargs):
+                return _FakeResp()
+
+        with patch.object(gemini_utils, "DISCOVERED_MODELS", []), \
+             patch.object(gemini_utils, "DISCOVERED_MODEL_METADATA", {}), \
+             patch.object(gemini_utils, "_DISCOVERY_USED_FALLBACK", False), \
+             patch.object(gemini_utils, "GEMINI_API_KEYS", ["k1"]), \
+             patch("src.gemini_utils.httpx.AsyncClient", return_value=_FakeClient()):
+            discovered = asyncio.run(discover_optimal_models())
+        self.assertNotIn("gemini-4-argon", discovered)
+        self.assertNotIn("gemini-2.5-flash", discovered)
+        self.assertIn("gemini-3.5-flash-lite", discovered)
+        self.assertIn("gemini-helium", discovered)
 
     def test_run_gemini_batch_job_submits_polls_and_tracks_discount(self):
         class _FakeResp:

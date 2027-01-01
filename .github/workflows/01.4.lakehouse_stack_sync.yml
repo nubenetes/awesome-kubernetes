@@ -63,8 +63,9 @@ jobs:
           GEMINI_FREE_PR_KEY: ${{ secrets.GEMINI_FREE_PR_KEY }}
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          DISABLE_GITHUB_MODELS: 'true'
           GEMINI_FREE_FIRST: 'true'
-          GEMINI_LITE_MODEL: 'gemini-2.5-flash-lite'
+          GEMINI_COST_OPTIMAL: 'true'
           GEMINI_MAX_COST_EUR: '0.05'
         run: |
           MODE="${{ github.event.inputs.mode || 'full_curation' }}"

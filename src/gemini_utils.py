@@ -16,6 +16,9 @@ CURRENT_KEY_INDEX = 0
 DISCOVERED_MODELS: List[str] = []
 DISCOVERED_MODEL_METADATA: Dict[str, Dict[str, Any]] = {}
 _DISCOVERY_USED_FALLBACK = False
+DISCOVERED_FREE_MODELS: List[str] = []
+_FREE_DISCOVERY_KEY_ID: Optional[str] = None
+_FREE_KEY_UNAVAILABLE_MODELS: set = set()
 GLOBAL_COOLDOWN_UNTIL = 0
 THROTTLED_MODELS = {} # {model_name: timestamp}
 NO_THINKING_CONFIG_MODELS: set = set()
@@ -28,26 +31,58 @@ def _is_spend_cap_429(text: str) -> bool:
     lower = (text or "").lower()
     return "monthly spending cap" in lower or "spend cap" in lower
 
-# Conservative Dec 2026 / 2027 EUR per 1M token rates (1 USD ~ 0.95 EUR safety margin)
-TIER_RATES_EUR = {"lite": (0.12, 0.45), "fast": (1.45, 7.15), "frontier": (3.80, 19.00)}
+# Conservative Jan 2027 EUR per 1M token rates (1 USD ~ 0.95 EUR safety margin)
+TIER_RATES_EUR = {"lite": (0.30, 2.40), "fast": (1.45, 7.15), "frontier": (3.80, 19.00)}
 DEFAULT_GROUNDING_EUR_PER_1K = 14.0
 
 PRO_FRONTIER_TOKENS = ("pro", "argon", "carbon", "neon", "ultra")
-FAST_TOKENS = ("flash", "hydrogen", "turbo", "workhorse", "fast")
+FAST_TOKENS = ("flash", "helium", "hydrogen", "turbo", "workhorse", "fast")
 LITE_TOKENS = ("lite", "nano", "micro", "tiny")
 
 _FRONTIER_SUBRANK = {"ultra": 4, "carbon": 3, "argon": 2, "neon": 2, "pro": 1}
+_FAST_SUBRANK = {"helium": 2, "hydrogen": 1}
+_GEN4_ELEMENT_TOKENS = ("carbon", "neon", "argon", "helium", "hydrogen")
+_DEPRECATED_REPLACEMENTS = {
+    "gemini-4-argon": "gemini-4-carbon",
+    "gemini-3.7-flash": "gemini-3.8-flash",
+    "gemini-3.5-flash": "gemini-3.6-flash",
+    "gemini-2.5-pro": "gemini-3.8-flash",
+    "gemini-2.5-flash": "gemini-3.5-flash-lite",
+    "gemini-2.0-flash": "gemini-3.5-flash-lite",
+    "gemini-2.0-flash-001": "gemini-3.5-flash-lite",
+    "gemini-2.0-flash-lite": "gemini-3.5-flash-lite",
+    "gemini-2.0-flash-lite-001": "gemini-3.5-flash-lite",
+}
+_DEPRECATED_MODELS = set(_DEPRECATED_REPLACEMENTS.keys()) | {
+    "gemini-3-pro-preview",
+    "gemini-3.1-flash-lite-preview",
+    "gemini-2.5-flash-lite-preview-09-2025",
+    "gemini-2.5-flash-preview-05-20",
+    "gemini-2.5-flash-preview-09-2025",
+}
+_DEFAULT_FREE_FALLBACK_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-flash-lite-latest",
+    "gemini-3.1-flash-lite",
+    "gemini-helium",
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-flash-latest",
+]
 _EXCLUDED_MODEL_SUBSTRINGS = (
     "tts", "image", "transcribe", "robotics", "computer-use",
     "banana", "customtools", "embedding", "aqa", "imagen",
     "veo", "learnlm", "lyria", "deep-research", "native-audio",
 )
 _DEFAULT_FALLBACK_METADATA = [
-    {"name": "gemini-4-carbon", "displayName": "Gemini 4 Carbon", "description": "Gemini 4 Carbon", "inputTokenLimit": 1048576, "outputTokenLimit": 32768},
-    {"name": "gemini-4-argon", "displayName": "Gemini 4 Argon", "description": "Gemini 4 Argon", "inputTokenLimit": 1048576, "outputTokenLimit": 32768},
+    {"name": "gemini-4-carbon", "displayName": "Gemini 4 Carbon", "description": "Gemini 4 Carbon", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+    {"name": "gemini-4-neon", "displayName": "Gemini 4 Neon", "description": "Gemini 4 Neon", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+    {"name": "gemini-helium", "displayName": "Gemini Helium", "description": "Gemini Helium", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
     {"name": "gemini-4-hydrogen", "displayName": "Gemini 4 Hydrogen", "description": "Gemini 4 Hydrogen", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
     {"name": "gemini-3.8-flash", "displayName": "Gemini 3.8 Flash", "description": "Gemini 3.8 Flash", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+    {"name": "gemini-3.5-flash-lite", "displayName": "Gemini 3.5 Flash-Lite", "description": "Gemini 3.5 Flash-Lite", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
     {"name": "gemini-3.1-pro-preview", "displayName": "Gemini 3.1 Pro Preview", "description": "Gemini 3.1 Pro Preview", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+    {"name": "gemini-flash-lite-latest", "displayName": "Gemini Flash-Lite Latest", "description": "Latest release of Gemini Flash-Lite", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
     {"name": "gemini-flash-latest", "displayName": "Gemini Flash Latest", "description": "Latest release of Gemini Flash", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
     {"name": "gemini-pro-latest", "displayName": "Gemini Pro Latest", "description": "Latest release of Gemini Pro", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
 ]
@@ -73,6 +108,8 @@ def classify_model_metadata(raw_model: Dict[str, Any]) -> Dict[str, Any]:
     if ver_match:
         major = int(ver_match.group(1))
         minor = int(ver_match.group(2)) if ver_match.group(2) is not None else 0
+    elif (name_tokens & set(_GEN4_ELEMENT_TOKENS)) and ("latest" not in name_tokens):
+        major, minor = 4, 0
 
     is_evergreen = (major == 0 and not is_omni)
 
@@ -87,6 +124,7 @@ def classify_model_metadata(raw_model: Dict[str, Any]) -> Dict[str, Any]:
 
     # Tier inference: check speed/lightweight qualifiers before frontier tokens so e.g. "ultra-fast" stays fast.
     frontier_subrank = 0
+    fast_subrank = max((_FAST_SUBRANK.get(t, 0) for t in name_tokens), default=0)
     if name_tokens & set(LITE_TOKENS):
         tier = "lite"
     elif name_tokens & set(FAST_TOKENS):
@@ -113,6 +151,7 @@ def classify_model_metadata(raw_model: Dict[str, Any]) -> Dict[str, Any]:
         "stability": stability,
         "tier": tier,
         "frontier_subrank": frontier_subrank,
+        "fast_subrank": fast_subrank,
         "input_limit": int(raw_model.get("inputTokenLimit") or 0),
         "output_limit": int(raw_model.get("outputTokenLimit") or 0),
         "description": description,
@@ -142,7 +181,11 @@ def get_model_rates_eur(model: str) -> Tuple[float, float]:
         return (0.0, 0.0)
     tokens = _tokenize_model_text(name_lower)
     if tokens & set(LITE_TOKENS):
-        return TIER_RATES_EUR["lite"]
+        if "gemini-2." in name_lower:
+            return (0.12, 0.45)
+        if "gemini-3.1-" in name_lower:
+            return (0.25, 1.45)
+        return (0.30, 2.40)
     if tokens & {"carbon", "argon", "ultra"}:
         return (3.80, 19.00)
     if "neon" in tokens:
@@ -151,17 +194,19 @@ def get_model_rates_eur(model: str) -> Tuple[float, float]:
         ver_match = re.search(r"gemini-(\d+)", name_lower)
         major = int(ver_match.group(1)) if ver_match else 0
         return (3.80, 19.00) if major >= 4 else (2.00, 12.00)
-    if "hydrogen" in tokens:
+    if tokens & {"helium", "hydrogen"}:
         return (1.45, 7.15)
     if "flash" in tokens:
         if "gemini-2." in name_lower:
             return (0.30, 2.40)
+        if "gemini-3-flash" in name_lower:
+            return (0.50, 2.90)
         return (1.45, 7.15)
     meta_tier = DISCOVERED_MODEL_METADATA.get(model, {}).get("tier")
     if meta_tier == "lite":
-        return TIER_RATES_EUR["lite"]
+        return (0.30, 2.40)
     if meta_tier == "fast":
-        return TIER_RATES_EUR["fast"]
+        return (1.45, 7.15)
     # Fail-closed: unknown future models default to conservative frontier rates
     return TIER_RATES_EUR["frontier"]
 
@@ -427,7 +472,7 @@ def _frontier_sort_key(meta: Dict[str, Any]) -> tuple:
 
 
 def _fast_sort_key(meta: Dict[str, Any]) -> tuple:
-    """Lexicographic ranking for high-throughput tasks (Fast/Hydrogen + newer unknown generations)."""
+    """Lexicographic ranking for high-throughput tasks (Fast/Helium/Hydrogen + newer unknown generations)."""
     tier_rank = {"fast": 2, "unknown": 1, "lite": 0}.get(meta["tier"], -1)
     return (
         1 if not meta["is_omni"] else 0,
@@ -435,6 +480,7 @@ def _fast_sort_key(meta: Dict[str, Any]) -> tuple:
         meta["major"],
         tier_rank,
         meta["minor"],
+        meta.get("fast_subrank", 0),
         meta["stability"],
         meta["output_limit"],
         meta["input_limit"],
@@ -450,10 +496,24 @@ def _lite_sort_key(meta: Dict[str, Any]) -> tuple:
         tier_rank,
         meta["major"],
         meta["minor"],
+        meta.get("fast_subrank", 0),
         meta["stability"],
         meta["output_limit"],
         meta["input_limit"],
     )
+
+
+def _cost_band(meta: Dict[str, Any]) -> int:
+    """Classify a model into a conservative blended EUR cost band (lower = cheaper)."""
+    inp, out = get_model_rates_eur(meta["name"])
+    blended = inp + 0.35 * out
+    if meta["tier"] == "lite" and blended < 0.50:
+        return 0
+    if meta["tier"] == "lite" or blended <= 1.60:
+        return 1
+    if meta["tier"] == "fast" and blended <= 4.50:
+        return 2
+    return 3
 
 
 def select_models_for_task(
@@ -462,18 +522,51 @@ def select_models_for_task(
     prefer_flash: bool = False,
     use_grounding: bool = False,
     prefer_lite: bool = False,
+    cost_optimal: Optional[bool] = None,
 ) -> List[str]:
-    """Select and order candidate models using version-first tuple ranking and tier inference."""
+    """Select and order candidate models using version-first tuple ranking and optional FinOps cost-optimal ordering."""
     meta_by_name = metadata_map or {}
     candidates = [meta_by_name.get(m) or classify_model_metadata({"name": m}) for m in models_pool]
+    use_cost_optimal = (
+        cost_optimal
+        if cost_optimal is not None
+        else (os.getenv("GEMINI_COST_OPTIMAL", "false").strip().lower() == "true")
+    )
 
     if prefer_lite:
         override = os.getenv("GEMINI_LITE_MODEL", "").strip()
         selected = [c for c in candidates if c["tier"] in ("lite", "fast", "unknown")]
         if not selected:
             selected = candidates
-        ordered = [c["name"] for c in sorted(selected, key=_lite_sort_key, reverse=True)]
-        default_fallbacks = ["gemini-3.8-flash-lite", "gemini-2.5-flash-lite", "gemini-4-hydrogen", "gemini-flash-latest"]
+        if use_cost_optimal:
+            ordered = [
+                c["name"]
+                for c in sorted(
+                    selected,
+                    key=lambda c: (
+                        1 if not c["is_omni"] else 0,
+                        -_cost_band(c),
+                        1 if c["stability"] >= 2 else 0,
+                        1 if not c["is_evergreen"] else 0,
+                        c["major"],
+                        c["minor"],
+                        c.get("fast_subrank", 0),
+                        c["stability"],
+                        c["output_limit"],
+                    ),
+                    reverse=True,
+                )
+            ]
+        else:
+            ordered = [c["name"] for c in sorted(selected, key=_lite_sort_key, reverse=True)]
+        default_fallbacks = [
+            "gemini-3.5-flash-lite",
+            "gemini-flash-lite-latest",
+            "gemini-2.5-flash-lite",
+            "gemini-helium",
+            "gemini-4-hydrogen",
+            "gemini-flash-latest",
+        ]
     elif not prefer_flash:
         override = os.getenv("GEMINI_PRO_MODEL", "").strip()
         frontier_known = [c for c in candidates if c["tier"] == "frontier" and not c["is_evergreen"]]
@@ -486,14 +579,48 @@ def select_models_for_task(
         if not selected:
             selected = candidates
         ordered = [c["name"] for c in sorted(selected, key=_frontier_sort_key, reverse=True)]
-        default_fallbacks = ["gemini-4-carbon", "gemini-4-argon", "gemini-3.1-pro-preview", "gemini-pro-latest"]
+        default_fallbacks = ["gemini-4-carbon", "gemini-4-neon", "gemini-3.1-pro-preview", "gemini-pro-latest"]
     else:
         override = os.getenv("GEMINI_FAST_MODEL", "").strip()
-        selected = [c for c in candidates if c["tier"] in ("fast", "lite", "unknown")]
+        selected = [c for c in candidates if c["tier"] in ("lite", "fast", "unknown")]
         if not selected:
             selected = candidates
-        ordered = [c["name"] for c in sorted(selected, key=_fast_sort_key, reverse=True)]
-        default_fallbacks = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-flash-latest"]
+        if use_cost_optimal:
+            band_prio_map = {1: 4, 0: 3, 2: 2, 3: 1}
+            ordered = [
+                c["name"]
+                for c in sorted(
+                    selected,
+                    key=lambda c: (
+                        1 if not c["is_omni"] else 0,
+                        band_prio_map[_cost_band(c)],
+                        1 if c["stability"] >= 2 else 0,
+                        1 if not c["is_evergreen"] else 0,
+                        c["major"],
+                        c["minor"],
+                        c.get("fast_subrank", 0),
+                        c["stability"],
+                        c["output_limit"],
+                    ),
+                    reverse=True,
+                )
+            ]
+            default_fallbacks = [
+                "gemini-3.5-flash-lite",
+                "gemini-flash-lite-latest",
+                "gemini-helium",
+                "gemini-4-hydrogen",
+                "gemini-3.8-flash",
+                "gemini-flash-latest",
+            ]
+        else:
+            ordered = [c["name"] for c in sorted(selected, key=_fast_sort_key, reverse=True)]
+            default_fallbacks = ["gemini-helium", "gemini-4-hydrogen", "gemini-3.8-flash", "gemini-flash-latest"]
+
+    if override.lower() in ("", "auto", "auto-cost", "auto-lite", "dynamic"):
+        override = ""
+    elif override.lower() in _DEPRECATED_REPLACEMENTS:
+        override = _DEPRECATED_REPLACEMENTS[override.lower()]
 
     result = ordered or default_fallbacks
     if override:
@@ -520,6 +647,8 @@ async def discover_optimal_models():
                         name = m.get("name", "").replace("models/", "")
                         name_lower = name.lower()
                         if not name_lower.startswith("gemini-"):
+                            continue
+                        if name_lower in _DEPRECATED_MODELS:
                             continue
                         if any(ex in name_lower for ex in _EXCLUDED_MODEL_SUBSTRINGS):
                             continue
@@ -1156,8 +1285,8 @@ def _parse_json_or_text(text_resp: str, response_format: str) -> Optional[Any]:
 
 
 async def _try_github_models_free(prompt: str, response_format: str, role: str) -> Optional[Any]:
-    """Tier 0 (€0.00): GitHub Models inference using GITHUB_TOKEN (`models: read`)."""
-    if os.getenv("DISABLE_GITHUB_MODELS", "false").lower() == "true":
+    """Tier 0 (€0.00): Opt-in GitHub Models inference (retired July 30, 2026; disabled by default)."""
+    if os.getenv("DISABLE_GITHUB_MODELS", "true").lower() == "true":
         return None
     token = (os.getenv("GITHUB_MODELS_TOKEN") or os.getenv("GH_TOKEN") or "").strip()
     if not token or len(prompt) > 28000:
@@ -1195,8 +1324,9 @@ async def _try_github_models_free(prompt: str, response_format: str, role: str) 
                     try:
                         payload_json = resp.json()
                     except Exception:
-                        log_event(f"  [FREE-AI] GitHub Models ({model_id}) returned non-JSON HTTP 200: {(resp.text or '')[:120]}")
-                        continue
+                        _FREE_TIER_COOLDOWN["github_models"] = time.time() + 3600
+                        log_event(f"  [FREE-AI] GitHub Models ({model_id}) returned non-JSON HTTP 200 ({(resp.text or '')[:80]}); cooling down 3600s.")
+                        break
                     content = (payload_json.get("choices", [{}])[0].get("message", {}).get("content", ""))
                     parsed = _parse_json_or_text(content, response_format)
                     if parsed is not None:
@@ -1205,6 +1335,10 @@ async def _try_github_models_free(prompt: str, response_format: str, role: str) 
                         )
                         log_event(f"    [FREE-AI] Success: GitHub Models ({model_id}, €0.00) | Role: {role}")
                         return parsed
+                elif resp.status_code in (404, 410):
+                    _FREE_TIER_COOLDOWN["github_models"] = time.time() + 3600
+                    log_event(f"  [FREE-AI] GitHub Models HTTP {resp.status_code}; cooling down 3600s.")
+                    break
                 elif resp.status_code in (401, 403, 429):
                     _FREE_TIER_COOLDOWN["github_models"] = time.time() + 120
                     log_event(f"  [FREE-AI] GitHub Models HTTP {resp.status_code}; cooling down 120s.")
@@ -1216,46 +1350,149 @@ async def _try_github_models_free(prompt: str, response_format: str, role: str) 
     return None
 
 
+async def discover_free_tier_models(free_key: str) -> List[str]:
+    """Dynamically discover Lite/Fast models accessible to `GEMINI_FREE_PR_KEY`, cached per key suffix."""
+    global DISCOVERED_FREE_MODELS, _FREE_DISCOVERY_KEY_ID
+    key_id = (free_key or "")[-8:]
+    if DISCOVERED_FREE_MODELS and _FREE_DISCOVERY_KEY_ID == key_id:
+        return list(DISCOVERED_FREE_MODELS)
+
+    discovered: List[Dict[str, Any]] = []
+    try:
+        async with httpx.AsyncClient(timeout=10.0) as client:
+            if hasattr(client, "get"):
+                url = f"https://generativelanguage.googleapis.com/{GEMINI_API_VERSION}/models"
+                resp = await client.get(url, headers={"x-goog-api-key": free_key}, timeout=10.0)
+                if resp.status_code == 200:
+                    seen = set()
+                    for m in resp.json().get("models", []):
+                        name = (m.get("name") or "").replace("models/", "")
+                        name_lower = name.lower()
+                        if name in seen or not name_lower.startswith("gemini-"):
+                            continue
+                        if name_lower in _DEPRECATED_MODELS:
+                            continue
+                        if any(ex in name_lower for ex in _EXCLUDED_MODEL_SUBSTRINGS):
+                            continue
+                        if "generateContent" not in m.get("supportedGenerationMethods", []):
+                            continue
+                        if int(m.get("inputTokenLimit") or 32768) < 32768:
+                            continue
+                        meta = classify_model_metadata(m)
+                        if meta["tier"] in ("lite", "fast"):
+                            discovered.append(meta)
+                            seen.add(name)
+    except Exception as e:
+        log_event(f"[WARN] free-tier model discovery skipped: {str(e)[:100]}")
+
+    if discovered:
+        def _free_sort_key(c: Dict[str, Any]) -> tuple:
+            if c["tier"] == "lite" and (c["major"] >= 3 or c["is_evergreen"]):
+                group = 3
+            elif c["tier"] == "fast":
+                group = 2
+            else:
+                # Legacy Gen-2 Lite last so newer keys never hit 2.5-flash-lite 404 first
+                group = 1
+            return (
+                1 if not c["is_omni"] else 0,
+                group,
+                1 if c["stability"] >= 2 else 0,
+                1 if not c["is_evergreen"] else 0,
+                c["major"],
+                c["minor"],
+                c.get("fast_subrank", 0),
+                c["stability"],
+                c["output_limit"],
+            )
+
+        ordered = [c["name"] for c in sorted(discovered, key=_free_sort_key, reverse=True)]
+        for alias in ("gemini-flash-lite-latest", "gemini-flash-latest"):
+            if alias not in ordered:
+                ordered.append(alias)
+        DISCOVERED_FREE_MODELS = ordered
+        _FREE_DISCOVERY_KEY_ID = key_id
+        return list(ordered)
+
+    return list(_DEFAULT_FREE_FALLBACK_MODELS)
+
+
 async def _try_gemini_free_key(prompt: str, response_format: str, role: str) -> Optional[Any]:
-    """Tier 1a (€0.00): Dedicated Google AI Studio Free-Tier API key (`GEMINI_FREE_PR_KEY`)."""
+    """Tier 1a (€0.00): Self-healing Google AI Studio Free-Tier API key (`GEMINI_FREE_PR_KEY`)."""
     free_key = (os.getenv("GEMINI_FREE_PR_KEY") or "").strip()
     if not free_key or _FREE_TIER_COOLDOWN.get("gemini_free", 0) > time.time():
         return None
-    model_id = os.getenv("GEMINI_FREE_MODEL", "gemini-2.5-flash-lite").strip() or "gemini-2.5-flash-lite"
-    url = f"https://generativelanguage.googleapis.com/{GEMINI_API_VERSION}/models/{model_id}:generateContent?key={free_key}"
-    payload: Dict[str, Any] = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"thinkingConfig": {"thinkingBudget": 0}},
-    }
-    try:
-        async with httpx.AsyncClient(timeout=30.0) as client:
-            resp = await client.post(url, json=payload)
-            if resp.status_code == 400 and "thinking" in (resp.text or "").lower():
-                payload.pop("generationConfig", None)
-                resp = await client.post(url, json=payload)
-            if resp.status_code == 200:
-                data = resp.json()
-                parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
-                text = "".join(p.get("text", "") for p in parts if isinstance(p, dict) and not p.get("thought", False))
-                parsed = _parse_json_or_text(text, response_format)
-                if parsed is not None:
-                    usage = data.get("usageMetadata", {})
-                    SESSION_TRACKER.track_call(
-                        0, f"free:{model_id}", 200, usage, role=role, use_grounding=False, is_free_tier=True
-                    )
-                    log_event(f"    [FREE-AI] Success: GEMINI_FREE_PR_KEY ({model_id}, €0.00) | Role: {role}")
-                    return parsed
-            elif resp.status_code == 429:
-                if _is_spend_cap_429(resp.text):
-                    _FREE_TIER_COOLDOWN["gemini_free"] = time.time() + 3600
-                    log_event("  [FREE-AI] GEMINI_FREE_PR_KEY hit monthly spend cap; cooling down 3600s.")
-                else:
+
+    env_model = os.getenv("GEMINI_FREE_MODEL", "").strip()
+    if env_model.lower() in ("", "auto", "auto-cost", "auto-lite", "dynamic"):
+        env_model = ""
+    elif env_model.lower() in _DEPRECATED_REPLACEMENTS:
+        env_model = _DEPRECATED_REPLACEMENTS[env_model.lower()]
+
+    discovered = await discover_free_tier_models(free_key)
+    candidates: List[str] = []
+    for m in ([env_model] if env_model else []) + discovered:
+        if m and m not in candidates and m not in _FREE_KEY_UNAVAILABLE_MODELS:
+            if _FREE_TIER_COOLDOWN.get(f"free_model:{m}", 0) <= time.time():
+                candidates.append(m)
+
+    if not candidates:
+        return None
+
+    rate_limit_hits = 0
+    async with httpx.AsyncClient(timeout=30.0) as client:
+        for model_id in candidates:
+            url = f"https://generativelanguage.googleapis.com/{GEMINI_API_VERSION}/models/{model_id}:generateContent"
+            headers = {"x-goog-api-key": free_key, "Content-Type": "application/json"}
+            payload: Dict[str, Any] = {"contents": [{"parts": [{"text": prompt}]}]}
+            if model_id not in NO_THINKING_CONFIG_MODELS:
+                payload["generationConfig"] = {"thinkingConfig": {"thinkingBudget": 0}}
+            try:
+                resp = await client.post(url, headers=headers, json=payload)
+                if resp.status_code == 400 and "thinking" in (resp.text or "").lower() and "generationConfig" in payload:
+                    NO_THINKING_CONFIG_MODELS.add(model_id)
+                    payload.pop("generationConfig", None)
+                    resp = await client.post(url, headers=headers, json=payload)
+                if resp.status_code == 200:
+                    data = resp.json()
+                    parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+                    text = "".join(p.get("text", "") for p in parts if isinstance(p, dict) and not p.get("thought", False))
+                    parsed = _parse_json_or_text(text, response_format)
+                    if parsed is not None:
+                        usage = data.get("usageMetadata", {})
+                        SESSION_TRACKER.track_call(
+                            0, f"free:{model_id}", 200, usage, role=role, use_grounding=False, is_free_tier=True
+                        )
+                        log_event(f"    [FREE-AI] Success: GEMINI_FREE_PR_KEY ({model_id}, €0.00) | Role: {role}")
+                        return parsed
+                    continue
+                body_lower = (resp.text or "").lower()
+                if resp.status_code == 404 or (
+                    resp.status_code in (400, 403)
+                    and any(tok in body_lower for tok in ("no longer available", "deprecated", "not found", "not supported"))
+                ):
+                    _FREE_KEY_UNAVAILABLE_MODELS.add(model_id)
+                    log_event(f"  [FREE-AI] Evicting unavailable free model `{model_id}` (HTTP {resp.status_code}).")
+                    continue
+                if resp.status_code == 429:
+                    if _is_spend_cap_429(resp.text):
+                        _FREE_TIER_COOLDOWN["gemini_free"] = time.time() + 3600
+                        log_event("  [FREE-AI] GEMINI_FREE_PR_KEY hit monthly spend cap; cooling down 3600s.")
+                        return None
+                    if "limit: 0" in body_lower:
+                        _FREE_KEY_UNAVAILABLE_MODELS.add(model_id)
+                        log_event(f"  [FREE-AI] Evicting zero-quota free model `{model_id}` (limit: 0).")
+                        continue
+                    _FREE_TIER_COOLDOWN[f"free_model:{model_id}"] = time.time() + 60
+                    rate_limit_hits += 1
+                    log_event(f"  [FREE-AI] GEMINI_FREE_PR_KEY (`{model_id}`) rate-limited (429); cooling down 60s.")
+                    if rate_limit_hits < 2:
+                        continue
                     _FREE_TIER_COOLDOWN["gemini_free"] = time.time() + 60
-                    log_event("  [FREE-AI] GEMINI_FREE_PR_KEY rate-limited (429); cooling down 60s.")
-            else:
-                log_event(f"  [FREE-AI] GEMINI_FREE_PR_KEY HTTP {resp.status_code}: {(resp.text or '')[:120]}")
-    except Exception as e:
-        log_event(f"[WARN] GEMINI_FREE_PR_KEY call failed: {str(e)[:100]}")
+                    break
+                log_event(f"  [FREE-AI] GEMINI_FREE_PR_KEY (`{model_id}`) HTTP {resp.status_code}: {(resp.text or '')[:120]}")
+            except Exception as e:
+                log_event(f"[WARN] GEMINI_FREE_PR_KEY (`{model_id}`) call failed: {str(e)[:100]}")
     return None
 
 
@@ -1294,7 +1531,17 @@ async def run_gemini_batch_job(
     if not prompts or not GEMINI_API_KEYS:
         return None
     SESSION_TRACKER.assert_within_budget()
-    target_model = (model or os.getenv("GEMINI_FAST_MODEL", "gemini-2.5-flash")).strip()
+    target_model = (model or "").strip()
+    if not target_model:
+        env_fast = os.getenv("GEMINI_FAST_MODEL", "").strip()
+        if env_fast.lower() in ("", "auto", "auto-cost", "auto-lite", "dynamic"):
+            pool = await discover_optimal_models()
+            selected = select_models_for_task(pool, DISCOVERED_MODEL_METADATA, prefer_flash=True)
+            target_model = selected[0] if selected else "gemini-3.5-flash-lite"
+        else:
+            target_model = env_fast
+    if target_model.lower() in _DEPRECATED_REPLACEMENTS:
+        target_model = _DEPRECATED_REPLACEMENTS[target_model.lower()]
     api_key = GEMINI_API_KEYS[0]
     submit_url = (
         f"https://generativelanguage.googleapis.com/{GEMINI_API_VERSION}/models/{target_model}:batchGenerateContent?key={api_key}"
@@ -1654,9 +1901,12 @@ async def call_gemini_with_retry(
                                 # Continue to next model in current key (likely Flash)
                                 continue 
                                 
-                            elif response.status_code == 404:
-                                THROTTLED_MODELS[f"global_{model}"] = time.time() + 300
-                                diagnostics.add_attempt(model, 404, "Not Found")
+                            elif response.status_code == 404 or (
+                                response.status_code == 400
+                                and any(tok in (response.text or "").lower() for tok in ("no longer available", "deprecated"))
+                            ):
+                                THROTTLED_MODELS[f"{current_idx}_{model}"] = time.time() + 86400
+                                diagnostics.add_attempt(model, response.status_code, "Unavailable/Deprecated")
                                 continue 
                             elif response.status_code in [500, 503, 504]:
                                 log_event(f"    [TELEMETRY] Server Error {response.status_code} on `{model}`: {response.text[:200]}")
