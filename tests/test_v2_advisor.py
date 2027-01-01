@@ -169,6 +169,11 @@ class TestV2Advisor(unittest.TestCase):
         sh_chk = subprocess.run(["bash", "-n", str(deploy_sh)], capture_output=True, text=True, check=False)
         self.assertEqual(sh_chk.returncode, 0, sh_chk.stderr)
 
+        # Worker index uses Gemini 3/4 thinkingLevel and omits deprecated temperature parameter
+        worker_idx = (ROOT / "workers" / "advisor-proxy" / "src" / "index.mjs").read_text(encoding="utf-8")
+        self.assertIn("thinkingLevel", worker_idx)
+        self.assertNotIn("temperature:", worker_idx)
+
     def test_finops_guard_hard_3_eur_atomic_ledger_torture(self):
         script = f"""
 import assert from "node:assert/strict";

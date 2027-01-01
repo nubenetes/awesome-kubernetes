@@ -569,18 +569,26 @@ export default {
       return Response.json({ error: "No API key configured", reason: "no_key" }, { status: 503, headers: cors });
     }
 
+    function buildAdvisorThinkingConfig(modelId) {
+      const lower = String(modelId || "").toLowerCase();
+      if (lower.includes("gemini-2.")) return { thinkingBudget: 0 };
+      if (/(?:^|[-_.])hydrogen(?:$|[-_.])|3\.8-flash/.test(lower)) return { thinkingLevel: "LOW" };
+      return { thinkingLevel: "MINIMAL" };
+    }
+
     const ipHash = await sha256Hex(`${request.headers.get("CF-Connecting-IP") || "local"}:${env.IP_HASH_SALT || "nubenetes-v2"}`);
-    const geminiBody = {
+    const geminiPayloadBase = {
       systemInstruction: { parts: [{ text: buildSystemInstruction() }] },
       contents: built.contents,
-      generationConfig: {
-        temperature: 0.2,
-        maxOutputTokens: MAX_OUTPUT_TOKENS,
-        thinkingConfig: { thinkingBudget: 0 },
-      },
     };
-    const bodyStr = JSON.stringify(geminiBody);
-    const promptUtf8Bytes = new TextEncoder().encode(bodyStr).byteLength;
+    const bodyStrForEstimate = JSON.stringify({
+      ...geminiPayloadBase,
+      generationConfig: {
+        maxOutputTokens: MAX_OUTPUT_TOKENS,
+        thinkingConfig: { thinkingLevel: "MINIMAL" },
+      },
+    });
+    const promptUtf8Bytes = new TextEncoder().encode(bodyStrForEstimate).byteLength;
 
     const reserveSlot = async (isFreeUnbilledKey) => {
       const rResp = await ledgerStub.fetch("https://finops/reserve", {
@@ -621,22 +629,47 @@ export default {
       for (const modelId of candidates) {
         lastModel = modelId;
         const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelId)}:streamGenerateContent?alt=sse`;
+        const tCfg = buildAdvisorThinkingConfig(modelId);
+        const bodyWithThinking = JSON.stringify({
+          ...geminiPayloadBase,
+          generationConfig: {
+            maxOutputTokens: MAX_OUTPUT_TOKENS,
+            thinkingConfig: tCfg,
+          },
+        });
         let resp = await fetch(url, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
             "x-goog-api-key": apiKey,
           },
-          body: bodyStr,
+          body: bodyWithThinking,
         });
 
-        // Some models reject thinkingConfig with HTTP 400 — retry cleanly without thinkingConfig
+        // If MINIMAL thinkingLevel is rejected with HTTP 400, downgrade to LOW before dropping thinkingConfig
+        if (resp.status === 400 && tCfg && tCfg.thinkingLevel === "MINIMAL") {
+          const bodyLowThink = JSON.stringify({
+            ...geminiPayloadBase,
+            generationConfig: {
+              maxOutputTokens: MAX_OUTPUT_TOKENS,
+              thinkingConfig: { thinkingLevel: "LOW" },
+            },
+          });
+          resp = await fetch(url, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "x-goog-api-key": apiKey,
+            },
+            body: bodyLowThink,
+          });
+        }
+
+        // Some models reject thinkingConfig entirely with HTTP 400 — retry cleanly without thinkingConfig
         if (resp.status === 400) {
           const bodyNoThink = JSON.stringify({
-            systemInstruction: geminiBody.systemInstruction,
-            contents: geminiBody.contents,
+            ...geminiPayloadBase,
             generationConfig: {
-              temperature: 0.2,
               maxOutputTokens: MAX_OUTPUT_TOKENS,
             },
           });

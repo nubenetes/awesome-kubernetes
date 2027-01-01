@@ -330,6 +330,10 @@ async def enrich_video_entry(url: str, entry: dict):
     try:
         # Use grounding only if direct fetch failed
         data = await call_gemini_with_retry(prompt, prefer_flash=True, use_grounding=use_grounding)
+        if isinstance(data, list):
+            data = data[0] if (data and isinstance(data[0], dict)) else {}
+        if not isinstance(data, dict):
+            data = {}
         
         ai_title = str(data.get("title") or "").strip()
         ai_summary = str(data.get("summary") or "").strip()

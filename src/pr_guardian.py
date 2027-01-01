@@ -1909,7 +1909,6 @@ async def _call_gemini_free_key(
     req_body: Dict[str, Any] = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
-            "temperature": 0.0,
             "maxOutputTokens": 600,
             "responseMimeType": "application/json",
         },
@@ -1943,7 +1942,9 @@ async def _call_gemini_free_key(
                                 await asyncio.sleep(2.0 * attempt)
                                 continue
                             break
-                        parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+                        cand0 = ((data.get("candidates") or [{}])[0]) or {}
+                        content_obj = (cand0.get("content") if isinstance(cand0, dict) else None) or {}
+                        parts = (content_obj.get("parts") if isinstance(content_obj, dict) else None) or []
                         text = "".join(
                             p.get("text", "")
                             for p in parts

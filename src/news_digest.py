@@ -527,7 +527,12 @@ class NewsDigestEngine:
                         prompt, max_retries=1, prefer_flash=True, role="Digest-Analyst"
                     )
                     ranked: List[dict] = []
-                    for item in result.get("items", []):
+                    raw_items = (
+                        result.get("items", [])
+                        if isinstance(result, dict)
+                        else (result if isinstance(result, list) else [])
+                    )
+                    for item in raw_items:
                         if not isinstance(item, dict):
                             continue
                         try:

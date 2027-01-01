@@ -208,7 +208,7 @@ async def fetch_github_metadata(client: httpx.AsyncClient, url: str, sem: asynci
             if resp.status_code == 200:
                 data = resp.json()
                 lic = data.get("license")
-                lic_id = lic.get("spdx_id", "N/A") if isinstance(lic, dict) else "N/A"
+                lic_id = (lic.get("spdx_id") or "N/A") if isinstance(lic, dict) else "N/A"
                 return url, {
                     "gh_stars": data.get("stargazers_count", 0),
                     "gh_pushed": data.get("pushed_at"),

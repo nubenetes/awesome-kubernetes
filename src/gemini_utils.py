@@ -22,6 +22,7 @@ _FREE_KEY_UNAVAILABLE_MODELS: set = set()
 GLOBAL_COOLDOWN_UNTIL = 0
 THROTTLED_MODELS = {} # {model_name: timestamp}
 NO_THINKING_CONFIG_MODELS: set = set()
+_MINIMAL_UNSUPPORTED_MODELS: set = set()
 _FREE_TIER_COOLDOWN: Dict[str, float] = {}
 EXHAUSTED_SPEND_CAP_KEYS: set = set()
 GLOBAL_AI_SEMAPHORE = asyncio.Semaphore(15) # Increased to 15 for high-tier processing
@@ -755,6 +756,8 @@ async def get_github_activity(url: str) -> Dict:
     match = re.search(r'github\.com/([^/]+/[^/]+)', url)
     if not match: return default_meta
     repo = match.group(1).split('#')[0].split('?')[0].rstrip('/')
+    if repo.endswith(".git"):
+        repo = repo[:-4]
     api_url = f"https://api.github.com/repos/{repo}"
     
     # Import GH_TOKEN from config locally to avoid circular dependencies
@@ -771,7 +774,7 @@ async def get_github_activity(url: str) -> Dict:
             if resp.status_code == 200:
                 data = resp.json()
                 lic = data.get("license")
-                lic_id = lic.get("spdx_id", "N/A") if isinstance(lic, dict) else "N/A"
+                lic_id = (lic.get("spdx_id") or "N/A") if isinstance(lic, dict) else "N/A"
                 return {
                     "gh_stars": data.get("stargazers_count", 0),
                     "gh_pushed": data.get("pushed_at"),
@@ -1271,6 +1274,45 @@ def handle_retry_error(retry_state):
     log_event("  Emitting exit code 42.")
     sys.exit(42)
 
+def _build_thinking_config(model: str, budget: Optional[int]) -> Optional[Dict[str, Any]]:
+    """Build version-appropriate Gemini ThinkingConfig (`thinkingBudget` for Gen-2, `thinkingLevel` for Gen-3/4+)."""
+    if budget is None or model in NO_THINKING_CONFIG_MODELS:
+        return None
+    name_lower = (model or "").lower()
+    if "gemini-2." in name_lower:
+        return {"thinkingBudget": int(budget)}
+    tokens = _tokenize_model_text(name_lower)
+    minimal_unsupported = (
+        model in _MINIMAL_UNSUPPORTED_MODELS
+        or ("hydrogen" in tokens)
+        or ("3.8-flash" in name_lower)
+        or is_pro_frontier_model(model)
+    )
+    if int(budget) == 0 and not minimal_unsupported:
+        return {"thinkingLevel": "MINIMAL"}
+    return {"thinkingLevel": "LOW"}
+
+
+def _extract_candidate_text(resp_data: Any) -> str:
+    """Null-safely extract non-thought text parts from a Gemini generateContent JSON payload."""
+    if not isinstance(resp_data, dict):
+        return ""
+    cands = resp_data.get("candidates")
+    if not isinstance(cands, list) or not cands or not isinstance(cands[0], dict):
+        return ""
+    content_obj = cands[0].get("content")
+    if not isinstance(content_obj, dict):
+        return ""
+    parts = content_obj.get("parts")
+    if not isinstance(parts, list):
+        return ""
+    return "".join(
+        str(p.get("text", ""))
+        for p in parts
+        if isinstance(p, dict) and "text" in p and not p.get("thought", False)
+    )
+
+
 def _parse_json_or_text(text_resp: str, response_format: str) -> Optional[Any]:
     """Extract JSON payload when requested, otherwise return stripped text."""
     if response_format == "json":
@@ -1445,18 +1487,24 @@ async def _try_gemini_free_key(prompt: str, response_format: str, role: str) -> 
             url = f"https://generativelanguage.googleapis.com/{GEMINI_API_VERSION}/models/{model_id}:generateContent"
             headers = {"x-goog-api-key": free_key, "Content-Type": "application/json"}
             payload: Dict[str, Any] = {"contents": [{"parts": [{"text": prompt}]}]}
-            if model_id not in NO_THINKING_CONFIG_MODELS:
-                payload["generationConfig"] = {"thinkingConfig": {"thinkingBudget": 0}}
+            t_cfg = _build_thinking_config(model_id, 0)
+            if t_cfg is not None:
+                payload["generationConfig"] = {"thinkingConfig": t_cfg}
             try:
                 resp = await client.post(url, headers=headers, json=payload)
                 if resp.status_code == 400 and "thinking" in (resp.text or "").lower() and "generationConfig" in payload:
-                    NO_THINKING_CONFIG_MODELS.add(model_id)
-                    payload.pop("generationConfig", None)
-                    resp = await client.post(url, headers=headers, json=payload)
+                    cur_tcfg = payload["generationConfig"].get("thinkingConfig", {})
+                    if cur_tcfg.get("thinkingLevel") == "MINIMAL" and "minimal" in (resp.text or "").lower():
+                        _MINIMAL_UNSUPPORTED_MODELS.add(model_id)
+                        payload["generationConfig"]["thinkingConfig"] = {"thinkingLevel": "LOW"}
+                        resp = await client.post(url, headers=headers, json=payload)
+                    if resp.status_code == 400 and "thinking" in (resp.text or "").lower() and "generationConfig" in payload:
+                        NO_THINKING_CONFIG_MODELS.add(model_id)
+                        payload.pop("generationConfig", None)
+                        resp = await client.post(url, headers=headers, json=payload)
                 if resp.status_code == 200:
                     data = resp.json()
-                    parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
-                    text = "".join(p.get("text", "") for p in parts if isinstance(p, dict) and not p.get("thought", False))
+                    text = _extract_candidate_text(data)
                     parsed = _parse_json_or_text(text, response_format)
                     if parsed is not None:
                         usage = data.get("usageMetadata", {})
@@ -1546,15 +1594,13 @@ async def run_gemini_batch_job(
     submit_url = (
         f"https://generativelanguage.googleapis.com/{GEMINI_API_VERSION}/models/{target_model}:batchGenerateContent?key={api_key}"
     )
-    requests_payload = [
-        {
-            "request": {
-                "contents": [{"parts": [{"text": p}]}],
-                "generationConfig": {"thinkingConfig": {"thinkingBudget": 0}},
-            }
-        }
-        for p in prompts
-    ]
+    batch_t_cfg = _build_thinking_config(target_model, 0)
+    requests_payload = []
+    for p in prompts:
+        req_obj: Dict[str, Any] = {"contents": [{"parts": [{"text": p}]}]}
+        if batch_t_cfg is not None:
+            req_obj["generationConfig"] = {"thinkingConfig": batch_t_cfg}
+        requests_payload.append({"request": req_obj})
     try:
         async with httpx.AsyncClient(timeout=45.0) as client:
             submit_resp = await client.post(submit_url, json={"batch": {"displayName": role, "inputConfig": {"requests": {"requests": requests_payload}}}})
@@ -1593,8 +1639,7 @@ async def run_gemini_batch_job(
                 SESSION_TRACKER.track_call(
                     0, target_model, 200, usage, role=role, use_grounding=False, is_batch=True
                 )
-                parts = ((resp_obj or {}).get("candidates") or [{}])[0].get("content", {}).get("parts", [])
-                text = "".join(p.get("text", "") for p in parts if isinstance(p, dict) and not p.get("thought", False))
+                text = _extract_candidate_text(resp_obj)
                 results.append(_parse_json_or_text(text, response_format))
             return results if len(results) == len(prompts) else None
     except Exception as e:
@@ -1702,6 +1747,13 @@ async def call_gemini_with_retry(
             return "APPROVED"
 
     SESSION_TRACKER.assert_within_budget()
+    if use_grounding and SESSION_TRACKER.grounded_calls >= SESSION_TRACKER.get_max_grounded_calls():
+        log_event(
+            f"  [BUDGET] Grounded search cap ({SESSION_TRACKER.get_max_grounded_calls()}) reached; "
+            f"downgrading {role} to non-grounded."
+        )
+        use_grounding = False
+
     if (allow_free_tier or os.getenv("GEMINI_FREE_FIRST", "false").lower() == "true") and not use_grounding:
         free_res = await _try_github_models_free(prompt, response_format, role)
         if free_res is not None:
@@ -1710,13 +1762,8 @@ async def call_gemini_with_retry(
         if free_res is not None:
             return free_res
 
-    if not GEMINI_API_KEYS: raise ValueError("No GEMINI_API_KEYS configured.")
-    if use_grounding and SESSION_TRACKER.grounded_calls >= SESSION_TRACKER.get_max_grounded_calls():
-        log_event(
-            f"  [BUDGET] Grounded search cap ({SESSION_TRACKER.get_max_grounded_calls()}) reached; "
-            f"downgrading {role} to non-grounded."
-        )
-        use_grounding = False
+    if not GEMINI_API_KEYS:
+        raise ValueError("No GEMINI_API_KEYS configured.")
 
     models_pool = await discover_optimal_models()
     diagnostics = GeminiDiagnostics()
@@ -1731,6 +1778,7 @@ async def call_gemini_with_retry(
         use_grounding=use_grounding,
         prefer_lite=prefer_lite,
     )
+    cost_optimal_active = os.getenv("GEMINI_COST_OPTIMAL", "false").strip().lower() == "true"
     candidate_models = list(models[:5])
     if prefer_lite:
         fallback_tier = select_models_for_task(
@@ -1744,7 +1792,7 @@ async def call_gemini_with_retry(
             if m not in candidate_models:
                 candidate_models.append(m)
                 break
-    elif not prefer_flash or use_grounding:
+    elif not prefer_flash or (use_grounding and not cost_optimal_active):
         fallback_tier = select_models_for_task(
             models_pool,
             DISCOVERED_MODEL_METADATA,
@@ -1802,8 +1850,9 @@ async def call_gemini_with_retry(
                             }
                             if cached_content:
                                 payload["cachedContent"] = cached_content
-                            if effective_thinking_budget is not None and model not in NO_THINKING_CONFIG_MODELS:
-                                payload["generationConfig"] = {"thinkingConfig": {"thinkingBudget": effective_thinking_budget}}
+                            t_cfg = _build_thinking_config(model, effective_thinking_budget)
+                            if t_cfg is not None:
+                                payload["generationConfig"] = {"thinkingConfig": t_cfg}
                             
                             # TELEMETRY: Log Payload Size
                             payload_size = len(json.dumps(payload))
@@ -1816,10 +1865,21 @@ async def call_gemini_with_retry(
                                 and "thinking" in (response.text or "").lower()
                                 and "generationConfig" in payload
                             ):
-                                NO_THINKING_CONFIG_MODELS.add(model)
-                                payload.pop("generationConfig", None)
-                                log_event(f"  [WARN] Model {model} rejected thinkingConfig (HTTP 400); retrying without it.")
-                                response = await client.post(api_url, json=payload, timeout=request_timeout)
+                                cur_tcfg = payload["generationConfig"].get("thinkingConfig", {})
+                                if cur_tcfg.get("thinkingLevel") == "MINIMAL" and "minimal" in (response.text or "").lower():
+                                    _MINIMAL_UNSUPPORTED_MODELS.add(model)
+                                    payload["generationConfig"]["thinkingConfig"] = {"thinkingLevel": "LOW"}
+                                    log_event(f"  [WARN] Model {model} rejected MINIMAL thinkingLevel (HTTP 400); retrying with LOW.")
+                                    response = await client.post(api_url, json=payload, timeout=request_timeout)
+                                if (
+                                    response.status_code == 400
+                                    and "thinking" in (response.text or "").lower()
+                                    and "generationConfig" in payload
+                                ):
+                                    NO_THINKING_CONFIG_MODELS.add(model)
+                                    payload.pop("generationConfig", None)
+                                    log_event(f"  [WARN] Model {model} rejected thinkingConfig (HTTP 400); retrying without it.")
+                                    response = await client.post(api_url, json=payload, timeout=request_timeout)
                             
                             resp_json = {}
                             try: resp_json = response.json()
@@ -1851,9 +1911,8 @@ async def call_gemini_with_retry(
                                     f"Tokens: P={usage.get('promptTokenCount',0)} C={usage.get('candidatesTokenCount',0)} T={usage.get('thoughtsTokenCount',0)}"
                                 )
                                 CURRENT_KEY_INDEX = current_idx
-                                if 'candidates' in resp_json and resp_json['candidates']:
-                                    parts = resp_json['candidates'][0].get('content', {}).get('parts', [])
-                                    text_resp = "".join(p.get('text', '') for p in parts if isinstance(p, dict) and 'text' in p and not p.get('thought', False))
+                                if isinstance(resp_json.get("candidates"), list) and resp_json["candidates"]:
+                                    text_resp = _extract_candidate_text(resp_json)
                                     if response_format == "json":
                                         match = re.search(r'\{.*\}|\[.*\]', text_resp, re.DOTALL)
                                         if match:
