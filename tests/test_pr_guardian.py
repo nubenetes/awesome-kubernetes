@@ -2121,6 +2121,43 @@ class TestPRGuardianGates(unittest.TestCase):
         self.assertEqual(res["decision"], "MERGED")
         mock_merge.assert_called_once()
 
+    def test_github_models_fast_aborts_on_retired_ok_stub_and_workflow_disables_it(self):
+        from unittest.mock import AsyncMock
+        import yaml
+
+        seen_calls = []
+
+        class _StubClient:
+            def __init__(self, *args, **kwargs):
+                pass
+
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *args):
+                return False
+
+            async def post(self, url, headers=None, json=None):
+                seen_calls.append((json or {}).get("model"))
+                return httpx.Response(200, headers={"content-type": "text/plain"}, text="OK")
+
+        mock_sleep = AsyncMock()
+        with (
+            patch("src.pr_guardian.httpx.AsyncClient", _StubClient),
+            patch("src.pr_guardian.asyncio.sleep", new=mock_sleep),
+        ):
+            res = asyncio.run(_call_github_models_free("prompt", "gh-token"))
+
+        self.assertIsNone(res)
+        self.assertEqual(len(seen_calls), 1)
+        mock_sleep.assert_not_awaited()
+
+        with open(".github/workflows/07.1.pr_guardian.yml", "r", encoding="utf-8") as f:
+            wf = yaml.safe_load(f)
+        steps = wf["jobs"]["agentic-presubmit"]["steps"]
+        gk_step = next(s for s in steps if s.get("id") == "gatekeeper")
+        self.assertEqual(str(gk_step["env"].get("DISABLE_GITHUB_MODELS")), "true")
+
 
 if __name__ == "__main__":
     unittest.main()

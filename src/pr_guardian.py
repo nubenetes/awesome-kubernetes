@@ -1492,6 +1492,12 @@ async def _call_github_models_free(prompt: str, token: str) -> Optional[List[Dic
                     body_preview = (resp.text or "").strip()
                     ctype = resp.headers.get("content-type", "")
                     if resp.status_code == 200 and body_preview:
+                        if "text/plain" in ctype.lower() and body_preview.upper() == "OK":
+                            log_event(
+                                "[WARN] GitHub Models endpoint returned retired plain-text 'OK' stub; "
+                                "aborting GitHub Models cascade."
+                            )
+                            return None
                         try:
                             data = resp.json()
                         except ValueError:
