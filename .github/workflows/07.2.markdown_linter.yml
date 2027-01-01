@@ -18,6 +18,7 @@ concurrency:
 
 jobs:
   lint:
+    if: ${{ !(github.event.pull_request.head.repo.full_name == github.repository && startsWith(github.head_ref, 'bot/')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

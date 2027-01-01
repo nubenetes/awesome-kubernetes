@@ -1943,6 +1943,92 @@ class TestPRGuardianGates(unittest.TestCase):
 
         self.assertEqual(seen_calls, [(910, "success"), (904, "")])
 
+    def test_cancel_pending_stage1_runs_handles_queued_completed_and_force_cancel(self):
+        from types import SimpleNamespace
+        from src.pr_guardian import _cancel_pending_stage1_runs
+
+        cancelled_ids = []
+        force_cancelled_paths = []
+
+        class _FakeRun:
+            def __init__(self, run_id, status, cancel_ok=True, cancel_exc=None):
+                self.id = run_id
+                self.status = status
+                self._cancel_ok = cancel_ok
+                self._cancel_exc = cancel_exc
+
+            def cancel(self):
+                if self._cancel_exc is not None:
+                    raise self._cancel_exc
+                if self._cancel_ok:
+                    cancelled_ids.append(self.id)
+                return self._cancel_ok
+
+        run_completed = _FakeRun(101, "completed")
+        run_queued = _FakeRun(102, "queued", cancel_ok=True)
+        run_action_req = _FakeRun(103, "action_required", cancel_ok=False)
+        run_both_fail = _FakeRun(104, "waiting", cancel_exc=RuntimeError("409 Conflict"))
+
+        def fake_request(method, path):
+            self.assertEqual(method, "POST")
+            if path.endswith("/104/force-cancel"):
+                raise RuntimeError("409 Cannot force cancel")
+            force_cancelled_paths.append(path)
+            return ({}, {})
+
+        fake_workflow = SimpleNamespace(
+            get_runs=lambda **kwargs: [run_completed, run_queued, run_action_req, run_both_fail]
+        )
+        fake_repo = SimpleNamespace(
+            full_name="nubenetes/awesome-kubernetes",
+            get_workflow=lambda wf: fake_workflow,
+            _requester=SimpleNamespace(requestJsonAndCheck=fake_request),
+        )
+        fake_pr = SimpleNamespace(number=999, head=SimpleNamespace(sha="a" * 40))
+
+        count = _cancel_pending_stage1_runs(fake_repo, fake_pr)
+        self.assertEqual(count, 2)
+        self.assertEqual(cancelled_ids, [102])
+        self.assertEqual(
+            force_cancelled_paths,
+            ["/repos/nubenetes/awesome-kubernetes/actions/runs/103/force-cancel"],
+        )
+
+    def test_approve_and_merge_cancels_stage1_before_merge_and_skips_in_dry_run(self):
+        from types import SimpleNamespace
+        from src.pr_guardian import _approve_and_merge_pr
+
+        order = []
+
+        class _FakePR:
+            number = 911
+            head = SimpleNamespace(sha="b" * 40, label="ext:patch", ref="patch", repo=SimpleNamespace(full_name="ext/repo"))
+            base = SimpleNamespace(ref="master")
+
+            def create_review(self, event, body):
+                order.append("review")
+
+            def merge(self, merge_method, commit_title):
+                order.append("merge")
+                return SimpleNamespace(merged=True, sha="c" * 40, message="Merged")
+
+        with patch("src.pr_guardian._cancel_pending_stage1_runs", side_effect=lambda r, p: order.append("cancel")):
+            self.assertFalse(_approve_and_merge_pr(SimpleNamespace(), _FakePR(), "ok", dry_run=True))
+            self.assertEqual(order, [])
+
+            self.assertTrue(_approve_and_merge_pr(SimpleNamespace(), _FakePR(), "ok", dry_run=False))
+            self.assertEqual(order, ["review", "cancel", "merge"])
+
+    def test_stage1_workflow_skips_only_same_repo_bot_branches(self):
+        import yaml
+
+        with open(".github/workflows/07.2.markdown_linter.yml", "r", encoding="utf-8") as f:
+            wf = yaml.safe_load(f)
+        self.assertEqual(wf.get("permissions"), {"contents": "read"})
+        lint_if = str(wf["jobs"]["lint"].get("if", ""))
+        self.assertIn("github.event.pull_request.head.repo.full_name == github.repository", lint_if)
+        self.assertIn("startsWith(github.head_ref, 'bot/')", lint_if)
+
 
 if __name__ == "__main__":
     unittest.main()

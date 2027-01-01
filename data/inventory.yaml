@@ -315881,7 +315881,6 @@ https://kubestone.io:
   - ocp4.md
   youtube_mosaic: {}
   category: ocp4
-  duplicate_of: https://xoilac11.me
 https://kubestr.io:
   title: kubestr.io
   description: ''
@@ -566950,7 +566949,6 @@ https://www.mypythonquiz.com:
   - interview-questions.md
   youtube_mosaic: {}
   category: interview-questions
-  duplicate_of: https://utsuwafd.com
 https://www.mytechramblings.com/posts/gitops-with-azure-devops-helm-acr-flux-and-k8s:
   title: 'mytechramblings.com: A practical example of GitOps using Azure DevOps, Azure
     Container Registry, Helm, Flux and Kubernetes'
@@ -705439,7 +705437,6 @@ https://zedible.io:
   - prometheus.md
   youtube_mosaic: {}
   category: prometheus
-  duplicate_of: https://xoilacvae.cc
 https://blog.devops.dev/monitoring-mysql-using-prometheus-and-grafana-in-kubernetes-16e7ae3de5dd?gi=5e7312d4bea8:
   title: 'blog.devops.dev: Monitoring MySQL using Prometheus, Grafana and mysqld_exporter
     in Kubernetes'
@@ -709546,44 +709543,6 @@ https://itnext.io/how-to-create-kubernetes-yaml-files-abb8426eeb45?gi=fa18b98704
   youtube_mosaic: {}
   category: yaml
   duplicate_of: https://itnext.io/how-to-create-kubernetes-yaml-files-abb8426eeb45
-https://liveslot168-rtpp.cyou/ls168-fld:
-  title: Kubeval
-  description: null
-  year: N/A
-  stars: 1
-  ai_summary: "[Kube-score \U0001F31F](https://github.com/zegl/kube-score) **Kubernetes
-    object analysis with recommendations for improved reliability and security. kube-score
-    is a opensource tool that performs static code analysis of Kubernetes object definitions.
-    The output is a list of recommendations where one can improve to make application
-    more secure and resilient.** [Config-lint](https://stelligent.github.io/config-lint)
-    [Copper](https://github.com/cloud66-oss/copper) [Conftest](https://www.conftest.dev)
-    [Polaris](https://github.com/FairwindsOps/polaris)"
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  is_microservice: false
-  status: online
-  addition_method: null
-  content_hash: null
-  health_score: null
-  last_checked: null
-  needs_ai_refresh: false
-  discovered_at: null
-  last_ai_eval: null
-  company: null
-  geo_region: null
-  hierarchy:
-  - Data & Advanced Analytics
-  - Yaml
-  - Static Checking of Kubernetes YAML Files. Kubernetes YAML Validation Tools
-  tags:
-  - '[COMMUNITY-TOOL]'
-  v1_locations:
-  - docs/yaml.md
-  v2_locations:
-  - yaml.md
-  youtube_mosaic: {}
-  category: yaml
 https://azure.github.io/Azure-Verified-Modules/indexes/terraform:
   title: 'Azure Verified Modules: Official Terraform Module Index (Resource, Pattern,
     and Utility)'
@@ -807782,41 +807741,6 @@ https://blog.github.com/changelog/2025-01-15-copilot-users-can-ask-about-a-faile
   - cicd.md
   - devops-tools.md
   youtube_mosaic: {}
-https://tintucbongda.biz:
-  title: k8sref.io
-  description: "Kubernetes Reference - [dev-k8sref-io.web.app \U0001F31F](https://kubernetes.io/docs/reference/kubernetes-api/)
-    Imports paths are not always easy to find for a resource. Get some help from this
-    doc."
-  year: '2026'
-  stars: 3
-  ai_summary: "Kubernetes Reference - [dev-k8sref-io.web.app \U0001F31F](https://kubernetes.io/docs/reference/kubernetes-api/)
-    Imports paths are not always easy to find for a resource. Get some help from this
-    doc."
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  is_microservice: false
-  status: online
-  addition_method: manual
-  content_hash: null
-  health_score: null
-  last_checked: null
-  needs_ai_refresh: false
-  discovered_at: '2027-01-01T08:05:28.418207+01:00'
-  last_ai_eval: null
-  company: null
-  geo_region: null
-  hierarchy:
-  - Architectural Foundations
-  - Cheatsheets
-  - Kubernetes Knowledge Hubs and Glossary
-  tags:
-  - '[EMERGING]'
-  v1_locations:
-  - docs/cheatsheets.md
-  v2_locations:
-  - cheatsheets.md
-  youtube_mosaic: {}
 https://developer.hashicorp.com/terraform/cli:
   title: 'thedevopsblog.co.uk: Terraform Cheat Sheet'
   description: ''
@@ -812298,37 +812222,6 @@ https://github.com/IBM-Labs/CP4MCM-SDK:
   v2_locations:
   - ibm_cloud.md
   youtube_mosaic: {}
-https://utsuwafd.com:
-  title: Python mini-quiz
-  description: ''
-  year: '2026'
-  stars: 3
-  ai_summary: 'Python mini-quiz: Curated technical resource in Interview Questions.'
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  is_microservice: false
-  status: online
-  addition_method: manual
-  content_hash: null
-  health_score: null
-  last_checked: null
-  needs_ai_refresh: false
-  discovered_at: '2027-01-01T08:05:28.464669+01:00'
-  last_ai_eval: null
-  company: null
-  geo_region: null
-  hierarchy:
-  - Career & Industry
-  - Interview Questions
-  - Python Interview Questions
-  tags:
-  - '[EMERGING]'
-  v1_locations:
-  - docs/interview-questions.md
-  v2_locations:
-  - interview-questions.md
-  youtube_mosaic: {}
 https://www.techtarget.com/news/Modernize-legacy-applications-with-containers-microservices/868779:
   title: Modernize legacy applications with containers, microservices
   description: To break down monolithic apps and modernize them for cloud deployment,
@@ -812495,39 +812388,6 @@ https://beyondtechnotes.com/2018/12/13/spring-boot-war-o-jar-ambos:
   - docs/java_frameworks.md
   v2_locations:
   - java_frameworks.md
-  youtube_mosaic: {}
-https://gavang18.tv:
-  title: Dekorate
-  description: Java library, has a Spring Boot support
-  year: '2026'
-  stars: 3
-  ai_summary: Java library, has a Spring Boot support
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  is_microservice: false
-  status: online
-  addition_method: manual
-  content_hash: null
-  health_score: null
-  last_checked: null
-  needs_ai_refresh: false
-  discovered_at: '2027-01-01T08:05:28.470578+01:00'
-  last_ai_eval: null
-  company: null
-  geo_region: null
-  hierarchy:
-  - Developer Ecosystem
-  - Java Frameworks
-  - SpringBoot Tools
-  tags:
-  - '[EMERGING]'
-  v1_locations:
-  - docs/java_frameworks.md
-  - docs/kubernetes-tools.md
-  v2_locations:
-  - java_frameworks.md
-  - kubernetes-tools.md
   youtube_mosaic: {}
 https://beyondtechnotes.com/2016/02/03/como-reducir-el-codigo-repetitivo-con-lombok:
   title: 'adictosaltrabajo.com: Cómo reducir el código repetitivo con Lombok'
@@ -816291,37 +816151,6 @@ https://access.redhat.com/kb/4363731:
   v2_locations:
   - ocp4.md
   youtube_mosaic: {}
-https://xoilac11.me:
-  title: kubestone.io
-  description: ''
-  year: '2026'
-  stars: 3
-  ai_summary: 'kubestone.io: Curated technical resource in OCP 4.'
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  is_microservice: false
-  status: online
-  addition_method: manual
-  content_hash: null
-  health_score: null
-  last_checked: null
-  needs_ai_refresh: false
-  discovered_at: '2027-01-01T08:05:28.536972+01:00'
-  last_ai_eval: null
-  company: null
-  geo_region: null
-  hierarchy:
-  - The Container Stack
-  - OCP 4
-  - Kubestone. Benchmarking Operator for K8s and OpenShift
-  tags:
-  - '[EMERGING]'
-  v1_locations:
-  - docs/ocp4.md
-  v2_locations:
-  - ocp4.md
-  youtube_mosaic: {}
 https://www.baeldung.com/ops/jenkins-and-jmeter:
   title: 'baeldung.com: Configure Jenkins to Run and Show JMeter Tests'
   description: ''
@@ -816475,38 +816304,6 @@ https://prometheus.io/community:
   - Platform & Site Reliability
   - Prometheus
   - Prometheus Demo
-  tags:
-  - '[EMERGING]'
-  v1_locations:
-  - docs/prometheus.md
-  v2_locations:
-  - prometheus.md
-  youtube_mosaic: {}
-https://xoilacvae.cc:
-  title: "exporterhub.io \U0001F31F"
-  description: Exporterhub is a curated List of Prometheus Exporters
-  year: '2026'
-  stars: 3
-  ai_summary: Exporterhub is a curated List of Prometheus Exporters
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  is_microservice: false
-  status: online
-  addition_method: manual
-  content_hash: null
-  health_score: null
-  last_checked: null
-  needs_ai_refresh: false
-  discovered_at: '2027-01-01T08:05:28.544324+01:00'
-  last_ai_eval: null
-  company: null
-  geo_region: null
-  hierarchy:
-  - Platform & Site Reliability
-  - Prometheus
-  - Prometheus Exporters. Plug-in architecture and extensibility with Prometheus Exporters
-    collectors
   tags:
   - '[EMERGING]'
   v1_locations:

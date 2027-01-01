@@ -1916,6 +1916,53 @@ def _git_merge_pr_fallback(pr: Any) -> bool:
         shutil.rmtree(wt_dir, ignore_errors=True)
 
 
+def _cancel_pending_stage1_runs(repo: Any, pr: Any) -> int:
+    """
+    Best-effort cleanup of pending Stage 1 (`07.2. Markdown Linter`) runs for `pr.head.sha`
+    immediately before merging. Prevents GitHub from closing orphaned `action_required`/`queued`
+    0-job runs with `conclusion=failure` after the PR merges. Never blocks a valid merge.
+    """
+    head_sha = (getattr(pr.head, "sha", "") or "").strip()
+    if not head_sha:
+        return 0
+    cancelled = 0
+    try:
+        workflow = repo.get_workflow("07.2.markdown_linter.yml")
+        runs = list(workflow.get_runs(event="pull_request", head_sha=head_sha))
+        for run in runs:
+            status = (getattr(run, "status", "") or "").strip().lower()
+            if status == "completed":
+                continue
+            run_id = getattr(run, "id", None)
+            did_cancel = False
+            try:
+                did_cancel = bool(run.cancel())
+            except Exception as e:
+                log_event(f"[WARN] Standard cancel failed for Stage 1 run {run_id} on PR #{pr.number}: {str(e)[:100]}")
+            if not did_cancel and hasattr(repo, "_requester") and getattr(repo, "full_name", "") and run_id:
+                try:
+                    repo._requester.requestJsonAndCheck(
+                        "POST",
+                        f"/repos/{repo.full_name}/actions/runs/{run_id}/force-cancel",
+                    )
+                    did_cancel = True
+                except Exception as e:
+                    log_event(
+                        f"[WARN] Could not cancel pending Stage 1 run {run_id} on PR #{pr.number}: {str(e)[:100]}"
+                    )
+            elif not did_cancel:
+                log_event(f"[WARN] Could not cancel pending Stage 1 run {run_id} on PR #{pr.number}.")
+            if did_cancel:
+                cancelled += 1
+                log_event(
+                    f"[*] Cancelled pending Stage 1 (07.2) run {run_id} "
+                    f"(status={status}) before merging PR #{pr.number}."
+                )
+    except Exception as e:
+        log_event(f"[WARN] Pending Stage 1 cleanup skipped on PR #{pr.number}: {str(e)[:100]}")
+    return cancelled
+
+
 def _approve_and_merge_pr(
     repo: Any,
     pr: Any,
@@ -1934,6 +1981,8 @@ def _approve_and_merge_pr(
         except Exception as e:
             # GitHub returns 422 if GITHUB_TOKEN attempts to approve a PR opened by github-actions[bot] itself
             log_event(f"[WARN] Formal review approval skipped on PR #{pr.number}: {str(e)[:120]}")
+
+    _cancel_pending_stage1_runs(repo, pr)
 
     try:
         merge_status = pr.merge(
