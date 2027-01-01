@@ -135,7 +135,16 @@ class RepositoryController:
         mermaid = f"### 📊 Decision Metrics\n<details><summary>📊 Ver Gráfico de Decisión</summary>\n\n```mermaid\npie title Agentic Decision Distribution\n    \"Accepted\" : {counts['INCLUDED']}\n    \"Duplicates\" : {counts['DUPLICATE']}\n    \"Filtered\" : {counts['FILTERED']}\n```\n\n</details>\n"
         
         # Build PR Body (With Safety Guard Splitting)
-        pr_body = f"## 💎 Knowledge Update: {datetime.now().strftime('%d %b %Y')}\n\nProcessed **{metrics.get('total_extracted', 0)}** links.\n\n"
+        safety_failed = (
+            "<!-- SAFETY_GUARD_STATUS: FAIL -->" in (safety_report or "")
+            or "Platinum Safety & Mandate Audit: ❌ FAILED" in (safety_report or "")
+        )
+        safety_marker = "<!-- SAFETY_GUARD_STATUS: FAIL -->" if safety_failed else "<!-- SAFETY_GUARD_STATUS: PASS -->"
+        pr_body = (
+            f"{safety_marker}\n"
+            f"## 💎 Knowledge Update: {datetime.now().strftime('%d %b %Y')}\n\n"
+            f"Processed **{metrics.get('total_extracted', 0)}** links.\n\n"
+        )
         
         # If safety_report is huge, move it to its own comment
         safety_in_body = True
