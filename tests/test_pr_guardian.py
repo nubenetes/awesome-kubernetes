@@ -854,7 +854,7 @@ class TestPRGuardianGates(unittest.TestCase):
             async def post(self, url, headers=None, json=None):
                 seen_requests.append((url, headers or {}))
                 # First model hits 503 on both attempts; second model returns 200 valid JSON
-                if "gemini-2.5-flash-lite" in url:
+                if "gemini-flash-lite-latest" in url:
                     return httpx.Response(503, text="Service Unavailable")
                 payload = {
                     "candidates": [
@@ -897,8 +897,8 @@ class TestPRGuardianGates(unittest.TestCase):
         self.assertIsNotNone(res)
         self.assertEqual(res[0]["confidence"], 0.92)
         self.assertEqual(len(seen_requests), 3)
-        self.assertIn("gemini-2.5-flash-lite", seen_requests[0][0])
-        self.assertIn("gemini-2.5-flash", seen_requests[2][0])
+        self.assertIn("gemini-flash-lite-latest", seen_requests[0][0])
+        self.assertIn("gemini-flash-latest", seen_requests[2][0])
         for url, hdrs in seen_requests:
             self.assertNotIn("key=", url)
             self.assertEqual(hdrs.get("x-goog-api-key"), "secret-free-key")

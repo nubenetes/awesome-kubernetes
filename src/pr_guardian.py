@@ -1554,7 +1554,7 @@ async def _call_gemini_free_key(prompt: str, api_key: str) -> Optional[List[Dict
         return None
     env_model = (os.getenv("GEMINI_FREE_PR_MODEL") or "").strip()
     candidate_models: List[str] = []
-    for m in (env_model, "gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-flash-lite-latest"):
+    for m in (env_model, "gemini-flash-lite-latest", "gemini-flash-latest", "gemini-2.5-flash-lite", "gemini-2.5-flash"):
         if m and m not in candidate_models:
             candidate_models.append(m)
 
