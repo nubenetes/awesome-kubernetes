@@ -6,6 +6,7 @@ on:
     paths:
       - 'v2-docs/**'
       - 'docs/static/**'
+      - 'scripts/**'
       - 'mkdocs.yml'
       - 'v2-mkdocs.yml'
       - 'requirements.txt'
@@ -148,6 +149,10 @@ jobs:
           cp -r site_v1/* site/
           # Overwrite root with V2 Elite Portal (matching pages will be V2 versions)
           cp -r site_v2/* site/
+          if [ -d site_v2/.well-known ]; then
+            cp -r site_v2/.well-known site/
+          fi
+          touch site/.nojekyll
           # Deploy full V1 Archive to subdirectory /v1/
           mkdir -p site/v1/
           cp -r site_v1/* site/v1/

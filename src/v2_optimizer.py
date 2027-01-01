@@ -62,6 +62,18 @@ from src.blueprints_gallery import (
     render_blueprints_gallery_md,
     render_start_here_tracks_html,
 )
+from src.temporal_utils import (
+    classify_license,
+    current_portal_year,
+    extract_added_ym,
+    extract_pushed_ym,
+    fresh_window_label,
+    fresh_window_years,
+    infer_published_year,
+    is_archived_entry,
+    is_fresh_resource,
+    sync_quicknav_blueprint_count,
+)
 from src.v2_video_portal import (
     PLAYLIST_DATES,
     classify_video_provenance,
@@ -895,7 +907,7 @@ class V2VisionEngine:
         
         # --- SURGICAL GARBAGE COLLECTION ---
         # Track every file we generate
-        generated_files = {"index.md", "audit-log.md", "videos.md", "tags.md", "tech-digest.md", "industry-digest.md", "topic-map.md", "methodology.md", "blueprints.md"}
+        generated_files = {"index.md", "audit-log.md", "videos.md", "tags.md", "tech-digest.md", "industry-digest.md", "topic-map.md", "methodology.md", "blueprints.md", "explore.md"}
         for f_name in v2_data.keys():
             generated_files.add(f_name)
 
@@ -904,6 +916,17 @@ class V2VisionEngine:
         self._generate_digest_pages()
         await self._generate_global_tag_index(v2_data)
         self._generate_llms_txt(v2_data)
+        try:
+            from src.explore_generator import write_explore_portal
+            write_explore_portal(
+                V2_DIR,
+                v2_data,
+                getattr(self, "_blueprints_catalog", []) or [],
+                dimensions_order=list(self.dimensions.keys()),
+                redirect_merges=self.merge_map,
+            )
+        except Exception as e:
+            log_event(f"[WARN] explore portal generation failed: {str(e)[:120]}")
 
         # Phase 5: Structural changes — ONLY in full (non-render-only) mode
         # In render-only mode we never delete pages or rewrite the nav, because
@@ -926,7 +949,10 @@ class V2VisionEngine:
             else:
                 log_event("[WARN] Phase 5: Nav sync failed — skipping page deletion to avoid corruption")
 
-        self._save_inventory()
+        if not self.render_only:
+            self._save_inventory()
+        else:
+            log_event("[*] Render-only mode: skipped inventory save to keep data/ drift-free")
         
         # --- FINAL SAFETY AUDIT ---
         try:
@@ -1201,7 +1227,7 @@ class V2VisionEngine:
                     "title": v1_title or item.get("title", "Resource"),
                     "description": raw_desc,
                     "ai_summary": clean_desc if len(clean_desc) >= 20 else f"{v1_title}: Curated technical resource in {page_title}.",
-                    "year": "2026",
+                    "year": "N/A",
                     "stars": star_count,
                     "status": "online",
                     "language": "English",
@@ -1516,7 +1542,7 @@ class V2VisionEngine:
         combined_text = f"{title_lower} {ai_summary} {url_lower}"
         complexity = item.get("complexity", "Intermediate")
         year_str = str(item.get("year") or "")
-        is_recent = year_str in ("2025", "2026")
+        is_recent = is_fresh_resource(item, url=url_lower)
         if (
             complexity == "Cutting Edge"
             or cncf_status == "sandbox"
@@ -2238,24 +2264,27 @@ class V2VisionEngine:
             img = f"    ![Preview]({l.get('social_preview_url')})\n" if l.get('social_preview_url') else ""
             md += f"??? note \"{title}\"\n{img}    **[Access Resource]({display_url})** {'🌟'*min(max(int(l.get('stars', 4) or 0), 0), 5)} | Level: {l.get('complexity', 'Beginner')}\n    \n    {l.get('ai_summary', l.get('description', ''))}\n\n"
         else:
-            year = l.get('year')
-            year_str = str(year).strip() if year is not None else ""
-            year_prefix = f"**({year_str})** " if year_str and year_str.lower() not in ('n/a', 'none', 'null', 'unknown', '') else ""
-            gh_stars_fmt = self._format_gh_stars(l.get('gh_stars'))
+            pub_year = infer_published_year(display_url, l)
+            year_prefix = f"**({pub_year})** " if pub_year > 0 else ""
+            raw_gh_stars = l.get('gh_stars')
+            gh_stars_int = int(raw_gh_stars) if raw_gh_stars is not None and str(raw_gh_stars).isdigit() else -1
+            gh_stars_fmt = self._format_gh_stars(raw_gh_stars)
             gh_info = f" <span class='md-tag md-tag--info'>⭐ {gh_stars_fmt}</span>" if gh_stars_fmt else ""
 
             # Verified GitHub push freshness pulse (replaces synthetic hash sparkline)
             push_badge = ""
+            pushed_year, pushed_ym = extract_pushed_ym(l)
             gh_pushed = str(l.get("gh_pushed") or "").strip()
-            if len(gh_pushed) >= 7 and gh_pushed[:4].isdigit() and gh_pushed[4] == "-":
-                pushed_year = int(gh_pushed[:4])
-                pushed_date = gh_pushed[:10]
-                if pushed_year >= 2025:
-                    push_badge = f" <span class='md-tag md-tag--success' title='Last GitHub push: {pushed_date}'>🟢 {gh_pushed[:7]}</span>"
-                elif pushed_year >= 2023:
-                    push_badge = f" <span class='md-tag md-tag--info' title='Last GitHub push: {pushed_date}'>🕒 {gh_pushed[:4]}</span>"
+            added_ym = extract_added_ym(l)
+            fresh_min_y, _ = fresh_window_years()
+            if pushed_year >= fresh_min_y and pushed_ym:
+                pushed_date = gh_pushed[:10] if len(gh_pushed) >= 10 else pushed_ym
+                push_badge = f" <span class='md-tag md-tag--success' title='Last GitHub push: {pushed_date}'>🟢 {pushed_ym}</span>"
+            elif pushed_year >= fresh_min_y - 2:
+                pushed_date = gh_pushed[:10] if len(gh_pushed) >= 10 else str(pushed_year)
+                push_badge = f" <span class='md-tag md-tag--info' title='Last GitHub push: {pushed_date}'>🕒 {pushed_year}</span>"
 
-            # Inline Trust Badges: CNCF Maturity & Verified OSS License
+            # Inline Trust Badges: CNCF Maturity, Archive Alert & Verified OSS License
             cncf_status = str(l.get("cncf_status") or "").strip().lower()
             existing_tags_upper = {str(t).upper() for t in (l.get("tags") or [])}
             cncf_tag = ""
@@ -2265,14 +2294,16 @@ class V2VisionEngine:
                     cncf_color = {"graduated": "success", "incubating": "primary", "sandbox": "info"}[cncf_status]
                     cncf_tag = f" <span class='md-tag md-tag--{cncf_color}'>{cncf_label}</span>"
 
-            lic_raw = str(l.get("gh_license") or "").strip()
+            is_arch = is_archived_entry(l)
+            arch_tag = " <span class='md-tag md-tag--warning' title='Archived upstream repository'>📦 ARCHIVED</span>" if is_arch else ""
+
+            clean_lic, lic_kind = classify_license(l.get("gh_license"))
             lic_tag = ""
-            if lic_raw and lic_raw.upper() not in ("N/A", "NONE", "NOASSERTION", "NULL", "UNKNOWN", "OTHER"):
-                lic_upper = lic_raw.upper()
-                if any(tok in lic_upper for tok in ("BSL", "BUSL", "SSPL", "ELV2", "AGPL")):
-                    lic_tag = f" <span class='md-tag md-tag--critical' title='Restrictive or strong-copyleft license'>⚖️ {lic_raw}</span>"
+            if clean_lic:
+                if lic_kind == "restrictive":
+                    lic_tag = f" <span class='md-tag md-tag--critical' title='Restrictive or strong-copyleft license'>⚖️ {clean_lic}</span>"
                 else:
-                    lic_tag = f" <span class='md-tag md-tag--info' title='Open-source license'>⚖️ {lic_raw}</span>"
+                    lic_tag = f" <span class='md-tag md-tag--info' title='Open-source license'>⚖️ {clean_lic}</span>"
             
             icon = " 🎥" if l.get("is_video") else ""
             watch_btn = ""
@@ -2341,7 +2372,22 @@ class V2VisionEngine:
             elif raw_stars >= 4:
                 link_content = f"**{link_content}**"
             
-            md += f"  - {year_prefix}[{link_content}]({display_url}){icon}{watch_btn}{prov_badge}{gh_info}{push_badge}{cncf_tag}{lic_tag}{lang_tag}{level_tag}{type_tag}{rich} {'🌟'*raw_stars}{tag_html}"
+            meta_attrs = (
+                f"<span class='v2-item-meta' hidden"
+                f" data-year='{pub_year or ''}'"
+                f" data-pushed='{html.escape(pushed_ym, quote=True)}'"
+                f" data-added='{html.escape(added_ym, quote=True)}'"
+                f" data-stars='{gh_stars_int if gh_stars_int >= 0 else ''}'"
+                f" data-impact='{raw_stars}'"
+                f" data-lic='{html.escape(clean_lic, quote=True)}'"
+                f" data-lic-kind='{html.escape(lic_kind, quote=True)}'"
+                f" data-cncf='{html.escape(cncf_status, quote=True)}'"
+                f" data-archived='{'1' if is_arch else '0'}'"
+                f" data-level='{html.escape(comp.lower(), quote=True)}'"
+                f" data-type='{html.escape(res_type.lower(), quote=True)}'"
+                f"></span>"
+            )
+            md += f"  - {year_prefix}[{link_content}]({display_url}){icon}{watch_btn}{prov_badge}{gh_info}{push_badge}{cncf_tag}{arch_tag}{lic_tag}{lang_tag}{level_tag}{type_tag}{rich} {'🌟'*raw_stars}{tag_html}{meta_attrs}"
 
             # Layer 2: High-Density Technical Summary (Always Visible Inline)
             summary = l.get('ai_summary', l.get('description', '')) or ''
@@ -2820,10 +2866,12 @@ class V2VisionEngine:
         v2_efficiency = round((total_v2 / total_v1) * 100, 1) if total_v1 > 0 else 0
         verified_online = len([l for l in v2_links_all if l.get("status") == "online"])
         verified_pct = round((verified_online / total_v2) * 100, 1) if total_v2 > 0 else 0
+        cur_year = current_portal_year()
+        fresh_min_y, fresh_max_y = fresh_window_years(cur_year)
+        fresh_label_txt = f"{fresh_min_y}–{fresh_max_y}"
         fresh_recent = len([
             l for l in v2_links_all
-            if str(l.get("year") or "").strip() in ("2025", "2026")
-            or str(l.get("gh_pushed") or "").strip()[:4] in ("2025", "2026")
+            if is_fresh_resource(l, url=str(l.get("url") or ""), current_year=cur_year)
         ])
         deep_ai = len([l for l in v2_links_all if not is_boilerplate_summary(l.get("ai_summary"))])
         deep_pct = round((deep_ai / total_v2) * 100, 1) if total_v2 > 0 else 0
@@ -2849,11 +2897,11 @@ class V2VisionEngine:
             f"    - **V1 Base Archive**: {total_v1:,} total resources indexed since 2018.\n"
             f"    - **V2 Elite Selection**: {total_v2:,} curated references ({v2_efficiency}% density ratio).\n"
             f"    - **Verified Online Links**: {verified_online:,} / {total_v2:,} ({verified_pct}%)\n"
-            f"    - **Fresh Ecosystem Signal (2025–2026)**: {fresh_recent:,} recently published or actively maintained resources.\n"
+            f"    - **Fresh Ecosystem Signal ({fresh_label_txt})**: {fresh_recent:,} recently published or actively maintained resources.\n"
             f"    - **Deep AI Architectural Summaries**: {deep_ai:,} / {total_v2:,} ({deep_pct}%) *(+{baseline_mapped:,} baseline-mapped entries queued for progressive refresh)*\n"
             f"    - **GitHub Metadata & SPDX Licenses**: {gh_meta:,} / {total_gh:,} ({gh_coverage}%) repositories tracked ({gh_licensed:,} with verified open-source licenses)\n"
             f"    - **CNCF Landscape Projects Tracked**: {cncf_tracked} projects (Graduated, Incubating, Sandbox)\n"
-            "    - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)\n"
+            "    - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json) · [`/api/explore-index.json`](/api/explore-index.json)\n"
         )
 
         # Label Heatmap for the index: identical tag aggregation to the Tags page
@@ -2915,6 +2963,10 @@ class V2VisionEngine:
             f"      <span>Ask AI Advisor</span>\n"
             f"      <kbd class=\"nb-hero-omnisearch__kbd\" aria-hidden=\"true\">⌘J</kbd>\n"
             f"    </button>\n"
+            f"    <a href=\"/explore/\" class=\"nb-hero-omnisearch__explore-btn\" aria-label=\"Open global multi-dimensional resource explorer\">\n"
+            f"      <span aria-hidden=\"true\">🔎</span>\n"
+            f"      <span>Explore &amp; Filter</span>\n"
+            f"    </a>\n"
             f"  </div>\n"
             f"  <div class=\"nb-hero-omnisearch__chips\" aria-label=\"Popular searches\">\n"
             f"    <span class=\"nb-hero-omnisearch__hint\">Quick jump:</span>\n"
@@ -6780,6 +6832,13 @@ class V2VisionEngine:
             f.write(index_md)
 
         # --- Topic Map: full category directory in a multi-column grid -----------
+        def _collect_node_links(node, acc):
+            acc.extend(node.get("__links__", []))
+            for k, v in node.items():
+                if k != "__links__" and isinstance(v, dict):
+                    _collect_node_links(v, acc)
+            return acc
+
         def _count_links(node):
             total = len(node.get("__links__", []))
             for k, v in node.items():
@@ -6787,13 +6846,30 @@ class V2VisionEngine:
                     total += _count_links(v)
             return total
 
-        # Resource-density heatmap: a true colour matrix (distinct from the
-        # size-based Label cloud on the index/Tags pages). One tile per category,
-        # grouped by the same strategic dimensions as the directory below, with
-        # tile warmth encoding how many AI-curated resources it holds. Counts span
-        # ~1..160, so a LOG scale is used to avoid collapsing everything into the
-        # lowest bucket. Six levels map onto .th-1..6.
-        cat_counts = {f_name: _count_links(info["content"]) for f_name, info in data.items()}
+        # Sync QuickNav blueprint count in docs/overrides/main.html automatically.
+        try:
+            sync_quicknav_blueprint_count("docs/overrides/main.html", len(self._blueprints_catalog))
+        except Exception as exc:
+            log_event(f"[WARN] Could not sync quicknav blueprint count: {str(exc)[:100]}")
+
+        # Multi-lens resource heatmap: volume (log scale), freshness %, CNCF density, blueprints.
+        cat_counts = {}
+        cat_fresh_counts = {}
+        cat_fresh_pcts = {}
+        cat_cncf_counts = {}
+        cat_bp_counts = {}
+        for f_name, info in data.items():
+            c_links = _collect_node_links(info["content"], [])
+            cnt = len(c_links)
+            f_cnt = sum(1 for x in c_links if is_fresh_resource(x, url=str(x.get("url") or ""), current_year=cur_year))
+            c_cnt = sum(1 for x in c_links if str(x.get("cncf_status") or "").strip().lower() in ("graduated", "incubating", "sandbox"))
+            slug_k = f_name[:-3] if f_name.endswith(".md") else f_name
+            cat_counts[f_name] = cnt
+            cat_fresh_counts[f_name] = f_cnt
+            cat_fresh_pcts[f_name] = round((f_cnt / cnt) * 100) if cnt > 0 else 0
+            cat_cncf_counts[f_name] = c_cnt
+            cat_bp_counts[f_name] = len(bp_by_slug.get(slug_k, []))
+
         _all_counts = [c for c in cat_counts.values() if c > 0] or [1]
         _hmin, _hmax = math.log(min(_all_counts)), math.log(max(_all_counts))
 
@@ -6809,19 +6885,19 @@ class V2VisionEngine:
 
         heatmap_md = (
             "## Resource Density Heatmap\n\n"
-            "Each tile is a category; the warmer the colour, the more AI-curated "
-            "resources it holds. A fast read of where the Cloud Native ecosystem's "
-            "depth concentrates — click any tile to open its page.\n\n"
+            "Each tile is a category; switch the **Heatmap Lens** below to compare "
+            f"**Total Resources**, **Freshness % ({fresh_label_txt})**, **CNCF Density**, "
+            "or **Architecture Blueprints** across every Cloud Native domain.\n\n"
             "<div class=\"topic-heatmap\">\n"
             "<div class=\"topic-heatmap__legend\">"
-            "<span class=\"topic-heatmap__cap\">Fewer</span>"
+            "<span class=\"topic-heatmap__cap\" id=\"nb-tm-legend-lo\">Fewer</span>"
             "<span class=\"topic-heatcell th-1\"></span>"
             "<span class=\"topic-heatcell th-2\"></span>"
             "<span class=\"topic-heatcell th-3\"></span>"
             "<span class=\"topic-heatcell th-4\"></span>"
             "<span class=\"topic-heatcell th-5\"></span>"
             "<span class=\"topic-heatcell th-6\"></span>"
-            "<span class=\"topic-heatmap__cap\">More</span>"
+            "<span class=\"topic-heatmap__cap\" id=\"nb-tm-legend-hi\">More</span>"
             "</div>\n"
         )
         for dim in active_dims:
@@ -6831,12 +6907,23 @@ class V2VisionEngine:
             heatmap_md += "<div class=\"topic-heatmap__cells\">\n"
             for f in sorted(dim_groups[dim], key=lambda x: cat_counts[x], reverse=True):
                 count = cat_counts[f]
+                f_cnt = cat_fresh_counts[f]
+                f_pct = cat_fresh_pcts[f]
+                c_cnt = cat_cncf_counts[f]
+                b_cnt = cat_bp_counts[f]
                 lvl = _topic_heat(count)
                 slug = f[:-3] if f.endswith(".md") else f
+                esc_title = html.escape(data[f]['title'], quote=True)
                 heatmap_md += (
                     f"<a class=\"topic-heatcell th-{lvl}\" href=\"/{slug}/\" "
                     f"data-dim=\"{esc_dim}\" "
-                    f"title=\"{data[f]['title']} — {count} resources\">"
+                    f"data-name=\"{esc_title}\" "
+                    f"data-count=\"{count}\" "
+                    f"data-fresh=\"{f_cnt}\" "
+                    f"data-fresh-pct=\"{f_pct}\" "
+                    f"data-cncf=\"{c_cnt}\" "
+                    f"data-bps=\"{b_cnt}\" "
+                    f"title=\"{esc_title} — {count} resources · {f_pct}% fresh · {c_cnt} CNCF · {b_cnt} blueprints\">"
                     f"<span class=\"topic-heatcell__name\">{data[f]['title']}</span>"
                     f"<span class=\"topic-heatcell__n\">{count}</span></a>\n"
                 )
@@ -6861,6 +6948,14 @@ class V2VisionEngine:
             f'    <span class="nb-hub-status" role="status" aria-live="polite">Showing <strong id="nb-tm-visible">{total_cats}</strong> of <strong id="nb-tm-total">{total_cats}</strong> categories</span>\n'
             '    <button type="button" id="nb-tm-reset" class="v2-reset-btn" hidden>Reset</button>\n'
             '  </div>\n'
+            '  <div class="nb-tm-metric-bar" role="toolbar" focusgroup="toolbar wrap" aria-label="Color heatmap by metric">\n'
+            '    <span class="v2-sort-label">Heatmap Lens:</span>\n'
+            '    <button type="button" class="v2-seg-btn" data-tm-metric="volume" aria-pressed="true">Total Resources</button>\n'
+            f'    <button type="button" class="v2-seg-btn" data-tm-metric="fresh" aria-pressed="false">Freshness % ({fresh_label_txt})</button>\n'
+            '    <button type="button" class="v2-seg-btn" data-tm-metric="cncf" aria-pressed="false">CNCF Density</button>\n'
+            '    <button type="button" class="v2-seg-btn" data-tm-metric="blueprints" aria-pressed="false">Architecture Blueprints</button>\n'
+            '    <a href="/explore/" class="v2-explore-global-link">🔎 Explore All Links &rarr;</a>\n'
+            '  </div>\n'
             '  <div class="nb-tm-pills" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter categories by strategic dimension">\n'
             f'    <button type="button" class="v2-pill active" data-tm-dim="all" aria-pressed="true"><span class="v2-pill-label">All Dimensions</span><span class="v2-pill-count">{total_cats}</span></button>\n'
             + tm_dim_pills +
@@ -6883,7 +6978,7 @@ class V2VisionEngine:
             "!!! tip \"The complete Nubenetes V2 directory\"\n"
             "    Every curated category across all strategic dimensions, with the number of "
             "AI-selected resources in each. Looking for the landing page? Back to the "
-            "[**2026 Vision**](/).\n\n"
+            f"[**{cur_year} Vision**](/).\n\n"
             + tm_controls_md +
             heatmap_md +
             "## Full Category Directory\n\n"
@@ -7006,8 +7101,7 @@ class V2VisionEngine:
                     elite = sum(1 for x in all_l if (x.get("stars") or 0) >= 4)
                     fresh = sum(
                         1 for x in all_l
-                        if str(x.get("year") or "").strip() in ("2025", "2026")
-                        or str(x.get("gh_pushed") or "").strip()[:4] in ("2025", "2026")
+                        if is_fresh_resource(x, url=str(x.get("url") or ""), current_year=cur_year)
                     )
                     score = de_facto * 5 + elite * 2 + min(fresh, 10) + min(total_l, 15) * 0.2
                     return (is_fb, -score, sec_name.lower())
@@ -7104,12 +7198,12 @@ class V2VisionEngine:
             _seo_title = str(info.get('title') or info['long_title'])[:60].strip()
             if len(_names) >= 2:
                 _seo_desc = (
-                    f"Top {_seo_title} resources for 2026, AI-ranked: {', '.join(_names)} and more "
+                    f"Top {_seo_title} resources for {cur_year}, AI-ranked: {', '.join(_names)} and more "
                     f"— curated Cloud Native tools, guides and references."
                 )
             else:
                 _seo_desc = (
-                    f"Curated, AI-ranked {_seo_title} resources for the 2026 Cloud Native "
+                    f"Curated, AI-ranked {_seo_title} resources for the {cur_year} Cloud Native "
                     f"architect: top-tier tools, guides and references ({info['dim']})."
                 )
             _seo_desc = _seo_desc.replace("\\", " ").replace('"', "'").replace("\n", " ").strip()
@@ -7118,8 +7212,7 @@ class V2VisionEngine:
             _total_page_count = len(_page_links)
             _fresh_page_count = sum(
                 1 for _l in _page_links
-                if str(_l.get("year") or "").strip() in ("2025", "2026")
-                or str(_l.get("gh_pushed") or "").strip()[:4] in ("2025", "2026")
+                if is_fresh_resource(_l, url=str(_l.get("url") or ""), current_year=cur_year)
             )
             _freshness_state = "active" if _fresh_page_count > 0 else "historical"
             _okf_title = re.sub(r'[\U0001F000-\U0001FAFF☀-➿⭐⭕️]', '', str(info.get("long_title") or info.get("title") or "")).strip()
@@ -7149,7 +7242,7 @@ class V2VisionEngine:
                 _intel_chips.append(f'<span class="v2-intel-chip"><strong>0</strong> Curated</span>')
             if _fresh_page_count > 0:
                 _intel_chips.append(
-                    f'<a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>{_fresh_page_count}</strong> Fresh (2025–2026)</a>'
+                    f'<a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH#curated-resources" data-intel-filter="FRESH"><strong>{_fresh_page_count}</strong> {html.escape(fresh_window_label(cur_year))}</a>'
                 )
             if _cncf_page_count > 0:
                 _intel_chips.append(
@@ -7796,17 +7889,17 @@ Invoke-ARI -TenantID <Tenant-ID> -AppId <App-ID> -Secret <Secret> -Automation -S
 
 ### Viral 8 NVIDIA AI Courses 2026 Audit and Successors
 
-Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outdated course IDs, wrong durations, and **5 retired DLI courses** (enrollment ended July 7, 2026; learner access ends December 31, 2026) alongside paid `$50`–`$90` courses mislabeled as free:
+Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outdated course IDs, wrong durations, and **5 retired DLI courses** (enrollment ended July 7, 2026; learner access ended December 31, 2026) alongside paid `$50`–`$90` courses mislabeled as free:
 
 | # | Viral Infographic Course | Live 2026 Status | True Duration | Price (USD / EUR) | Verified Active 2026 Replacement |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | Generative AI Explained (`S-FX-07`) | **Retired / Closed** (access ends Dec 31, 2026) | `02:00` | Free (`$0` / `€0.00`) | [Agentic AI Explained (`S-FX-39`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-39+V1) — Free (`$0` / `€0.00`), `1h` |
+| **1** | Generative AI Explained (`S-FX-07`) | **Retired / Closed** (access ended Dec 31, 2026) | `02:00` | Free (`$0` / `€0.00`) | [Agentic AI Explained (`S-FX-39`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-39+V1) — Free (`$0` / `€0.00`), `1h` |
 | **2** | AI for All: From Basics to GenAI Practice | **Active** (`course:15139849`) | `3h 19m` | **Free (`$0` / `€0.00`)** | [NVIDIA Academy: AI for All](https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15139849) (Free + Cert) |
-| **3** | Getting Started with AI on Jetson Nano (`S-RX-02`) | **Retired / Closed** (access ends Dec 31, 2026) | `08:00` | Free (`$0` / `€0.00`) | [A Beginner's Guide to Autonomous Robots (`S-OV-35`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-OV-35+V1) — Free (`$0` / `€0.00`), `1h` |
-| **4** | Building A Brain in 10 Minutes (`T-FX-01`) | **Retired / Closed** (access ends Dec 31, 2026) | `00:10` | Free (`$0` / `€0.00`) | [NVDLI: Fundamentals of Deep Learning](https://github.com/NVDLI/fundamentals-of-deep-learning) — Free (`$0` / `€0.00`) |
+| **3** | Getting Started with AI on Jetson Nano (`S-RX-02`) | **Retired / Closed** (access ended Dec 31, 2026) | `08:00` | Free (`$0` / `€0.00`) | [A Beginner's Guide to Autonomous Robots (`S-OV-35`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-OV-35+V1) — Free (`$0` / `€0.00`), `1h` |
+| **4** | Building A Brain in 10 Minutes (`T-FX-01`) | **Retired / Closed** (access ended Dec 31, 2026) | `00:10` | Free (`$0` / `€0.00`) | [NVDLI: Fundamentals of Deep Learning](https://github.com/NVDLI/fundamentals-of-deep-learning) — Free (`$0` / `€0.00`) |
 | **5** | Building Real-Time Video AI Applications (`S-IV-01`) | **Retired / Closed** (`S-IV-02` expired Feb 2025) | `08:00` | `$90` (~`€82.80`) | [Physical AI with Cosmos 3 (`S-OV-57`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-OV-57+V1) — `$30` (~`€27.60`), `2h` |
 | **6** | Building RAG Agents with LLMs (`S-FX-15`) | **Active (Paid, not free)** | `08:00` | **`$90` (~`€82.80`)** | [DLI: Building RAG Agents with LLMs](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-15+V1) (`$90` / ~`€82.80`, Cert) |
-| **7** | Accelerate Data Science Workflows (`T-DS-03`) | **Retired / Closed** (access ends Dec 31, 2026) | `01:00` | Free (`$0` / `€0.00`) | [CUDA Python (`S-AC-10`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-AC-10+V1) (`$90` / ~`€82.80`) & [Nsight Systems (`S-AC-14`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-AC-14+V1) (`$30` / ~`€27.60`) |
+| **7** | Accelerate Data Science Workflows (`T-DS-03`) | **Retired / Closed** (access ended Dec 31, 2026) | `01:00` | Free (`$0` / `€0.00`) | [CUDA Python (`S-AC-10`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-AC-10+V1) (`$90` / ~`€82.80`) & [Nsight Systems (`S-AC-14`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-AC-14+V1) (`$30` / ~`€27.60`) |
 | **8** | Introduction to AI in the Data Center | **Replaced / Evolved** | `7h 25m` | **`$50` (~`€46.00`)** (`$150` / ~`€138.00` w/ exam) | [AI Infrastructure and Operations Fundamentals](https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15139841) (`$50` / ~`€46.00`) & [Coursera](https://www.coursera.org/learn/ai-infrastructure-operations-fundamentals) |
 
 ### NVIDIA Courses vs Leading AI Alternatives Comparison Matrix
@@ -8279,6 +8372,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
 
     def _generate_llms_txt(self, v2_structure: Dict[str, Dict]):
         """Generate v2-docs/llms.txt, v2-docs/llms-full.txt, and v2-docs/api/index.json (OKF v0.3)."""
+        cur_year = current_portal_year()
         blueprints_catalog = getattr(self, "_blueprints_catalog", []) or []
         bp_count = len(blueprints_catalog)
         bp_all_label = f"all {bp_count} original" if bp_count else "all original"
@@ -8290,11 +8384,13 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             "",
             "## Core Portal Hubs & Machine-Readable Endpoints",
             "",
-            "- [The 2026 Vision (Home)](https://nubenetes.com/): High-density entry point with Trending Now, Label Heatmap, and ecosystem overview.",
+            f"- [The {cur_year} Vision (Home)](https://nubenetes.com/): High-density entry point with Trending Now, Label Heatmap, and ecosystem overview.",
+            "- [Global Resource Explorer (/explore/)](https://nubenetes.com/explore/): Cross-portal multi-dimensional filtering, query DSL (`year:`, `pushed:`, `stars:`, `license:`, `cncf:`), Smart Lenses, and Markdown/CSV/JSON export.",
+            "- [Public Remote MCP Server (Streamable HTTP, €0.00)](https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp): Zero-auth, read-only MCP endpoint exposing 5 tools (`search_resources`, `search_blueprints`, `get_category_hub`, `audit_stack_governance`, `list_categories`), 3 resources, and 2 prompts (discovery: https://nubenetes.com/.well-known/mcp.json, setup guide: https://nubenetes.com/explore/#connect-mcp).",
             f"- [Visual Architecture Blueprints Gallery (/blueprints/)](https://nubenetes.com/blueprints/): Filterable visual gallery of {bp_all_label} Cloud Native, AI, Sovereign Cloud, and Platform Engineering vector SVG diagrams.",
             f"- [Agentic Video Hub (/videos/)](https://nubenetes.com/videos/): {len(PLAYLIST_DATES)} curated `@nubenetes` NotebookLM video/podcast playlists across AI Agents, Kubernetes, eBPF, DevSecOps, and IaC + Official Cloud Vendor Video Courses (including Microsoft Learn's 36-episode AKS for IT Admins hands-on series).",
             f"- [Full Curated Corpus (llms-full.txt)](https://nubenetes.com/llms-full.txt): Single-file extended markdown digest of {bp_the_label} plus top 300 flagship resources.",
-            "- [Static JSON Catalog (/api/index.json)](https://nubenetes.com/api/index.json): Machine-readable OKF v0.3 JSON index of all categories, plus partitioned `/api/blueprints.json` and `/api/categories/<slug>.json` endpoints.",
+            "- [Static JSON Catalog (/api/index.json)](https://nubenetes.com/api/index.json): Machine-readable OKF v0.3 JSON index of all categories, plus partitioned `/api/blueprints.json`, `/api/explore-index.json`, and `/api/categories/<slug>.json` endpoints.",
             "- [Full Topic Map](https://nubenetes.com/topic-map/): Complete directory of all curated Cloud Native and AI categories.",
             "- [Technical Tags Index](https://nubenetes.com/tags/): Resources indexed by maturity ([DE FACTO STANDARD], [ENTERPRISE-STABLE], [EMERGING]) and technical stack ([MCP], [RAG], [OKF], [GPU], [LLM], [EBPF], [GITOPS]).",
             "- [Tech & Cloud Intelligence Digest](https://nubenetes.com/tech-digest/): Rolling 3/6/12-month top picks across 22 technical domains.",
@@ -8473,8 +8569,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
         verified_online = sum(1 for m in v2_inv if m.get("status") == "online")
         fresh_total = sum(
             1 for m in v2_inv
-            if str(m.get("year") or "").strip() in ("2025", "2026")
-            or str(m.get("gh_pushed") or "").strip()[:4] in ("2025", "2026")
+            if is_fresh_resource(m, url=str(m.get("url") or ""), current_year=cur_year)
         )
         deep_ai_total = sum(1 for m in v2_inv if not is_boilerplate_summary(m.get("ai_summary")))
         cncf_total = sum(1 for m in v2_inv if str(m.get("cncf_status") or "").lower() in ("graduated", "incubating", "sandbox"))
@@ -8488,8 +8583,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 cat_links.sort(key=_rank_key)
                 cat_fresh = sum(
                     1 for l in cat_links
-                    if str(l.get("year") or "").strip() in ("2025", "2026")
-                    or str(l.get("gh_pushed") or "").strip()[:4] in ("2025", "2026")
+                    if is_fresh_resource(l, url=str(l.get("url") or ""), current_year=cur_year)
                 )
                 tag_counts: Dict[str, int] = {}
                 for l in cat_links:
@@ -8499,19 +8593,24 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 top_tags = [t for t, _ in sorted(tag_counts.items(), key=lambda kv: (-kv[1], kv[0]))[:8]]
                 top_resources = []
                 for l in cat_links[:5]:
-                    lic = str(l.get("gh_license") or "").strip()
-                    if lic.upper() in ("", "N/A", "NONE", "NOASSERTION", "NULL", "UNKNOWN"):
-                        lic = None
+                    clean_lic, lic_kind = classify_license(l.get("gh_license"))
+                    _, pushed_ym = extract_pushed_ym(l)
+                    added_ym = extract_added_ym(l)
+                    pub_y = infer_published_year(str(l.get("url") or ""), l, max_year=cur_year)
                     summary = str(l.get("ai_summary") or l.get("description") or "").replace("\n", " ").strip()
                     if len(summary) > 220:
                         summary = summary[:217].rsplit(" ", 1)[0] + "..."
                     top_resources.append({
                         "title": nuclear_strip(str(l.get("title") or "Resource")),
                         "url": str(l.get("url") or "").strip(),
-                        "year": str(l.get("year") or "") or None,
+                        "year": str(pub_y) if pub_y > 0 else None,
+                        "pushed_at": pushed_ym or None,
+                        "added_at": added_ym or None,
                         "stars": int(l.get("stars") or 0),
                         "gh_stars": int(l["gh_stars"]) if str(l.get("gh_stars", "")).isdigit() else None,
-                        "gh_license": lic,
+                        "gh_license": clean_lic or None,
+                        "license_kind": lic_kind or None,
+                        "gh_archived": bool(is_archived_entry(l)),
                         "cncf_status": str(l.get("cncf_status") or "").lower() or None,
                         "tags": list(l.get("tags") or []),
                         "summary": summary,
@@ -8526,6 +8625,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                     "api_url": f"https://nubenetes.com/api/categories/{slug}.json",
                     "provenance": f"https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/{f_name}",
                     "resource_count": len(cat_links),
+                    "fresh_count": cat_fresh,
                     "fresh_2025_2026_count": cat_fresh,
                     "freshness": "active" if cat_fresh > 0 else "historical",
                     "top_tags": top_tags,
@@ -8535,18 +8635,27 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 # Write lightweight partitioned category JSON (top 50 ranked resources) for MCP/AI agents.
                 full_cat_resources = []
                 for l in cat_links[:50]:
-                    lic = str(l.get("gh_license") or "").strip()
-                    if lic.upper() in ("", "N/A", "NONE", "NOASSERTION", "NULL", "UNKNOWN"):
-                        lic = None
+                    clean_lic, lic_kind = classify_license(l.get("gh_license"))
+                    _, pushed_ym = extract_pushed_ym(l)
+                    added_ym = extract_added_ym(l)
+                    pub_y = infer_published_year(str(l.get("url") or ""), l, max_year=cur_year)
+                    human_lang = self._normalize_human_language_tag(l.get("language")) or "en"
                     summary = str(l.get("ai_summary") or l.get("description") or "").replace("\n", " ").strip()
                     full_cat_resources.append({
                         "title": nuclear_strip(str(l.get("title") or "Resource")),
                         "url": str(l.get("url") or "").strip(),
-                        "year": str(l.get("year") or "") or None,
+                        "year": str(pub_y) if pub_y > 0 else None,
+                        "pushed_at": pushed_ym or None,
+                        "added_at": added_ym or None,
                         "stars": int(l.get("stars") or 0),
                         "gh_stars": int(l["gh_stars"]) if str(l.get("gh_stars", "")).isdigit() else None,
-                        "gh_license": lic,
+                        "gh_license": clean_lic or None,
+                        "license_kind": lic_kind or None,
+                        "gh_archived": bool(is_archived_entry(l)),
                         "cncf_status": str(l.get("cncf_status") or "").lower() or None,
+                        "complexity": str(l.get("complexity") or "Intermediate").strip(),
+                        "resource_type": str(l.get("resource_type") or "Reference").strip(),
+                        "language": human_lang,
                         "tags": list(l.get("tags") or []),
                         "summary": summary,
                     })
@@ -8557,6 +8666,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                     "dimension": dim,
                     "url": f"https://nubenetes.com/{slug}/",
                     "resource_count": len(cat_links),
+                    "fresh_count": cat_fresh,
                     "fresh_2025_2026_count": cat_fresh,
                     "top_tags": top_tags,
                     "resources": full_cat_resources,
@@ -8592,6 +8702,10 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 "api_index": "https://nubenetes.com/api/index.json",
                 "api_blueprints": "https://nubenetes.com/api/blueprints.json",
                 "api_advisor_index": "https://nubenetes.com/api/advisor-index.json",
+                "api_explore_index": "https://nubenetes.com/api/explore-index.json",
+                "api_mcp_manifest": "https://nubenetes.com/api/mcp.json",
+                "mcp_well_known": "https://nubenetes.com/.well-known/mcp.json",
+                "mcp_remote_server": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp",
                 "api_category_template": "https://nubenetes.com/api/categories/{slug}.json",
                 "v1_archive": "https://nubenetes.com/v1/",
             },
@@ -8599,6 +8713,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 "v1_total_inventory": total_v1,
                 "v2_total_resources": len(v2_inv),
                 "v2_verified_online": verified_online,
+                "v2_fresh_count": fresh_total,
                 "v2_fresh_2025_2026": fresh_total,
                 "v2_deep_ai_summaries": deep_ai_total,
                 "v2_cncf_projects": cncf_total,
@@ -8620,19 +8735,22 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
     async def _sync_enterprise_navigation(self, data: Dict[str, Dict]) -> bool:
         try:
             with open("v2-mkdocs.yml", "r") as f: content = f.read()
+            cur_year = current_portal_year()
             nav = [
                 "nav:",
                 "  - \"🔙 Back to V1 (Exhaustive)\": https://nubenetes.com/v1/",
-                "  - \"The 2026 Vision\": index.md",
+                f"  - \"The {cur_year} Vision\": index.md",
                 # Flagship: the curated Awesome Lists directory, promoted to a
                 # prominent top-level entry (also surfaced in Portal Guide below).
                 "  - \"⭐ Awesome Lists\": other-awesome-lists.md",
                 "  - \"📐 Architecture Blueprints\": blueprints.md",
+                "  - \"🔎 Explore All Resources\": explore.md",
                 # Portal Guide: collapsible hub for the site-orientation / meta
-                # pages — the blueprint gallery, topic directory, how the portal is curated, the tag
+                # pages — the explorer, blueprint gallery, topic directory, how the portal is curated, the tag
                 # index and the project About. about.md and other-awesome-lists.md
                 # are pulled out of their dimension here (see _FIXED_PAGES below).
                 "  - \"Portal Guide\":",
+                "    - \"Global Resource Explorer\": explore.md",
                 "    - \"Architecture Blueprints\": blueprints.md",
                 "    - \"Topic Map\": topic-map.md",
                 "    - \"Awesome Lists\": other-awesome-lists.md",

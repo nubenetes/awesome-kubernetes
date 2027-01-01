@@ -5,6 +5,7 @@
   "dimension": "Developer Ecosystem",
   "url": "https://nubenetes.com/embedded-servlet-containers/",
   "resource_count": 2,
+  "fresh_count": 2,
   "fresh_2025_2026_count": 2,
   "top_tags": [
     "[COMMUNITY-TOOL]",
@@ -16,10 +17,17 @@
       "title": "Apache Tomcat migration tool for Jakarta EE",
       "url": "https://github.com/apache/tomcat-jakartaee-migration",
       "year": "2021",
+      "pushed_at": "2026-06",
+      "added_at": "2026-06-09",
       "stars": 2,
       "gh_stars": 188,
       "gh_license": "Apache-2.0",
+      "license_kind": "permissive",
+      "gh_archived": false,
       "cncf_status": null,
+      "complexity": "Intermediate",
+      "resource_type": "Repository",
+      "language": "en",
       "tags": [
         "[LEGACY]"
       ],
@@ -29,10 +37,17 @@
       "title": "Undertow",
       "url": "https://undertow.io",
       "year": "2026",
+      "pushed_at": null,
+      "added_at": "2026-06-01",
       "stars": 0,
       "gh_stars": null,
       "gh_license": null,
+      "license_kind": null,
+      "gh_archived": false,
       "cncf_status": null,
+      "complexity": "Advanced",
+      "resource_type": "Webpage",
+      "language": "en",
       "tags": [
         "[COMMUNITY-TOOL]",
         "[DRP-RESILIENCE]"

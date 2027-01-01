@@ -138,7 +138,9 @@ def save_inventory(inv: Dict, shard_file: str = None):
         "hierarchy", "tags", "v1_locations", "v2_locations", "youtube_mosaic", "extra_metadata"
     ]
     
-    for url, entry in inv.items():
+    ordered_inv = {}
+    for url in sorted(inv.keys()):
+        entry = inv[url]
         if not isinstance(entry, dict):
             continue
 
@@ -151,22 +153,23 @@ def save_inventory(inv: Dict, shard_file: str = None):
         if isinstance(lc, float):
             entry["last_checked"] = int(lc)
 
+        ordered_inv[url] = entry
         record = {col: entry.get(col) for col in columns if col not in ["hierarchy", "tags", "v1_locations", "v2_locations", "youtube_mosaic", "extra_metadata"]}
         record["url"] = url
         
-        # Serialize lists/dicts
-        record["hierarchy"] = json.dumps(entry.get("hierarchy", []))
-        record["tags"] = json.dumps(entry.get("tags", []))
-        record["v1_locations"] = json.dumps(entry.get("v1_locations", []))
-        record["v2_locations"] = json.dumps(entry.get("v2_locations", []))
-        record["youtube_mosaic"] = json.dumps(entry.get("youtube_mosaic", {}))
+        # Serialize lists/dicts deterministically
+        record["hierarchy"] = json.dumps(entry.get("hierarchy", []), ensure_ascii=False)
+        record["tags"] = json.dumps(entry.get("tags", []), ensure_ascii=False)
+        record["v1_locations"] = json.dumps(entry.get("v1_locations", []), ensure_ascii=False)
+        record["v2_locations"] = json.dumps(entry.get("v2_locations", []), ensure_ascii=False)
+        record["youtube_mosaic"] = json.dumps(entry.get("youtube_mosaic", {}), sort_keys=True, ensure_ascii=False)
         
-        # Pull arbitrary extra fields
+        # Pull arbitrary extra fields deterministically
         extra = {}
         for k, v in entry.items():
             if k not in columns:
                 extra[k] = v
-        record["extra_metadata"] = json.dumps(extra)
+        record["extra_metadata"] = json.dumps(extra, sort_keys=True, ensure_ascii=False)
         
         # Conversions
         record["is_microservice"] = 1 if record.get("is_microservice") else 0
@@ -178,18 +181,29 @@ def save_inventory(inv: Dict, shard_file: str = None):
         
     conn.commit()
     
-    # Dump to SQL
+    # Smart-write deterministic SQL dump (skip touching disk if byte-identical)
     os.makedirs(os.path.dirname(SQL_PATH), exist_ok=True)
-    with open(SQL_PATH, "w", encoding="utf-8") as f:
-        for line in conn.iterdump():
-            f.write(f"{line}\n")
-            
+    sql_dump = "".join(f"{line}\n" for line in conn.iterdump())
     conn.close()
 
-    # Dual-Save to YAML (Fast C-Dumper)
+    existing_sql = None
+    if os.path.exists(SQL_PATH):
+        with open(SQL_PATH, "r", encoding="utf-8") as f:
+            existing_sql = f.read()
+    if sql_dump != existing_sql:
+        with open(SQL_PATH, "w", encoding="utf-8") as f:
+            f.write(sql_dump)
+
+    # Smart-write deterministic YAML mirror (Fast C-Dumper, skip if byte-identical)
     os.makedirs(os.path.dirname(INVENTORY_PATH), exist_ok=True)
-    with open(INVENTORY_PATH, "w", encoding="utf-8") as file:
-        yaml.dump(inv, file, Dumper=Dumper, sort_keys=False, allow_unicode=True)
+    yaml_dump = yaml.dump(ordered_inv, Dumper=Dumper, sort_keys=False, allow_unicode=True)
+    existing_yaml = None
+    if os.path.exists(INVENTORY_PATH):
+        with open(INVENTORY_PATH, "r", encoding="utf-8") as file:
+            existing_yaml = file.read()
+    if yaml_dump != existing_yaml:
+        with open(INVENTORY_PATH, "w", encoding="utf-8") as file:
+            file.write(yaml_dump)
 
 def get_shard_name(url: str) -> str:
     return "inventory.yaml"

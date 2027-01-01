@@ -61,4 +61,8 @@ extra:
 
 - `GET /api/advisor/status`: Public FinOps guard telemetry (`max_monthly_eur`, `spent_month_eur`, `remaining_month_eur`, `circuit_open`).
 - `POST /api/advisor/chat`: Grounded SSE streaming endpoint (auto-discovered Gemini Lite/Flash tier; Pro/Frontier blocked).
-- `POST /api/advisor/mcp`: Read-only JSON-RPC 2.0 MCP server (`search_nubenetes_v2`, `list_nubenetes_blueprints`) at **€0.00** LLM spend.
+- `POST /mcp` (alias: `POST /api/advisor/mcp`): Public, zero-auth, open-CORS **Streamable HTTP MCP server** (`2025-06-18` / `2025-03-26` / `2024-11-05`) at **€0.00** LLM spend and zero Durable Object calls. Automatically reads & edge-caches `https://nubenetes.com/api/explore-index.json` (with fallback to `/api/index.json` + `/api/blueprints.json`):
+  - **5 Tools** (all `readOnlyHint: true`): `search_resources` (Query DSL, `last_years`, `min_year`/`max_year`, `year_mode`, licenses, CNCF, stars), `search_blueprints`, `get_category_hub`, `audit_stack_governance`, `list_categories` (plus backward-compatible aliases `search_nubenetes_v2`, `list_nubenetes_blueprints`).
+  - **3 Resources**: `nubenetes://portal/overview`, `nubenetes://portal/blueprints`, `nubenetes://portal/llms.txt`.
+  - **2 Prompts**: `recommend-cloud-native-stack`, `audit-bill-of-materials`.
+- `GET /.well-known/mcp.json`: Public MCP discovery manifest JSON.

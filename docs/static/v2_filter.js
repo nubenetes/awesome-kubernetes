@@ -15,6 +15,306 @@
         return tokens.every(tok => haystack.includes(tok));
     }
 
+    // Universal Query DSL (shared by category pages and /explore/ via window.NubenetesQueryDSL)
+    function parseNumericValue(raw) {
+        const m = String(raw || "").trim().toLowerCase().match(/^(\d+(?:\.\d+)?)\s*([km])?$/);
+        if (!m) return NaN;
+        let v = parseFloat(m[1]);
+        if (m[2] === "k") v *= 1000;
+        else if (m[2] === "m") v *= 1000000;
+        return Math.round(v);
+    }
+
+    function parseNumericFilter(expr) {
+        const s = String(expr || "").trim().toLowerCase();
+        if (!s) return null;
+        if (s === "na" || s === "none" || s === "undated") return { op: "none" };
+        const range = s.match(/^(\d+(?:\.\d+)?[km]?)\.\.(\d+(?:\.\d+)?[km]?)$/);
+        if (range) {
+            return { op: "range", min: parseNumericValue(range[1]), max: parseNumericValue(range[2]) };
+        }
+        const cmp = s.match(/^(>=|<=|>|<|=)?\s*(\d+(?:\.\d+)?[km]?)$/);
+        if (cmp) {
+            return { op: cmp[1] || "=", val: parseNumericValue(cmp[2]) };
+        }
+        return null;
+    }
+
+    function matchNumeric(value, spec) {
+        if (!spec) return true;
+        if (spec.op === "none") return !Number.isFinite(value) || value <= 0;
+        if (!Number.isFinite(value) || value <= 0) return false;
+        if (spec.op === "range") return value >= spec.min && value <= spec.max;
+        if (spec.op === ">=") return value >= spec.val;
+        if (spec.op === "<=") return value <= spec.val;
+        if (spec.op === ">") return value > spec.val;
+        if (spec.op === "<") return value < spec.val;
+        return value === spec.val;
+    }
+
+    function computeCutoffYM(monthsAgo) {
+        const d = new Date();
+        d.setMonth(d.getMonth() - monthsAgo);
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, "0");
+        return `${y}-${m}`;
+    }
+
+    function computeCutoffYMD(daysAgo) {
+        const d = new Date();
+        d.setDate(d.getDate() - daysAgo);
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, "0");
+        const day = String(d.getDate()).padStart(2, "0");
+        return `${y}-${m}-${day}`;
+    }
+
+    function matchDateFilter(dateStr, rawExpr) {
+        const expr = String(rawExpr || "").trim().toLowerCase();
+        if (!expr) return true;
+        if (expr === "none" || expr === "na") return !dateStr;
+        if (!dateStr) return false;
+        const norm = String(dateStr).slice(0, 10);
+        const relM = expr.match(/^(\d+)m$/);
+        if (relM) {
+            const cut = computeCutoffYM(parseInt(relM[1], 10));
+            return norm.slice(0, 7) >= cut;
+        }
+        const relD = expr.match(/^(\d+)d$/);
+        if (relD) {
+            const cut = computeCutoffYMD(parseInt(relD[1], 10));
+            const cmpTarget = norm.length >= 10 ? norm : `${norm.slice(0, 7)}-01`;
+            return cmpTarget >= cut;
+        }
+        const relY = expr.match(/^(\d+)y$/);
+        if (relY) {
+            const cut = computeCutoffYM(parseInt(relY[1], 10) * 12);
+            return norm.slice(0, 7) >= cut;
+        }
+        const range = expr.match(/^(\d{4}(?:-\d{2})?(?:-\d{2})?)\.\.(\d{4}(?:-\d{2})?(?:-\d{2})?)$/);
+        if (range) {
+            const a = range[1];
+            const b = range[2];
+            const lo = norm.slice(0, a.length);
+            const hi = norm.slice(0, b.length);
+            return lo >= a && hi <= b;
+        }
+        const cmp = expr.match(/^(>=|<=|>|<|=)?(\d{4}(?:-\d{2})?(?:-\d{2})?)$/);
+        if (cmp) {
+            const op = cmp[1] || "=";
+            const target = cmp[2];
+            const lhs = norm.slice(0, target.length);
+            if (op === ">=") return lhs >= target;
+            if (op === "<=") return lhs <= target;
+            if (op === ">") return lhs > target;
+            if (op === "<") return lhs < target;
+            return lhs === target;
+        }
+        return norm.startsWith(expr);
+    }
+
+    function parseYearFilter(expr, currentYear) {
+        const s = String(expr || "").trim().toLowerCase();
+        if (!s) return null;
+        if (s === "na" || s === "none" || s === "undated") return { op: "none" };
+        const curY = Number.isFinite(currentYear) && currentYear > 0 ? currentYear : new Date().getFullYear();
+        if (s === "this" || s === "current" || s === "0y") return { op: "=", val: curY };
+        const relY = s.match(/^(\d{1,2})y$/);
+        if (relY) {
+            const n = parseInt(relY[1], 10);
+            return { op: "range", min: curY - n, max: curY };
+        }
+        const closed = s.match(/^(\d{4})\s*(?:\.\.|-|–)\s*(\d{4})$/);
+        if (closed) {
+            const a = parseInt(closed[1], 10);
+            const b = parseInt(closed[2], 10);
+            return { op: "range", min: Math.min(a, b), max: Math.max(a, b) };
+        }
+        const openLo = s.match(/^(\d{4})\.\.$/);
+        if (openLo) return { op: ">=", val: parseInt(openLo[1], 10) };
+        const openHi = s.match(/^\.\.(\d{4})$/);
+        if (openHi) return { op: "<=", val: parseInt(openHi[1], 10) };
+        return parseNumericFilter(s);
+    }
+
+    function parseQueryDSL(rawQuery) {
+        const terms = [];
+        const excludedTerms = [];
+        const operators = [];
+        const src = String(rawQuery || "").trim();
+        if (!src) return { terms, excludedTerms, operators, hasAny: false };
+
+        const re = /(-)?(?:([a-z][a-z0-9_-]*):(?:"([^"]+)"|(\S+))|"([^"]+)"|(\S+))/gi;
+        const KNOWN_OPS = new Set([
+            "year", "y", "last", "pub", "published", "pushed", "push", "added",
+            "stars", "gh", "impact", "license", "lic", "cncf", "archived",
+            "type", "is", "level", "lang", "tag", "cat", "dim"
+        ]);
+        let m;
+        while ((m = re.exec(src)) !== null) {
+            const neg = Boolean(m[1]);
+            const opKey = m[2] ? m[2].toLowerCase() : "";
+            const opVal = m[3] || m[4] || "";
+            const phrase = m[5] || "";
+            const word = m[6] || "";
+
+            if (opKey && KNOWN_OPS.has(opKey) && opVal) {
+                operators.push({ key: opKey, val: opVal.toLowerCase(), neg });
+            } else {
+                const rawTok = (phrase || word || (opKey ? `${opKey}:${opVal}` : "")).toLowerCase().trim();
+                if (!rawTok) continue;
+                if (neg) excludedTerms.push(rawTok);
+                else terms.push(rawTok);
+            }
+        }
+        return {
+            terms,
+            excludedTerms,
+            operators,
+            hasAny: terms.length > 0 || excludedTerms.length > 0 || operators.length > 0
+        };
+    }
+
+    function matchesSingleOperator(item, op) {
+        const k = op.key;
+        const v = op.val;
+        const pubY = Number(item.publishedYear !== undefined ? item.publishedYear : item.year) || 0;
+        const pushYM = String(item.pushedYM || "");
+        const pushY = pushYM.length >= 4 ? parseInt(pushYM.slice(0, 4), 10) || 0 : 0;
+        const effY = Number(item.effectiveYear || Math.max(pubY, pushY)) || 0;
+        const addedYM = String(item.addedYM || "");
+        const ghStars = Number(item.ghStars !== undefined ? item.ghStars : -1);
+        const impactStars = Number(item.impactStars || 0);
+        const lic = String(item.license || "").toLowerCase();
+        const licKind = String(item.licenseKind || "").toLowerCase();
+        const cncf = String(item.cncfStatus || "").toLowerCase();
+        const isArch = Boolean(item.isArchived);
+        const tags = Array.isArray(item.tags) ? item.tags : [];
+        const text = String(item.text || "");
+        const currentYear = new Date().getFullYear();
+
+        if (k === "year" || k === "y" || k === "last") {
+            return matchNumeric(effY, parseYearFilter(v, currentYear));
+        }
+        if (k === "pub" || k === "published") {
+            return matchNumeric(pubY, parseYearFilter(v, currentYear));
+        }
+        if (k === "pushed" || k === "push") {
+            return matchDateFilter(pushYM, v);
+        }
+        if (k === "added") {
+            return matchDateFilter(addedYM, v);
+        }
+        if (k === "stars" || k === "gh") {
+            const spec = parseNumericFilter(v);
+            if (!spec) return false;
+            if (spec.op === "none") return ghStars < 0;
+            return ghStars >= 0 && matchNumeric(ghStars, spec);
+        }
+        if (k === "impact") {
+            return matchNumeric(impactStars, parseNumericFilter(v));
+        }
+        if (k === "license" || k === "lic") {
+            if (v === "permissive" || v === "foss") return licKind === "permissive";
+            if (v === "restrictive" || v === "bsl" || v === "non-foss") return licKind === "restrictive";
+            if (v === "copyleft") return licKind === "copyleft";
+            if (v === "none" || v === "na" || v === "unknown") return !lic;
+            return lic.includes(v);
+        }
+        if (k === "cncf") {
+            if (v === "any" || v === "true" || v === "yes") return Boolean(cncf);
+            if (v === "none" || v === "false" || v === "no") return !cncf;
+            return cncf === v;
+        }
+        if (k === "archived") {
+            if (v === "true" || v === "1" || v === "yes") return isArch;
+            return !isArch;
+        }
+        if (k === "type" || k === "is") {
+            if (v === "github") return Boolean(item.isGitHub);
+            if (v === "video") return Boolean(item.isVideo);
+            if (v === "docs" || v === "official" || v === "official-docs") return Boolean(item.isOfficialDocs);
+            if (v === "guide") return Boolean(item.isGuide) || tags.some(t => t.includes("GUIDE"));
+            if (v === "case-study" || v === "casestudy") return Boolean(item.isCaseStudy) || tags.some(t => t.includes("CASE STUDY"));
+            if (v === "fresh") return effY >= currentYear - 2;
+            if (v === "active") return pushY >= currentYear - 1;
+            if (v === "legacy") return Boolean(item.isLegacy);
+            if (v === "archived") return isArch;
+            return String(item.resourceType || "").toLowerCase().includes(v) || text.includes(v);
+        }
+        if (k === "level") {
+            return String(item.level || "").toLowerCase().includes(v) || tags.some(t => t.toLowerCase().includes(v));
+        }
+        if (k === "lang") {
+            if (v === "es" || v === "spanish") return Boolean(item.isSpanish) || tags.some(t => t.includes("SPANISH"));
+            if (v === "en" || v === "english") return !item.isSpanish && !tags.some(t => t.includes("SPANISH"));
+            return text.includes(v);
+        }
+        if (k === "tag") {
+            return tags.some(t => t.toLowerCase().includes(v));
+        }
+        if (k === "cat") {
+            return String(item.catSlug || item.sectionTitle || "").toLowerCase().includes(v);
+        }
+        if (k === "dim") {
+            return String(item.dimension || item.sectionTitle || "").toLowerCase().includes(v);
+        }
+        return true;
+    }
+
+    function matchesParsedQuery(item, parsed) {
+        if (!parsed || !parsed.hasAny) return true;
+        const haystack = String(item.text || "");
+        for (let i = 0; i < parsed.terms.length; i++) {
+            if (!haystack.includes(parsed.terms[i])) return false;
+        }
+        for (let i = 0; i < parsed.excludedTerms.length; i++) {
+            if (haystack.includes(parsed.excludedTerms[i])) return false;
+        }
+        for (let i = 0; i < parsed.operators.length; i++) {
+            const op = parsed.operators[i];
+            const ok = matchesSingleOperator(item, op);
+            if (op.neg ? ok : !ok) return false;
+        }
+        return true;
+    }
+
+    function reorderDomNodes(container, orderedNodes) {
+        if (!container) return;
+        const useMoveBefore = typeof container.moveBefore === "function";
+        for (let i = 0; i < orderedNodes.length; i++) {
+            if (useMoveBefore) container.moveBefore(orderedNodes[i], null);
+            else container.appendChild(orderedNodes[i]);
+        }
+    }
+
+    function classifyLicenseClient(licRaw) {
+        const clean = String(licRaw || "").trim();
+        const up = clean.toUpperCase();
+        if (!clean || up === "N/A" || up === "NONE" || up === "NOASSERTION" || up === "NULL" || up === "UNKNOWN" || up === "OTHER") {
+            return { license: "", kind: "" };
+        }
+        const low = clean.toLowerCase();
+        if (["bsl", "busl", "sspl", "elv2", "elastic-2.0", "agpl", "commons-clause", "cc-by-nc", "fsl-", "rsal"].some(t => low.includes(t))) {
+            return { license: clean, kind: "restrictive" };
+        }
+        if (["apache-2.0", "apache 2", "mit", "bsd", "isc", "mpl-2.0", "cc-by", "cc0", "unlicense", "0bsd", "zlib"].some(t => low.includes(t))) {
+            return { license: clean, kind: "permissive" };
+        }
+        if (["gpl", "lgpl", "epl", "eupl"].some(t => low.includes(t))) {
+            return { license: clean, kind: "copyleft" };
+        }
+        return { license: clean, kind: "other" };
+    }
+
+    window.NubenetesQueryDSL = {
+        parseQuery: parseQueryDSL,
+        parseYearFilter,
+        matchesParsedQuery,
+        classifyLicense: classifyLicenseClient,
+        reorderDomNodes
+    };
+
     function extractYear(itemEl, textLower) {
         if (itemEl && itemEl.tagName === "LI") {
             const strong = itemEl.querySelector("strong");
@@ -236,7 +536,8 @@
     }
 
     function findActiveLocalSearchInput() {
-        return document.getElementById("nb-bp-search")
+        return document.getElementById("nb-exp-search")
+            || document.getElementById("nb-bp-search")
             || document.getElementById("nb-vidhub-search")
             || document.getElementById("nb-tm-search")
             || document.getElementById("nb-digest-search")
@@ -1393,7 +1694,8 @@
             h1.textContent.includes("Intelligence Digest") ||
             h1.textContent.includes("Topic Map") ||
             h1.textContent.includes("Methodology") ||
-            h1.textContent.includes("Visual Architecture Blueprints")
+            h1.textContent.includes("Visual Architecture Blueprints") ||
+            h1.textContent.includes("Global Resource Explorer")
         )) {
             return;
         }
@@ -1402,9 +1704,19 @@
         const isVideoPage = detailsItems.length > 0 && (listItems.length === 0 || pathname.includes("/videos/"));
 
         const currentYear = new Date().getFullYear();
-        const freshMinYear = currentYear - 1;
+        const freshMinYear = currentYear - 2;
         const freshLabel = `Fresh (${freshMinYear}–${currentYear})`;
+        const midMinYear = currentYear - 5;
+        const midMaxYear = currentYear - 3;
+        const classicMaxYear = currentYear - 6;
         const legacyMaxYear = currentYear - 5;
+
+        const OFFICIAL_HOSTS = [
+            "learn.microsoft.com", "kubernetes.io", "cloud.google.com", "docs.aws.amazon.com",
+            "developer.hashicorp.com", "docs.redhat.com", "cncf.io", "opentelemetry.io",
+            "istio.io", "cilium.io", "argo-cd.readthedocs.io", "fluxcd.io", "docs.docker.com",
+            "docs.ansible.com", "prometheus.io", "grafana.com"
+        ];
 
         // Collect filter targets (resource <li> and details.note blocks) with metadata for sort/filter.
         const targets = [];
@@ -1420,12 +1732,58 @@
                 const textLower = textRaw.toLowerCase();
                 const tagsUpper = Array.from(item.querySelectorAll(".md-tag")).map(t => (t.textContent || "").toUpperCase());
                 const hrefLower = (anchor.getAttribute("href") || "").toLowerCase();
-                const year = extractYear(item, textLower);
-                const ghStars = extractGitHubStars(item);
-                const impactStars = extractImpactStars(textRaw);
+                const metaEl = item.querySelector(".v2-item-meta");
+                const domYear = metaEl ? parseInt(metaEl.getAttribute("data-year") || "0", 10) || 0 : 0;
+                const publishedYear = domYear > 0 ? domYear : extractYear(item, textLower);
+                let pushedYM = metaEl ? (metaEl.getAttribute("data-pushed") || "").trim() : "";
+                if (!pushedYM) {
+                    const tagEls = Array.from(item.querySelectorAll(".md-tag"));
+                    for (const tg of tagEls) {
+                        const titleAttr = tg.getAttribute("title") || "";
+                        const tm = titleAttr.match(/Last GitHub push:\s*(\d{4}-\d{2})/i);
+                        if (tm) { pushedYM = tm[1]; break; }
+                        const ttxt = (tg.textContent || "").trim();
+                        const pm = ttxt.match(/(?:🟢|🕒)\s*(\d{4}(?:-\d{2})?)/);
+                        if (pm) { pushedYM = pm[1]; break; }
+                    }
+                }
+                const pushedYear = pushedYM.length >= 4 ? parseInt(pushedYM.slice(0, 4), 10) || 0 : 0;
+                const effectiveYear = Math.max(publishedYear, pushedYear);
+                const addedYM = metaEl ? (metaEl.getAttribute("data-added") || "").trim() : "";
+                const domStarsRaw = metaEl ? metaEl.getAttribute("data-stars") : null;
+                const ghStars = (domStarsRaw !== null && domStarsRaw !== "") ? parseInt(domStarsRaw, 10) : extractGitHubStars(item);
+                const domImpactRaw = metaEl ? metaEl.getAttribute("data-impact") : null;
+                const impactStars = (domImpactRaw !== null && domImpactRaw !== "") ? parseInt(domImpactRaw, 10) : extractImpactStars(textRaw);
+
+                let license = metaEl ? (metaEl.getAttribute("data-lic") || "") : "";
+                let licenseKind = metaEl ? (metaEl.getAttribute("data-lic-kind") || "") : "";
+                if (!license) {
+                    const tagEls = Array.from(item.querySelectorAll(".md-tag"));
+                    for (const tg of tagEls) {
+                        const lm = (tg.textContent || "").match(/⚖️\s*(.+)/);
+                        if (lm) {
+                            const info = classifyLicenseClient(lm[1].trim());
+                            license = info.license;
+                            licenseKind = info.kind;
+                            break;
+                        }
+                    }
+                }
+                let cncfStatus = metaEl ? (metaEl.getAttribute("data-cncf") || "").toLowerCase() : "";
+                if (!cncfStatus) {
+                    if (tagsUpper.some(t => t.includes("CNCF GRADUATED"))) cncfStatus = "graduated";
+                    else if (tagsUpper.some(t => t.includes("CNCF INCUBATING"))) cncfStatus = "incubating";
+                    else if (tagsUpper.some(t => t.includes("CNCF SANDBOX"))) cncfStatus = "sandbox";
+                }
+                const isArchived = (metaEl && metaEl.getAttribute("data-archived") === "1")
+                    || tagsUpper.some(t => t.includes("[ARCHIVED]") || t.includes("📦 ARCHIVED"));
+                const level = metaEl ? (metaEl.getAttribute("data-level") || "") : (tagsUpper.some(t => t.includes("ARCHITECT LEVEL")) ? "architect" : "");
+                const resourceType = metaEl ? (metaEl.getAttribute("data-type") || "") : "";
+                const isOfficialDocs = OFFICIAL_HOSTS.some(host => hrefLower.includes(host));
                 const idx = originalIndex++;
-                const isCncfActive = tagsUpper.some(t => t.includes("CNCF GRADUATED") || t.includes("CNCF INCUBATING"));
-                const isLegacy = tagsUpper.some(t => t.includes("LEGACY")) || Boolean(item.closest("details.archive")) || (year > 0 && year <= legacyMaxYear && !isCncfActive);
+                const isCncfActive = cncfStatus === "graduated" || cncfStatus === "incubating";
+                const isLegacy = isArchived || tagsUpper.some(t => t.includes("LEGACY")) || Boolean(item.closest("details.archive")) || (effectiveYear > 0 && effectiveYear <= legacyMaxYear && !isCncfActive);
+                const isSpanish = tagsUpper.some(t => t.includes("SPANISH"));
                 const sectionTitle = getSectionHeadingText(item);
 
                 const meta = {
@@ -1436,9 +1794,22 @@
                     tags: tagsUpper,
                     isGitHub: hrefLower.includes("github.com/"),
                     isVideo: Boolean(item.querySelector(".v2-inline-watch")) || hrefLower.includes("youtube.com/") || hrefLower.includes("youtu.be/"),
-                    year,
-                    ghStars,
-                    impactStars,
+                    isOfficialDocs,
+                    isArchived,
+                    isSpanish,
+                    year: effectiveYear,
+                    publishedYear,
+                    pushedYM,
+                    pushedYear,
+                    effectiveYear,
+                    addedYM,
+                    ghStars: Number.isFinite(ghStars) ? ghStars : -1,
+                    impactStars: Number.isFinite(impactStars) ? impactStars : 0,
+                    license,
+                    licenseKind,
+                    cncfStatus,
+                    level,
+                    resourceType,
                     isLegacy,
                     sectionTitle,
                     originalIndex: idx
@@ -1566,6 +1937,9 @@
                 displayTitle: cleanSummaryTitle,
                 isGitHub: textLower.includes("github.com"),
                 year: resolvedYear,
+                publishedYear: resolvedYear,
+                pushedYear: 0,
+                effectiveYear: resolvedYear,
                 ghStars: -1,
                 impactStars: extractImpactStars(summaryText),
                 isLegacy: resolvedYear > 0 && resolvedYear <= legacyMaxYear,
@@ -1607,7 +1981,8 @@
 
         // Facet definitions: OR within group, AND across groups.
         const RESOURCE_FACETS = [
-            { key: "FRESH", group: "freshness", tier: "primary", label: freshLabel, urlAlias: "FRESH-2025-2026" },
+            { key: "FRESH", group: "era", tier: "primary", label: freshLabel, urlAlias: "FRESH-2025-2026" },
+            { key: "ACTIVE-CODE", group: "activity", tier: "primary", label: "Active Code" },
             { key: "HIDE-LEGACY", group: "legacy", tier: "primary", label: "Hide Legacy" },
             { key: "DE FACTO STANDARD", group: "maturity", tier: "primary", label: "De Facto Standard" },
             { key: "ENTERPRISE-STABLE", group: "maturity", tier: "primary", label: "Enterprise Stable" },
@@ -1615,6 +1990,13 @@
             { key: "OFFICIAL-DOCS", group: "source", tier: "primary", label: "Official Docs" },
             { key: "GITHUB", group: "source", tier: "primary", label: "GitHub" },
             { key: "VIDEO", group: "source", tier: "primary", label: "Video / Talk" },
+            { key: "ERA-MID", group: "era", tier: "secondary", label: `${midMinYear}–${midMaxYear}` },
+            { key: "ERA-CLASSIC", group: "era", tier: "secondary", label: `Classic (≤${classicMaxYear})` },
+            { key: "PERMISSIVE-FOSS", group: "license", tier: "secondary", label: "Permissive FOSS" },
+            { key: "RESTRICTIVE-LIC", group: "license", tier: "secondary", label: "Restrictive License" },
+            { key: "TOP-IMPACT", group: "quality", tier: "secondary", label: "5★ Essential" },
+            { key: "HIGH-STARS", group: "quality", tier: "secondary", label: "1k+ ⭐" },
+            { key: "ARCHITECT", group: "level", tier: "secondary", label: "Architect Level" },
             { key: "CNCF", group: "topic", tier: "secondary", label: "CNCF" },
             { key: "AI-MCP", group: "topic", tier: "secondary", label: "AI & MCP" },
             { key: "RAG-OKF", group: "topic", tier: "secondary", label: "RAG & OKF" },
@@ -1654,6 +2036,8 @@
         const ALL_FACETS = isVideoPage ? VIDEO_FACETS : RESOURCE_FACETS;
         const facetByKey = new Map();
         const urlKeyAliases = new Map();
+        urlKeyAliases.set("FRESH-2025-2027", "FRESH");
+        urlKeyAliases.set("FRESH-2025-2026", "FRESH");
         ALL_FACETS.forEach(f => {
             facetByKey.set(f.key, f);
             if (f.urlAlias) urlKeyAliases.set(f.urlAlias, f.key);
@@ -1699,8 +2083,35 @@
             if (filterKey === "SOVEREIGN-EU") {
                 return item.tags.some(tag => tag.includes("[SOVEREIGN-EU]")) || /\b(sovereign|ens alto|secnumcloud|bsi c5|eu dora|dora compliance|dora regulation|dora resilience|dora financial|digital operational resilience|eu data act|gaia-x|arsys|gigas|alhambra|telefonica|stackscale|ovhcloud|scaleway|outscale|hetzner|ionos|stackit|exoscale|upcloud|aruba|seeweb|civo|cleura|elastx|nebius)\b/.test(item.text);
             }
-            if (filterKey === "FRESH" || filterKey === "FRESH-2025-2026") {
-                return item.year >= freshMinYear;
+            if (filterKey === "FRESH" || filterKey === "FRESH-2025-2026" || filterKey === "FRESH-2025-2027") {
+                const ey = item.effectiveYear !== undefined ? item.effectiveYear : item.year;
+                return ey >= freshMinYear;
+            }
+            if (filterKey === "ACTIVE-CODE") {
+                return (item.pushedYear || 0) >= currentYear - 1;
+            }
+            if (filterKey === "ERA-MID") {
+                const ey = item.effectiveYear !== undefined ? item.effectiveYear : item.year;
+                return ey >= midMinYear && ey <= midMaxYear;
+            }
+            if (filterKey === "ERA-CLASSIC") {
+                const ey = item.effectiveYear !== undefined ? item.effectiveYear : item.year;
+                return ey > 0 && ey <= classicMaxYear;
+            }
+            if (filterKey === "PERMISSIVE-FOSS") {
+                return item.licenseKind === "permissive";
+            }
+            if (filterKey === "RESTRICTIVE-LIC") {
+                return item.licenseKind === "restrictive";
+            }
+            if (filterKey === "TOP-IMPACT") {
+                return (item.impactStars || 0) >= 5;
+            }
+            if (filterKey === "HIGH-STARS") {
+                return (item.ghStars || 0) >= 1000;
+            }
+            if (filterKey === "ARCHITECT") {
+                return String(item.level || "").toLowerCase() === "architect" || item.tags.some(tag => tag.includes("ARCHITECT LEVEL"));
             }
             if (filterKey === "HIDE-LEGACY") {
                 return !item.isLegacy;
@@ -1712,15 +2123,10 @@
                 return Boolean(item.isVideo);
             }
             if (filterKey === "CNCF") {
-                return item.tags.some(tag => tag.includes("CNCF")) || /\b(cncf|cloud native computing foundation)\b/.test(item.text);
+                return Boolean(item.cncfStatus) || item.tags.some(tag => tag.includes("CNCF")) || /\b(cncf|cloud native computing foundation)\b/.test(item.text);
             }
             if (filterKey === "OFFICIAL-DOCS") {
-                const href = item.href || "";
-                return [
-                    "learn.microsoft.com", "kubernetes.io", "cloud.google.com", "docs.aws.amazon.com",
-                    "developer.hashicorp.com", "docs.redhat.com", "cncf.io", "opentelemetry.io",
-                    "istio.io", "cilium.io", "argo-cd.readthedocs.io", "fluxcd.io", "docs.docker.com"
-                ].some(host => href.includes(host));
+                return Boolean(item.isOfficialDocs) || OFFICIAL_HOSTS.some(host => (item.href || "").includes(host));
             }
             return item.tags.some(tag => tag.includes(filterKey));
         }
@@ -1740,6 +2146,7 @@
             if (c === 0) return false;
             if (isVideoPage && f.key === "ENGLISH" && (totalMatchesByKey.get("SPANISH") || 0) === 0) return false;
             if (f.key === "HIDE-LEGACY" && c === targets.length) return false;
+            if (f.key === "TOP-IMPACT" && c === targets.length) return false;
             if (isVideoPage && f.group === "channel" && c === targets.length) return false;
             return true;
         });
@@ -1843,6 +2250,92 @@
             ? `<button type="button" class="v2-expand-toggle" aria-pressed="false">Expand all</button>`
             : "";
 
+        const dslPopoverHtml = isVideoPage ? "" : `
+            <div id="v2-dsl-popover" class="v2-dsl-popover" popover>
+                <div class="v2-dsl-popover__head"><strong>Query Operators</strong><span>Click to append</span></div>
+                <div class="v2-dsl-popover__chips">
+                    <button type="button" class="v2-dsl-chip" data-dsl-insert="last:1y">last:1y</button>
+                    <button type="button" class="v2-dsl-chip" data-dsl-insert="last:3y">last:3y</button>
+                    <button type="button" class="v2-dsl-chip" data-dsl-insert="last:4y">last:4y</button>
+                    <button type="button" class="v2-dsl-chip" data-dsl-insert="year:${midMinYear}-${midMaxYear}">year:${midMinYear}-${midMaxYear}</button>
+                    <button type="button" class="v2-dsl-chip" data-dsl-insert="pub:${midMinYear}-${midMaxYear}">pub:${midMinYear}-${midMaxYear}</button>
+                    <button type="button" class="v2-dsl-chip" data-dsl-insert="year:<=${classicMaxYear}">year:&lt;=${classicMaxYear}</button>
+                    <button type="button" class="v2-dsl-chip" data-dsl-insert="pushed:12m">pushed:12m</button>
+                    <button type="button" class="v2-dsl-chip" data-dsl-insert="stars:>=1k">stars:&gt;=1k</button>
+                    <button type="button" class="v2-dsl-chip" data-dsl-insert="license:permissive">license:permissive</button>
+                    <button type="button" class="v2-dsl-chip" data-dsl-insert="cncf:graduated">cncf:graduated</button>
+                    <button type="button" class="v2-dsl-chip" data-dsl-insert="-legacy">-legacy</button>
+                </div>
+                <p class="v2-dsl-popover__note">Supports <code>last:Ny</code>, ranges <code>2021-2024</code> / <code>2021..2024</code> / <code>2023..</code>, phrases <code>"service mesh"</code>, and exclusions <code>-word</code>.</p>
+            </div>
+        `;
+
+        // Build dynamic year options & undated count for the <select>-free Years popover picker.
+        const pageYearCounts = new Map();
+        let pageUndatedCount = 0;
+        let hasPagePushData = false;
+        targets.forEach(item => {
+            const ey = item.effectiveYear !== undefined ? item.effectiveYear : (item.year || 0);
+            if (ey > 0) pageYearCounts.set(ey, (pageYearCounts.get(ey) || 0) + 1);
+            else pageUndatedCount++;
+            if ((item.pushedYear || 0) > 0) hasPagePushData = true;
+        });
+        const distinctYears = Array.from(pageYearCounts.keys()).sort((a, b) => b - a);
+        const showYearsBtn = distinctYears.length >= 1;
+        const yearsExactChipsHtml = distinctYears.length >= 2
+            ? `<div class="v2-years-section">
+                    <span class="v2-years-sec-label">Single Year</span>
+                    <div class="v2-years-chips">
+                        ${distinctYears.slice(0, 10).map(yr => `<button type="button" class="v2-years-exact" data-yr-exact="${yr}" aria-pressed="false">${yr} <small>${pageYearCounts.get(yr)}</small></button>`).join("")}
+                    </div>
+                </div>`
+            : "";
+        const yearsModeHtml = (!isVideoPage && (hasPagePushData || distinctYears.length >= 1))
+            ? `<div class="v2-years-section">
+                    <span class="v2-years-sec-label">Date Basis</span>
+                    <div class="v2-years-chips" role="group" aria-label="Year comparison basis">
+                        <button type="button" class="v2-years-mode" data-yr-mode="eff" aria-pressed="true">Effective (Pub/Push)</button>
+                        <button type="button" class="v2-years-mode" data-yr-mode="pub" aria-pressed="false">Published Only</button>
+                        ${hasPagePushData ? `<button type="button" class="v2-years-mode" data-yr-mode="push" aria-pressed="false">GitHub Push</button>` : ""}
+                    </div>
+                    <button type="button" id="v2-year-inc-undated" class="v2-years-toggle" aria-pressed="false">Include Undated</button>
+                </div>`
+            : "";
+        const yearsBtnHtml = showYearsBtn
+            ? `<button type="button" id="v2-years-btn" class="v2-years-btn" popovertarget="v2-years-popover" aria-haspopup="dialog">📅 <span class="v2-years-btn__label">Years: All</span> <span aria-hidden="true">▾</span></button>`
+            : "";
+        const yearsPopoverHtml = showYearsBtn
+            ? `<div id="v2-years-popover" class="v2-years-popover" popover>
+                    <div class="v2-years-section">
+                        <div class="v2-years-head"><strong>Time Horizon</strong><button type="button" id="v2-year-clear" class="v2-years-clear">Clear</button></div>
+                        <div class="v2-years-chips">
+                            <button type="button" class="v2-years-preset" data-yr-preset="all" aria-pressed="true">All Years</button>
+                            <button type="button" class="v2-years-preset" data-yr-preset="0y" aria-pressed="false">${currentYear} Only</button>
+                            <button type="button" class="v2-years-preset" data-yr-preset="1y" aria-pressed="false">Last 1y (${currentYear - 1}–${currentYear})</button>
+                            <button type="button" class="v2-years-preset" data-yr-preset="2y" aria-pressed="false">Last 2y (${currentYear - 2}–${currentYear})</button>
+                            <button type="button" class="v2-years-preset" data-yr-preset="3y" aria-pressed="false">Last 3y (${currentYear - 3}–${currentYear})</button>
+                            <button type="button" class="v2-years-preset" data-yr-preset="4y" aria-pressed="false">Last 4y (${currentYear - 4}–${currentYear})</button>
+                            <button type="button" class="v2-years-preset" data-yr-preset="5y" aria-pressed="false">Last 5y (${currentYear - 5}–${currentYear})</button>
+                            <button type="button" class="v2-years-preset" data-yr-preset="classic" aria-pressed="false">&le; ${classicMaxYear}</button>
+                            ${pageUndatedCount > 0 ? `<button type="button" class="v2-years-preset" data-yr-preset="undated" aria-pressed="false">Only Undated (${pageUndatedCount})</button>` : ""}
+                        </div>
+                    </div>
+                    <div class="v2-years-section">
+                        <span class="v2-years-sec-label">Custom Year Range</span>
+                        <div class="v2-years-range">
+                            <input type="number" id="v2-year-min" class="v2-year-num" min="1995" max="2035" placeholder="From (e.g. 2021)" aria-label="From year" />
+                            <span aria-hidden="true">–</span>
+                            <input type="number" id="v2-year-max" class="v2-year-num" min="1995" max="2035" placeholder="To (e.g. 2024)" aria-label="To year" />
+                        </div>
+                    </div>
+                    ${yearsExactChipsHtml}
+                    ${yearsModeHtml}
+                </div>`
+            : "";
+
+        const dslHelpBtnHtml = isVideoPage ? "" : `<button type="button" class="v2-dsl-help-btn" popovertarget="v2-dsl-popover" aria-label="Search syntax and operators" title="Query operators: last:, year:, pub:, pushed:, stars:, license:, cncf:, -exclude">?</button>`;
+        const exploreGlobalLinkHtml = isVideoPage ? "" : `<a href="/explore/" class="v2-explore-global-link">🔎 Explore all →</a>`;
+
         const filterContainer = document.createElement("section");
         filterContainer.className = "v2-filter-container";
         filterContainer.setAttribute("aria-label", isVideoPage ? "Video filters" : "Resource filters");
@@ -1850,26 +2343,31 @@
             <div class="v2-filter-top">
                 <div class="v2-search-wrapper">
                     <label for="v2-search-input" class="visually-hidden">${isVideoPage ? "Search videos on this page" : "Search resources on this page"}</label>
-                    <input id="v2-search-input" name="q" type="search" class="v2-search-input" placeholder="${isVideoPage ? "Search videos (e.g. azure mcp, kafka, sre)..." : "Search resources (e.g. kubernetes rbac)..."}" autocomplete="off" />
+                    <input id="v2-search-input" name="q" type="search" class="v2-search-input" placeholder="${isVideoPage ? "Search videos (e.g. azure mcp, kafka, sre)..." : "Search or filter (e.g. rbac last:3y license:permissive)..."}" autocomplete="off" />
                     <kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>
                     <button type="button" class="v2-search-clear" hidden aria-label="Clear search">&times;</button>
+                    ${dslHelpBtnHtml}
                 </div>
+                ${dslPopoverHtml}
                 ${subtopicSelectHtml}
                 ${sortGroupHtml}
                 ${videoViewGroupHtml}
             </div>
             <div class="v2-tag-pills" role="toolbar" focusgroup="toolbar wrap" aria-label="${isVideoPage ? "Filter by channel, format, or language" : "Filter by maturity, source, or freshness"}">
                 <button type="button" class="v2-pill active" data-filter="all" data-group="all" data-tier="primary" aria-pressed="true"><span class="v2-pill-label">All</span><span class="v2-pill-count">${targets.length}</span></button>
+                ${yearsBtnHtml}
                 ${primaryPillsHtml}
                 ${moreToggleHtml}
             </div>
+            ${yearsPopoverHtml}
             ${moreDrawerHtml}
             <div class="v2-filter-stats">
-                <span class="v2-stats-summary" aria-live="polite" aria-atomic="true">
+                <span class="v2-stats-summary" role="status" aria-live="polite" aria-atomic="true">
                     Showing <strong class="v2-visible-count">${targets.length}</strong> of <strong class="v2-total-count">${targets.length}</strong> ${isVideoPage ? "videos" : "resources"}
                 </span>
                 <span class="v2-no-results" hidden>No ${isVideoPage ? "videos" : "resources"} match your active filters.</span>
                 <div class="v2-stats-actions">
+                    ${exploreGlobalLinkHtml}
                     ${expandToggleHtml}
                     ${flatToggleHtml}
                     <button type="button" class="v2-reset-btn" hidden>Reset filters</button>
@@ -1905,6 +2403,18 @@
         const flatToggle = filterContainer.querySelector(".v2-flat-toggle");
         const resetBtn = filterContainer.querySelector(".v2-reset-btn");
         const rescueHost = filterContainer.querySelector(".nb-search-rescue-host");
+        const exploreGlobalLink = filterContainer.querySelector(".v2-explore-global-link");
+        const dslChips = Array.from(filterContainer.querySelectorAll(".v2-dsl-chip"));
+        const yearsBtn = filterContainer.querySelector("#v2-years-btn");
+        const yearsBtnLabel = filterContainer.querySelector(".v2-years-btn__label");
+        const yearsPopover = filterContainer.querySelector("#v2-years-popover");
+        const yearMinInput = filterContainer.querySelector("#v2-year-min");
+        const yearMaxInput = filterContainer.querySelector("#v2-year-max");
+        const yearClearBtn = filterContainer.querySelector("#v2-year-clear");
+        const yearPresetBtns = Array.from(filterContainer.querySelectorAll(".v2-years-preset"));
+        const yearExactBtns = Array.from(filterContainer.querySelectorAll(".v2-years-exact"));
+        const yearModeBtns = Array.from(filterContainer.querySelectorAll(".v2-years-mode"));
+        const yearIncUndatedBtn = filterContainer.querySelector("#v2-year-inc-undated");
         const shareCtrl = mountShareViewControl(resetBtn);
 
         const awesomeGrid = contentArea.querySelector(".awesome-grid");
@@ -1933,6 +2443,97 @@
         let activeChapter = "all";
         let activeSort = "default";
         let videoView = "list";
+        let yearMin = 0;
+        let yearMax = 0;
+        let yearMode = "eff";
+        let yearOnlyUndated = false;
+        let yearIncludeUndated = false;
+
+        function hasYearFilter() {
+            return yearOnlyUndated || yearMin > 0 || yearMax > 0;
+        }
+
+        function getItemYearForMode(item, mode) {
+            if (mode === "pub") return item.publishedYear !== undefined ? (item.publishedYear || 0) : (item.year || 0);
+            if (mode === "push") return item.pushedYear || 0;
+            return item.effectiveYear !== undefined ? (item.effectiveYear || 0) : (item.year || 0);
+        }
+
+        function matchesYearRangeState(item) {
+            if (!hasYearFilter()) return true;
+            const yr = getItemYearForMode(item, yearMode);
+            if (yearOnlyUndated) return !yr || yr <= 0;
+            if (!yr || yr <= 0) return Boolean(yearIncludeUndated);
+            const lo = (yearMin > 0 && yearMax > 0) ? Math.min(yearMin, yearMax) : yearMin;
+            const hi = (yearMin > 0 && yearMax > 0) ? Math.max(yearMin, yearMax) : yearMax;
+            if (lo > 0 && yr < lo) return false;
+            if (hi > 0 && yr > hi) return false;
+            return true;
+        }
+
+        function formatYearsBtnLabel() {
+            if (!hasYearFilter()) return "Years: All";
+            const suffix = yearMode === "pub" ? " (Pub)" : (yearMode === "push" ? " (Push)" : "");
+            if (yearOnlyUndated) return `Years: Undated${suffix}`;
+            const lo = (yearMin > 0 && yearMax > 0) ? Math.min(yearMin, yearMax) : yearMin;
+            const hi = (yearMin > 0 && yearMax > 0) ? Math.max(yearMin, yearMax) : yearMax;
+            if (lo === currentYear && hi === currentYear) return `This Year (${currentYear})${suffix}`;
+            if (hi === currentYear && lo >= currentYear - 5 && lo < currentYear) {
+                return `Last ${currentYear - lo}y (${lo}–${currentYear})${suffix}`;
+            }
+            if (lo > 0 && hi > 0 && lo === hi) return `Year: ${lo}${suffix}`;
+            if (lo > 0 && hi > 0) return `${lo}–${hi}${suffix}`;
+            if (lo > 0) return `≥ ${lo}${suffix}`;
+            return `≤ ${hi}${suffix}`;
+        }
+
+        function syncYearsUi() {
+            const active = hasYearFilter();
+            if (yearsBtn) yearsBtn.classList.toggle("is-active", active);
+            if (yearsBtnLabel) yearsBtnLabel.textContent = formatYearsBtnLabel();
+            if (yearMinInput && String(yearMinInput.value || "") !== (yearMin > 0 ? String(yearMin) : "")) {
+                yearMinInput.value = yearMin > 0 ? String(yearMin) : "";
+            }
+            if (yearMaxInput && String(yearMaxInput.value || "") !== (yearMax > 0 ? String(yearMax) : "")) {
+                yearMaxInput.value = yearMax > 0 ? String(yearMax) : "";
+            }
+            const lo = (yearMin > 0 && yearMax > 0) ? Math.min(yearMin, yearMax) : yearMin;
+            const hi = (yearMin > 0 && yearMax > 0) ? Math.max(yearMin, yearMax) : yearMax;
+            yearPresetBtns.forEach(b => {
+                const pk = b.getAttribute("data-yr-preset") || "all";
+                let match = false;
+                if (pk === "all") match = !active;
+                else if (pk === "undated") match = yearOnlyUndated;
+                else if (pk === "classic") match = !yearOnlyUndated && lo === 0 && hi === classicMaxYear;
+                else if (pk === "0y") match = !yearOnlyUndated && lo === currentYear && hi === currentYear;
+                else {
+                    const rm = pk.match(/^(\d+)y$/);
+                    if (rm) match = !yearOnlyUndated && lo === currentYear - parseInt(rm[1], 10) && hi === currentYear;
+                }
+                b.setAttribute("aria-pressed", String(match));
+            });
+            yearExactBtns.forEach(b => {
+                const yr = parseInt(b.getAttribute("data-yr-exact") || "0", 10);
+                b.setAttribute("aria-pressed", String(!yearOnlyUndated && lo === yr && hi === yr));
+            });
+            yearModeBtns.forEach(b => {
+                b.setAttribute("aria-pressed", String((b.getAttribute("data-yr-mode") || "eff") === yearMode));
+            });
+            if (yearIncUndatedBtn) {
+                yearIncUndatedBtn.setAttribute("aria-pressed", String(yearIncludeUndated));
+            }
+        }
+
+        function resetYearState() {
+            yearMin = 0;
+            yearMax = 0;
+            yearMode = "eff";
+            yearOnlyUndated = false;
+            yearIncludeUndated = false;
+            if (yearMinInput) yearMinInput.value = "";
+            if (yearMaxInput) yearMaxInput.value = "";
+            syncYearsUi();
+        }
         let allExpanded = false;
         let flatView = false;
         let flatWrapEl = null;
@@ -2032,9 +2633,10 @@
         function updatePillCounts(groupMap) {
             const chapterTitle = activeChapter !== "all" ? (chapterSlugToTitle.get(activeChapter) || "") : "";
             const inChapter = (item) => !chapterTitle || item.sectionTitle === chapterTitle;
+            const parsedQ = parseQueryDSL(searchText);
             let searchMatchCount = 0;
             targets.forEach(item => {
-                if (inChapter(item) && matchesSearchTokens(item.text, searchText)) searchMatchCount++;
+                if (inChapter(item) && matchesYearRangeState(item) && matchesParsedQuery(item, parsedQ)) searchMatchCount++;
             });
             if (allPill) {
                 const cntEl = allPill.querySelector(".v2-pill-count");
@@ -2048,7 +2650,8 @@
                 let count = 0;
                 targets.forEach(item => {
                     if (!inChapter(item)) return;
-                    if (!matchesSearchTokens(item.text, searchText)) return;
+                    if (!matchesYearRangeState(item)) return;
+                    if (!matchesParsedQuery(item, parsedQ)) return;
                     if (!matchesGroupedFilters(item, groupMap, group)) return;
                     if (matchesSingleFilter(item, key)) count++;
                 });
@@ -2102,6 +2705,16 @@
                 } else {
                     url.searchParams.delete("flat");
                 }
+                url.searchParams.delete("last");
+                if (yearMin > 0 && !yearOnlyUndated) url.searchParams.set("y1", String(yearMin));
+                else url.searchParams.delete("y1");
+                if (yearMax > 0 && !yearOnlyUndated) url.searchParams.set("y2", String(yearMax));
+                else url.searchParams.delete("y2");
+                if (yearMode !== "eff") url.searchParams.set("ymode", yearMode);
+                else url.searchParams.delete("ymode");
+                if (yearOnlyUndated) url.searchParams.set("undated", "only");
+                else if (yearIncludeUndated) url.searchParams.set("undated", "1");
+                else url.searchParams.delete("undated");
                 window.history.replaceState(null, "", url.pathname + url.search + url.hash);
             } catch (_) {
                 // Ignore history restrictions in sandboxed/file contexts.
@@ -2320,7 +2933,10 @@
                     const sorted = items.slice().sort(cmp);
                     const itemEls = new Set(items.map(m => m.element));
                     const existingNonTargets = Array.from(ul.children).filter(child => !itemEls.has(child));
-                    if (typeof ul.replaceChildren === "function") {
+                    if (typeof ul.moveBefore === "function") {
+                        sorted.forEach(m => ul.moveBefore(m.element, null));
+                        existingNonTargets.forEach(c => ul.moveBefore(c, null));
+                    } else if (typeof ul.replaceChildren === "function") {
                         ul.replaceChildren(...sorted.map(m => m.element), ...existingNonTargets);
                     } else {
                         sorted.forEach(m => ul.appendChild(m.element));
@@ -2354,15 +2970,17 @@
 
         function updateFilters(pushUrl = true) {
             const groupMap = buildActiveGroupMap();
+            const parsedQ = parseQueryDSL(searchText);
             const chapterTitle = activeChapter !== "all" ? (chapterSlugToTitle.get(activeChapter) || "") : "";
             const matchedItems = [];
 
             targets.forEach(item => {
-                const matchesSearch = matchesSearchTokens(item.text, searchText);
+                const matchesSearch = matchesParsedQuery(item, parsedQ);
+                const matchesYear = matchesYearRangeState(item);
                 const matchesAllGroups = matchesGroupedFilters(item, groupMap, null);
                 const matchesChapter = !chapterTitle || item.sectionTitle === chapterTitle;
 
-                if (matchesSearch && matchesAllGroups && matchesChapter) {
+                if (matchesSearch && matchesYear && matchesAllGroups && matchesChapter) {
                     item.element.classList.remove("v2-filtered-hidden");
                     if (item.anchorEl) item.anchorEl.classList.remove("v2-filtered-hidden");
                     matchedItems.push(item);
@@ -2372,11 +2990,25 @@
                 }
             });
 
+            if (exploreGlobalLink) {
+                const params = new URLSearchParams();
+                if (searchText) params.set("q", searchText);
+                const slug = pathname.replace(/^\/+|\/+$/g, "");
+                if (slug && !slug.includes("/")) params.set("cat", slug);
+                if (yearMin > 0 && !yearOnlyUndated) params.set("y1", String(yearMin));
+                if (yearMax > 0 && !yearOnlyUndated) params.set("y2", String(yearMax));
+                if (yearMode !== "eff") params.set("ymode", yearMode);
+                if (yearOnlyUndated) params.set("undated", "only");
+                else if (yearIncludeUndated) params.set("undated", "1");
+                const qs = params.toString();
+                exploreGlobalLink.setAttribute("href", qs ? `/explore/?${qs}` : "/explore/");
+            }
+
             const visibleCount = matchedItems.length;
             updatePillCounts(groupMap);
 
             // Auto-expand archive blocks when search matches inside them, or hide empty archive blocks.
-            const hasActiveQuery = Boolean(searchText) || activeFilters.size > 0 || activeChapter !== "all";
+            const hasActiveQuery = Boolean(searchText) || activeFilters.size > 0 || activeChapter !== "all" || hasYearFilter();
             const scopedArchives = [];
             if (resourcesStart) {
                 let asib = filterContainer.nextElementSibling;
@@ -2467,7 +3099,7 @@
             renderFlatView(matchedItems);
             renderVideoCardsView(matchedItems);
 
-            const hasActiveState = activeFilters.size > 0 || Boolean(searchText) || activeChapter !== "all" || activeSort !== "default" || flatView || videoView === "cards";
+            const hasActiveState = activeFilters.size > 0 || Boolean(searchText) || activeChapter !== "all" || activeSort !== "default" || flatView || videoView === "cards" || hasYearFilter();
 
             if (awesomeGrid && awesomeCardMeta.length > 0) {
                 if (flatView && activeSort !== "default") {
@@ -2525,6 +3157,30 @@
         const initFlat = initialParams.get("flat") === "1";
         const initSec = (initialParams.get("sec") || "").trim();
         const initView = (initialParams.get("view") || "").trim();
+        const initLast = (initialParams.get("last") || "").trim().toLowerCase();
+        const initY1 = parseInt(initialParams.get("y1") || "0", 10) || 0;
+        const initY2 = parseInt(initialParams.get("y2") || "0", 10) || 0;
+        const initYMode = (initialParams.get("ymode") || "").trim().toLowerCase();
+        const initUndated = (initialParams.get("undated") || "").trim().toLowerCase();
+
+        if (initLast) {
+            if (initLast === "this" || initLast === "0y") {
+                yearMin = currentYear;
+                yearMax = currentYear;
+            } else {
+                const lm = initLast.match(/^(\d{1,2})y$/);
+                if (lm) {
+                    yearMin = currentYear - parseInt(lm[1], 10);
+                    yearMax = currentYear;
+                }
+            }
+        }
+        if (initY1 >= 1990 && initY1 <= 2100) yearMin = initY1;
+        if (initY2 >= 1990 && initY2 <= 2100) yearMax = initY2;
+        if (initYMode === "pub" || initYMode === "push" || initYMode === "eff") yearMode = initYMode;
+        if (initUndated === "only") yearOnlyUndated = true;
+        else if (initUndated === "1" || initUndated === "true") yearIncludeUndated = true;
+        syncYearsUi();
 
         if (initQ) {
             searchInput.value = initQ;
@@ -2562,7 +3218,7 @@
             syncSortButtons();
             applySort();
         }
-        if (initQ || activeFilters.size > 0 || activeChapter !== "all" || flatView || videoView === "cards") {
+        if (initQ || activeFilters.size > 0 || activeChapter !== "all" || flatView || videoView === "cards" || hasYearFilter()) {
             updateFilters(false);
         }
 
@@ -2638,6 +3294,25 @@
             searchInput.focus();
         });
 
+        dslChips.forEach(chip => {
+            chip.addEventListener("click", function () {
+                const snippet = (this.getAttribute("data-dsl-insert") || "").trim();
+                if (!snippet) return;
+                const cur = (searchInput.value || "").trim();
+                const tokens = cur ? cur.split(/\s+/) : [];
+                if (!tokens.includes(snippet)) tokens.push(snippet);
+                searchInput.value = tokens.join(" ");
+                searchText = searchInput.value.toLowerCase().trim();
+                searchClear.hidden = !searchText;
+                const pop = filterContainer.querySelector("#v2-dsl-popover");
+                if (pop && typeof pop.hidePopover === "function") {
+                    try { pop.hidePopover(); } catch (_) {}
+                }
+                updateFilters();
+                searchInput.focus();
+            });
+        });
+
         sortButtons.forEach(btn => {
             btn.addEventListener("click", function () {
                 const nextSort = this.getAttribute("data-sort") || "default";
@@ -2666,9 +3341,105 @@
             });
         }
 
+        const closeYearsPopover = () => {
+            if (yearsPopover && typeof yearsPopover.hidePopover === "function") {
+                try { yearsPopover.hidePopover(); } catch (_) {}
+            }
+        };
+
+        yearPresetBtns.forEach(btn => {
+            btn.addEventListener("click", function () {
+                const pk = this.getAttribute("data-yr-preset") || "all";
+                yearOnlyUndated = false;
+                if (pk === "all") {
+                    yearMin = 0;
+                    yearMax = 0;
+                } else if (pk === "undated") {
+                    yearMin = 0;
+                    yearMax = 0;
+                    yearOnlyUndated = true;
+                } else if (pk === "classic") {
+                    yearMin = 0;
+                    yearMax = classicMaxYear;
+                } else if (pk === "0y") {
+                    yearMin = currentYear;
+                    yearMax = currentYear;
+                } else {
+                    const rm = pk.match(/^(\d+)y$/);
+                    if (rm) {
+                        yearMin = currentYear - parseInt(rm[1], 10);
+                        yearMax = currentYear;
+                    }
+                }
+                syncYearsUi();
+                updateFilters();
+                closeYearsPopover();
+            });
+        });
+
+        yearExactBtns.forEach(btn => {
+            btn.addEventListener("click", function () {
+                const yr = parseInt(this.getAttribute("data-yr-exact") || "0", 10);
+                if (!yr) return;
+                yearOnlyUndated = false;
+                yearMin = yr;
+                yearMax = yr;
+                syncYearsUi();
+                updateFilters();
+                closeYearsPopover();
+            });
+        });
+
+        yearModeBtns.forEach(btn => {
+            btn.addEventListener("click", function () {
+                const m = this.getAttribute("data-yr-mode") || "eff";
+                yearMode = (m === "pub" || m === "push") ? m : "eff";
+                syncYearsUi();
+                updateFilters();
+            });
+        });
+
+        if (yearIncUndatedBtn) {
+            yearIncUndatedBtn.addEventListener("click", function () {
+                yearIncludeUndated = !yearIncludeUndated;
+                syncYearsUi();
+                updateFilters();
+            });
+        }
+
+        if (yearClearBtn) {
+            yearClearBtn.addEventListener("click", function () {
+                resetYearState();
+                updateFilters();
+            });
+        }
+
+        const handleYearInput = (isMin, el) => {
+            const raw = String(el.value || "").trim();
+            if (!raw) {
+                if (isMin) yearMin = 0;
+                else yearMax = 0;
+                yearOnlyUndated = false;
+                syncYearsUi();
+                updateFilters();
+                return;
+            }
+            const parsed = parseInt(raw, 10);
+            if (raw.length === 4 && Number.isFinite(parsed) && parsed >= 1990 && parsed <= 2100) {
+                if (isMin) yearMin = parsed;
+                else yearMax = parsed;
+                yearOnlyUndated = false;
+                syncYearsUi();
+                updateFilters();
+            }
+        };
+        if (yearMinInput) yearMinInput.addEventListener("input", function () { handleYearInput(true, this); });
+        if (yearMaxInput) yearMaxInput.addEventListener("input", function () { handleYearInput(false, this); });
+
         if (resetBtn) {
             resetBtn.addEventListener("click", function () {
                 activeFilters.clear();
+                resetYearState();
                 activeChapter = "all";
                 if (subtopicSelect) subtopicSelect.value = "all";
                 searchInput.value = "";
@@ -2700,6 +3471,7 @@
                 const key = this.getAttribute("data-filter");
                 if (key === "all") {
                     activeFilters.clear();
+                    resetYearState();
                 } else if (activeFilters.has(key)) {
                     activeFilters.delete(key);
                 } else {
@@ -3173,6 +3945,7 @@
         const shortcutHint = gallery.querySelector(".v2-shortcut-hint");
         const trackSelect = gallery.querySelector("#nb-bp-track");
         const catSelect = gallery.querySelector("#nb-bp-category");
+        const sortSelect = gallery.querySelector("#nb-bp-sort");
         const viewBtns = Array.from(gallery.querySelectorAll(".nb-bp-view-btn"));
         const pillToolbar = gallery.querySelector(".nb-bp-pill-toolbar");
         const pills = Array.from(gallery.querySelectorAll(".nb-bp-pill"));
@@ -3520,8 +4293,24 @@
                 if (match) visibleCount++;
             });
 
+            const bpSort = sortSelect ? (sortSelect.value || "track") : "track";
             trackSections.forEach(sec => {
+                const grid = sec.querySelector(".nb-bp-grid");
                 const secCards = Array.from(sec.querySelectorAll(".nb-bp-card"));
+                if (grid && secCards.length > 1) {
+                    const sortedCards = secCards.slice().sort((a, b) => {
+                        if (bpSort === "newest") {
+                            return (parseInt(b.getAttribute("data-bp-order") || "0", 10) || 0)
+                                - (parseInt(a.getAttribute("data-bp-order") || "0", 10) || 0);
+                        }
+                        if (bpSort === "az") {
+                            return String(a.getAttribute("data-bp-title") || "").localeCompare(String(b.getAttribute("data-bp-title") || ""));
+                        }
+                        return (parseInt(a.getAttribute("data-bp-order") || "0", 10) || 0)
+                            - (parseInt(b.getAttribute("data-bp-order") || "0", 10) || 0);
+                    });
+                    reorderDomNodes(grid, sortedCards);
+                }
                 const visInSec = secCards.filter(c => !c.classList.contains("nb-bp-hidden")).length;
                 sec.classList.toggle("nb-bp-hidden", visInSec === 0);
                 const secCountEl = sec.querySelector(".nb-bp-track-count");
@@ -3531,7 +4320,7 @@
             updateBpPillCounts(q, track, cat, groupMap);
 
             if (visibleEl) visibleEl.textContent = String(visibleCount);
-            const hasActiveFilter = Boolean(q || track !== "all" || cat !== "all" || activeTags.size > 0);
+            const hasActiveFilter = Boolean(q || track !== "all" || cat !== "all" || activeTags.size > 0 || bpSort !== "track");
             if (resetBtn) resetBtn.hidden = !hasActiveFilter;
             shareCtrl.sync(hasActiveFilter);
             if (emptyEl) emptyEl.hidden = visibleCount > 0;
@@ -3544,6 +4333,7 @@
                     q ? url.searchParams.set("q", q) : url.searchParams.delete("q");
                     track !== "all" ? url.searchParams.set("track", track) : url.searchParams.delete("track");
                     cat !== "all" ? url.searchParams.set("cat", cat) : url.searchParams.delete("cat");
+                    bpSort !== "track" ? url.searchParams.set("sort", bpSort) : url.searchParams.delete("sort");
                     activeTags.size > 0 ? url.searchParams.set("tag", Array.from(activeTags).join(",")) : url.searchParams.delete("tag");
                     currentView === "compact" ? url.searchParams.set("view", "compact") : url.searchParams.delete("view");
                     window.history.replaceState(null, "", url.pathname + url.search + url.hash);
@@ -3565,6 +4355,7 @@
             if (searchInput) searchInput.value = "";
             if (trackSelect) trackSelect.value = "all";
             if (catSelect) catSelect.value = "all";
+            if (sortSelect) sortSelect.value = "track";
             activeTags.clear();
             syncPills();
             applyGalleryFilters(true);
@@ -3591,6 +4382,7 @@
         }
         if (trackSelect) trackSelect.addEventListener("change", () => applyGalleryFilters(true));
         if (catSelect) catSelect.addEventListener("change", () => applyGalleryFilters(true));
+        if (sortSelect) sortSelect.addEventListener("change", () => applyGalleryFilters(true));
         viewBtns.forEach(b => {
             b.addEventListener("click", () => {
                 currentView = b.getAttribute("data-bp-view") || "grid";
@@ -4541,7 +5333,59 @@
         if (totalEl) totalEl.textContent = String(totalCount);
 
         const validDims = new Set(pills.map(p => p.getAttribute("data-tm-dim") || "all"));
+        const metricBar = controls.querySelector(".nb-tm-metric-bar");
+        const metricBtns = Array.from(controls.querySelectorAll("[data-tm-metric]"));
+        const legendLo = contentArea.querySelector("#nb-tm-legend-lo");
+        const legendHi = contentArea.querySelector("#nb-tm-legend-hi");
+        const validMetrics = new Set(["volume", "fresh", "cncf", "blueprints"]);
+        setupToolbarRovingTabindex(metricBar);
         let activeDim = "all";
+        let activeMetric = "volume";
+
+        const applyHeatmapMetric = () => {
+            metricBtns.forEach(btn => {
+                const isAct = (btn.getAttribute("data-tm-metric") || "volume") === activeMetric;
+                btn.setAttribute("aria-pressed", String(isAct));
+            });
+            if (legendLo && legendHi) {
+                if (activeMetric === "fresh") { legendLo.textContent = "0%"; legendHi.textContent = "100% fresh"; }
+                else if (activeMetric === "cncf") { legendLo.textContent = "0"; legendHi.textContent = "Most CNCF"; }
+                else if (activeMetric === "blueprints") { legendLo.textContent = "0"; legendHi.textContent = "Most SVGs"; }
+                else { legendLo.textContent = "Fewer"; legendHi.textContent = "More"; }
+            }
+            const vals = heatItems.map(item => {
+                const el = item.el;
+                if (activeMetric === "fresh") return parseInt(el.getAttribute("data-fresh-pct") || "0", 10) || 0;
+                if (activeMetric === "cncf") return parseInt(el.getAttribute("data-cncf") || "0", 10) || 0;
+                if (activeMetric === "blueprints") return parseInt(el.getAttribute("data-bps") || "0", 10) || 0;
+                return parseInt(el.getAttribute("data-count") || "0", 10) || 0;
+            });
+            const posVals = vals.filter(v => v > 0);
+            const minV = posVals.length ? Math.min(...posVals) : 1;
+            const maxV = posVals.length ? Math.max(...posVals) : 1;
+            const logMin = Math.log(minV);
+            const logMax = Math.log(maxV);
+
+            heatItems.forEach((item, idx) => {
+                const el = item.el;
+                const val = vals[idx];
+                let lvl = 1;
+                if (activeMetric === "fresh") {
+                    lvl = val <= 0 ? 1 : Math.min(6, Math.max(1, 1 + Math.round((val / 100) * 5)));
+                } else if (val > 0) {
+                    lvl = logMax === logMin ? 4 : Math.min(6, Math.max(1, 1 + Math.round(((Math.log(val) - logMin) / (logMax - logMin)) * 5)));
+                }
+                for (let k = 1; k <= 6; k++) el.classList.remove(`th-${k}`);
+                el.classList.add(`th-${lvl}`);
+                const numEl = el.querySelector(".topic-heatcell__n");
+                if (numEl) {
+                    if (activeMetric === "fresh") numEl.textContent = `${val}%`;
+                    else if (activeMetric === "cncf") numEl.textContent = val > 0 ? `${val} CNCF` : "0";
+                    else if (activeMetric === "blueprints") numEl.textContent = val > 0 ? `${val} BP` : "0";
+                    else numEl.textContent = String(val);
+                }
+            });
+        };
 
         const syncUrl = (q) => {
             try {
@@ -4550,6 +5394,8 @@
                 else url.searchParams.delete("q");
                 if (activeDim !== "all") url.searchParams.set("dim", activeDim);
                 else url.searchParams.delete("dim");
+                if (activeMetric !== "volume") url.searchParams.set("metric", activeMetric);
+                else url.searchParams.delete("metric");
                 window.history.replaceState(null, "", url.pathname + url.search + url.hash);
             } catch (_) {
                 // Ignore sandboxed history errors.
@@ -4646,12 +5492,25 @@
             const params = new URLSearchParams(window.location.search);
             const initQ = (params.get("q") || "").trim();
             const initDim = (params.get("dim") || "").trim();
+            const initMetric = (params.get("metric") || "").trim();
             if (initQ && searchInput) searchInput.value = initQ;
             if (initDim && validDims.has(initDim)) activeDim = initDim;
+            if (initMetric && validMetrics.has(initMetric)) activeMetric = initMetric;
         } catch (_) {
             // Ignore URL errors.
         }
         syncPills();
+        applyHeatmapMetric();
+
+        metricBtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                const nextMetric = btn.getAttribute("data-tm-metric") || "volume";
+                if (!validMetrics.has(nextMetric)) return;
+                activeMetric = nextMetric;
+                applyHeatmapMetric();
+                syncUrl((searchInput ? searchInput.value : "").trim().toLowerCase());
+            });
+        });
 
         if (searchInput) {
             searchInput.addEventListener("input", () => applyFilter(true));

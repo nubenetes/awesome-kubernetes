@@ -795,6 +795,14 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
     lines.extend([
         '</select>',
         '</div>',
+        '<div class="v2-sort-group">',
+        '<label for="nb-bp-sort" class="v2-sort-label">Sort</label>',
+        '<select id="nb-bp-sort" class="v2-sort-select">',
+        '<option value="track" selected>Track Order</option>',
+        '<option value="newest">Recently Added</option>',
+        '<option value="az">Title (A–Z)</option>',
+        '</select>',
+        '</div>',
         '<div class="v2-segmented nb-bp-view-switch" role="group" aria-label="Gallery view density">',
         '<button type="button" class="v2-seg-btn nb-bp-view-btn" data-bp-view="grid" aria-pressed="true" title="Visual card grid">▦ Grid</button>',
         '<button type="button" class="v2-seg-btn nb-bp-view-btn" data-bp-view="compact" aria-pressed="false" title="Compact high-density index">☰ Compact</button>',
@@ -983,6 +991,7 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
             lines.append(
                 f'<article class="nb-bp-card" id="{anchor_esc}" data-track="{tnum}" '
                 f'data-cat="{cslug_esc}" '
+                f'data-bp-order="{card_idx}" '
                 f'data-tags="{html.escape(tags_joined, quote=True)}" '
                 f'data-svgs="{html.escape(svgs_joined, quote=True)}" '
                 f'data-bp-title="{title_attr}" '

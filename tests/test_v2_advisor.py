@@ -649,6 +649,7 @@ vm.runInContext(src, ctx);
             "workers/advisor-proxy/wrangler.toml",
             "workers/advisor-proxy/README.md",
             "workers/advisor-proxy/src/index.mjs",
+            "workers/advisor-proxy/src/mcp_server.mjs",
             "workers/advisor-proxy/src/finops_guard.mjs",
         ):
             txt = (ROOT / rel).read_text(encoding="utf-8")

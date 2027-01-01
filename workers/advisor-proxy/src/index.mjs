@@ -3,9 +3,10 @@
 // SQLite-backed Durable Object (`FinOpsBudgetLedger`).
 //
 // Endpoints:
-//   GET  /api/advisor/status  -> Public FinOps guard health & remaining monthly EUR
-//   POST /api/advisor/chat    -> Grounded SSE streaming synthesis (gemini-2.5-flash-lite)
-//   POST /api/advisor/mcp     -> Read-only JSON-RPC 2.0 MCP server (€0.00 LLM spend)
+//   GET  /api/advisor/status     -> Public FinOps guard health & remaining monthly EUR
+//   POST /api/advisor/chat       -> Grounded SSE streaming synthesis (auto-discovered Lite/Flash)
+//   POST /mcp (+ /api/advisor/mcp) -> Public Streamable HTTP MCP server (€0.00, open CORS, zero secrets)
+//   GET  /.well-known/mcp.json   -> Public MCP discovery manifest
 
 import {
   FinOpsLedgerEngine,
@@ -13,6 +14,7 @@ import {
   createInitialLedgerState,
   resolveModelRates,
 } from "./finops_guard.mjs";
+import { handleMcpHttpRequest, isMcpPathname } from "./mcp_server.mjs";
 
 const RESERVE_CEILING_MODEL = "gemini-flash-latest";
 const FALLBACK_MODELS = [
@@ -96,8 +98,6 @@ async function discoverAllowedModels(apiKey) {
   }
   return FALLBACK_MODELS.slice();
 }
-const INDEX_URL = "https://nubenetes.com/api/advisor-index.json";
-const CAT_URL_BASE = "https://nubenetes.com/api/categories/";
 
 function parseAllowedOrigins(env) {
   const raw = String(env.ALLOWED_ORIGINS || "https://nubenetes.com");
@@ -418,89 +418,15 @@ export class FinOpsBudgetLedger {
   }
 }
 
-async function handleMcp(request, headers) {
-  let req;
-  try {
-    req = await request.json();
-  } catch {
-    return Response.json({ jsonrpc: "2.0", error: { code: -32700, message: "Parse error" }, id: null }, { status: 400, headers });
-  }
-  const id = req.id ?? null;
-  if (req.method === "initialize") {
-    return Response.json(
-      {
-        jsonrpc: "2.0",
-        id,
-        result: {
-          protocolVersion: "2024-11-05",
-          serverInfo: { name: "nubenetes-v2-advisor-mcp", version: "1.0.0" },
-          capabilities: { tools: {} },
-        },
-      },
-      { headers }
-    );
-  }
-  if (req.method === "tools/list") {
-    return Response.json(
-      {
-        jsonrpc: "2.0",
-        id,
-        result: {
-          tools: [
-            {
-              name: "search_nubenetes_v2",
-              description: "Search curated Nubenetes V2 Cloud Native, Kubernetes, Security, and AI references (€0.00 read-only).",
-              inputSchema: {
-                type: "object",
-                properties: { query: { type: "string" }, slug: { type: "string" } },
-                required: ["query"],
-              },
-            },
-            {
-              name: "list_nubenetes_blueprints",
-              description: "List matching Nubenetes V2 Architecture Blueprints (SVG diagrams & deep-dive URLs).",
-              inputSchema: {
-                type: "object",
-                properties: { query: { type: "string" } },
-              },
-            },
-          ],
-        },
-      },
-      { headers }
-    );
-  }
-  if (req.method === "tools/call") {
-    const name = req.params?.name;
-    const args = req.params?.arguments || {};
-    const idxResp = await fetch(INDEX_URL, { cf: { cacheTtl: 3600, cacheEverything: true } });
-    const indexData = await idxResp.json();
-    const q = String(args.query || "").toLowerCase();
-    if (name === "list_nubenetes_blueprints") {
-      const matches = (indexData.blueprints || [])
-        .filter((b) => !q || `${b.t} ${b.badge} ${b.cat} ${b.sum}`.toLowerCase().includes(q))
-        .slice(0, 10);
-      return Response.json({ jsonrpc: "2.0", id, result: { content: [{ type: "text", text: JSON.stringify(matches, null, 2) }] } }, { headers });
-    }
-    if (name === "search_nubenetes_v2") {
-      if (args.slug && /^[a-z0-9-]+$/i.test(args.slug)) {
-        const catResp = await fetch(`${CAT_URL_BASE}${encodeURIComponent(args.slug)}.json`, { cf: { cacheTtl: 3600, cacheEverything: true } });
-        const catData = catResp.ok ? await catResp.json() : { resources: [] };
-        const hits = (catData.resources || []).filter((r) => !q || `${r.title} ${r.summary}`.toLowerCase().includes(q)).slice(0, 12);
-        return Response.json({ jsonrpc: "2.0", id, result: { content: [{ type: "text", text: JSON.stringify(hits, null, 2) }] } }, { headers });
-      }
-      const cats = (indexData.categories || [])
-        .filter((c) => `${c.slug} ${c.title} ${(c.kw || []).join(" ")}`.toLowerCase().includes(q))
-        .slice(0, 8);
-      return Response.json({ jsonrpc: "2.0", id, result: { content: [{ type: "text", text: JSON.stringify(cats, null, 2) }] } }, { headers });
-    }
-  }
-  return Response.json({ jsonrpc: "2.0", id, error: { code: -32601, message: "Method not found" } }, { status: 404, headers });
-}
-
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+
+    // Public read-only Streamable HTTP MCP server & discovery routes (€0.00, open CORS, zero DO calls)
+    if (isMcpPathname(url.pathname)) {
+      return handleMcpHttpRequest(request);
+    }
+
     const cors = corsHeaders(request, env);
 
     if (request.method === "OPTIONS") {
@@ -514,10 +440,6 @@ export default {
       const resp = await ledgerStub.fetch("https://finops/status");
       const data = await resp.json();
       return Response.json(data, { headers: cors });
-    }
-
-    if (url.pathname === "/api/advisor/mcp" && request.method === "POST") {
-      return handleMcp(request, cors);
     }
 
     if (url.pathname !== "/api/advisor/chat" || request.method !== "POST") {

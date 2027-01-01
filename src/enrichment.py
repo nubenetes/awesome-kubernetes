@@ -137,11 +137,15 @@ def compute_momentum_score(entry: Dict, now: Optional[datetime] = None) -> float
         except Exception:
             pass
 
-    # 4. CNCF / LFAI Foundation maturity bonus
+    # 4. CNCF / LFAI Foundation maturity & archived penalty
     cncf_status = str(entry.get("cncf_status") or "").lower()
     cncf_bonus = {"graduated": 6.0, "incubating": 4.0, "sandbox": 2.0, "archived": -20.0}.get(cncf_status, 0.0)
+    archived_penalty = -20.0 if (
+        cncf_status != "archived"
+        and (bool(entry.get("gh_archived")) or "[ARCHIVED]" in (entry.get("tags") or []))
+    ) else 0.0
 
-    total = base_stars + velocity_pts + freshness_pts + cncf_bonus
+    total = base_stars + velocity_pts + freshness_pts + cncf_bonus + archived_penalty
     return round(min(100.0, max(0.0, total)), 1)
 
 
@@ -300,11 +304,19 @@ async def _fetch_repo_activity(
                 age_months = max(1.0, (now - created_dt).days / 30.0)
             except Exception:
                 age_months = 24.0
+            lic_obj = data.get("license")
+            lic_spdx = ""
+            if isinstance(lic_obj, dict):
+                raw_spdx = str(lic_obj.get("spdx_id") or "").strip()
+                if raw_spdx and raw_spdx.upper() not in ("N/A", "NONE", "NOASSERTION", "NULL", "UNKNOWN"):
+                    lic_spdx = raw_spdx
             repo_meta = {
                 "gh_stars": stars,
                 "gh_stars_per_month": round(stars / age_months, 2),
                 "gh_pushed": pushed_raw[:10] if pushed_raw else None,
+                "gh_created": created_raw[:10] if created_raw else None,
                 "gh_archived": bool(data.get("archived", False)),
+                "gh_license": lic_spdx or None,
             }
         elif resp.status_code == 429:
             await asyncio.sleep(5.0)
@@ -372,15 +384,41 @@ async def enrich_github_activity(inventory: Dict, max_repos: int = MAX_REPOS_DEF
                 entry["gh_open_prs_30d"] = open_prs
                 entry["gh_community_health"] = health
                 if repo_meta:
+                    from src.temporal_utils import classify_license
+
                     entry["gh_stars"] = repo_meta["gh_stars"]
                     entry["gh_stars_per_month"] = repo_meta["gh_stars_per_month"]
                     if repo_meta.get("gh_pushed"):
                         entry["gh_pushed"] = repo_meta["gh_pushed"]
-                    if repo_meta.get("gh_archived"):
-                        tags = entry.get("tags")
-                        if isinstance(tags, list) and "[LEGACY]" not in tags:
+                    if repo_meta.get("gh_created"):
+                        entry["gh_created"] = repo_meta["gh_created"]
+
+                    tags = entry.get("tags")
+                    if not isinstance(tags, list):
+                        tags = []
+
+                    is_arch = bool(repo_meta.get("gh_archived"))
+                    entry["gh_archived"] = is_arch
+                    if is_arch:
+                        if "[ARCHIVED]" not in tags:
+                            tags.append("[ARCHIVED]")
+                        if "[LEGACY]" not in tags:
                             tags.append("[LEGACY]")
-                            entry["tags"] = tags
+
+                    new_lic_raw = repo_meta.get("gh_license")
+                    if new_lic_raw:
+                        old_lic, old_kind = classify_license(entry.get("gh_license"))
+                        new_lic, new_kind = classify_license(new_lic_raw)
+                        if old_kind == "permissive" and new_kind == "restrictive":
+                            entry["gh_license_shift"] = f"{old_lic} -> {new_lic}"
+                            if "[RESTRICTIVE-LICENSE]" not in tags:
+                                tags.append("[RESTRICTIVE-LICENSE]")
+                            log_event(
+                                f"  [LICENSE SHIFT] {owner_repo}: {old_lic} -> {new_lic}"
+                            )
+                        entry["gh_license"] = new_lic or new_lic_raw
+
+                    entry["tags"] = tags
                 entry["momentum_score"] = compute_momentum_score(entry, now)
                 entry["gh_activity_checked"] = now.isoformat()
                 enriched += 1
