@@ -619,6 +619,15 @@ While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](ht
   - **(2026)** [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models) 🌟 - Autonomous AI agents automate discovery, generalization, and hyperparameter adaptation of proven ML techniques across Meta's ads ranking fleet, driving 3x productivity and $45M+ in compute savings.
 
 ## AI Governance and Policy
+
+> **Architecture Blueprint (V2 Deep Dive):** Explore **[Microsoft Cloud Adoption Framework (CAF) for AI Agents — Azure Landing Zone Architecture and Enterprise Governance](/ai-agents-mcp/#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance)** and the official **[Microsoft CAF AI Agents Guide](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/architecture-governance)** covering **Agent 365**, **Defender**, **Entra Agent ID**, **Purview**, Platform vs. Workload Landing Zones, selective **Microsoft Foundry / Foundry IQ** attachment, the CAF agent decision tree, and the 5 risk-based governance pillars (`2.1`–`2.5`).
+
+<center markdown="1">
+
+[![Microsoft Cloud Adoption Framework (CAF) for AI Agents — Azure Landing Zone Architecture and Enterprise Governance by Nubenetes](/images/nubenetes_microsoft_caf_ai_agents_landing_zone_governance.svg)](/images/nubenetes_microsoft_caf_ai_agents_landing_zone_governance.svg)
+
+</center>
+
   - **(2026)** [OpenAI Frontier Governance Framework](https://openai.com/index/openai-frontier-governance-framework) 🌟 - OpenAI's formal Frontier Governance Framework outlining processes for systemic risk assessment, model reporting, incident response, and regulatory alignment.
   - **(2026)** [Election information and safeguards in 2026](https://openai.com/index/election-safeguards-2026) 🌟 - Ahead of global elections, we're helping people access information, supporting cyber defenders, and increasing AI transparency.
   - **(2026)** [Introducing OpenAI for Singapore](https://openai.com/index/introducing-openai-for-singapore) 🌟 - Today at the ATx Summit in Singapore, we're launching OpenAI for Singapore, a partnership with the Ministry of Digital Development and Information (MDDI) to support Singapore's National AI strategy.

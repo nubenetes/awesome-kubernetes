@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft Cloud Adoption Framework (CAF) for AI Agents on Azure Landing Zones</title>
+  <desc id="desc">Nubenetes architecture blueprint illustrating Microsoft Cloud Adoption Framework (CAF) conceptual architecture for AI agents: unified control row with Microsoft Agent 365, Defender, Entra, and Purview above an Azure Landing Zone with Platform Landing Zone, Workload Landing Zones, optional Microsoft Foundry and Foundry IQ, decision tree summary, and 5 risk-based governance pillars.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0C1527"/>
+      <stop offset="100%" stop-color="#080D18"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#101D35"/>
+      <stop offset="55%" stop-color="#132240"/>
+      <stop offset="100%" stop-color="#101B31"/>
+    </linearGradient>
+    <linearGradient id="alzGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E2038" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0A1526" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="foundryGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1D163A"/>
+      <stop offset="50%" stop-color="#241A47"/>
+      <stop offset="100%" stop-color="#191333"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#18253F" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#A78BFA"/>
+    </marker>
+    <style>
+      text { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#grid)"/>
+
+  <!-- BAND 1: Header Banner (y=24..116) -->
+  <rect x="32" y="24" width="1536" height="92" rx="14" fill="url(#headerGrad)" stroke="#1F3558" stroke-width="1.4"/>
+  <rect x="52" y="39" width="466" height="22" rx="11" fill="#0B2D48" stroke="#38BDF8" stroke-width="1"/>
+  <text x="68" y="54" fill="#7DD3FC" font-size="11.2" font-weight="700" letter-spacing="0.9">NUBENETES ARCHITECTURE BLUEPRINT · TRACK 1 · MICROSOFT CAF FOR AI AGENTS</text>
+  <text x="52" y="83" fill="#F8FAFC" font-size="25.5" font-weight="800" letter-spacing="-0.3">Microsoft Cloud Adoption Framework (CAF) for AI Agents</text>
+  <text x="52" y="104" fill="#94A3B8" font-size="13.5" font-weight="500">Extend Existing Azure Landing Zones With Unified Identity, Security, Data Governance &amp; Optional Microsoft Foundry / Foundry IQ</text>
+
+  <rect x="1264" y="42" width="282" height="56" rx="10" fill="#131936" stroke="#A78BFA" stroke-width="1.2"/>
+  <path d="M 1291 58 L 1303 62 L 1303 72 C 1303 79 1297 83 1291 86 C 1285 83 1279 79 1279 72 L 1279 62 Z" fill="#231D42" stroke="#A78BFA" stroke-width="1.5"/>
+  <circle cx="1291" cy="70" r="3.5" fill="#C4B5FD"/>
+  <text x="1316" y="65" fill="#DDD6FE" font-size="10.8" font-weight="700" letter-spacing="0.7">CAF DESIGN PRINCIPLE</text>
+  <text x="1316" y="85" fill="#F5F3FF" font-size="17" font-weight="800">EXTEND, DON'T REINVENT</text>
+
+  <!-- BAND 2: Unified Identity, Security & Governance Control Row (y=134..242) -->
+  <rect x="32" y="134" width="1536" height="108" rx="13" fill="#0D1629" stroke="#25385A" stroke-width="1.2"/>
+  <text x="800" y="154" text-anchor="middle" fill="#7DD3FC" font-size="10.8" font-weight="700" letter-spacing="1">UNIFIED IDENTITY, SECURITY, DATA &amp; AGENT GOVERNANCE CONTROL PLANE</text>
+
+  <!-- Control Card 1: Microsoft Agent 365 -->
+  <rect x="52" y="164" width="360" height="66" rx="10" fill="#111D34" stroke="#38BDF8" stroke-width="1.2"/>
+  <circle cx="84" cy="197" r="18" fill="#0C2A47" stroke="#38BDF8" stroke-width="1.3"/>
+  <path d="M 75 201 C 78 189 90 189 93 201" fill="none" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="84" cy="191" r="3.2" fill="#38BDF8"/>
+  <text x="114" y="186" fill="#F8FAFC" font-size="14.2" font-weight="800">Microsoft Agent 365</text>
+  <text x="275" y="186" fill="#7DD3FC" font-size="11" font-weight="700">Control agents</text>
+  <text x="114" y="205" fill="#94A3B8" font-size="10.8">Agent Registry, cross-platform discovery,</text>
+  <text x="114" y="219" fill="#94A3B8" font-size="10.8">accountable owner &amp; lifecycle control</text>
+
+  <!-- Control Card 2: Microsoft Defender -->
+  <rect x="430" y="164" width="360" height="66" rx="10" fill="#111D34" stroke="#60A5FA" stroke-width="1.2"/>
+  <circle cx="462" cy="197" r="18" fill="#132544" stroke="#60A5FA" stroke-width="1.3"/>
+  <path d="M 462 185 L 472 189 L 472 197 C 472 203 467 207 462 209 C 457 207 452 203 452 197 L 452 189 Z" fill="#1E3A5F" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="492" y="186" fill="#F8FAFC" font-size="14.2" font-weight="800">Microsoft Defender</text>
+  <text x="647" y="186" fill="#93C5FD" font-size="11" font-weight="700">Unified security</text>
+  <text x="492" y="205" fill="#94A3B8" font-size="10.8">AI threat protection, prompt injection</text>
+  <text x="492" y="219" fill="#94A3B8" font-size="10.8">detection &amp; unified incident response</text>
+
+  <!-- Control Card 3: Microsoft Entra -->
+  <rect x="808" y="164" width="360" height="66" rx="10" fill="#111D34" stroke="#2DD4BF" stroke-width="1.2"/>
+  <circle cx="840" cy="197" r="18" fill="#0D3431" stroke="#2DD4BF" stroke-width="1.3"/>
+  <polygon points="840,185 852,197 840,209 828,197" fill="#115E59" stroke="#5EEAD4" stroke-width="1.5"/>
+  <text x="870" y="186" fill="#F8FAFC" font-size="14.2" font-weight="800">Microsoft Entra</text>
+  <text x="1002" y="186" fill="#5EEAD4" font-size="11" font-weight="700">Unified identity</text>
+  <text x="870" y="205" fill="#94A3B8" font-size="10.8">Entra Agent ID, delegated vs. autonomous</text>
+  <text x="870" y="219" fill="#94A3B8" font-size="10.8">access &amp; least-privilege RBAC reviews</text>
+
+  <!-- Control Card 4: Microsoft Purview -->
+  <rect x="1186" y="164" width="362" height="66" rx="10" fill="#111D34" stroke="#A78BFA" stroke-width="1.2"/>
+  <circle cx="1218" cy="197" r="18" fill="#231D42" stroke="#A78BFA" stroke-width="1.3"/>
+  <polygon points="1218,186 1229,205 1207,205" fill="none" stroke="#C4B5FD" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="1218" cy="199" r="2.2" fill="#C4B5FD"/>
+  <text x="1248" y="186" fill="#F8FAFC" font-size="14.2" font-weight="800">Microsoft Purview</text>
+  <text x="1394" y="186" fill="#C4B5FD" font-size="10.4" font-weight="700">Data governance</text>
+  <text x="1248" y="205" fill="#94A3B8" font-size="10.8">Data classification, sensitivity labels,</text>
+  <text x="1248" y="219" fill="#94A3B8" font-size="10.8">external-sharing guardrails &amp; compliance</text>
+
+  <!-- Downward Governance Connector Ticks -->
+  <line x1="232" y1="242" x2="232" y2="262" stroke="#38BDF8" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="610" y1="242" x2="610" y2="262" stroke="#60A5FA" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="988" y1="242" x2="988" y2="262" stroke="#2DD4BF" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="1367" y1="242" x2="1367" y2="262" stroke="#A78BFA" stroke-width="1.4" stroke-dasharray="4 3"/>
+
+  <!-- BAND 3: Main Boundary Box — Azure Public Cloud / Azure Landing Zone (y=262..844) -->
+  <rect x="32" y="262" width="1536" height="582" rx="16" fill="url(#alzGrad)" stroke="#38BDF8" stroke-width="1.6"/>
+  <!-- Cloud Header -->
+  <polygon points="62,296 72,277 77,288 69,296" fill="#38BDF8"/>
+  <polygon points="73,277 86,296 77,296 73,286" fill="#0EA5E9"/>
+  <text x="96" y="292" fill="#7DD3FC" font-size="12.5" font-weight="700">Azure public cloud</text>
+  <text x="800" y="293" text-anchor="middle" fill="#F8FAFC" font-size="18.5" font-weight="800" letter-spacing="0.2">Azure Landing Zone — Conceptual Architecture</text>
+  <rect x="1310" y="274" width="234" height="24" rx="12" fill="#0B2D48" stroke="#38BDF8" stroke-width="1"/>
+  <text x="1427" y="290" text-anchor="middle" fill="#BAE6FD" font-size="10.2" font-weight="700">NO SEPARATE AI MG NEEDED</text>
+
+  <!-- Layer A: Platform Landing Zone (y=310..410) -->
+  <rect x="128" y="310" width="1344" height="98" rx="12" fill="#0E172A" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="800" y="336" text-anchor="middle" fill="#7DD3FC" font-size="16" font-weight="800">Platform Landing Zone</text>
+  <text x="800" y="356" text-anchor="middle" fill="#CBD5E1" font-size="12.2">Governance and centralized resources for workload landing zones — extend existing hierarchy with AI-specific policies.</text>
+  <!-- Inline Platform Chips -->
+  <rect x="210" y="369" width="278" height="26" rx="6" fill="#111F38" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="349" y="386" text-anchor="middle" fill="#E2E8F0" font-size="11" font-weight="600">Existing Management Group Hierarchy</text>
+  <rect x="502" y="369" width="268" height="26" rx="6" fill="#111F38" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="636" y="386" text-anchor="middle" fill="#E2E8F0" font-size="11" font-weight="600">Azure Policy (Foundry &amp; AI Infra)</text>
+  <rect x="784" y="369" width="278" height="26" rx="6" fill="#111F38" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="923" y="386" text-anchor="middle" fill="#E2E8F0" font-size="11" font-weight="600">Hub Networking &amp; Private DNS</text>
+  <rect x="1076" y="369" width="286" height="26" rx="6" fill="#111F38" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="1219" y="386" text-anchor="middle" fill="#E2E8F0" font-size="11" font-weight="600">Central Azure Monitor &amp; Logging</text>
+
+  <!-- Dashed Downward Arrow Platform -> Workload LZs -->
+  <line x1="800" y1="408" x2="800" y2="434" stroke="#38BDF8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowCyan)"/>
+
+  <!-- Layer B: Workload Landing Zones Container (y=438..624) -->
+  <rect x="74" y="438" width="1452" height="186" rx="13" fill="#0B1324" stroke="#2D4A73" stroke-width="1.4"/>
+  <text x="800" y="464" text-anchor="middle" fill="#93C5FD" font-size="15.5" font-weight="800">Workload Landing Zones</text>
+
+  <!-- WLZ 1: Standard Workload -->
+  <rect x="102" y="480" width="444" height="126" rx="10" fill="#101A2F" stroke="#475569" stroke-width="1.3"/>
+  <rect x="120" y="494" width="128" height="20" rx="10" fill="#1E293B"/>
+  <text x="184" y="508" text-anchor="middle" fill="#CBD5E1" font-size="9.8" font-weight="700">SUBSCRIPTION A</text>
+  <text x="120" y="534" fill="#F8FAFC" font-size="15" font-weight="800">Workload Landing Zone</text>
+  <text x="120" y="553" fill="#94A3B8" font-size="11.5">Standard Azure workload (non-AI / deterministic)</text>
+  <text x="120" y="576" fill="#CBD5E1" font-size="11">• Uses existing workload governance standards</text>
+  <text x="120" y="593" fill="#94A3B8" font-size="11">• Optional Foundry omitted when AI is not required</text>
+
+  <!-- WLZ 2: AI-Enabled Workload -->
+  <rect x="578" y="480" width="444" height="126" rx="10" fill="#121E38" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="596" y="494" width="150" height="20" rx="10" fill="#0B2D48" stroke="#38BDF8" stroke-width="0.9"/>
+  <text x="671" y="508" text-anchor="middle" fill="#7DD3FC" font-size="9.8" font-weight="700">SUBSCRIPTION B · AI</text>
+  <text x="596" y="534" fill="#F8FAFC" font-size="15" font-weight="800">Workload Landing Zone</text>
+  <text x="596" y="553" fill="#7DD3FC" font-size="11.5">AI-enabled Azure workload (agents + apps)</text>
+  <text x="596" y="576" fill="#CBD5E1" font-size="11">• Agent resources reside in workload subscriptions</text>
+  <text x="596" y="593" fill="#CBD5E1" font-size="11">• Connects privately to Microsoft Foundry &amp; IQ</text>
+
+  <!-- WLZ 3: Shared AI Infra Workload -->
+  <rect x="1054" y="480" width="444" height="126" rx="10" fill="#141A33" stroke="#A78BFA" stroke-width="1.4"/>
+  <rect x="1072" y="494" width="176" height="20" rx="10" fill="#231D42" stroke="#A78BFA" stroke-width="0.9"/>
+  <text x="1160" y="508" text-anchor="middle" fill="#DDD6FE" font-size="9.8" font-weight="700">SUBSCRIPTION C · SHARED</text>
+  <text x="1072" y="534" fill="#F8FAFC" font-size="15" font-weight="800">Workload Landing Zone</text>
+  <text x="1072" y="553" fill="#C4B5FD" font-size="11.5">Shared agent infra serving multiple workloads</text>
+  <text x="1072" y="576" fill="#CBD5E1" font-size="11">• Dedicated team + explicit consumer access policies</text>
+  <text x="1072" y="593" fill="#C4B5FD" font-size="11">• Stays a workload LZ — NOT platform LZ</text>
+
+  <!-- Dashed Branching Connector Bus (WLZ 1/2/3 <-> Microsoft Foundry) -->
+  <line x1="324" y1="606" x2="324" y2="646" stroke="#A78BFA" stroke-width="1.7" stroke-dasharray="5 4" marker-start="url(#arrowPurple)"/>
+  <line x1="800" y1="606" x2="800" y2="664" stroke="#A78BFA" stroke-width="1.9" stroke-dasharray="5 4" marker-start="url(#arrowPurple)" marker-end="url(#arrowPurple)"/>
+  <line x1="1276" y1="606" x2="1276" y2="646" stroke="#A78BFA" stroke-width="1.7" stroke-dasharray="5 4" marker-start="url(#arrowPurple)"/>
+  <line x1="324" y1="646" x2="1276" y2="646" stroke="#A78BFA" stroke-width="1.7" stroke-dasharray="5 4"/>
+
+  <!-- Layer C: Microsoft Foundry + Foundry IQ (Left/Center) + Decision Tree Callout (Right) (y=668..820) -->
+  <rect x="74" y="668" width="698" height="152" rx="13" fill="url(#foundryGrad)" stroke="#A78BFA" stroke-width="1.8"/>
+  <!-- Foundry Icon -->
+  <path d="M 104 748 L 121 698 L 146 698 L 130 748 Z" fill="#6366F1"/>
+  <path d="M 128 748 L 145 712 L 160 712 L 144 748 Z" fill="#A78BFA"/>
+  <text x="180" y="722" fill="#F8FAFC" font-size="22" font-weight="800">Microsoft Foundry</text>
+  <rect x="404" y="700" width="136" height="30" rx="15" fill="#6D28D9" stroke="#C4B5FD" stroke-width="1.2"/>
+  <text x="472" y="720" text-anchor="middle" fill="#F5F3FF" font-size="13.5" font-weight="800">Foundry IQ</text>
+  <text x="556" y="719" fill="#DDD6FE" font-size="11.5" font-style="italic">Add only where AI is needed</text>
+
+  <!-- Foundry capability chips -->
+  <rect x="104" y="762" width="154" height="38" rx="8" fill="#12102B" stroke="#7C3AED" stroke-width="1"/>
+  <text x="181" y="785" text-anchor="middle" fill="#EDE9FE" font-size="11.2" font-weight="700">Agent Service</text>
+  <rect x="268" y="762" width="154" height="38" rx="8" fill="#12102B" stroke="#7C3AED" stroke-width="1"/>
+  <text x="345" y="785" text-anchor="middle" fill="#EDE9FE" font-size="11.2" font-weight="700">Control Plane</text>
+  <rect x="432" y="762" width="154" height="38" rx="8" fill="#12102B" stroke="#7C3AED" stroke-width="1"/>
+  <text x="509" y="785" text-anchor="middle" fill="#EDE9FE" font-size="11.2" font-weight="700">Models &amp; Evals</text>
+  <rect x="596" y="762" width="156" height="38" rx="8" fill="#12102B" stroke="#7C3AED" stroke-width="1"/>
+  <text x="674" y="785" text-anchor="middle" fill="#EDE9FE" font-size="11.2" font-weight="700">Permissioned RAG</text>
+
+  <!-- Right Panel: CAF AI Agent Decision Tree Summary -->
+  <rect x="794" y="668" width="732" height="152" rx="13" fill="#0E172A" stroke="#2DD4BF" stroke-width="1.3"/>
+  <text x="816" y="694" fill="#5EEAD4" font-size="12" font-weight="800" letter-spacing="0.7">CAF AI AGENT DECISION TREE (WHEN &amp; HOW TO BUILD)</text>
+
+  <!-- Step 1 -> Step 2 -> Step 3 chips -->
+  <rect x="816" y="708" width="166" height="54" rx="8" fill="#111F38" stroke="#475569" stroke-width="1"/>
+  <text x="899" y="727" text-anchor="middle" fill="#94A3B8" font-size="9.5" font-weight="700">1. NO REASONING?</text>
+  <text x="899" y="744" text-anchor="middle" fill="#F8FAFC" font-size="11.2" font-weight="700">Code / Classic ML</text>
+  <text x="899" y="756" text-anchor="middle" fill="#94A3B8" font-size="9.2">GitHub · Fabric · Azure ML</text>
+
+  <text x="994" y="739" text-anchor="middle" fill="#2DD4BF" font-size="15" font-weight="800">→</text>
+
+  <rect x="1006" y="708" width="174" height="54" rx="8" fill="#111F38" stroke="#38BDF8" stroke-width="1"/>
+  <text x="1093" y="727" text-anchor="middle" fill="#7DD3FC" font-size="9.5" font-weight="700">2. SAAS FITS?</text>
+  <text x="1093" y="744" text-anchor="middle" fill="#F8FAFC" font-size="11.2" font-weight="700">SaaS Copilot Agents</text>
+  <text x="1093" y="756" text-anchor="middle" fill="#94A3B8" font-size="9.2">M365 · GitHub · Fabric · Sec</text>
+
+  <text x="1192" y="739" text-anchor="middle" fill="#2DD4BF" font-size="15" font-weight="800">→</text>
+
+  <rect x="1204" y="708" width="302" height="54" rx="8" fill="#10242A" stroke="#2DD4BF" stroke-width="1.1"/>
+  <text x="1355" y="727" text-anchor="middle" fill="#5EEAD4" font-size="9.5" font-weight="700">3. CUSTOM BUILD TIER</text>
+  <text x="1355" y="744" text-anchor="middle" fill="#F8FAFC" font-size="11.1" font-weight="700">Copilot Studio · Foundry PaaS · GPUs/AKS</text>
+  <text x="1355" y="756" text-anchor="middle" fill="#94A3B8" font-size="9.2">No/Low-Code  |  Pro-Code PaaS  |  Custom IaaS</text>
+
+  <rect x="816" y="772" width="690" height="34" rx="7" fill="#141C30" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="1161" y="793" text-anchor="middle" fill="#CBD5E1" font-size="11"><tspan fill="#FDE68A" font-weight="700">Single vs. Multi-Agent Rule:</tspan> Start <tspan font-weight="700" fill="#F8FAFC">Single-Agent</tspan> — switch to <tspan font-weight="700" fill="#C4B5FD">Multi-Agent</tspan> when crossing security boundaries, teams, or domains.</text>
+
+  <!-- BAND 4: CAF Section 2 — 5 Risk-Based Governance Pillars (y=864..1094) -->
+  <rect x="32" y="864" width="1536" height="230" rx="14" fill="#0D1629" stroke="#25385A" stroke-width="1.3"/>
+  <rect x="52" y="879" width="548" height="22" rx="11" fill="#241D0D" stroke="#FBBF24" stroke-width="1"/>
+  <text x="68" y="894" fill="#FDE68A" font-size="10.8" font-weight="700" letter-spacing="0.8">CAF SECTION 2 — RISK-BASED GOVERNANCE (AUTONOMY LEVEL × BLAST RADIUS)</text>
+  <text x="1548" y="894" text-anchor="end" fill="#94A3B8" font-size="10.6" font-weight="600">learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/architecture-governance</text>
+
+  <!-- Pillar 2.1 -->
+  <rect x="52" y="914" width="286" height="162" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.1"/>
+  <rect x="52" y="914" width="286" height="4" rx="2" fill="#38BDF8"/>
+  <text x="70" y="942" fill="#7DD3FC" font-size="12" font-weight="800">2.1 · RESPONSIBLE AI</text>
+  <text x="70" y="965" fill="#E2E8F0" font-size="11.3">Extend existing RAI policies to</text>
+  <text x="70" y="982" fill="#E2E8F0" font-size="11.3">autonomous actions &amp; real-world</text>
+  <text x="70" y="999" fill="#E2E8F0" font-size="11.3">consequences.</text>
+  <rect x="70" y="1016" width="250" height="44" rx="6" fill="#0B2238"/>
+  <text x="82" y="1035" fill="#BAE6FD" font-size="10.3" font-weight="700">Guardrail:</text>
+  <text x="82" y="1050" fill="#CBD5E1" font-size="10">Human approval (HITL) on high risk.</text>
+
+  <!-- Pillar 2.2 -->
+  <rect x="354" y="914" width="286" height="162" rx="10" fill="#111C33" stroke="#60A5FA" stroke-width="1.1"/>
+  <rect x="354" y="914" width="286" height="4" rx="2" fill="#60A5FA"/>
+  <text x="372" y="942" fill="#93C5FD" font-size="12" font-weight="800">2.2 · SOVEREIGNTY</text>
+  <text x="372" y="965" fill="#E2E8F0" font-size="11.3">Enforce regulatory &amp; geographic</text>
+  <text x="372" y="982" fill="#E2E8F0" font-size="11.3">boundaries across data, models,</text>
+  <text x="372" y="999" fill="#E2E8F0" font-size="11.3">and connected tool services.</text>
+  <rect x="372" y="1016" width="250" height="44" rx="6" fill="#0D223D"/>
+  <text x="384" y="1035" fill="#BFDBFE" font-size="10.3" font-weight="700">Guardrail:</text>
+  <text x="384" y="1050" fill="#CBD5E1" font-size="10">Restrict/replace non-compliant hosts.</text>
+
+  <!-- Pillar 2.3 -->
+  <rect x="656" y="914" width="288" height="162" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.1"/>
+  <rect x="656" y="914" width="288" height="4" rx="2" fill="#A78BFA"/>
+  <text x="674" y="942" fill="#C4B5FD" font-size="12" font-weight="800">2.3 · CENTRAL CONTROL</text>
+  <text x="674" y="965" fill="#E2E8F0" font-size="11.3">Central inventory across platforms</text>
+  <text x="674" y="982" fill="#E2E8F0" font-size="11.3">with owner &amp; risk tier — visibility</text>
+  <text x="674" y="999" fill="#E2E8F0" font-size="11.3">without central bottlenecks.</text>
+  <rect x="674" y="1016" width="252" height="44" rx="6" fill="#1D173A"/>
+  <text x="686" y="1035" fill="#DDD6FE" font-size="10.3" font-weight="700">Service:</text>
+  <text x="686" y="1050" fill="#CBD5E1" font-size="10">Agent 365 Agent Registry lifecycle.</text>
+
+  <!-- Pillar 2.4 -->
+  <rect x="960" y="914" width="286" height="162" rx="10" fill="#111C33" stroke="#2DD4BF" stroke-width="1.1"/>
+  <rect x="960" y="914" width="286" height="4" rx="2" fill="#2DD4BF"/>
+  <text x="978" y="942" fill="#5EEAD4" font-size="12" font-weight="800">2.4 · DATA GOVERNANCE</text>
+  <text x="978" y="965" fill="#E2E8F0" font-size="11.3">Define allowed data classes and</text>
+  <text x="978" y="982" fill="#E2E8F0" font-size="11.3">external-service egress; enforce</text>
+  <text x="978" y="999" fill="#E2E8F0" font-size="11.3">via source-system permissions.</text>
+  <rect x="978" y="1016" width="250" height="44" rx="6" fill="#0B2E2B"/>
+  <text x="990" y="1035" fill="#99F6E4" font-size="10.3" font-weight="700">Service:</text>
+  <text x="990" y="1050" fill="#CBD5E1" font-size="10">Microsoft Purview + Foundry IQ ACLs.</text>
+
+  <!-- Pillar 2.5 -->
+  <rect x="1262" y="914" width="286" height="162" rx="10" fill="#111C33" stroke="#FBBF24" stroke-width="1.1"/>
+  <rect x="1262" y="914" width="286" height="4" rx="2" fill="#FBBF24"/>
+  <text x="1280" y="942" fill="#FDE68A" font-size="12" font-weight="800">2.5 · SECURITY GOV.</text>
+  <text x="1280" y="965" fill="#E2E8F0" font-size="11.3">Least-privilege task identities &amp;</text>
+  <text x="1280" y="982" fill="#E2E8F0" font-size="11.3">threat detection for prompt</text>
+  <text x="1280" y="999" fill="#E2E8F0" font-size="11.3">injection &amp; autonomous actions.</text>
+  <rect x="1280" y="1016" width="250" height="44" rx="6" fill="#2A200D"/>
+  <text x="1292" y="1035" fill="#FDE68A" font-size="10.3" font-weight="700">Services:</text>
+  <text x="1292" y="1050" fill="#CBD5E1" font-size="10">Entra Agent ID + Defender for Cloud.</text>
+</svg>
