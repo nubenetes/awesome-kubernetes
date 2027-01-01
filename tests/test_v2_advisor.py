@@ -66,6 +66,8 @@ class TestV2Advisor(unittest.TestCase):
         self.assertNotIn("Cap Reached", adv_txt)
         self.assertNotIn("Hard FinOps safeguard:", adv_txt)
         self.assertNotIn("/mo Guard", adv_txt)
+        self.assertNotIn("Optional Edge Worker Endpoint Override", adv_txt)
+        self.assertNotIn('safeStorageGet("nb_advisor_endpoint")', adv_txt)
 
         # #nb-guide-advisor-btn lives inside #nb-pop-guide
         guide_m = re.search(r'<div class="nb-quicknav__menu" id="nb-pop-guide" popover>(.*?)</div>', main_txt, re.DOTALL)
