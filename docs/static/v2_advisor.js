@@ -59,8 +59,8 @@
             refs: "Verified Nubenetes V2 References",
             why: "Why it stands out",
             noMatch: "No references matched all active guardrail filters. Try relaxing CNCF Only or Permissive FOSS.",
-            capFallback: "FinOps monthly safeguard active — showing verified instant architectural synthesis (€0.00).",
-            offlineFallback: "Edge AI unavailable — showing verified instant architectural synthesis (€0.00).",
+            capFallback: "High demand right now — showing verified instant architectural synthesis.",
+            offlineFallback: "Edge AI unavailable — showing verified instant architectural synthesis.",
             exploreMore: "Explore full V2 hub:",
             archiveNote: "Need niche/historical tools?",
             v1Label: "Open V1 Exhaustive Archive",
@@ -79,8 +79,8 @@
             refs: "Referencias verificadas de Nubenetes V2",
             why: "Por qué destaca",
             noMatch: "Ninguna referencia cumple todos los filtros activos. Prueba a desactivar 'CNCF Only' o 'Permissive FOSS'.",
-            capFallback: "Salvaguarda FinOps mensual activa — mostrando síntesis arquitectónica instantánea verificada (€0.00).",
-            offlineFallback: "Edge AI no disponible — mostrando síntesis arquitectónica instantánea verificada (€0.00).",
+            capFallback: "Alta demanda en este momento — mostrando síntesis arquitectónica instantánea verificada.",
+            offlineFallback: "Edge AI no disponible — mostrando síntesis arquitectónica instantánea verificada.",
             exploreMore: "Explorar hub V2 completo:",
             archiveNote: "¿Buscas herramientas de nicho o históricas?",
             v1Label: "Abrir archivo exhaustivo V1",
@@ -99,8 +99,8 @@
             refs: "Références Nubenetes V2 vérifiées",
             why: "Pourquoi ce choix",
             noMatch: "Aucune référence ne correspond aux filtres actifs. Essayez de relâcher 'CNCF Only' ou 'Permissive FOSS'.",
-            capFallback: "Garde-fou FinOps mensuel actif — synthèse locale vérifiée (€0.00).",
-            offlineFallback: "Edge AI indisponible — synthèse locale vérifiée (€0.00).",
+            capFallback: "Forte affluence — affichage de la synthèse architecturale locale vérifiée.",
+            offlineFallback: "Edge AI indisponible — affichage de la synthèse locale vérifiée.",
             exploreMore: "Explorer la catégorie V2 :",
             archiveNote: "Besoin d'outils historiques ou de niche ?",
             v1Label: "Ouvrir l'archive V1",
@@ -119,8 +119,8 @@
             refs: "Verifizierte Nubenetes V2 Referenzen",
             why: "Warum diese Option",
             noMatch: "Keine Referenzen entsprechen allen aktiven Filtern. Deaktiviere ggf. 'CNCF Only' oder 'Permissive FOSS'.",
-            capFallback: "Monatliches FinOps-Limit aktiv — verifizierte lokale Synthese (€0.00).",
-            offlineFallback: "Edge AI nicht erreichbar — verifizierte lokale Synthese (€0.00).",
+            capFallback: "Hohe Auslastung — verifizierte lokale Architektur-Synthese wird angezeigt.",
+            offlineFallback: "Edge AI nicht erreichbar — verifizierte lokale Synthese wird angezeigt.",
             exploreMore: "Vollständigen V2-Hub öffnen:",
             archiveNote: "Nischen- oder historische Tools gesucht?",
             v1Label: "V1-Archiv öffnen",
@@ -139,8 +139,8 @@
             refs: "Referências verificadas Nubenetes V2",
             why: "Por que se destaca",
             noMatch: "Nenhuma referência corresponde aos filtros ativos. Experimente relaxar 'CNCF Only' ou 'Permissive FOSS'.",
-            capFallback: "Limite FinOps mensal ativo — síntese instantânea verificada (€0.00).",
-            offlineFallback: "Edge AI indisponível — síntese instantânea verificada (€0.00).",
+            capFallback: "Alta demanda no momento — exibindo síntese arquitetural instantânea verificada.",
+            offlineFallback: "Edge AI indisponível — exibindo síntese instantânea verificada.",
             exploreMore: "Explorar categoria V2:",
             archiveNote: "Precisa de ferramentas históricas ou de nicho?",
             v1Label: "Abrir arquivo V1",
@@ -912,9 +912,8 @@
     function setStatusPill(mode) {
         var pill = state.els.statusPill;
         if (!pill) return;
-        var cap = getMaxMonthlyEur();
         if (mode === "edge") {
-            pill.textContent = "🛡️ Edge AI · ≤ €" + cap + "/mo Guard";
+            pill.textContent = "✨ Grounded Edge AI";
             pill.className = "nb-advisor-status-pill is-edge";
         } else if (mode === "byok") {
             pill.textContent = "🔑 BYOK Gemini";
@@ -923,10 +922,10 @@
             pill.textContent = "🧠 On-Device AI";
             pill.className = "nb-advisor-status-pill is-ondevice";
         } else if (mode === "capped") {
-            pill.textContent = "🛡️ Cap Reached · Local €0";
+            pill.textContent = "⚡ Instant Local Synthesis";
             pill.className = "nb-advisor-status-pill is-capped";
         } else {
-            pill.textContent = "⚡ Instant Advisor · €0";
+            pill.textContent = "⚡ Instant Advisor";
             pill.className = "nb-advisor-status-pill";
         }
     }
@@ -1610,7 +1609,7 @@
         settingsBtn.type = "button";
         settingsBtn.id = "nb-advisor-settings-btn";
         settingsBtn.className = "nb-advisor-icon-btn";
-        settingsBtn.setAttribute("aria-label", "Advisor settings and FinOps options");
+        settingsBtn.setAttribute("aria-label", "Advisor settings");
         settingsBtn.setAttribute("aria-expanded", "false");
         settingsBtn.textContent = "⚙️";
         actions.appendChild(settingsBtn);
@@ -1761,7 +1760,7 @@
         // Footer FinOps note
         var footer = document.createElement("footer");
         footer.className = "nb-advisor-footer";
-        footer.textContent = "Hard FinOps safeguard: ≤ €" + getMaxMonthlyEur() + "/month · Zero ads · Grounded exclusively in Nubenetes V2 verified links.";
+        footer.textContent = "Zero hallucinations · Zero ads · Grounded exclusively in Nubenetes V2 verified links, CNCF statuses & SVG blueprints.";
         dialog.appendChild(footer);
 
         // Events

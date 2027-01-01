@@ -60,6 +60,13 @@ class TestV2Advisor(unittest.TestCase):
         v2_yml = (ROOT / "v2-mkdocs.yml").read_text(encoding="utf-8")
         self.assertIn('max_monthly_eur: "3.00"', v2_yml)
 
+        # Discreet public UI labels (avoid inviting rate-limit probing in drawer chrome)
+        adv_txt = ADVISOR_JS.read_text(encoding="utf-8")
+        self.assertIn("✨ Grounded Edge AI", adv_txt)
+        self.assertNotIn("Cap Reached", adv_txt)
+        self.assertNotIn("Hard FinOps safeguard:", adv_txt)
+        self.assertNotIn("/mo Guard", adv_txt)
+
         # #nb-guide-advisor-btn lives inside #nb-pop-guide
         guide_m = re.search(r'<div class="nb-quicknav__menu" id="nb-pop-guide" popover>(.*?)</div>', main_txt, re.DOTALL)
         self.assertIsNotNone(guide_m)
