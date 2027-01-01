@@ -43,4 +43,4 @@
 
 ## Other Scaffolding Tools
 
-- [Atomist](https://go.atomist.com) New automation platform, delivering pre-built automations called Skills. 
+- [Atomist](https://www.docker.com/blog) New automation platform, delivering pre-built automations called Skills. 
