@@ -785,13 +785,3 @@ jenkinsci CloudBees' advice is to use build tool features when possible (Maven/G
 
 </center>
 </details>
-
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-168051035-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-168051035-1');
-</script>
