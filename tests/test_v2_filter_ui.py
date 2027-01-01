@@ -2539,6 +2539,136 @@ console.log(JSON.stringify({ k8s: runV1("/v1/kubernetes/"), chef: runV1("/v1/che
         self.assertEqual(out["home"]["navHref"], "https://nubenetes.com/")
         self.assertIsNone(out["home"]["bridgeHref"])
 
+    def test_wave5_left_sidebar_bp_toc_twin_persistence_and_quicknav_active(self):
+        nav_and_qn_html = """
+        <nav class="nb-quicknav">
+          <span class="nb-quicknav__group">
+            <button class="nb-quicknav__btn" popovertarget="nb-pop-guide" type="button">Portal Guide</button>
+            <div class="nb-quicknav__menu" id="nb-pop-guide">
+              <a href="/blueprints/">Blueprints</a>
+              <a href="/about/">About</a>
+            </div>
+          </span>
+          <span class="nb-quicknav__group">
+            <button class="nb-quicknav__btn" popovertarget="nb-pop-blueprints" type="button">Blueprints</button>
+            <div class="nb-quicknav__menu" id="nb-pop-blueprints">
+              <a href="/blueprints/">All Blueprints</a>
+            </div>
+          </span>
+          <span class="nb-quicknav__group">
+            <button class="nb-quicknav__btn" popovertarget="nb-pop-k8s" type="button">Kubernetes</button>
+            <div class="nb-quicknav__menu" id="nb-pop-k8s">
+              <a href="/kubernetes/">Overview</a>
+              <span class="nb-quicknav__subwrap">
+                <button class="nb-quicknav__subtrigger" popovertarget="nb-pop-ocp" type="button">OpenShift</button>
+                <div class="nb-quicknav__menu" id="nb-pop-ocp">
+                  <a href="/ocp5/">OpenShift 5</a>
+                </div>
+              </span>
+            </div>
+          </span>
+        </nav>
+        <div class="md-sidebar md-sidebar--primary">
+          <nav class="md-nav md-nav--primary">
+            <ul class="md-nav__list">
+              <li class="md-nav__item"><a class="md-nav__link" href="https://nubenetes.com/v1/">Back to V1</a></li>
+              <li class="md-nav__item"><a class="md-nav__link" href="/blueprints/">Blueprints</a></li>
+              <li class="md-nav__item md-nav__item--nested">
+                <input class="md-nav__toggle md-toggle" type="checkbox" id="__nav_pg" />
+                <label class="md-nav__link" for="__nav_pg">Portal Guide</label>
+                <nav class="md-nav" aria-expanded="false">
+                  <ul class="md-nav__list">
+                    <li class="md-nav__item"><a class="md-nav__link" href="/topic-map/">Topic Map</a></li>
+                  </ul>
+                </nav>
+              </li>
+              <li class="md-nav__item md-nav__item--nested">
+                <input class="md-nav__toggle md-toggle" type="checkbox" id="__nav_ai" />
+                <label class="md-nav__link" for="__nav_ai">AI</label>
+                <nav class="md-nav" aria-expanded="false">
+                  <ul class="md-nav__list">
+                    <li class="md-nav__item"><a class="md-nav__link" href="/ai-agents-mcp/">AI Agents &amp; MCP</a></li>
+                    <li class="md-nav__item"><a class="md-nav__link" href="/mlops/">MLOps</a></li>
+                  </ul>
+                </nav>
+              </li>
+              <li class="md-nav__item md-nav__item--nested">
+                <input class="md-nav__toggle md-toggle" type="checkbox" id="__nav_cloud" />
+                <label class="md-nav__link" for="__nav_cloud">Cloud</label>
+                <nav class="md-nav" aria-expanded="false">
+                  <ul class="md-nav__list">
+                    <li class="md-nav__item"><a class="md-nav__link" href="/ocp5/">OpenShift 5</a></li>
+                    <li class="md-nav__item"><a class="md-nav__link" href="/kubernetes/">Kubernetes</a></li>
+                  </ul>
+                </nav>
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <h1>OpenShift 5</h1>
+        """
+        res = self._run_node_harness(
+            """
+            const { doc, sessionStorage } = createEnv(
+              "https://nubenetes.com/ocp5/",
+              """ + json.dumps(nav_and_qn_html) + """
+            );
+            const priSidebar = doc.querySelector(".md-sidebar--primary");
+            const priToc = doc.getElementById("nb-pri-toc");
+            const hasTwinClass = Boolean(priToc && priToc.classList.contains("nb-bp-toc") && priSidebar.classList.contains("nb-pri-sidebar-active"));
+            const zoneTexts = priToc.querySelectorAll(".nb-bp-toc__zone-label").map(z => z.children[0].textContent);
+            const totalText = doc.getElementById("nb-pri-toc-total").textContent;
+            const ocpLink = priToc.querySelector("a[href='/ocp5/']");
+            const ocpActive = Boolean(ocpLink && ocpLink.classList.contains("is-active"));
+
+            // Filter updates parent dimension badge count and total
+            const fInput = doc.getElementById("nb-pri-nav-filter");
+            fInput.value = "mlops";
+            fInput.dispatchEvent({ type: "input" });
+            const aiGrp = priToc.querySelector("[data-pri-group='AI']");
+            const aiCountFiltered = aiGrp.querySelector("[data-pri-group-count]").textContent;
+            const totalFiltered = doc.getElementById("nb-pri-toc-total").textContent;
+            doc.getElementById("nb-pri-nav-reset").click();
+            const totalReset = doc.getElementById("nb-pri-toc-total").textContent;
+
+            // Toggling AI group persists to sessionStorage
+            aiGrp.querySelector(".nb-bp-toc__toggle").click();
+            const persisted = JSON.parse(sessionStorage.getItem("nb_v2_pri_open_groups_v1") || "{}");
+
+            // Quick-Nav highlights Kubernetes top btn, OpenShift subtrigger, and /ocp5/ link
+            const qnK8sActive = doc.querySelector("[popovertarget='nb-pop-k8s']").classList.contains("is-active");
+            const qnOcpSubActive = doc.querySelector("[popovertarget='nb-pop-ocp']").classList.contains("is-active");
+            const qnOcpLinkActive = doc.querySelector("#nb-pop-ocp").querySelector("a").classList.contains("is-active");
+            const qnGuideActive = doc.querySelector("[popovertarget='nb-pop-guide']").classList.contains("is-active");
+
+            // Blueprints page highlights ONLY Blueprints button (score 4 > Portal Guide score 1)
+            const bpEnv = createEnv("https://nubenetes.com/blueprints/", """ + json.dumps(nav_and_qn_html) + """);
+            const bpBtnActive = bpEnv.doc.querySelector("[popovertarget='nb-pop-blueprints']").classList.contains("is-active");
+            const bpGuideActive = bpEnv.doc.querySelector("[popovertarget='nb-pop-guide']").classList.contains("is-active");
+
+            return {
+              hasTwinClass, zoneTexts, totalText, ocpActive, aiCountFiltered,
+              totalFiltered, totalReset, persistedAi: Boolean(persisted.AI),
+              qnK8sActive, qnOcpSubActive, qnOcpLinkActive, qnGuideActive,
+              bpBtnActive, bpGuideActive
+            };
+            """
+        )
+        self.assertTrue(res["hasTwinClass"])
+        self.assertEqual(res["zoneTexts"], ["Quick Access", "Dimensions"])
+        self.assertEqual(res["totalText"], "7")
+        self.assertTrue(res["ocpActive"])
+        self.assertEqual(res["aiCountFiltered"], "1")
+        self.assertEqual(res["totalFiltered"], "1")
+        self.assertEqual(res["totalReset"], "7")
+        self.assertTrue(res["persistedAi"])
+        self.assertTrue(res["qnK8sActive"])
+        self.assertTrue(res["qnOcpSubActive"])
+        self.assertTrue(res["qnOcpLinkActive"])
+        self.assertFalse(res["qnGuideActive"])
+        self.assertTrue(res["bpBtnActive"])
+        self.assertFalse(res["bpGuideActive"])
+
 
 if __name__ == "__main__":
     unittest.main()
