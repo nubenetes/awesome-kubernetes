@@ -6499,6 +6499,84 @@
         }
     }
 
+    function initStartHereAndDecisionMatrix() {
+        const wrap = document.querySelector(".nb-start-tracks-wrap");
+        const toggleBtn = document.getElementById("nb-start-tracks-toggle");
+        if (wrap && toggleBtn && toggleBtn.dataset.nbBound !== "1") {
+            toggleBtn.dataset.nbBound = "1";
+            const detailsList = Array.from(wrap.querySelectorAll("details"));
+            const syncToggleLabel = () => {
+                const n = detailsList.length;
+                const allOpen = n > 0 && detailsList.every((d) => d.open);
+                toggleBtn.setAttribute("aria-expanded", allOpen ? "true" : "false");
+                toggleBtn.textContent = allOpen
+                    ? `Collapse all ${n} tracks`
+                    : `Expand all ${n} tracks`;
+            };
+            toggleBtn.addEventListener("click", () => {
+                const allOpen = detailsList.length > 0 && detailsList.every((d) => d.open);
+                const nextOpen = !allOpen;
+                detailsList.forEach((d) => {
+                    d.open = nextOpen;
+                });
+                syncToggleLabel();
+            });
+            detailsList.forEach((d) => {
+                d.addEventListener("toggle", syncToggleLabel);
+            });
+            syncToggleLabel();
+        }
+
+        const dmControls = document.getElementById("nb-dm-controls");
+        const dmInput = document.getElementById("nb-dm-search");
+        if (dmControls && dmInput && dmInput.dataset.nbBound !== "1") {
+            dmInput.dataset.nbBound = "1";
+            const dmClear = document.getElementById("nb-dm-clear");
+            const dmReset = document.getElementById("nb-dm-reset");
+            const dmStatus = document.getElementById("nb-dm-status");
+            const dmEmpty = document.getElementById("nb-dm-empty");
+            const dmDetails = dmControls.closest("details");
+            const dmTbody = dmDetails ? dmDetails.querySelector("tbody") : null;
+            const dmRows = dmTbody ? Array.from(dmTbody.querySelectorAll("tr")) : [];
+            const dmTotal = dmRows.length;
+            const dmRowTexts = dmRows.map((row) => (row.textContent || "").toLowerCase());
+
+            const applyDmFilter = () => {
+                const raw = (dmInput.value || "").trim();
+                const q = raw.toLowerCase();
+                let visible = 0;
+                for (let i = 0; i < dmRows.length; i += 1) {
+                    const match = !q || dmRowTexts[i].indexOf(q) !== -1;
+                    dmRows[i].hidden = !match;
+                    if (match) visible += 1;
+                }
+                if (dmClear) dmClear.hidden = !raw;
+                if (dmReset) dmReset.hidden = !raw;
+                if (dmStatus) {
+                    dmStatus.innerHTML = `Showing <strong>${visible}</strong> of ${dmTotal} scenarios`;
+                }
+                if (dmEmpty) dmEmpty.hidden = visible > 0 || dmTotal === 0;
+            };
+
+            dmInput.addEventListener("input", applyDmFilter);
+            dmInput.addEventListener("keydown", (ev) => {
+                if (ev.key === "Escape" && dmInput.value) {
+                    ev.preventDefault();
+                    dmInput.value = "";
+                    applyDmFilter();
+                }
+            });
+            const clearFn = () => {
+                dmInput.value = "";
+                applyDmFilter();
+                if (typeof dmInput.focus === "function") dmInput.focus();
+            };
+            if (dmClear) dmClear.addEventListener("click", clearFn);
+            if (dmReset) dmReset.addEventListener("click", clearFn);
+            applyDmFilter();
+        }
+    }
+
     function init() {
         pruneDetachedShareSyncers();
         initFilterWidget();
@@ -6509,6 +6587,7 @@
         initDigestFilter();
         initTagsIndexFilter();
         initHomepageHeroAndQuerySearch();
+        initStartHereAndDecisionMatrix();
         initPrimaryNavSidebar();
         syncContextualV1Bridge();
         syncQuickNavActiveState();

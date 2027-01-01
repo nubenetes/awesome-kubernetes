@@ -555,6 +555,150 @@ def build_curated_homepage_markdown(full_index_md: str, catalog: List[Dict]) -> 
     return curated_md
 
 
+_TRACK_TAGLINES: Dict[int, str] = {
+    1: "Containers, Kubernetes v1.38 primitives, Zero-Trust PKI, Entra ID, RBAC, Foundry governance, and CSPM.",
+    2: "HPA/VPA/Karpenter/KEDA scaling, cgroup v2 resize, AKS/EKS container platforms, CNI/eBPF, and Gateway API.",
+    3: "On-prem CAPI/RKE2 fleets, VMware vSphere 8 exit, virtualization, multi-tenancy, storage, and DORA DR.",
+    4: "9-layer agentic systems, MAF/Foundry/AKS agents, production RAG, GPU inference, red-teaming, and EU AI sovereignty.",
+    5: "GKE/Azure IDPs, Terraform/OpenTofu/Crossplane, state DR, Argo CD GitOps, policy-as-code, and SLSA L3 supply chain.",
+    6: "7-pillar Grafana/Datadog stacks, Azure SRE & AWS Ops agents, Gemini Cloud Assist, OTel FinOps, and chaos drills.",
+    7: "Architecture patterns, REST/mTLS, Kafka/queues, stateful protocols, CloudNativePG, HorizonDB, and open lakehouses.",
+    8: "DevOps 2030 lanes, ADLC & Spec-Driven Dev, AI software factories, career tracks, MCP servers, and DevEx retention.",
+}
+
+
+def render_start_here_tracks_html(catalog: List[Dict]) -> str:
+    """Render deterministic 2x4 Start Here Track cards with collapsible categorized blueprint drawers.
+
+    Every blueprint in ``catalog`` is rendered as a direct clickable link (homepage anchor when
+    featured on ``v2-docs/index.md``, or canonical V2 Category Hub deep-dive URL otherwise).
+    Uses zero ``<h2>``–``<h4>`` tags so the right-column page outline and MD001 stay clean.
+    """
+    tracks: Dict[int, Dict] = {}
+    for bp in catalog:
+        tnum = int(bp["track_number"])
+        tentry = tracks.setdefault(
+            tnum,
+            {"title": bp["track_title"], "items": []},
+        )
+        tentry["items"].append(bp)
+
+    sorted_nums = sorted(tracks.keys())
+    num_tracks = len(sorted_nums)
+    total = len(catalog)
+
+    out: List[str] = [
+        '<div class="nb-start-tracks-wrap" markdown="0">',
+        '<div class="nb-start-tracks-bar">',
+        (
+            f'<div class="nb-start-tracks-bar__meta">'
+            f'<strong>{num_tracks} domain tracks</strong> &middot; '
+            f'<strong>{total}</strong> clickable blueprints &middot; '
+            f'expand any card for categorized lists'
+            f'</div>'
+        ),
+        (
+            f'<button type="button" id="nb-start-tracks-toggle" '
+            f'class="nb-start-tracks-bar__btn" aria-expanded="false">'
+            f'Expand all {num_tracks} tracks</button>'
+        ),
+        '</div>',
+        '<div class="nb-start-tracks-grid">',
+    ]
+
+    for tnum in sorted_nums:
+        tentry = tracks[tnum]
+        title = tentry["title"]
+        items = tentry["items"]
+        count = len(items)
+        t_anchor = _slugify_heading(title)
+        tagline = _TRACK_TAGLINES.get(
+            tnum,
+            "Curated vendor-neutral vector architecture blueprints and production deep dives.",
+        )
+
+        # Group items by category hub (preserving item order within each category).
+        cats: Dict[str, Dict] = {}
+        for bp in items:
+            cslug = bp.get("category_slug") or bp["deep_dive_url"].partition("#")[0].strip("/") or "devops"
+            ctitle = bp.get("category_title") or get_readable_category(cslug)
+            cat_url = bp["deep_dive_url"].partition("#")[0] or f"/{cslug}/"
+            centry = cats.setdefault(
+                cslug,
+                {"title": ctitle, "url": cat_url, "items": []},
+            )
+            centry["items"].append(bp)
+
+        sorted_cats = sorted(cats.values(), key=lambda c: (-len(c["items"]), c["title"].lower()))
+        num_cats = len(sorted_cats)
+
+        chips: List[str] = []
+        for c in sorted_cats[:4]:
+            chips.append(
+                f'<a class="nb-start-track__chip" href="{html.escape(c["url"], quote=True)}">'
+                f'{html.escape(c["title"])} <span>{len(c["items"])}</span></a>'
+            )
+        if num_cats > 4:
+            chips.append(
+                f'<span class="nb-start-track__chip nb-start-track__chip--more">'
+                f'+{num_cats - 4} hubs</span>'
+            )
+
+        cat_groups_html: List[str] = []
+        for c in sorted_cats:
+            li_parts: List[str] = []
+            for bp in c["items"]:
+                href = f"#{bp['anchor']}" if bp.get("on_homepage") else bp["deep_dive_url"]
+                if bp.get("is_flagship_open"):
+                    flag = (
+                        ' <span class="nb-start-track__flag nb-start-track__flag--open" '
+                        'title="Open by default on this page">⭐ Open</span>'
+                    )
+                elif bp.get("on_homepage"):
+                    flag = (
+                        ' <span class="nb-start-track__flag nb-start-track__flag--home" '
+                        'title="Featured on this page">🏠 On page</span>'
+                    )
+                else:
+                    flag = ""
+                li_parts.append(
+                    f'<li><a href="{html.escape(href, quote=True)}">'
+                    f'{html.escape(bp["title"])}</a>{flag}</li>'
+                )
+            cat_groups_html.append(
+                '<div class="nb-start-track__cat-group">'
+                f'<div class="nb-start-track__cat-head">'
+                f'<a href="{html.escape(c["url"], quote=True)}">{html.escape(c["title"])}</a>'
+                f' <span>{len(c["items"])}</span></div>'
+                f'<ul class="nb-start-track__items">{"".join(li_parts)}</ul>'
+                '</div>'
+            )
+
+        out.append(
+            f'<article class="nb-start-track" data-start-track="{tnum}">'
+            '<div class="nb-start-track__top">'
+            f'<span class="nb-start-track__num">{tnum:02d}</span>'
+            f'<a class="nb-start-track__title" href="#{html.escape(t_anchor, quote=True)}">'
+            f'{html.escape(title)}</a>'
+            f'<span class="nb-start-track__count" data-start-track-count="{tnum}">{count} blueprints</span>'
+            '</div>'
+            f'<p class="nb-start-track__tagline">{html.escape(tagline)}</p>'
+            f'<div class="nb-start-track__chips">{"".join(chips)}</div>'
+            '<details class="nb-start-track__details">'
+            f'<summary class="nb-start-track__summary">Browse all {count} blueprints ({num_cats} hubs)</summary>'
+            f'<div class="nb-start-track__cat-list">{"".join(cat_groups_html)}</div>'
+            '</details>'
+            '<div class="nb-start-track__foot">'
+            f'<a class="nb-start-track__gallery-link" href="/blueprints/?track={tnum}">'
+            f'Open Track {tnum} in Gallery ({count}) &rarr;</a>'
+            '</div>'
+            '</article>'
+        )
+
+    out.extend(['</div>', '</div>'])
+    return "\n".join(out)
+
+
 def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
     """Render v2-docs/blueprints.md as a filterable visual gallery of all blueprints."""
     total = len(catalog)
