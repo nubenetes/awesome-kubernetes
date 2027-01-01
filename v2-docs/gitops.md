@@ -463,13 +463,20 @@ spec:
 ### Application Delivery
 
   - **(2024)** [waypointproject.io](https://developer.hashicorp.com/waypoint)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — HashiCorp Waypoint provides developers with a structured application delivery model across multiple underlying orchestrators. Utilizing a single declarative configuration file, it unifies the build, deployment, and release pipeline stages.
+## Platform Engineering
+
+### Kubernetes Gitops and Packaging
+
+  - **(2026)** [**Nelm: A Helm Alternative for Kubernetes Deployments**](https://github.com/werf/nelm) <span class='md-tag md-tag--info'>⭐ 1.1k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A high-performance deployment engine embedded in Werf that provides a drop-in, robust alternative to standard Helm tracking. It addresses Helm's native state validation limitations by offering deep, real-time resource validation and status monitoring.
+### Infrastructure As Code
+
+  - **(2023)** [**AWS EKS Argo CD Terraform Component**](https://github.com/cloudposse-terraform-components/aws-eks-argocd) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Enterprise-ready Terraform submodule designed to deploy, configure, and bootstrap Argo CD onto an existing AWS EKS cluster. Standardizes complex security configurations, integrates with IAM Roles for Service Accounts (IRSA), and provisions preconfigured Helm releases.
+  - **(2024)** [Avoiding Mistakes with AWS OIDC Integration Conditions](https://www.wiz.io/blog/avoiding-mistakes-with-aws-oidc-integration-conditions) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A security deep dive into AWS IAM OIDC trust relationships. Explains how misconfigured OIDC settings can allow unauthorized actions in GitHub Actions pipelines and outlines steps to prevent account compromise.
+  - **(2020)** [openshift.com: From Code to Production with GitOps, Tekton and ArgoCD 🌟](https://www.redhat.com/en/blog/from-code-to-production-with-gitops) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Introduces robust continuous delivery architectures utilizing Tekton for image construction and Argo CD for GitOps-based state syncs. Serves as the primary operational blueprint for enterprise microservice platforms in 2026.
 ## Provisioning
 
   - **(2026)** [==Weave Kubernetes System Control - wksctl==](https://github.com/weaveworks/wksctl) <span class='md-tag md-tag--info'>⭐ 387</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-03-31'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Weaveworks' Weave Kubernetes System Control (wksctl) was a GitOps-based tool for cluster creation, configuring infrastructure directly from a declared state stored in git. Curator Insight vs Live Grounding: Following Weaveworks' operational shutdown, this tool has been archived and is considered historical legacy.
   - **(2020)** [WKSctl: a Tool for Kubernetes Cluster Management Using GitOps](https://www.infoq.com/news/2020/02/wksctl-kubernetes-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An InfoQ technical review detailing the core benefits of using WKSctl to manage host infrastructure via GitOps, analyzing how automated controllers handle node upgrades and configurations without manual ssh actions.
-## Orchestration and Packaging
-
-  - **(2026)** [==Helm==](https://nubenetes.com/helm) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Deep-dive architecture portal on Helm, the package manager for Kubernetes. Focuses on structuring dry templates, lifecycle hooks, chart dependencies, release versioning, and secure variables management inside GitOps pipelines.
 ## Networking
 
 ### CNI Plugins
@@ -494,23 +501,6 @@ spec:
 ### Tools
 
   - [FossFLOW](https://github.com/victortassinari/FossFLOW) <span class='md-tag md-tag--info'>⭐ 407</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-08-21'>🟢 2025-08</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for FossFLOW covering Tools in CI/CD (github.com).
-## Platform Engineering
-
-### Kubernetes Gitops and Packaging
-
-  - **(2026)** [**Nelm: A Helm Alternative for Kubernetes Deployments**](https://github.com/werf/nelm) <span class='md-tag md-tag--info'>⭐ 1.1k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A high-performance deployment engine embedded in Werf that provides a drop-in, robust alternative to standard Helm tracking. It addresses Helm's native state validation limitations by offering deep, real-time resource validation and status monitoring.
-### Infrastructure As Code
-
-  - **(2023)** [**AWS EKS Argo CD Terraform Component**](https://github.com/cloudposse-terraform-components/aws-eks-argocd) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Enterprise-ready Terraform submodule designed to deploy, configure, and bootstrap Argo CD onto an existing AWS EKS cluster. Standardizes complex security configurations, integrates with IAM Roles for Service Accounts (IRSA), and provisions preconfigured Helm releases.
-## Platform Architecture
-
-  - **(2020)** [openshift.com: From Code to Production with GitOps, Tekton and ArgoCD 🌟](https://www.redhat.com/en/blog/from-code-to-production-with-gitops) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Introduces robust continuous delivery architectures utilizing Tekton for image construction and Argo CD for GitOps-based state syncs. Serves as the primary operational blueprint for enterprise microservice platforms in 2026.
-## Cloud Native and Kubernetes
-
-  - **(2025)** [**Announcing Private Preview: ArgoCD through Microsoft GitOps**](https://techcommunity.microsoft.com/blog/azurearcblog/announcing-private-preview-argocd-through-microsoft-gitops/4399747) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An announcement regarding native ArgoCD integration managed directly through Azure Arc-enabled Kubernetes and Microsoft GitOps. This development bridges the gap between AKS native extensions and industry-standard GitOps tools, offering declarative cluster state management at scale. It significantly reduces operational overhead by hosting and maintaining control plane elements as a first-class Azure service.
-## Identity and Access
-
-  - **(2025)** [**EntraExporter**](https://github.com/microsoft/entraexporter) <span class='md-tag md-tag--info'>⭐ 889</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-11-16'>🟢 2025-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An essential open-source PowerShell tool designed to export entire Microsoft Entra ID tenant configurations to local JSON files. In 2026, EntraExporter is widely used by security and architecture teams to establish configuration baselines, detect drift, and archive tenant states for compliance audits.
 ## Cluster Management
 
 ### Gitops (3)
@@ -524,6 +514,8 @@ spec:
 ### Openshift (1)
 
   - **(2022)** [piotrminkowski.com: GitOps with Advanced Cluster Management for Kubernetes 🌟](https://piotrminkowski.com/2022/10/24/gitops-with-advanced-cluster-management-for-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An in-depth technical walkthrough focusing on multi-cluster GitOps orchestration patterns. It maps out deployment structures managed via Red Hat Advanced Cluster Management (RHACM) working alongside central ArgoCD configurations.
+  - **(2022)** [portworx.com: Automating Kubernetes Data Management with GitOps & AutoPilot](https://portworx.com/blog/automating-kubernetes-data-management-with-gitops-autopilot) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explores Portworx Autopilot functionality in orchestrating automated volume capacity expansion and lifecycle data management using declarative GitOps models. Details how platform operators can automate storage provisioning dynamically based on real-time traffic demand, avoiding manual resizing overheads.
+  - **(2022)** [thenewstack.io: Can You GitOps Your APIs?](https://thenewstack.io/can-you-gitops-your-apis)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines extending declarative GitOps paradigms to microservice API configurations and gateway endpoints. Demonstrates the technical practicality of driving schema changes, routing configurations, and security policies dynamically via version-controlled API blueprints rather than using manual management consoles.
 ## Application Delivery (1)
 
 ### Continuous Deployment
@@ -537,18 +529,18 @@ spec:
   - **(2021)** [sufle.io: Adopting GitOps for Enhanced Operations](https://www.sufle.io/blog/adopting-gitops-for-enhanced-operations)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A migration guide helping organizations transition from legacy imperative deployment workflows to modern, git-driven operational pipelines. By defining the target state declaratively, incident management and disaster recovery speeds are greatly improved. This shift reduces Mean Time to Resolution (MTTR) under stressful outage conditions.
   - **(2021)** [thenewstack.io: Understanding GitOps: The Latest Tools and Philosophies](https://thenewstack.io/understanding-gitops-the-latest-tools-and-philosophies)  <span class='md-tag md-tag--warning'>[EMERGING]</span> — Synthesizes emerging GitOps technologies and delivery paradigms. It focuses on how modern sync engines handle connectivity losses in hybrid environments and manage multi-tenant boundaries. It serves as a great tool for architects planning future-proof application delivery frameworks.
   - **(2020)** [blog.container-solutions.com: 11 Reasons for Adopting GitOps](https://blog.container-solutions.com/why-adopt-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Presents key reasons for adopting GitOps, focusing on deployment reliability, audit compliance, developer velocity, and cluster disaster recovery. It translates complex technical capabilities into clear business metrics like release frequency and overall uptime. This helps engineering leaders justify platform modernization efforts.
-## Cloud Infrastructure
+  - **(2021)** [thenewstack.io: GitOps Use Cases You May Not Have Considered](https://thenewstack.io/gitops-use-cases-you-may-not-have-considered)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes non-standard use cases for GitOps beyond basic Kubernetes resource syncing, including infrastructure-as-code management, security policy enforcement, and database schema migrations. Emphasizes utilizing git commits as an audit trail for non-traditional operations.
+## Introduction
 
-### Infrastructure As Code (1)
+### Spanish Resources
 
-  - **(2026)** [Terraform Best Practices](https://github.com/antonbabenko/terraform-best-practices) <span class='md-tag md-tag--info'>⭐ 2.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-03-20'>🟢 2026-03</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A definitive guide detailing patterns and antipatterns for structural Terraform designs. Features industry-accepted guidelines on monorepo layout, variable validation, dynamic module injection, and drift remediation within production enterprise clouds.
-### Kubernetes and Operators
+  - **(2021)** [viewnext.com: ¿Qué es GitOps?](https://www.viewnext.com/que-es-gitops) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A Spanish-language introduction to GitOps, covering the conceptual alignment with DevOps methodologies, developer self-service paradigms, and the underlying pull-based synchronization agents that govern cloud-native environments.
+### Tutorials
 
-  - **(2026)** [How Kubernetes Operators Fit into Platform Building and When Traditional IaC Isn't Enough](https://www.thestack.technology/how-kubernetes-operators-fit-into-to-platform-building-and-when-traditional-iac-isnt-enough) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Compares traditional static IaC runtimes against active reconciliation patterns in Kubernetes Operators. Highlights instances where platform engineering teams require continuously running controller loops to prevent configuration drifts.
-## Gitops (5)
+  - **(2021)** [testingclouds.wordpress.com: GitOps Demystified](https://testingclouds.wordpress.com/2021/06/02/gitops-demystified)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides an entry-level technical overview of GitOps mechanics. Demystifies the reconciliation loops of operators on Kubernetes, detailing how manual updates in etcd are overridden to match the authoritative Git source.
+### Visual Guides
 
-### Introduction
-
+  - **(2021)** [redhat.com: An illustrated guide to GitOps](https://www.redhat.com/en/blog/illustrated-guide-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Offers a highly visual explanation of GitOps core loops (Git -> CI -> Container Registry -> CD Operator -> Cluster). Simplifies complex state synchronization mechanics for developers new to cloud-native delivery pipelines.
   - [blog.developersteve.com: GitOps for Kubernetes Canary Deployments](https://blog.developersteve.com/gitops-for-kubernetes-canary-deployments-4aeab4043727) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.developersteve.com: GitOps for Kubernetes Canary Deployments covering Introduction in Gitops (blog.developersteve.com).
   - [blog.devops.dev: GitOps — Fundamentals Part 0](https://blog.devops.dev/gitops-fundamentals-part-0-a8e63f8f9ce8) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: GitOps — Fundamentals Part 0 covering Introduction in Gitops (blog.devops.dev).
   - [itnext.io: Continuous GitOps, the way to do DevOps in Kubernetes](https://itnext.io/continuous-gitops-the-way-to-do-devops-in-kubernetes-896b0ea1d0fb) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Continuous GitOps, the way to do DevOps in Kubernetes covering Introduction in Gitops (itnext.io).
@@ -558,6 +550,14 @@ spec:
   - [kumomind.medium.com: Should I consider the GitOps methodology?](https://madokai.medium.com/should-i-consider-the-gitops-methodology-f49e042b8c22) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for kumomind.medium.com: Should I consider the GitOps methodology? covering Introduction in Gitops (madokai.medium.com).
   - [msrishty.medium.com: Traditional CI-CD vs gitops 🌟](https://blog.devops.dev/traditional-ci-cd-vs-gitops-e835728642fb) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for msrishty.medium.com: Traditional CI-CD vs gitops 🌟 covering Introduction in Gitops (blog.devops.dev).
   - [Dzone: 3 Steps to Developing a Successful GitOps Model](https://dzone.com/articles/3-steps-to-developing-a-successful-gitops-model)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: 3 Steps to Developing a Successful GitOps Model covering Introduction in Gitops (dzone.com).
+## Cloud Infrastructure
+
+### Infrastructure As Code (1)
+
+  - **(2026)** [Terraform Best Practices](https://github.com/antonbabenko/terraform-best-practices) <span class='md-tag md-tag--info'>⭐ 2.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-03-20'>🟢 2026-03</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A definitive guide detailing patterns and antipatterns for structural Terraform designs. Features industry-accepted guidelines on monorepo layout, variable validation, dynamic module injection, and drift remediation within production enterprise clouds.
+### Kubernetes and Operators
+
+  - **(2026)** [How Kubernetes Operators Fit into Platform Building and When Traditional IaC Isn't Enough](https://www.thestack.technology/how-kubernetes-operators-fit-into-to-platform-building-and-when-traditional-iac-isnt-enough) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Compares traditional static IaC runtimes against active reconciliation patterns in Kubernetes Operators. Highlights instances where platform engineering teams require continuously running controller loops to prevent configuration drifts.
 ## Infrastructure
 
 ### Kubernetes Distributions
@@ -566,12 +566,6 @@ spec:
 ### Hybrid Cloud
 
   - **(2021)** [Kubernetes GitOps with Azure Arc and Charmed Kubernetes](https://canonical.com/blog/gitops-with-azure-arc-and-charmed-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A technical case study showcasing hybrid cloud management by linking Canonical's Charmed Kubernetes clusters with Microsoft Azure Arc. It details how Azure Arc acts as an overlay management plane, allowing administrators to push unified GitOps policies, access controls, and application resources to on-premises Charmed clusters.
-## Gitops Tools
-
-  - **(2026)** [searchitoperations.techtarget.com: GitOps pros grapple with Kubernetes configuration management. GitOps users seek ideal Kubernetes config tool 🌟](https://www.techtarget.com/news/GitOps-pros-grapple-with-Kubernetes-configuration-management/863267) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Configuration management challenges GitOps early adopters, especially at large enterprises with millions of lines of Kubernetes YAML to manage. Ultimately, the industry hasn't found an ideal approach to Kubernetes configuration management, especially for GitOps.
-## Glasskube Package Manager For Kubernetes
-
-  - **(2026)** [glasskube.dev 🌟](https://glasskube.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — glasskube.dev 🌟: Curated technical resource in GitOps.
 ## Architecture
 
 ### Critique
@@ -599,17 +593,6 @@ spec:
 ### Scale
 
   - **(2021)** [thenewstack.io: A Look at GitOps for the Modern Enterprise 🌟](https://thenewstack.io/a-look-at-gitops-for-the-modern-enterprise)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Details how legacy enterprises transition away from ticket-based provisioning models to automated GitOps. Evaluates organizational structures, change management compliance, and multi-tenant isolation within Kubernetes.
-## Introduction (1)
-
-### Spanish Resources
-
-  - **(2021)** [viewnext.com: ¿Qué es GitOps?](https://www.viewnext.com/que-es-gitops) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A Spanish-language introduction to GitOps, covering the conceptual alignment with DevOps methodologies, developer self-service paradigms, and the underlying pull-based synchronization agents that govern cloud-native environments.
-### Tutorials
-
-  - **(2021)** [testingclouds.wordpress.com: GitOps Demystified](https://testingclouds.wordpress.com/2021/06/02/gitops-demystified)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides an entry-level technical overview of GitOps mechanics. Demystifies the reconciliation loops of operators on Kubernetes, detailing how manual updates in etcd are overridden to match the authoritative Git source.
-### Visual Guides
-
-  - **(2021)** [redhat.com: An illustrated guide to GitOps](https://www.redhat.com/en/blog/illustrated-guide-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Offers a highly visual explanation of GitOps core loops (Git -> CI -> Container Registry -> CD Operator -> Cluster). Simplifies complex state synchronization mechanics for developers new to cloud-native delivery pipelines.
 ## Methodology
 
 ### Core Principles
@@ -649,48 +632,26 @@ spec:
 ### Risk Management
 
   - **(2021)** [thenewstack.io: Security Will Be Instrumental for the Success of GitOps](https://thenewstack.io/security-will-be-instrumental-for-the-success-of-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores the vital link between Git security and production security. Outlines how to secure the Git repository itself (via commit signing, branch protection rules, and credential scanning) as it becomes the high-value target for supply chain attacks.
-## API Management
+## Standard Reference
 
-  - **(2022)** [thenewstack.io: Can You GitOps Your APIs?](https://thenewstack.io/can-you-gitops-your-apis)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines extending declarative GitOps paradigms to microservice API configurations and gateway endpoints. Demonstrates the technical practicality of driving schema changes, routing configurations, and security policies dynamically via version-controlled API blueprints rather than using manual management consoles.
-## Applications
-
-  - **(2021)** [thenewstack.io: GitOps Use Cases You May Not Have Considered](https://thenewstack.io/gitops-use-cases-you-may-not-have-considered)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes non-standard use cases for GitOps beyond basic Kubernetes resource syncing, including infrastructure-as-code management, security policy enforcement, and database schema migrations. Emphasizes utilizing git commits as an audit trail for non-traditional operations.
-## Automation
-
-  - **(2021)** [jimangel.io: Self-Updating GitOps](https://www.jimangel.io/posts/self-updating-gitops) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly technical exploration of automated image updates within GitOps workflows (e.g., using Flux Image Update Automation or Argo CD Image Updater). Explores how automated commits propagate back to Git upon new image build events.
-## Cloud Engineering
-
-  - **(2024)** [Avoiding Mistakes with AWS OIDC Integration Conditions](https://www.wiz.io/blog/avoiding-mistakes-with-aws-oidc-integration-conditions) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A security deep dive into AWS IAM OIDC trust relationships. Explains how misconfigured OIDC settings can allow unauthorized actions in GitHub Actions pipelines and outlines steps to prevent account compromise.
-## Cloud Native
-
-  - **(2024)** [ClusterClass: Experimental Feature for Streamlined Cluster Lifecycle Management in Cluster API](https://cluster-api.sigs.k8s.io/tasks/experimental-features/cluster-class) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Outlines the ClusterClass feature inside Kubernetes Cluster API. Enables building reusable, abstract cluster topologies that simplify control-plane configuration and worker node pool management across diverse host infrastructure.
-## Community
-
-  - **(2021)** [openshift.com: Our Favorite Things from GitOps Con at KubeCon EU 🌟](https://www.redhat.com/en/blog/our-favorite-things-from-gitops-con-at-kubecon-eu)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Summarizes breakthroughs from GitOpsCon EU, highlighting enterprise adoption trends, the formalization of GitOps principles by the CNCF GitOps Working Group, and real-world implementations using Red Hat OpenShift GitOps (Argo CD integration).
-## Data Management
-
-  - **(2022)** [portworx.com: Automating Kubernetes Data Management with GitOps & AutoPilot](https://portworx.com/blog/automating-kubernetes-data-management-with-gitops-autopilot) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explores Portworx Autopilot functionality in orchestrating automated volume capacity expansion and lifecycle data management using declarative GitOps models. Details how platform operators can automate storage provisioning dynamically based on real-time traffic demand, avoiding manual resizing overheads.
-## Developer Experience
-
-  - **(2021)** [developers.redhat.com: Why should developers care about GitOps?](https://developers.redhat.com/blog/2021/05/13/why-should-developers-care-about-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on developer velocity under the GitOps paradigm. Explains how native Git commands replace direct kubectl interactions, accelerating shipping speed, reducing cognitive load, and improving MTTR during outages through simple git reverts.
-## Finops
-
-  - **(2021)** [thenewstack.io: GitOps and the Cheap Cloud Myth](https://thenewstack.io/repatriation-or-cloud-what-we-need-is-control)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Critiques the assumption that cloud migration and GitOps automatically lower costs. Focuses on the real value: gaining architectural control, system predictability, and operational efficiency over raw resource discount optimizations.
-## Flux
-
+  - **(2026)** [==Helm==](https://nubenetes.com/helm) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Deep-dive architecture portal on Helm, the package manager for Kubernetes. Focuses on structuring dry templates, lifecycle hooks, chart dependencies, release versioning, and secure variables management inside GitOps pipelines.
+  - **(2025)** [**Announcing Private Preview: ArgoCD through Microsoft GitOps**](https://techcommunity.microsoft.com/blog/azurearcblog/announcing-private-preview-argocd-through-microsoft-gitops/4399747) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An announcement regarding native ArgoCD integration managed directly through Azure Arc-enabled Kubernetes and Microsoft GitOps. This development bridges the gap between AKS native extensions and industry-standard GitOps tools, offering declarative cluster state management at scale. It significantly reduces operational overhead by hosting and maintaining control plane elements as a first-class Azure service.
+  - **(2026)** [glasskube.dev 🌟](https://glasskube.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — glasskube.dev 🌟: Curated technical resource in GitOps.
+  - **(2026)** [searchitoperations.techtarget.com: GitOps pros grapple with Kubernetes configuration management. GitOps users seek ideal Kubernetes config tool 🌟](https://www.techtarget.com/news/GitOps-pros-grapple-with-Kubernetes-configuration-management/863267) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Configuration management challenges GitOps early adopters, especially at large enterprises with millions of lines of Kubernetes YAML to manage. Ultimately, the industry hasn't found an ideal approach to Kubernetes configuration management, especially for GitOps.
   - [itnext.io: Managing Kubernetes Secrets Securely with GitOps (SOPS + AWS KMS + Flux)](https://itnext.io/managing-kubernetes-secrets-securely-with-gitops-b8174b4f4d30) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Managing Kubernetes Secrets Securely with GitOps (SOPS + AWS KMS + Flux) covering Introduction in Flux (itnext.io).
-## Git Basics
-
-  - **(2020)** [As an ops engineer not too familiar with Git, you just need to know 6 commands](https://x.com/janakiramm)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A practical micro-guide summarizing the essential Git commands (clone, add, commit, push, pull, status) required for operations engineers transitioning into GitOps-driven environments. Simplifies initial tooling friction.
-## Kubernetes
-
+  - **(2024)** [ClusterClass: Experimental Feature for Streamlined Cluster Lifecycle Management in Cluster API](https://cluster-api.sigs.k8s.io/tasks/experimental-features/cluster-class) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Outlines the ClusterClass feature inside Kubernetes Cluster API. Enables building reusable, abstract cluster topologies that simplify control-plane configuration and worker node pool management across diverse host infrastructure.
   - **(2022)** [thenewstack.io: The Next Kubernetes Management Frontier: Automation. Automation Is No Longer a “Nice to Have” 🌟🌟](https://thenewstack.io/the-next-kubernetes-management-frontier-automation)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes automation frameworks as the definitive management frontier for multi-cluster operations. Curator Insight focuses on standard tooling, whereas Live Grounding demonstrates how GitOps-driven automation is a core requirement to support modern self-healing platforms.
-## Metrics
 
-  - **(2021)** [thenewstack.io: Application Deployment Is Faster with GitOps](https://thenewstack.io/application-deployment-is-faster-with-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Outlines quantitative performance gains of transitioning to GitOps. Details dramatic reductions in mean time to resolution (MTTR), accelerated deployment frequencies, and positive impacts on overall DORA metrics.
-## Standards (1)
+??? archive "Historical and Legacy References (8 pre-2022 or legacy items)"
 
-  - **(2021)** [thenewstack.io: CNCF Working Group Sets Some Standards for ‘GitOps’](https://thenewstack.io/cncf-working-group-sets-some-standards-for-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explains the founding and objectives of the CNCF GitOps Working Group (OpenGitOps). Identifies the official principles of GitOps: declarative configurations, versioned and immutable, pulled automatically, and continuously reconciled.
+    - **(2025)** [**EntraExporter**](https://github.com/microsoft/entraexporter) <span class='md-tag md-tag--info'>⭐ 889</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-11-16'>🟢 2025-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An essential open-source PowerShell tool designed to export entire Microsoft Entra ID tenant configurations to local JSON files. In 2026, EntraExporter is widely used by security and architecture teams to establish configuration baselines, detect drift, and archive tenant states for compliance audits.
+    - **(2021)** [developers.redhat.com: Why should developers care about GitOps?](https://developers.redhat.com/blog/2021/05/13/why-should-developers-care-about-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on developer velocity under the GitOps paradigm. Explains how native Git commands replace direct kubectl interactions, accelerating shipping speed, reducing cognitive load, and improving MTTR during outages through simple git reverts.
+    - **(2021)** [jimangel.io: Self-Updating GitOps](https://www.jimangel.io/posts/self-updating-gitops) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly technical exploration of automated image updates within GitOps workflows (e.g., using Flux Image Update Automation or Argo CD Image Updater). Explores how automated commits propagate back to Git upon new image build events.
+    - **(2021)** [openshift.com: Our Favorite Things from GitOps Con at KubeCon EU 🌟](https://www.redhat.com/en/blog/our-favorite-things-from-gitops-con-at-kubecon-eu)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Summarizes breakthroughs from GitOpsCon EU, highlighting enterprise adoption trends, the formalization of GitOps principles by the CNCF GitOps Working Group, and real-world implementations using Red Hat OpenShift GitOps (Argo CD integration).
+    - **(2021)** [thenewstack.io: Application Deployment Is Faster with GitOps](https://thenewstack.io/application-deployment-is-faster-with-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Outlines quantitative performance gains of transitioning to GitOps. Details dramatic reductions in mean time to resolution (MTTR), accelerated deployment frequencies, and positive impacts on overall DORA metrics.
+    - **(2021)** [thenewstack.io: CNCF Working Group Sets Some Standards for ‘GitOps’](https://thenewstack.io/cncf-working-group-sets-some-standards-for-gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explains the founding and objectives of the CNCF GitOps Working Group (OpenGitOps). Identifies the official principles of GitOps: declarative configurations, versioned and immutable, pulled automatically, and continuously reconciled.
+    - **(2021)** [thenewstack.io: GitOps and the Cheap Cloud Myth](https://thenewstack.io/repatriation-or-cloud-what-we-need-is-control)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Critiques the assumption that cloud migration and GitOps automatically lower costs. Focuses on the real value: gaining architectural control, system predictability, and operational efficiency over raw resource discount optimizations.
+    - **(2020)** [As an ops engineer not too familiar with Git, you just need to know 6 commands](https://x.com/janakiramm)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A practical micro-guide summarizing the essential Git commands (clone, add, commit, push, pull, status) required for operations engineers transitioning into GitOps-driven environments. Simplifies initial tooling friction.
 
 ---
 💡 **Explore Related:** [CI/CD](./cicd.md) | [Argo](./argo.md) | [Flux](./flux.md)

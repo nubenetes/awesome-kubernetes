@@ -157,6 +157,39 @@
             .replace(/'/g, "&#39;");
     }
 
+    function keepSidebarLinkVisible(linkEl) {
+        if (!linkEl || typeof linkEl.getBoundingClientRect !== "function" || typeof linkEl.closest !== "function") {
+            return;
+        }
+        const pad = 28;
+        const boxes = [];
+        const innerCatBox = linkEl.closest(".nb-bp-toc__cats--scrollable") || linkEl.closest(".nb-bp-toc__cats--global");
+        if (innerCatBox) boxes.push(innerCatBox);
+        const outerScroll = linkEl.closest(".md-sidebar__scrollwrap");
+        if (outerScroll) boxes.push(outerScroll);
+
+        boxes.forEach(box => {
+            if (!box || typeof box.getBoundingClientRect !== "function") return;
+            if (box.scrollHeight <= box.clientHeight + 2) return;
+            const lr = linkEl.getBoundingClientRect();
+            const br = box.getBoundingClientRect();
+            if (lr.top < br.top + pad) {
+                box.scrollTop -= (br.top + pad - lr.top);
+            } else if (lr.bottom > br.bottom - pad) {
+                box.scrollTop += (lr.bottom - (br.bottom - pad));
+            }
+        });
+    }
+
+    function syncMobileTocCount() {
+        const countEl = document.getElementById("nb-mob-toc-count");
+        if (!countEl) return;
+        const pageTotal = document.getElementById("nb-page-toc-total");
+        const bpTotal = document.getElementById("nb-bp-toc-total");
+        const src = pageTotal || bpTotal;
+        if (src) countEl.textContent = String((src.textContent || "").trim());
+    }
+
     function initFilterWidget() {
         const contentArea = document.querySelector(".md-content__inner");
         if (!contentArea) return;
@@ -1811,13 +1844,100 @@
 
         const setActiveScrollTrack = (tnumStr) => {
             const key = String(tnumStr || "");
+            let activeLinkEl = null;
             tocTrackLinks.forEach(link => {
                 const isCurr = (link.getAttribute("data-bp-toc-track") || "") === key;
                 link.classList.toggle("is-current", isCurr);
-                if (isCurr) link.setAttribute("aria-current", "true");
-                else link.removeAttribute("aria-current");
+                if (isCurr) {
+                    link.setAttribute("aria-current", "true");
+                    activeLinkEl = link;
+                } else {
+                    link.removeAttribute("aria-current");
+                }
             });
+            if (activeLinkEl) keepSidebarLinkVisible(activeLinkEl);
         };
+
+        // In-sidebar "Jump to track or hub..." mini-filter on /blueprints/
+        if (tocRoot && !tocRoot.querySelector("#nb-bp-toc-filter-input") && (tocGroups.length + tocCatBtns.length >= 6)) {
+            const bpFilterWrap = document.createElement("div");
+            bpFilterWrap.className = "nb-bp-toc__filter";
+            const bpFilterInput = document.createElement("input");
+            bpFilterInput.type = "search";
+            bpFilterInput.id = "nb-bp-toc-filter-input";
+            bpFilterInput.className = "nb-bp-toc__filter-input";
+            bpFilterInput.setAttribute("placeholder", "Jump to track or hub…");
+            bpFilterInput.setAttribute("aria-label", "Jump to track or hub");
+            bpFilterInput.setAttribute("autocomplete", "off");
+            const bpFilterClear = document.createElement("button");
+            bpFilterClear.type = "button";
+            bpFilterClear.className = "nb-bp-toc__filter-clear";
+            bpFilterClear.setAttribute("aria-label", "Clear track filter");
+            bpFilterClear.textContent = "×";
+            bpFilterClear.hidden = true;
+            bpFilterWrap.appendChild(bpFilterInput);
+            bpFilterWrap.appendChild(bpFilterClear);
+
+            const bpHdr = tocRoot.querySelector(".nb-bp-toc__header");
+            if (bpHdr && bpHdr.parentNode === tocRoot) {
+                if (bpHdr.nextSibling) tocRoot.insertBefore(bpFilterWrap, bpHdr.nextSibling);
+                else tocRoot.appendChild(bpFilterWrap);
+            } else {
+                const tracksEl = tocRoot.querySelector(".nb-bp-toc__tracks");
+                if (tracksEl && tracksEl.parentNode === tocRoot) tocRoot.insertBefore(bpFilterWrap, tracksEl);
+                else tocRoot.insertBefore(bpFilterWrap, tocRoot.firstChild);
+            }
+
+            const applyBpTocJumpFilter = () => {
+                const jq = (bpFilterInput.value || "").trim().toLowerCase();
+                bpFilterClear.hidden = !jq;
+                tocGroups.forEach(grp => {
+                    const tnum = grp.getAttribute("data-toc-track-group") || "";
+                    const tLink = grp.querySelector("[data-bp-toc-track]");
+                    const grpText = (tLink ? (tLink.textContent || "") : "").toLowerCase();
+                    const catBtnsInGrp = Array.from(grp.querySelectorAll("[data-bp-toc-cat]"));
+                    if (!jq) {
+                        grp.classList.remove("is-toc-search-hidden");
+                        catBtnsInGrp.forEach(btn => {
+                            if (btn.parentElement) btn.parentElement.classList.remove("is-toc-search-hidden");
+                        });
+                        return;
+                    }
+                    const grpMatches = matchesSearchTokens(grpText, jq);
+                    let anyChildMatches = false;
+                    catBtnsInGrp.forEach(btn => {
+                        const cText = ((btn.textContent || "") + " " + (btn.getAttribute("data-bp-toc-cat") || "").replace(/-/g, " ")).toLowerCase();
+                        const match = grpMatches || matchesSearchTokens(cText, jq);
+                        if (match) anyChildMatches = true;
+                        if (btn.parentElement) btn.parentElement.classList.toggle("is-toc-search-hidden", !match);
+                    });
+                    const showGrp = grpMatches || anyChildMatches;
+                    grp.classList.toggle("is-toc-search-hidden", !showGrp);
+                    if (anyChildMatches && !grpMatches && tnum) setTocGroupOpen(tnum, true);
+                });
+            };
+
+            bpFilterInput.addEventListener("input", applyBpTocJumpFilter);
+            bpFilterInput.addEventListener("keydown", (ev) => {
+                if (ev.key === "Escape" && bpFilterInput.value) {
+                    ev.preventDefault();
+                    bpFilterInput.value = "";
+                    applyBpTocJumpFilter();
+                } else if (ev.key === "Enter") {
+                    ev.preventDefault();
+                    const firstLink = tocTrackLinks.find(l => {
+                        const grp = l.closest ? l.closest(".nb-bp-toc__group") : null;
+                        return !grp || !grp.classList.contains("is-toc-search-hidden");
+                    });
+                    if (firstLink) firstLink.click();
+                }
+            });
+            bpFilterClear.addEventListener("click", () => {
+                bpFilterInput.value = "";
+                applyBpTocJumpFilter();
+                bpFilterInput.focus();
+            });
+        }
 
         const syncBpSidebar = (q, track, cat, groupMap, visibleCount, hasActiveFilter) => {
             if (!tocRoot) return;
@@ -1882,6 +2002,7 @@
                 btn.setAttribute("aria-pressed", String(isAct));
                 btn.classList.toggle("is-zero", cnt === 0 && !isAct);
             });
+            syncMobileTocCount();
         };
 
         if (pillToolbar) setupToolbarRovingTabindex(pillToolbar);
@@ -4625,6 +4746,41 @@
 
         tocEl.appendChild(tracksWrap);
 
+        const emptyToggleBtn = document.createElement("button");
+        emptyToggleBtn.type = "button";
+        emptyToggleBtn.id = "nb-page-toc-empty-toggle";
+        emptyToggleBtn.className = "nb-bp-toc__empty-toggle";
+        emptyToggleBtn.setAttribute("aria-pressed", "false");
+        emptyToggleBtn.hidden = true;
+        tocEl.appendChild(emptyToggleBtn);
+
+        const totalTocEntries = groupRefs.reduce((n, r) => n + 1 + r.childRefs.length, 0);
+        let tocSearchQuery = "";
+        let showEmptyWhileFiltering = false;
+        let tocFilterInput = null;
+        let tocFilterClear = null;
+        if (totalTocEntries >= 18) {
+            const filterWrap = document.createElement("div");
+            filterWrap.className = "nb-bp-toc__filter";
+            tocFilterInput = document.createElement("input");
+            tocFilterInput.type = "search";
+            tocFilterInput.id = "nb-page-toc-filter-input";
+            tocFilterInput.className = "nb-bp-toc__filter-input";
+            tocFilterInput.setAttribute("placeholder", "Jump to section…");
+            tocFilterInput.setAttribute("aria-label", "Jump to section");
+            tocFilterInput.setAttribute("autocomplete", "off");
+            tocFilterClear = document.createElement("button");
+            tocFilterClear.type = "button";
+            tocFilterClear.className = "nb-bp-toc__filter-clear";
+            tocFilterClear.setAttribute("aria-label", "Clear section filter");
+            tocFilterClear.textContent = "×";
+            tocFilterClear.hidden = true;
+            filterWrap.appendChild(tocFilterInput);
+            filterWrap.appendChild(tocFilterClear);
+            if (headerEl.nextSibling) tocEl.insertBefore(filterWrap, headerEl.nextSibling);
+            else tocEl.appendChild(filterWrap);
+        }
+
         // Hide native Material TOC items inside .md-sidebar--secondary (leaving mobile primary nav untouched).
         Array.from(secNav.children || []).forEach(ch => {
             if (ch && ch.id !== "nb-page-toc" && ch.classList) {
@@ -4656,17 +4812,54 @@
         };
 
         const setActiveLink = (activeId) => {
+            let activeLinkEl = null;
             allLinks.forEach(a => {
                 const isCurr = (a.getAttribute("data-page-toc-link") || "") === activeId;
                 a.classList.toggle("is-current", isCurr);
-                if (isCurr) a.setAttribute("aria-current", "true");
-                else a.removeAttribute("aria-current");
+                if (isCurr) {
+                    a.setAttribute("aria-current", "true");
+                    activeLinkEl = a;
+                } else {
+                    a.removeAttribute("aria-current");
+                }
+            });
+            if (activeLinkEl) keepSidebarLinkVisible(activeLinkEl);
+        };
+
+        const applyTocSearchFilter = () => {
+            const jq = (tocSearchQuery || "").trim().toLowerCase();
+            if (tocFilterClear) tocFilterClear.hidden = !jq;
+            groupRefs.forEach(ref => {
+                if (!jq) {
+                    ref.grpDiv.classList.remove("is-toc-search-hidden");
+                    ref.childRefs.forEach(cRef => {
+                        if (cRef.link.parentElement) cRef.link.parentElement.classList.remove("is-toc-search-hidden");
+                    });
+                    return;
+                }
+                const grpText = `${ref.grp.fullTitle} ${ref.grp.label}`.toLowerCase();
+                const grpMatches = matchesSearchTokens(grpText, jq);
+                let anyChildMatches = false;
+                ref.childRefs.forEach(cRef => {
+                    const cText = `${cRef.item.fullTitle} ${cRef.item.label}`.toLowerCase();
+                    const cMatch = grpMatches || matchesSearchTokens(cText, jq);
+                    if (cMatch) anyChildMatches = true;
+                    if (cRef.link.parentElement) {
+                        cRef.link.parentElement.classList.toggle("is-toc-search-hidden", !cMatch);
+                    }
+                });
+                const showGrp = grpMatches || anyChildMatches;
+                ref.grpDiv.classList.toggle("is-toc-search-hidden", !showGrp);
+                if (anyChildMatches && !grpMatches && ref.hasChildren) {
+                    setGroupOpen(ref.grpKey, true);
+                }
             });
         };
 
         const syncPageTocState = () => {
             const rb = descriptor.getResetBtn();
             const isFilterActive = Boolean(rb && !rb.hidden);
+            if (!isFilterActive) showEmptyWhileFiltering = false;
             resetToolBtn.hidden = !isFilterActive;
             if (isFilterActive) resetToolBtn.removeAttribute("hidden");
             else resetToolBtn.setAttribute("hidden", "");
@@ -4679,36 +4872,126 @@
                 }
             });
 
+            const canCollapseGroups = isFilterActive && !tocSearchQuery && groupRefs.length > 10;
+            let totalCollapsibleZeros = 0;
             const activeDynamicCollapsible = [];
+
             groupRefs.forEach(ref => {
+                let grpCnt = null;
                 if (ref.badgeEl && typeof ref.grp.getCount === "function") {
-                    const cnt = ref.grp.getCount();
-                    ref.badgeEl.textContent = String(cnt);
-                    const isZero = Boolean(ref.grp.isDynamicCount && cnt === 0);
+                    grpCnt = ref.grp.getCount();
+                    ref.badgeEl.textContent = String(grpCnt);
+                    const isZero = Boolean(ref.grp.isDynamicCount && grpCnt === 0);
                     ref.link.classList.toggle("is-zero", isZero);
-                    if (ref.hasChildren && ref.grp.isDynamicCount && cnt > 0) {
+                    if (ref.hasChildren && ref.grp.isDynamicCount && grpCnt > 0) {
                         activeDynamicCollapsible.push(ref.grpKey);
                     }
                 }
+                const isGrpZeroCollapse = Boolean(groupRefs.length > 10 && ref.grp.isDynamicCount && grpCnt === 0);
+                if (isFilterActive && !tocSearchQuery && isGrpZeroCollapse) {
+                    totalCollapsibleZeros++;
+                }
+                const grpCollapsed = Boolean(canCollapseGroups && !showEmptyWhileFiltering && isGrpZeroCollapse);
+                ref.grpDiv.classList.toggle("is-filter-collapsed", grpCollapsed);
+
+                const canCollapseChildren = isFilterActive && !tocSearchQuery && !grpCollapsed && ref.childRefs.length > 6;
                 ref.childRefs.forEach(cRef => {
+                    let childCnt = null;
                     if (cRef.badgeEl && typeof cRef.item.getCount === "function") {
-                        const cnt = cRef.item.getCount();
-                        cRef.badgeEl.textContent = String(cnt);
-                        cRef.link.classList.toggle("is-zero", Boolean(cRef.item.isDynamicCount && cnt === 0));
+                        childCnt = cRef.item.getCount();
+                        cRef.badgeEl.textContent = String(childCnt);
+                        cRef.link.classList.toggle("is-zero", Boolean(cRef.item.isDynamicCount && childCnt === 0));
+                    }
+                    const isChildZero = Boolean(cRef.item.isDynamicCount && childCnt === 0);
+                    if (isFilterActive && !tocSearchQuery && !grpCollapsed && ref.childRefs.length > 6 && isChildZero) {
+                        totalCollapsibleZeros++;
+                    }
+                    if (cRef.link.parentElement) {
+                        cRef.link.parentElement.classList.toggle(
+                            "is-filter-collapsed",
+                            Boolean(canCollapseChildren && !showEmptyWhileFiltering && isChildZero)
+                        );
                     }
                 });
             });
 
+            if (isFilterActive && !tocSearchQuery && totalCollapsibleZeros > 0) {
+                emptyToggleBtn.hidden = false;
+                emptyToggleBtn.removeAttribute("hidden");
+                emptyToggleBtn.setAttribute("aria-pressed", String(showEmptyWhileFiltering));
+                emptyToggleBtn.textContent = showEmptyWhileFiltering
+                    ? "Hide empty sections"
+                    : `+${totalCollapsibleZeros} empty ${totalCollapsibleZeros === 1 ? "section" : "sections"} hidden · Show`;
+            } else {
+                emptyToggleBtn.hidden = true;
+                emptyToggleBtn.setAttribute("hidden", "");
+                emptyToggleBtn.setAttribute("aria-pressed", "false");
+            }
+
             if (isFilterActive && activeDynamicCollapsible.length >= 1 && activeDynamicCollapsible.length <= 3) {
                 activeDynamicCollapsible.forEach(k => setGroupOpen(k, true));
             }
+            applyTocSearchFilter();
+            syncMobileTocCount();
         };
+
+        if (tocFilterInput) {
+            tocFilterInput.addEventListener("input", () => {
+                tocSearchQuery = (tocFilterInput.value || "").trim().toLowerCase();
+                syncPageTocState();
+            });
+            tocFilterInput.addEventListener("keydown", (ev) => {
+                if (ev.key === "Escape" && tocFilterInput.value) {
+                    ev.preventDefault();
+                    tocFilterInput.value = "";
+                    tocSearchQuery = "";
+                    syncPageTocState();
+                } else if (ev.key === "Enter") {
+                    ev.preventDefault();
+                    const firstVis = allLinks.find(a => {
+                        const grpDiv = a.closest ? a.closest(".nb-bp-toc__group") : null;
+                        if (grpDiv && (grpDiv.classList.contains("is-toc-search-hidden") || grpDiv.classList.contains("is-filter-collapsed"))) {
+                            return false;
+                        }
+                        const li = a.parentElement && a.parentElement.tagName === "LI" ? a.parentElement : null;
+                        if (li && (li.classList.contains("is-toc-search-hidden") || li.classList.contains("is-filter-collapsed"))) {
+                            return false;
+                        }
+                        const subUl = li ? li.parentElement : null;
+                        if (subUl && subUl.hidden) return false;
+                        return true;
+                    });
+                    if (firstVis) firstVis.click();
+                }
+            });
+        }
+        if (tocFilterClear) {
+            tocFilterClear.addEventListener("click", () => {
+                if (tocFilterInput) {
+                    tocFilterInput.value = "";
+                    tocSearchQuery = "";
+                    syncPageTocState();
+                    tocFilterInput.focus();
+                }
+            });
+        }
 
         tocEl.addEventListener("click", (e) => {
             const tgt = e.target;
             if (!tgt || !tgt.closest) return;
 
+            if (tgt.closest("#nb-page-toc-empty-toggle")) {
+                showEmptyWhileFiltering = !showEmptyWhileFiltering;
+                syncPageTocState();
+                return;
+            }
+
             if (tgt.closest("#nb-page-toc-reset")) {
+                showEmptyWhileFiltering = false;
+                if (tocFilterInput) {
+                    tocFilterInput.value = "";
+                    tocSearchQuery = "";
+                }
                 const rb = descriptor.getResetBtn();
                 if (rb) rb.click();
                 return;
@@ -4832,6 +5115,150 @@
         }
     }
 
+    // Mobile & vertical-tablet (< 60em) floating "Sections · N" button + native <dialog> drawer
+    // that temporarily mounts the live #nb-page-toc or #nb-bp-toc so counts and filters stay synced.
+    function ensureMobileTocDialog() {
+        let dialog = document.getElementById("nb-mob-toc-dialog");
+        let triggerBtn = document.getElementById("nb-mob-toc-btn");
+        if (!triggerBtn) {
+            triggerBtn = document.createElement("button");
+            triggerBtn.type = "button";
+            triggerBtn.id = "nb-mob-toc-btn";
+            triggerBtn.className = "nb-mob-toc-btn";
+            triggerBtn.setAttribute("aria-expanded", "false");
+            triggerBtn.setAttribute("aria-controls", "nb-mob-toc-dialog");
+            triggerBtn.innerHTML = '<span>📑 Sections</span><span id="nb-mob-toc-count" class="nb-bp-toc__total">0</span>';
+            triggerBtn.hidden = true;
+            document.body.appendChild(triggerBtn);
+        }
+        if (!dialog) {
+            dialog = document.createElement("dialog");
+            dialog.id = "nb-mob-toc-dialog";
+            dialog.className = "nb-mob-toc-dialog";
+            dialog.setAttribute("aria-labelledby", "nb-mob-toc-title");
+            dialog.innerHTML = `
+                <div class="nb-mob-toc-sheet">
+                    <div class="nb-mob-toc-sheet__head">
+                        <h2 id="nb-mob-toc-title" class="nb-mob-toc-sheet__title">Sections</h2>
+                        <button type="button" class="nb-mob-toc-close" aria-label="Close sections drawer">&times;</button>
+                    </div>
+                    <div class="nb-mob-toc-sheet__body"></div>
+                </div>
+            `;
+            document.body.appendChild(dialog);
+        }
+        return { dialog, triggerBtn };
+    }
+
+    function initMobileTocDrawer() {
+        const secSidebar = document.querySelector(".md-sidebar--secondary");
+        const secNav = secSidebar ? (secSidebar.querySelector(".md-nav--secondary") || secSidebar) : null;
+        const activeToc = document.getElementById("nb-page-toc") || document.getElementById("nb-bp-toc");
+
+        const existingBtn = document.getElementById("nb-mob-toc-btn");
+        const existingDlg = document.getElementById("nb-mob-toc-dialog");
+        if (!activeToc || !secNav) {
+            if (existingBtn) {
+                existingBtn.hidden = true;
+                existingBtn.setAttribute("hidden", "");
+                existingBtn.setAttribute("aria-expanded", "false");
+            }
+            if (existingDlg && existingDlg.open) {
+                if (typeof existingDlg.close === "function") existingDlg.close();
+                else existingDlg.open = false;
+            }
+            return;
+        }
+
+        const { dialog, triggerBtn } = ensureMobileTocDialog();
+        const sheet = dialog.querySelector(".nb-mob-toc-sheet");
+        const sheetTitle = dialog.querySelector("#nb-mob-toc-title");
+        const sheetBody = dialog.querySelector(".nb-mob-toc-sheet__body");
+        const closeBtn = dialog.querySelector(".nb-mob-toc-close");
+
+        triggerBtn.hidden = false;
+        triggerBtn.removeAttribute("hidden");
+        triggerBtn.setAttribute("aria-expanded", "false");
+        syncMobileTocCount();
+
+        window.__nbMobTocState = { activeToc, homeNav: secNav, triggerBtn, dialog, sheetBody, openedAt: 0 };
+
+        const restoreActiveToc = () => {
+            const st = window.__nbMobTocState;
+            if (!st) return;
+            if (st.activeToc && st.homeNav && st.activeToc.parentNode !== st.homeNav) {
+                st.homeNav.appendChild(st.activeToc);
+            }
+            if (st.triggerBtn) st.triggerBtn.setAttribute("aria-expanded", "false");
+        };
+
+        const closeDrawer = () => {
+            if (dialog.open) {
+                if (typeof dialog.close === "function") dialog.close();
+                else {
+                    dialog.open = false;
+                    restoreActiveToc();
+                }
+            } else {
+                restoreActiveToc();
+            }
+        };
+
+        if (dialog.dataset.bound !== "1") {
+            dialog.dataset.bound = "1";
+            triggerBtn.addEventListener("click", () => {
+                const st = window.__nbMobTocState;
+                if (!st || !st.activeToc || !st.sheetBody) return;
+                st.openedAt = Date.now();
+                const headingEl = st.activeToc.querySelector(".nb-bp-toc__heading");
+                if (sheetTitle && headingEl) {
+                    const txt = (headingEl.textContent || "").replace(/\d+\s*$/, "").trim();
+                    sheetTitle.textContent = txt || "Sections";
+                }
+                st.sheetBody.appendChild(st.activeToc);
+                st.triggerBtn.setAttribute("aria-expanded", "true");
+                if (typeof dialog.showModal === "function") dialog.showModal();
+                else dialog.open = true;
+            });
+
+            if (closeBtn) {
+                closeBtn.addEventListener("click", () => {
+                    const st = window.__nbMobTocState;
+                    if (st && Date.now() - st.openedAt < 120) return;
+                    closeDrawer();
+                });
+            }
+
+            dialog.addEventListener("click", (e) => {
+                const tgt = e.target;
+                if (sheet && tgt && typeof sheet.contains === "function" && !sheet.contains(tgt)) {
+                    closeDrawer();
+                    return;
+                }
+                if (tgt && tgt.closest && (
+                    tgt.closest("[data-page-toc-link]") ||
+                    tgt.closest("[data-bp-toc-track]") ||
+                    tgt.closest("[data-bp-toc-cat]") ||
+                    tgt.closest("[data-bp-toc-global-cat]")
+                )) {
+                    closeDrawer();
+                }
+            });
+
+            dialog.addEventListener("close", restoreActiveToc);
+
+            if (typeof window.matchMedia === "function") {
+                try {
+                    const mq = window.matchMedia("(min-width: 60em)");
+                    const onMq = (ev) => {
+                        if (ev.matches && dialog.open) closeDrawer();
+                    };
+                    if (typeof mq.addEventListener === "function") mq.addEventListener("change", onMq);
+                } catch (_) {}
+            }
+        }
+    }
+
     function init() {
         initFilterWidget();
         initBlueprintGallery();
@@ -4841,6 +5268,7 @@
         initDigestFilter();
         initTagsIndexFilter();
         initUniversalRightSidebarToc();
+        initMobileTocDrawer();
         initLazyVideos();
         openTargetVideoFromHash();
         ensureAiAtlasLoaded();

@@ -224,6 +224,7 @@ search:
 ### Web Layer
 
   - **(2021)** [javatutorial.net: Introduction to Spring Web Framework](https://javatutorial.net/introduction-to-spring-web-framework)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A starter guide outlining fundamental request-handling mechanics in Spring MVC. It illustrates how the DispatcherServlet delegates routing, how controllers process model attributes, and the configuration patterns needed to expose clean RESTful endpoints.
+  - [dzone: Microservices: Quarkus vs. Spring Boot](https://dzone.com/articles/microservices-quarkus-vs-spring-boot)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Microservices: Quarkus vs. Spring Boot covering Quarkus vs Spring Boot in Java_Frameworks (dzone.com).
 ## Cloud-native Platforms
 
   - **(2026)** [==Helidon.io==](https://helidon.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An open-source, high-performance collection of Java libraries for writing microservices running on a core Netty engine (Helidon MP/SE). Helidon 4 pioneered the adoption of Java virtual threads (Project Loom) for massive concurrency without reactive complexity, establishing itself as a premier lightweight microservice runtime.
@@ -320,57 +321,35 @@ search:
 ### Spring Framework
 
   - **(2023)** [javatechonline.com: Making Java easy to learn - Spring Boot Annotations With Examples](https://javatechonline.com/spring-boot-annotations-with-examples)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A detailed technical catalog of Spring Boot annotations with practical code examples. It explores the mechanics of configuration annotations, injection decorators, web mapping handlers, and data persistence markers essential for modern cloud microservices.
-## Java_frameworks
+  - **(2021)** [reflectoring.io: When Should I Use Project Lombok?](https://reflectoring.io/when-to-use-lombok)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores Project Lombok's role in reducing Java boilerplate (getters, setters, builders) through compile-time annotation processing. While highly beneficial for clean data objects, it details architectural trade-offs such as IDE support dependencies, debugging difficulties, and potential issues with framework integration (e.g., Hibernate lazy loading).
+## Springboot
 
-### Introduction
-
-  - [dzone: Choosing Library To Build Rest API in Java](https://dzone.com/articles/building-rest-api-in-java)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Choosing Library To Build Rest API in Java covering Introduction in Java_Frameworks (dzone.com).
-  - [dzone: Java Creator James Gosling Interview](https://dzone.com/articles/java-creator-james-gosling-interview)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Java Creator James Gosling Interview covering Introduction in Java_Frameworks (dzone.com).
-  - [reddit.com/r/java](https://www.reddit.com/r/java)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for reddit.com/r/java covering Introduction in Java_Frameworks (reddit.com).
-### Springboot
-
+  - **(2026)** [Dekorate](https://github.com/dekorateio/dekorate) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Java library, has a Spring Boot support
+  - **(2026)** [Spring Boot: ¿war o jar? Ambos](https://beyondtechnotes.com/2018/12/13/spring-boot-war-o-jar-ambos) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Spring Boot: ¿war o jar? Ambos: Curated technical resource in Java Frameworks.
   - [dzone: All About Spring Boot (Tutorials and Articles)](https://dzone.com/articles/spring-boot-framework-tutorials)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: All About Spring Boot (Tutorials and Articles) covering SpringBoot in Java_Frameworks (dzone.com).
   - [dzone: Deploying Spring Boot App to JBoss Wildfly](https://dzone.com/articles/deploying-spring-boot-app-to-jboss-wildfly)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Deploying Spring Boot App to JBoss Wildfly covering SpringBoot in Java_Frameworks (dzone.com).
   - [dzone: How To Run the Spring Boot Application as a Stand-Alone Java Application](https://dzone.com/articles/how-to-run-the-spring-boot-application-as-a-stand)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: How To Run the Spring Boot Application as a Stand-Alone Java Application covering SpringBoot in Java_Frameworks (dzone.com).
-### Hibernate
-
-  - [stackoverflow.com: How to map a MySQL JSON column to a Java entity property' using JPA and Hibernate](https://stackoverflow.com/questions/44308167/how-to-map-a-mysql-json-column-to-a-java-entity-property-using-jpa-and-hibernate)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for stackoverflow.com: How to map a MySQL JSON column to a Java entity property' using JPA and Hibernate covering Hibernate in Java_Frameworks (stackoverflow.com).
-  - [stackoverflow.com: What are the differences between the different saving' methods in Hibernate?](https://stackoverflow.com/questions/161224/what-are-the-differences-between-the-different-saving-methods-in-hibernate/54907032?stw=2)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for stackoverflow.com: What are the differences between the different saving' methods in Hibernate? covering Hibernate in Java_Frameworks (stackoverflow.com).
-### Quarkus (3)
-
-  - [dzone: A Java developer's guide to Quarkus](https://dzone.com/articles/a-java-developers-guide-to-quarkus)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: A Java developer's guide to Quarkus covering Quarkus in Java_Frameworks (dzone.com).
-  - [dzone: Build a Java REST API With Quarkus](https://dzone.com/articles/build-a-java-rest-api-with-quarkus)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Build a Java REST API With Quarkus covering Quarkus in Java_Frameworks (dzone.com).
-### Spring
-
-  - [dzone: How to Create Microservices Using Spring 🌟](https://dzone.com/articles/how-to-create-microservices-using-spring)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: How to Create Microservices Using Spring 🌟 covering Spring in Java_Frameworks (dzone.com).
-  - [Spring Framework Architecture 🌟](https://www.javacodegeeks.com/2019/02/spring-framework-architecture.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Spring Framework Architecture 🌟 covering Spring in Java_Frameworks (javacodegeeks.com).
-### Existing Java Implementations
-
-  - [IBM JDK](https://developer.ibm.com/languages/java) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for IBM JDK covering Existing Java Implementations in Java_Frameworks (developer.ibm.com).
-### Java Testing Frameworks
-
-  - [dzone: The Best Java Testing Frameworks to focus in 2021](https://dzone.com/articles/the-best-java-testing-frameworks-to-focus-in-2021)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: The Best Java Testing Frameworks to focus in 2021 covering Java Testing Frameworks in Java_Frameworks (dzone.com).
-### Quarkus Vs Spring Boot
-
-  - [dzone: Microservices: Quarkus vs. Spring Boot](https://dzone.com/articles/microservices-quarkus-vs-spring-boot)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Microservices: Quarkus vs. Spring Boot covering Quarkus vs Spring Boot in Java_Frameworks (dzone.com).
-### Spring Cloud (1)
-
-  - [dzone: Spring Cloud Config Server on Kubernetes (Part 1)](https://dzone.com/articles/spring-cloud-config-server-on-kubernetes-part-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Spring Cloud Config Server on Kubernetes (Part 1) covering Spring Cloud in Java_Frameworks (dzone.com).
-## Introduction (1)
+## Introduction
 
   - **(2026)** [GitHub Welcomes the OpenJDK Project!](https://blog.github.com/news-insights/company-news/github-welcomes-the-openjdk-project) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — GitHub Welcomes the OpenJDK Project!: Curated technical resource in Java Frameworks.
-## Lombok
-
-  - **(2026)** [adictosaltrabajo.com: Cómo reducir el código repetitivo con Lombok](https://beyondtechnotes.com/2016/02/03/como-reducir-el-codigo-repetitivo-con-lombok) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — adictosaltrabajo.com: Cómo reducir el código repetitivo con Lombok: Curated technical resource in Java Frameworks.
-## Spring Cloud (2)
+  - [dzone: Choosing Library To Build Rest API in Java](https://dzone.com/articles/building-rest-api-in-java)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Choosing Library To Build Rest API in Java covering Introduction in Java_Frameworks (dzone.com).
+  - [dzone: Java Creator James Gosling Interview](https://dzone.com/articles/java-creator-james-gosling-interview)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Java Creator James Gosling Interview covering Introduction in Java_Frameworks (dzone.com).
+  - [reddit.com/r/java](https://www.reddit.com/r/java)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for reddit.com/r/java covering Introduction in Java_Frameworks (reddit.com).
+## Spring Cloud (1)
 
   - **(2026)** [Project Theseus: Thwart removes template injection from Java web apps](https://www.chainguard.dev/unchained/project-theseus-thwart-removes-template-injection-from-java-web-apps) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Introduction of Thwart, a build-time Java template compiler for Spring applications that eliminates Server-Side Template Injection by design while improving rendering throughput.
-## Springboot (1)
+  - [dzone: Spring Cloud Config Server on Kubernetes (Part 1)](https://dzone.com/articles/spring-cloud-config-server-on-kubernetes-part-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Spring Cloud Config Server on Kubernetes (Part 1) covering Spring Cloud in Java_Frameworks (dzone.com).
+## Data Access (1)
 
-  - **(2026)** [Spring Boot: ¿war o jar? Ambos](https://beyondtechnotes.com/2018/12/13/spring-boot-war-o-jar-ambos) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Spring Boot: ¿war o jar? Ambos: Curated technical resource in Java Frameworks.
-## Springboot Tools
+### Hibernate
 
-  - **(2026)** [Dekorate](https://github.com/dekorateio/dekorate) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Java library, has a Spring Boot support
+  - **(2021)** [vladmihalcea.com: How to encrypt and decrypt data with Hibernate](https://vladmihalcea.com/how-to-encrypt-and-decrypt-data-with-hibernate) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides deep architectural insights into implementing database encryption and decryption at the ORM layer. It compares Hibernate `@ColumnTransformer` integrations against standard JPA `AttributeConverter` implementations, explaining SQL query performance impacts and key management strategies.
+  - **(2021)** [vladmihalcea.com: Optimistic vs. Pessimistic Locking (hibernate)](https://vladmihalcea.com/optimistic-vs-pessimistic-locking) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An in-depth guide on handling transaction race conditions with Optimistic versus Pessimistic locking. It explains database locking mechanics, Hibernate state transitions, and deadlock mitigation, helping developers select the correct concurrency strategy under heavy concurrent read/write ratios.
+### Logging
+
+  - **(2022)** [javarevisited.blogspot.com: How to log SQL statements in Spring Boot? Example Tutorial](https://javarevisited.blogspot.com/2022/02/how-to-log-sql-statements-in-spring.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Illustrates simple configuration strategies to output generated Hibernate SQL queries directly to standard output for debugging purposes. It compares application properties configurations against logback file management schemes.
+  - **(2021)** [vladmihalcea.com: The best way to log SQL statements with Spring Boot](https://vladmihalcea.com/log-sql-spring-boot)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides deep guidelines for logging database transactions in Spring Boot without incurring ORM performance degradation. It introduces proxy solutions like `datasource-proxy` and `p6spy` to log exact parameterized SQL queries and batch execution times under production loads.
+  - **(2021)** [ibm.com: Using Fio to Tell Whether Your Storage is Fast Enough for Etcd](https://www.ibm.com/think/cloud) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Practical benchmarking guide using the `fio` utility to measure disk write latency, specifically validating physical storage readiness for critical Kubernetes Etcd backends. Outlines how high write latency triggers cluster-wide instability and master-node leader election failures. Crucial reading for systems administrators configuring bare-metal or hypervisor storage fabrics.
 ## Kubernetes and Cloud Native
 
 ### CICD
@@ -388,16 +367,6 @@ search:
 ### Service Mesh
 
   - **(2020)** [__Spring Boot Istio library__: Spring Boot library for integration with Istio](https://piotrminkowski.com/2020/06/10/spring-boot-library-for-integration-with-istio) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Presents a custom integration library that enables Spring Boot applications to interact directly with Istio service mesh configurations. It streamlines routing policies, enables mTLS, and manages request-tracing header propagation transparently at the platform boundary.
-## Data Access (1)
-
-### Hibernate (1)
-
-  - **(2021)** [vladmihalcea.com: How to encrypt and decrypt data with Hibernate](https://vladmihalcea.com/how-to-encrypt-and-decrypt-data-with-hibernate) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides deep architectural insights into implementing database encryption and decryption at the ORM layer. It compares Hibernate `@ColumnTransformer` integrations against standard JPA `AttributeConverter` implementations, explaining SQL query performance impacts and key management strategies.
-  - **(2021)** [vladmihalcea.com: Optimistic vs. Pessimistic Locking (hibernate)](https://vladmihalcea.com/optimistic-vs-pessimistic-locking) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An in-depth guide on handling transaction race conditions with Optimistic versus Pessimistic locking. It explains database locking mechanics, Hibernate state transitions, and deadlock mitigation, helping developers select the correct concurrency strategy under heavy concurrent read/write ratios.
-### Logging
-
-  - **(2022)** [javarevisited.blogspot.com: How to log SQL statements in Spring Boot? Example Tutorial](https://javarevisited.blogspot.com/2022/02/how-to-log-sql-statements-in-spring.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Illustrates simple configuration strategies to output generated Hibernate SQL queries directly to standard output for debugging purposes. It compares application properties configurations against logback file management schemes.
-  - **(2021)** [vladmihalcea.com: The best way to log SQL statements with Spring Boot](https://vladmihalcea.com/log-sql-spring-boot)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides deep guidelines for logging database transactions in Spring Boot without incurring ORM performance degradation. It introduces proxy solutions like `datasource-proxy` and `p6spy` to log exact parameterized SQL queries and batch execution times under production loads.
 ## Event-driven Architecture
 
 ### Kafka Integration
@@ -426,24 +395,27 @@ search:
 ### Microservices Migration
 
   - **(2023)** [Salaboy/From Monolith to K8s](https://github.com/Salaboy/from-monolith-to-k8s) <span class='md-tag md-tag--info'>⭐ 354</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-07-17'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive practical blueprint mapping out the refactoring of monolithic architectures to Kubernetes-native services. Demonstrates key modernization steps including structural separation of services, data partitioning, and ingress configuration. This project is highly referenceable as a hands-on pedagogical resource for architectural transitions.
-## Architectural Foundations
+## Hibernate (1)
 
-  - [Dzone: Programming Styles Compared: Spring Framework vis-a-vis Eclipse MicroProfile' 🌟🌟](https://dzone.com/articles/programming-styles-spring-boot-vis-a-vis-with-ecli)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Dzone: Programming Styles Compared: Spring Framework vis-a-vis Eclipse MicroProfile' 🌟🌟 in the Faq ecosystem (dzone.com).
-## Cloud Native
+  - [stackoverflow.com: How to map a MySQL JSON column to a Java entity property' using JPA and Hibernate](https://stackoverflow.com/questions/44308167/how-to-map-a-mysql-json-column-to-a-java-entity-property-using-jpa-and-hibernate)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for stackoverflow.com: How to map a MySQL JSON column to a Java entity property' using JPA and Hibernate covering Hibernate in Java_Frameworks (stackoverflow.com).
+  - [stackoverflow.com: What are the differences between the different saving' methods in Hibernate?](https://stackoverflow.com/questions/161224/what-are-the-differences-between-the-different-saving-methods-in-hibernate/54907032?stw=2)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for stackoverflow.com: What are the differences between the different saving' methods in Hibernate? covering Hibernate in Java_Frameworks (stackoverflow.com).
+## Quarkus (3)
 
-  - **(2021)** [javaadvent.com: You need more than containers. A short history of the' mess we're in](https://www.javaadvent.com/2021/12/you-need-more-than-containers-a-short-history-of-the-mess-were-in.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A historical retrospect on containerization, arguing that raw containers alone cannot solve distributed application challenges. Modern 2026 environments validate this thesis, illustrating the necessary evolution toward fully automated Platform Engineering, service meshes, and optimized framework runtimes.
-## Java_app_servers
+  - [dzone: A Java developer's guide to Quarkus](https://dzone.com/articles/a-java-developers-guide-to-quarkus)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: A Java developer's guide to Quarkus covering Quarkus in Java_Frameworks (dzone.com).
+  - [dzone: Build a Java REST API With Quarkus](https://dzone.com/articles/build-a-java-rest-api-with-quarkus)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Build a Java REST API With Quarkus covering Quarkus in Java_Frameworks (dzone.com).
+## Spring
 
+  - [dzone: How to Create Microservices Using Spring 🌟](https://dzone.com/articles/how-to-create-microservices-using-spring)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: How to Create Microservices Using Spring 🌟 covering Spring in Java_Frameworks (dzone.com).
+  - [Spring Framework Architecture 🌟](https://www.javacodegeeks.com/2019/02/spring-framework-architecture.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Spring Framework Architecture 🌟 covering Spring in Java_Frameworks (javacodegeeks.com).
+## Standard Reference
+
+  - **(2026)** [adictosaltrabajo.com: Cómo reducir el código repetitivo con Lombok](https://beyondtechnotes.com/2016/02/03/como-reducir-el-codigo-repetitivo-con-lombok) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — adictosaltrabajo.com: Cómo reducir el código repetitivo con Lombok: Curated technical resource in Java Frameworks.
+  - [IBM JDK](https://developer.ibm.com/languages/java) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for IBM JDK covering Existing Java Implementations in Java_Frameworks (developer.ibm.com).
   - [Payara](https://www.azul.com/products/payara-server/) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Payara covering Payara in Java_App_Servers (azul.com).
-## Software Engineering
-
-  - **(2021)** [reflectoring.io: When Should I Use Project Lombok?](https://reflectoring.io/when-to-use-lombok)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores Project Lombok's role in reducing Java boilerplate (getters, setters, builders) through compile-time annotation processing. While highly beneficial for clean data objects, it details architectural trade-offs such as IDE support dependencies, debugging difficulties, and potential issues with framework integration (e.g., Hibernate lazy loading).
-## Storage and Data
-
-  - **(2021)** [ibm.com: Using Fio to Tell Whether Your Storage is Fast Enough for Etcd](https://www.ibm.com/think/cloud) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Practical benchmarking guide using the `fio` utility to measure disk write latency, specifically validating physical storage readiness for critical Kubernetes Etcd backends. Outlines how high write latency triggers cluster-wide instability and master-node leader election failures. Crucial reading for systems administrators configuring bare-metal or hypervisor storage fabrics.
-## Web Layer (1)
-
   - **(2022)** [javarevisited.blogspot.com: Spring Boot + Angular Example Tutorial for Java Developers](https://javarevisited.blogspot.com/2022/01/spring-boot-angular-example-tutorial.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A fullstack starter tutorial demonstrating how to integrate a Spring Boot backend API with an Angular single-page frontend application. It covers structuring cross-origin request policies (CORS), handling JSON model parsing, and securing application endpoints.
+  - **(2021)** [javaadvent.com: You need more than containers. A short history of the' mess we're in](https://www.javaadvent.com/2021/12/you-need-more-than-containers-a-short-history-of-the-mess-were-in.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A historical retrospect on containerization, arguing that raw containers alone cannot solve distributed application challenges. Modern 2026 environments validate this thesis, illustrating the necessary evolution toward fully automated Platform Engineering, service meshes, and optimized framework runtimes.
+  - [Dzone: Programming Styles Compared: Spring Framework vis-a-vis Eclipse MicroProfile' 🌟🌟](https://dzone.com/articles/programming-styles-spring-boot-vis-a-vis-with-ecli)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Dzone: Programming Styles Compared: Spring Framework vis-a-vis Eclipse MicroProfile' 🌟🌟 in the Faq ecosystem (dzone.com).
+  - [dzone: The Best Java Testing Frameworks to focus in 2021](https://dzone.com/articles/the-best-java-testing-frameworks-to-focus-in-2021)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: The Best Java Testing Frameworks to focus in 2021 covering Java Testing Frameworks in Java_Frameworks (dzone.com).
 
 ---
 💡 **Explore Related:** [Visual Studio](./visual-studio.md) | [JavaScript](./javascript.md) | [Golang](./golang.md)

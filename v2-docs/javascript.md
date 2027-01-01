@@ -94,18 +94,10 @@ description: "Top JavaScript resources for 2026, AI-ranked: Koa.js, dev.to: Java
 ## Frontend
 
   - **(2026)** [**Experimenting with the proposed Cross-Origin Storage API in Transformers.js**](https://huggingface.co/blog/cross-origin-storage) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[BROWSER-STORAGE]</span> <span class='md-tag md-tag--primary'>[WEB-ML]</span> — The proposed Cross-Origin Storage (COS) API fundamentally optimizes WebML execution by allowing libraries like Transformers.js to cache massive AI model weights across domain boundaries using cryptographic hashes. This architectural shift prevents redundant downloads of identical multi-gigabyte models across different web applications, significantly improving load times and preserving bandwidth. By enforcing strict visibility controls and integrity checks, the API ensures privacy while enabling a robust, shared infrastructure for client-side machine learning.
-## Javascript (1) (1)
-
-### Javascript Tooling
+## Javascript Tooling
 
   - **(2026)** [Next.js applications, powered by Vite: introducing Vinext 1.0](https://blog.cloudflare.com/vinext-nextjs-on-vite) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Next.js applications, powered by Vite: introducing Vinext 1.0 covering JavaScript Tooling in Javascript (blog.cloudflare.com).
   - **(2026)** [VoidZero is joining Cloudflare](https://blog.cloudflare.com/voidzero-joins-cloudflare) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for VoidZero is joining Cloudflare covering JavaScript Tooling in Javascript (blog.cloudflare.com).
-### Introduction
-
-  - [dev.to: Getting Started with JavaScript Modules](https://dev.to/heyitsalok/getting-started-with-javascript-modules-2mkg) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dev.to: Getting Started with JavaScript Modules covering Introduction in Javascript (dev.to).
-### General Reference
-
-  - [Getting Started with the DOM](https://edidiongasikpo.com/getting-started-with-the-dom) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Getting Started with the DOM in the Javascript ecosystem (edidiongasikpo.com).
 ## Golang
 
   - **(2026)** [Koa.js](https://koajs.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *(Related to web-servers topic)*
@@ -143,6 +135,12 @@ description: "Top JavaScript resources for 2026, AI-ranked: Koa.js, dev.to: Java
 ## Cloud Native Infrastructure
 
   - **(2021)** [developers.redhat.com: Introduction to the Node.js reference architecture, Part 5: Building good containers](https://developers.redhat.com/articles/2021/08/26/introduction-nodejs-reference-architecture-part-5-building-good-containers) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Part of Red Hat's Node.js reference architecture focusing on secure container images. Outlines distroless base choices, multi-stage Docker builds, user permissions management, and resource allocation policies for production runtimes.
+## Introduction
+
+  - [dev.to: Getting Started with JavaScript Modules](https://dev.to/heyitsalok/getting-started-with-javascript-modules-2mkg) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dev.to: Getting Started with JavaScript Modules covering Introduction in Javascript (dev.to).
+## Standard Reference
+
+  - [Getting Started with the DOM](https://edidiongasikpo.com/getting-started-with-the-dom) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Getting Started with the DOM in the Javascript ecosystem (edidiongasikpo.com).
 
 ---
 💡 **Explore Related:** [Visual Studio](./visual-studio.md) | [Golang](./golang.md) | [Python](./python.md)

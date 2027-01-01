@@ -23,10 +23,6 @@ search:
 
 ## AI Courses and NVIDIA 2026 Certification Guide
 
-1. [Viral 8 NVIDIA AI Courses 2026 Audit and Successors](#viral-8-nvidia-ai-courses-2026-audit-and-successors)
-2. [NVIDIA Courses vs Leading AI Alternatives Comparison Matrix](#nvidia-courses-vs-leading-ai-alternatives-comparison-matrix)
-3. [Placement Strategy and Infrastructure Fit on Nubenetes](#placement-strategy-and-infrastructure-fit-on-nubenetes)
-
 !!! info "Verified 2026 Curriculum Audit (Pricing in USD and EUR — `1 USD ≈ 0.92 EUR`)"
     This guide audits NVIDIA's 2026 Deep Learning Institute (`DLI`), **NVIDIA Academy**, and **NVDLI Open-Source** catalogs against leading AI training ecosystems (**Hugging Face**, **Anthropic Academy**, **Microsoft**, **Google**, **DeepLearning.AI**, **fast.ai**, and **OpenAI Academy**). Every link, duration, retirement date, and price is live-verified in both USD (`$`) and EUR (`€`, excl. local VAT where applicable).
 
@@ -215,7 +211,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
 ### Legacy Sandboxes
 
   - **(2022)** [katacoda.com 🌟](https://www.katacoda.com) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Katacoda was a widely used interactive browser platform for practicing Kubernetes and container administration. The platform was officially terminated by O'Reilly in 2022. Platform engineers in 2026 utilize alternatives like Killercoda for sandbox exercises.
-## AI And Machine Learning  Education Technology  Prototypes
+## AI And Machine Learning
 
   - **(2026)** [**Students prototype learning tools with AI at University of Waterloo**](https://blog.google/innovation-and-ai/technology/ai/university-waterloo-labs) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Curator Insight: This academic collaboration highlights how early-stage engineers can leverage standardized, cloud-hosted API models to tackle accessibility and learning barriers.
 
