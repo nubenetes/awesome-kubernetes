@@ -610,6 +610,7 @@ union requests, dependencies, exceptions
 ### Visualization
 
   - **(2024)** [Grafana](https://nubenetes.com/grafana)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Grafana is the industry-standard multi-platform open-source analytics and interactive visualization web application. It supports query, visualization, alerting, and analysis of metrics, logs, and traces from diverse backends (Prometheus, Elasticsearch, Loki, Jaeger). Its pluggable architecture allows organizations to build unified operational dashboards across heterogeneous data layers.
+  - **(2026)** [cloudforecast.io: cAdvisor and Kubernetes Monitoring Guide 🌟](https://www.cloudforecast.io/blog/cadvisor-and-kubernetes-monitoring-guide) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — cloudforecast.io: cAdvisor and Kubernetes Monitoring Guide 🌟: Curated technical resource in Monitoring.
 ## Cloud Native
 
 ### Observability (1)
@@ -655,6 +656,15 @@ union requests, dependencies, exceptions
 ### SRE
 
   - **(2021)** [Tutorial: Guide to automated SRE-driven performance engineering 🌟](https://www.dynatrace.com/news/blog/guide-to-automated-sre-driven-performance-engineering-analysis) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Architectural guide detailing how to build automated SRE gates within delivery pipelines. This strategy emphasizes defining Service Level Objectives (SLOs) early. In 2026, this is increasingly automated using GitOps control loops like Keptn to continuously analyze deployment performance metrics.
+## Data Engineering
+
+### Time Series Databases
+
+  - **(2026)** [==TDengine==](https://github.com/taosdata/TDengine) <span class='md-tag md-tag--info'>⭐ 25k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--critical' title='Restrictive or strong-copyleft license'>⚖️ AGPL-3.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An open-source time-series database optimized specifically for IoT and telemetry data storage. Utilizing a unique 'one table per data source' structure, TDengine offers extremely fast writing speeds and high-efficiency query execution, challenging traditional solutions in 2026.
+### Stream Processing
+
+  - **(2026)** [Apache Beam](https://beam.apache.org) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An advanced unified programming model for batch and stream processing pipelines. Running natively on Kubernetes via Apache Flink or Spark runners, Beam remains a fundamental framework in 2026 for high-concurrency event-driven architectures and real-time telemetry stream ingestion.
+  - **(2022)** [blog.bigdataboutique.com: Tuning Elasticsearch: The Ideal Java Heap Size](https://bigdataboutique.com/blog/tuning-elasticsearch-the-ideal-java-heap-size-2toq2j) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This technical guide details memory allocation strategies for JVM-based Elasticsearch nodes. It focuses on the critical rule of thumb of setting JVM heap sizes to 50% of available physical RAM (capping at 32GB to avoid breaking compressed ordinary object pointers / OOPs) while leaving the remainder for OS file system caching. Correct heap configuration directly prevents garbage collection pauses and OOM crashes in high-throughput indexing setups.
 ## Container Orchestration
 
 ### Kubernetes
@@ -677,14 +687,6 @@ union requests, dependencies, exceptions
 ### Containers
 
   - **(2022)** [thenewstack.io: What Is Container Monitoring?](https://thenewstack.io/what-is-container-monitoring)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Details the core components of container-level metric collection, explaining the collection layers between host OS kernels, container runtimes (containerd), and container orchestrators. Curator Insight: Structural baseline for container runtimes. Live Grounding: Invaluable context for engineers trying to diagnose performance issues when transitioning from VMs to bare-metal containers.
-## Data Engineering
-
-### Time Series Databases
-
-  - **(2026)** [==TDengine==](https://github.com/taosdata/TDengine) <span class='md-tag md-tag--info'>⭐ 25k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--critical' title='Restrictive or strong-copyleft license'>⚖️ AGPL-3.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An open-source time-series database optimized specifically for IoT and telemetry data storage. Utilizing a unique 'one table per data source' structure, TDengine offers extremely fast writing speeds and high-efficiency query execution, challenging traditional solutions in 2026.
-### Stream Processing
-
-  - **(2026)** [Apache Beam](https://beam.apache.org) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An advanced unified programming model for batch and stream processing pipelines. Running natively on Kubernetes via Apache Flink or Spark runners, Beam remains a fundamental framework in 2026 for high-concurrency event-driven architectures and real-time telemetry stream ingestion.
 ## DevOps
 
 ### CICD
@@ -744,6 +746,7 @@ union requests, dependencies, exceptions
     - **(2016)** [==Monitoring Distributed Systems - Google SRE Book==](https://sre.google/sre-book/monitoring-distributed-systems) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The foundational text establishing distributed systems monitoring fundamentals. Introduces the 'four golden signals' (latency, traffic, errors, and saturation) and addresses the core engineering trade-offs between white-box and black-box monitoring. Curator Insight: Seminal SRE literature defining core telemetry metrics. Live Grounding: Remains the architectural blueprint for modern production-grade telemetry frameworks globally.
     - **(2018)** [infoworld.com: The RED method: A new strategy for monitoring microservices](https://www.infoworld.com/article/2270578/the-red-method-a-new-strategy-for-monitoring-microservices.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on the RED monitoring methodology (Rate, Errors, Duration) created specifically for microservices architectures, comparing it to traditional USE metrics (Utilization, Saturation, Errors). Curator Insight: Crucial reference for modern microservice design. Live Grounding: Core architectural paradigm for tracing containerized HTTP and RPC interactions.
 
+  - **(2018)** [devops.com: The Fallacy of Continuous Integration, Delivery and Testing](https://devops.com/the-fallacy-of-continuous-integration-delivery-and-testing)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores common anti-patterns in DevOps pipelines where fast builds mask poor test coverage and integration siloes. Offers recommendations on balancing CI/CD speed with architectural quality gates and production-like validation.
 ## Observability and Monitoring
 
 ### Synthetic Monitoring
@@ -752,15 +755,6 @@ union requests, dependencies, exceptions
 ### Application Performance Monitoring
 
   - **(2021)** [github.com/antonarhipov/awesome-apm: Awesome APM](https://github.com/antonarhipov/awesome-apm)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A curated catalog of application performance monitoring (APM) tools, open-source agents, telemetry protocols, and platform engines. It indexes distributed tracing setups, heap profiling engines, and instrumentation libraries across mainstream programming frameworks.
-## Automation (1)
-
-  - **(2026)** [==Huginn==](https://github.com/huginn/huginn) <span class='md-tag md-tag--info'>⭐ 50k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-01'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A highly versatile open-source system designed for orchestrating automated web-scraping, webhook handling, and event-driven tasks. In 2026, Huginn serves as a vital tool for engineers seeking a self-hosted, deterministic agent network to automate security and integration pipelines.
-## Development
-
-  - **(2026)** [==PM2==](https://github.com/Unitech/pm2) <span class='md-tag md-tag--info'>⭐ 43k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-05-21'>🟢 2026-05</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An industry-standard production process manager for Node.js workloads. Despite the rise of Kubernetes-native process management, PM2 remains the preferred daemon for bare-metal Node.js apps, VM-based services, and IoT microservices running at the edge in 2026.
-## Security
-
-  - **(2026)** [==OS Query==](https://github.com/osquery/osquery) <span class='md-tag md-tag--info'>⭐ 23k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-11'>🟢 2026-06</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Exposes an operating system as a relational database, enabling SQL-based queries to audit process runtime, file integrity, and network connections. osquery is universally recognized as a core utility for security telemetry and host-level compliance in 2026.
 ## Architectural Foundations
 
 ### Monitoring (1)
@@ -817,32 +811,16 @@ union requests, dependencies, exceptions
 ### Kubernetes (1)
 
   - [dzone.com: Performance Patterns in Microservices-Based Integrations](https://dzone.com/articles/performance-patterns-in-microservices-based-integr-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Performance Patterns in Microservices-Based Integrations covering Kubernetes Patterns and Antipatterns. Service Discovery in Kubernetes (dzone.com).
-## Cloud Application Platforms
-
-  - **(2025)** [**Azure App Service Auto-Heal: Capturing Relevant Data During Performance Issues**](https://techcommunity.microsoft.com/blog/appsonazureblog/azure-app-service-auto-heal-capturing-relevant-data-during-performance-issues/4390351) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A technical breakdown of the Azure App Service Auto-Heal capability, showing how to trigger automated mitigation actions during performance regressions. It explains how to collect diagnostic artifacts, such as thread dumps, memory dumps, and profiler traces, right before an instance restarts. This proactive debugging practice prevents transient microservice failures from escalating into major outages.
 ## Application Performance Management APM (1)
 
+  - **(2025)** [**Azure App Service Auto-Heal: Capturing Relevant Data During Performance Issues**](https://techcommunity.microsoft.com/blog/appsonazureblog/azure-app-service-auto-heal-capturing-relevant-data-during-performance-issues/4390351) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A technical breakdown of the Azure App Service Auto-Heal capability, showing how to trigger automated mitigation actions during performance regressions. It explains how to collect diagnostic artifacts, such as thread dumps, memory dumps, and profiler traces, right before an instance restarts. This proactive debugging practice prevents transient microservice failures from escalating into major outages.
   - **(2026)** [LogBrew](https://logbrew.co/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Hosted observability tool for error tracking, logs, metrics, and distributed tracing. Errors are grouped into issues, and each issue links to its stack trace, logs, trace, release, and affected users. It ingests OTLP logs, traces, and metrics from any OpenTelemetry SDK or Collector, so a cluster that already runs the Collector can export to it without a new agent. A hosted MCP server and CLI let AI coding agents read the same issues and logs.
+  - **(2026)** [redhat.com: How do I analyze a Java heap dump?](https://access.redhat.com/kb/18301) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — redhat.com: How do I analyze a Java heap dump?: Curated technical resource in Monitoring.
   - **(2026)** [tetrate.io: SkyWalking 8.4 provides infrastucture monitoring for VMs](https://tetrate.io/blog/skywalking-8-4) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — tetrate.io: SkyWalking 8.4 provides infrastucture monitoring for VMs: Curated technical resource in Monitoring.
 ## Dynatrace APM
 
   - **(2026)** [adictosaltrabajo.com: Monitorización y análisis de rendimiento de aplicaciones con Dynatrace APM](https://beyondtechnotes.com/2016/10/26/monitorizacion-y-analisis-de-rendimiento-de-aplicaciones-con-dynatrace) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — adictosaltrabajo.com: Monitorización y análisis de rendimiento de aplicaciones con Dynatrace APM: Curated technical resource in Monitoring.
   - **(2026)** [dynatrace.com: Deploy OneAgent on OpenShift Container Platform](https://docs.dynatrace.com/latest/ingest/setup-on-container-platforms/kubernetes/deploy-oneagent-operator-openshift-legacy) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — dynatrace.com: Deploy OneAgent on OpenShift Container Platform: Curated technical resource in Monitoring.
-## Cloud Providers hyperscalers
-
-  - **(2026)** [Monitor your Azure cloud estate - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — This Microsoft Learn article outlines how to plan, configure, and optimize monitoring for Azure cloud environments. It covers integrating data from other clouds, on-premises, and edge locations, and details monitoring responsibilities based on deployment models (IaaS, PaaS, SaaS). The article emphasizes defining a monitoring strategy to detect, diagnose, and predict issues.
-## Debugging Java Applications On Openshift And Kubernetes
-
-  - **(2026)** [redhat.com: How do I analyze a Java heap dump?](https://access.redhat.com/kb/18301) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — redhat.com: How do I analyze a Java heap dump?: Curated technical resource in Monitoring.
-## Krossboard Converged Kubernetes Usage Analytics
-
-  - **(2026)** [Krossboard](https://github.com/krossboard) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — All in one single place, Krossboard tracks the usage of all your clusters over time, it helps forecast capacity scale up/down, thereby enabling you to easily anticipate and master operations costs.
-## Kubernetes Platform Engine
-
-  - **(2025)** [OOMKilled in Kubernetes: Understanding and Preventing Hidden Memory Leaks](https://unixarena.com/2025/04/oomkilled-in-kubernetes-the-hidden-memory-leaks-youre-missing.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Diagnoses Kubernetes `OOMKilled` (Exit Code 137) events caused by memory leaks, misconfigured resource limits, and JVM heap management issues. Explains how to set appropriate limits/requests while implementing profiling tools to prevent container churn.
-## Monitoring And Observability (1)
-
-  - **(2026)** [cloudforecast.io: cAdvisor and Kubernetes Monitoring Guide 🌟](https://www.cloudforecast.io/blog/cadvisor-and-kubernetes-monitoring-guide) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — cloudforecast.io: cAdvisor and Kubernetes Monitoring Guide 🌟: Curated technical resource in Monitoring.
 ## Systems Design
 
 ### Observability (5)
@@ -858,30 +836,23 @@ union requests, dependencies, exceptions
 ### Testing
 
   - **(2021)** [blog.cloud-mercato.com: New HTTP benchmark tool **pycurlb**](https://blog.cloud-mercato.com/new-http-benchmark-tool-pycurlb)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Introduces pycurlb, a Python-based wrapper and benchmarking utility utilizing libcurl for low-overhead HTTP performance testing. Explores its use cases in testing microservice latency and raw throughput. Curator Insight: Quick functional introduction of a new pycurl tool. Live Grounding: Provides an alternative for developers seeking a highly customizable, scriptable curl execution engine for API baselining.
-## Architecture
+## Standard Reference
 
-  - **(2021)** [hmh.engineering: Musings on microservice observability!](https://hmh.engineering/musings-on-microservice-observability-f7052ac42f04) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Real-world engineering reflections detailing the trials of tracing asynchronous message brokers and API routes inside a sprawling distributed microservice ecosystem. Curator Insight: Real-world microservices field guide. Live Grounding: Offers invaluable real-world insights on handling high distributed trace sampling rates under production load.
-## Business Strategy (1)
-
-  - **(2023)** [KPIs](https://www.kpi.org/KPI-Basics) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An introduction to Key Performance Indicators (KPIs). Outlines strategic planning models, execution metrics, and balanced scorecard methodologies. Curator Insight: Core definitions of execution KPIs. Live Grounding: Provides the context needed to map infrastructure metrics to organizational OKRs.
-## Cloud Edge and Iot
-
-  - **(2020)** [network-king.net: IoT use in healthcare grows but has some pitfalls](https://network-king.net/iot-use-in-healthcare-grows-but-has-its-pitfalls)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Analyzes the architectural and operational challenges of implementing IoT networks in healthcare settings. Focuses on clinical workflows, legacy medical device integration, and mitigating security vectors in connected biomedical ecosystems.
-## Data Stores
-
-  - **(2022)** [blog.bigdataboutique.com: Tuning Elasticsearch: The Ideal Java Heap Size](https://bigdataboutique.com/blog/tuning-elasticsearch-the-ideal-java-heap-size-2toq2j) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This technical guide details memory allocation strategies for JVM-based Elasticsearch nodes. It focuses on the critical rule of thumb of setting JVM heap sizes to 50% of available physical RAM (capping at 32GB to avoid breaking compressed ordinary object pointers / OOPs) while leaving the remainder for OS file system caching. Correct heap configuration directly prevents garbage collection pauses and OOM crashes in high-throughput indexing setups.
-## Databases
-
-  - **(2024)** [victoriametrics.com: Q2 2024 Round Up: VictoriaMetrics & VictoriaLogs Updates](https://victoriametrics.com/blog/q2-2024-round-up-victoriametrics-and-victorialogs-updates/index.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical feature overview covering VictoriaMetrics and VictoriaLogs updates, focusing on dynamic retention strategies, ingestion enhancements, storage footprint reduction, and custom query language performance.
-## Finops and Cloud Cost
-
+  - **(2026)** [==Huginn==](https://github.com/huginn/huginn) <span class='md-tag md-tag--info'>⭐ 50k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-01'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A highly versatile open-source system designed for orchestrating automated web-scraping, webhook handling, and event-driven tasks. In 2026, Huginn serves as a vital tool for engineers seeking a self-hosted, deterministic agent network to automate security and integration pipelines.
+  - **(2026)** [==OS Query==](https://github.com/osquery/osquery) <span class='md-tag md-tag--info'>⭐ 23k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-11'>🟢 2026-06</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Exposes an operating system as a relational database, enabling SQL-based queries to audit process runtime, file integrity, and network connections. osquery is universally recognized as a core utility for security telemetry and host-level compliance in 2026.
+  - **(2026)** [==PM2==](https://github.com/Unitech/pm2) <span class='md-tag md-tag--info'>⭐ 43k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-05-21'>🟢 2026-05</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An industry-standard production process manager for Node.js workloads. Despite the rise of Kubernetes-native process management, PM2 remains the preferred daemon for bare-metal Node.js apps, VM-based services, and IoT microservices running at the edge in 2026.
+  - **(2026)** [Krossboard](https://github.com/krossboard) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — All in one single place, Krossboard tracks the usage of all your clusters over time, it helps forecast capacity scale up/down, thereby enabling you to easily anticipate and master operations costs.
+  - **(2026)** [Monitor your Azure cloud estate - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — This Microsoft Learn article outlines how to plan, configure, and optimize monitoring for Azure cloud environments. It covers integrating data from other clouds, on-premises, and edge locations, and details monitoring responsibilities based on deployment models (IaaS, PaaS, SaaS). The article emphasizes defining a monitoring strategy to detect, diagnose, and predict issues.
   - **(2022)** [replex.io: An Introduction to Kubernetes FinOps](https://www.splunk.com/en_us/appdynamics-joins-splunk.html?301=appdynamics) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An introductory resource explaining how to divide shared Kubernetes costs across teams. Describes using namespace resource limits and pod metadata tags to set up fair chargeback structures.
-## Networking
+  - **(2025)** [OOMKilled in Kubernetes: Understanding and Preventing Hidden Memory Leaks](https://unixarena.com/2025/04/oomkilled-in-kubernetes-the-hidden-memory-leaks-youre-missing.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Diagnoses Kubernetes `OOMKilled` (Exit Code 137) events caused by memory leaks, misconfigured resource limits, and JVM heap management issues. Explains how to set appropriate limits/requests while implementing profiling tools to prevent container churn.
+  - **(2024)** [victoriametrics.com: Q2 2024 Round Up: VictoriaMetrics & VictoriaLogs Updates](https://victoriametrics.com/blog/q2-2024-round-up-victoriametrics-and-victorialogs-updates/index.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical feature overview covering VictoriaMetrics and VictoriaLogs updates, focusing on dynamic retention strategies, ingestion enhancements, storage footprint reduction, and custom query language performance.
+  - **(2023)** [KPIs](https://www.kpi.org/KPI-Basics) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An introduction to Key Performance Indicators (KPIs). Outlines strategic planning models, execution metrics, and balanced scorecard methodologies. Curator Insight: Core definitions of execution KPIs. Live Grounding: Provides the context needed to map infrastructure metrics to organizational OKRs.
 
-  - **(2016)** [thenewstack.io: Tigera's Calico Aims to Ease Connectivity Pain with Kubernetes](https://thenewstack.io/kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An early architectural analysis detail of Project Calico's approach to easing IP-management and network connectivity bottlenecks in scaling clusters. It breaks down how Calico bypasses virtual overlay networks by utilizing standard BGP route propagation, facilitating direct IP routing while enforcing strict network security policies at the Linux kernel level.
-## Software Engineering
+??? archive "Historical and Legacy References (3 pre-2022 or legacy items)"
 
-  - **(2018)** [devops.com: The Fallacy of Continuous Integration, Delivery and Testing](https://devops.com/the-fallacy-of-continuous-integration-delivery-and-testing)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores common anti-patterns in DevOps pipelines where fast builds mask poor test coverage and integration siloes. Offers recommendations on balancing CI/CD speed with architectural quality gates and production-like validation.
+    - **(2021)** [hmh.engineering: Musings on microservice observability!](https://hmh.engineering/musings-on-microservice-observability-f7052ac42f04) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Real-world engineering reflections detailing the trials of tracing asynchronous message brokers and API routes inside a sprawling distributed microservice ecosystem. Curator Insight: Real-world microservices field guide. Live Grounding: Offers invaluable real-world insights on handling high distributed trace sampling rates under production load.
+    - **(2020)** [network-king.net: IoT use in healthcare grows but has some pitfalls](https://network-king.net/iot-use-in-healthcare-grows-but-has-its-pitfalls)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Analyzes the architectural and operational challenges of implementing IoT networks in healthcare settings. Focuses on clinical workflows, legacy medical device integration, and mitigating security vectors in connected biomedical ecosystems.
+    - **(2016)** [thenewstack.io: Tigera's Calico Aims to Ease Connectivity Pain with Kubernetes](https://thenewstack.io/kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An early architectural analysis detail of Project Calico's approach to easing IP-management and network connectivity bottlenecks in scaling clusters. It breaks down how Calico bypasses virtual overlay networks by utilizing standard BGP route propagation, facilitating direct IP routing while enforcing strict network security policies at the Linux kernel level.
 
 ---
 💡 **Explore Related:** [SRE](./sre.md) | [DevOps](./devops.md) | [Prometheus](./prometheus.md)

@@ -24,10 +24,6 @@ search:
 
 ## Executive Summary and Strategic Blueprint
 
-1. [Architectural Paradigm Shift: The Managed Agentic Control Plane](#architectural-paradigm-shift-the-managed-agentic-control-plane-2026)
-2. [Architectural Comparison Matrix: Managed Cloud AI vs Hybrid K8s AI vs DIY Kubernetes](#architectural-comparison-matrix-managed-cloud-ai-vs-hybrid-k8s-ai-vs-diy-kubernetes)
-3. [Strategic Verdict and Decision Framework](#strategic-verdict-when-enterprise-ai-platforms-beat-kubernetes-and-when-k8s-wins)
-
 ### Architectural Paradigm Shift: The Managed Agentic Control Plane (2026)
 
 !!! info "The 2026 Architectural Shift: Public Cloud AI Platforms vs DIY Kubernetes"

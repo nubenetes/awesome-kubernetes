@@ -104,6 +104,11 @@ description: "Top NoSQL resources for 2026, AI-ranked: MongoDB and Kubernetes, M
   - **(2026)** [MongoLab: Fully managed MongoDB-as-a-Service](https://www.mongodb.com/products/platform/atlas-database) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — MongoLab: Fully managed MongoDB-as-a-Service: Curated technical resource in NoSQL.
   - [code.likeagirl.io: Docker: Setup Simple Application with MongoDB for Data Storage](https://code.likeagirl.io/docker-setup-simple-application-with-mongodb-for-data-storage-272bdb3036ad) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for code.likeagirl.io: Docker: Setup Simple Application with MongoDB for Data Storage covering MongoDB Tools and MongoDB as a Service in NoSQL (code.likeagirl.io).
   - **(2015)** [MongoDB Tutorial – A Scalable NoSQL DB](https://www.javacodegeeks.com/2015/09/mongodb-a-scalable-nosql-db.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for MongoDB Tutorial – A Scalable NoSQL DB covering MongoDB Tools and MongoDB as a Service in NoSQL (javacodegeeks.com).
+## NoSQL
+
+  - **(2026)** [NoSQL Databases: 4 Game-Changing Use Cases](https://www.smartdatacollective.com/nosql-databases-4-game-changing-use-cases) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — NoSQL Databases: 4 Game-Changing Use Cases: Curated technical resource in NoSQL.
+  - **(2015)** [NoSQL vs. SQL: Choosing a Data Management Solution](https://www.javacodegeeks.com/2015/10/nosql-vs-sql.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for NoSQL vs. SQL: Choosing a Data Management Solution in the NoSQL ecosystem (javacodegeeks.com).
+  - [Diferencias entre SQL y NoSQL ¿Sabes cuál usar?](https://www.blog.facilcloud.com/noticias/sql-vs-nosql-which-one-should-i-use/?lang=es_ES)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Diferencias entre SQL y NoSQL ¿Sabes cuál usar? in the NoSQL ecosystem (blog.facilcloud.com).
 ## Cassandra
 
   - **(2026)** [The Evolution of Cassandra Data Movement at Netflix](https://netflixtechblog.com/the-evolution-of-cassandra-data-movement-at-netflix-6e13329c80a1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Technical documentation and implementation reference for The Evolution of Cassandra Data Movement at Netflix covering Cassandra in NoSQL (netflixtechblog.com).
@@ -119,11 +124,6 @@ description: "Top NoSQL resources for 2026, AI-ranked: MongoDB and Kubernetes, M
 ## Observability
 
   - **(2021)** [github.com/oslabs-beta: Odin's Eye](https://github.com/oslabs-beta/OdinsEye) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Open-source developer utility designed to monitor distributed microservices architecture patterns, tracking internal query metrics and communication flows. Primarily active within the community sandbox.
-## Standard Reference
-
-  - **(2026)** [NoSQL Databases: 4 Game-Changing Use Cases](https://www.smartdatacollective.com/nosql-databases-4-game-changing-use-cases) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — NoSQL Databases: 4 Game-Changing Use Cases: Curated technical resource in NoSQL.
-  - **(2015)** [NoSQL vs. SQL: Choosing a Data Management Solution](https://www.javacodegeeks.com/2015/10/nosql-vs-sql.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for NoSQL vs. SQL: Choosing a Data Management Solution in the NoSQL ecosystem (javacodegeeks.com).
-  - [Diferencias entre SQL y NoSQL ¿Sabes cuál usar?](https://www.blog.facilcloud.com/noticias/sql-vs-nosql-which-one-should-i-use/?lang=es_ES)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Diferencias entre SQL y NoSQL ¿Sabes cuál usar? in the NoSQL ecosystem (blog.facilcloud.com).
 
 ---
 💡 **Explore Related:** [Cloud Data Platforms & Open Lakehouse](./lakehouse-data-platforms.md) | [Databricks & Lakehouse Platform](./databricks.md) | [Snowflake AI Data Cloud](./snowflake.md)

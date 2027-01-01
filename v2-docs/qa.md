@@ -156,12 +156,14 @@ description: "Top QA resources for 2026, AI-ranked: Awesome Test Automation, JUn
 ### CICD (1)
 
   - **(2021)** [meetup.com: A single open-source security scanner for most languages on Jenkins](https://www.meetup.com/es-es/jenkins-online-meetup/events/276135789)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed talk recording and presentation outline exploring the integration of unified open-source security static analysis tools within classic Jenkins automation pipelines.
+## Tools
+
+  - **(2026)** [itnext.io: How to run distributed performance tests in Kubernetes with K6](https://itnext.io/how-to-run-distributed-performance-tests-in-kubernetes-with-k6-and-elasticsearch-4ff8142bc774) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — you'll learn how to perform load testing natively on a Kubernetes cluster using multiple pods simulating real-world traffic to test an ElasticSearch cluster deployed using the ECK Operator
+  - [dzone: Component Tests for Spring Cloud Microservices](https://dzone.com/articles/component-tests-for-spring-cloud-microservices)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Component Tests for Spring Cloud Microservices covering Tools in QA (dzone.com).
+  - [dzone: Top Microservices Testing Tools Testers Should Know About](https://dzone.com/articles/top-microservices-testing-tools-testers-should-kno)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Top Microservices Testing Tools Testers Should Know About covering Tools in QA (dzone.com).
 ## Blogs
 
   - **(2026)** [Your alt text passes automated checks. That doesn't mean it's any good.](https://blog.github.com/engineering/user-experience/your-alt-text-passes-automated-checks-that-doesnt-mean-its-any-good) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Building a plugin for the GitHub Accessibility Scanner to ensure qualitative alt text evaluation.
-## Qa
-
-  - **(2026)** [itnext.io: How to run distributed performance tests in Kubernetes with K6](https://itnext.io/how-to-run-distributed-performance-tests-in-kubernetes-with-k6-and-elasticsearch-4ff8142bc774) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — you'll learn how to perform load testing natively on a Kubernetes cluster using multiple pods simulating real-world traffic to test an ElasticSearch cluster deployed using the ECK Operator
 ## Introduction
 
   - [itnext.io: Software Development Is Misunderstood 🌟](https://itnext.io/software-development-is-misunderstood-quality-is-fastest-way-to-get-code-into-production-f1f5a0792c69) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Software Development Is Misunderstood 🌟 covering Introduction in QA (itnext.io).
@@ -176,10 +178,6 @@ description: "Top QA resources for 2026, AI-ranked: Awesome Test Automation, JUn
 ### Diagnostics
 
   - **(2021)** [SystemTap](https://sourceware.org/systemtap) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Deep diagnostic software for Linux kernels allowing engineers to trace system calls and profile execution pathways in black-box binaries dynamically without recompilation.
-## Tools
-
-  - [dzone: Component Tests for Spring Cloud Microservices](https://dzone.com/articles/component-tests-for-spring-cloud-microservices)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Component Tests for Spring Cloud Microservices covering Tools in QA (dzone.com).
-  - [dzone: Top Microservices Testing Tools Testers Should Know About](https://dzone.com/articles/top-microservices-testing-tools-testers-should-kno)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Top Microservices Testing Tools Testers Should Know About covering Tools in QA (dzone.com).
 ## DevOps
 
   - **(2021)** [devops.com: Continuous Testing Practices (Part 1) 🌟](https://devops.com/continuous-testing-practices-part-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — First of a multi-part series examining the execution of continuous testing models within standard CI/CD deployment channels. Highlights test-automation strategies, test environments, and immediate feedback integration.

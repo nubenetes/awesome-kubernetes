@@ -2305,6 +2305,59 @@ class TestPipelineInvariants(unittest.TestCase):
             linter_txt = f.read()
         self.assertIn("npm install -g markdownlint-cli2@0.25.0", linter_txt)
 
+    def test_v2_megahub_h2_consolidation_and_no_redundant_inpage_tocs(self):
+        from src.v2_optimizer import V2VisionEngine
+
+        # Build a synthetic Mega-Hub tree with >18 H2s, canonical aliases, and 1-link singletons
+        tree = {
+            "Security": {"__links__": [{"url": "https://example.com/s1", "title": "S1"}, {"url": "https://example.com/s2", "title": "S2"}]},
+            "Security and Compliance": {"__links__": [{"url": "https://example.com/s3", "title": "S3"}]},
+            "Securities": {"__links__": [{"url": "https://example.com/s4", "title": "S4"}]},
+            "Networking": {"__links__": [{"url": "https://example.com/n1", "title": "N1"}, {"url": "https://example.com/n2", "title": "N2"}]},
+            "Observability": {"__links__": [{"url": "https://example.com/o1", "title": "O1"}, {"url": "https://example.com/o2", "title": "O2"}]},
+            "Storage": {"__links__": [{"url": "https://example.com/st1", "title": "ST1"}, {"url": "https://example.com/st2", "title": "ST2"}]},
+            "Autoscaling": {"__links__": [{"url": "https://example.com/a1", "title": "A1"}, {"url": "https://example.com/a2", "title": "A2"}]},
+            "Network Ingress": {"__links__": [{"url": "https://example.com/n3", "title": "N3"}]},
+            "General Reference": {"__links__": [{"url": "https://example.com/g1", "title": "G1"}]},
+        }
+        expected_urls = {f"https://example.com/{p}" for p in ("s1", "s2", "s3", "s4", "n1", "n2", "n3", "o1", "o2", "st1", "st2", "a1", "a2", "g1")}
+        for i in range(15):
+            u = f"https://example.com/singleton-{i}"
+            expected_urls.add(u)
+            tree[f"Micro Topic {i} Storage"] = {"__links__": [{"url": u, "title": f"M{i}"}]}
+
+        def _collect_urls(node):
+            acc = {l["url"] for l in node.get("__links__", [])}
+            for k, v in node.items():
+                if k != "__links__" and isinstance(v, dict):
+                    acc |= _collect_urls(v)
+            return acc
+
+        compacted = V2VisionEngine._compact_content_tree(tree, "kubernetes.md", set())
+        self.assertEqual(_collect_urls(compacted), expected_urls, "Compaction must never lose any URL")
+        self.assertNotIn("General Reference", compacted)
+        self.assertNotIn("Securities", compacted)
+        h2_keys = [k for k in compacted if k != "__links__"]
+        self.assertLessEqual(len(h2_keys), 10, f"Expected consolidated H2s <= 10, got {len(h2_keys)}: {h2_keys}")
+
+        # Verify generated Mega-Hubs and duplicate in-page TOC removal
+        with open(os.path.join(REPO_ROOT, "v2-docs/kubernetes.md"), "r", encoding="utf-8") as f:
+            k8s_txt = f.read()
+        with open(os.path.join(REPO_ROOT, "v2-docs/ai-agents-mcp.md"), "r", encoding="utf-8") as f:
+            ai_txt = f.read()
+        k8s_h2 = re.findall(r"^##\s+.+$", k8s_txt, re.M)
+        ai_h2 = re.findall(r"^##\s+.+$", ai_txt, re.M)
+        self.assertLessEqual(len(k8s_h2), 80, f"kubernetes.md still has {len(k8s_h2)} H2s")
+        self.assertLessEqual(len(ai_h2), 60, f"ai-agents-mcp.md still has {len(ai_h2)} H2s")
+
+        with open(os.path.join(REPO_ROOT, "v2-docs/tags.md"), "r", encoding="utf-8") as f:
+            tags_txt = f.read()
+        self.assertNotIn("## Table of Contents", tags_txt)
+
+        with open(os.path.join(REPO_ROOT, "v2-docs/enterprise-ai-platforms.md"), "r", encoding="utf-8") as f:
+            ent_txt = f.read()
+        self.assertNotIn("1. [Architectural Paradigm Shift:", ent_txt)
+
 
 if __name__ == "__main__":
     unittest.main()

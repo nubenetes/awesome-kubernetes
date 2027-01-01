@@ -219,25 +219,10 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
 #### YAML Syntax (1)
 
   - **(2022)** [**docs.ansible.com: YAML anchors and aliases: sharing variable values**](https://docs.ansible.com/projects/ansible/latest/user_guide/playbooks_advanced_syntax.html) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Official Ansible documentation showing how playbooks use YAML anchors and aliases. It demonstrates how to share variable lists, task setups, and connection settings across playbooks. This is a core best practice for maintaining massive infrastructure inventories.
-## YAML
+## Introduction. Templating YAML Files
 
-### Kapitan Generators And OCI Configuration Registries
-
-  - **(2026)** [kadet-hub](https://kadet-hub.org) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag v2-tag-hidden' hidden>[YAML]</span> — Public OCI registry of composable Kapitan generators for Kubernetes and Terraform configurations.
-- **Supply-Chain Integrity**: Validates generator modules inside sandboxed compile pipelines and publishes artifacts to `ghcr.io` with provenance attestations and an attached SBOM.
-- **Configuration Positioning**: Eliminates brittle string-templated YAML by shipping versioned, verifiable generator packages alongside Kapitan.
-### Base64
-
-  - [base64encode.org](https://www.base64encode.org)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for base64encode.org covering Base64 in Yaml (base64encode.org).
-### Introduction. Templating YAML Files
-
+  - **(2026)** [kubernetestutorials.com: Kubernetes : Introduction to YAML 🌟](https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — kubernetestutorials.com: Kubernetes : Introduction to YAML 🌟: Curated technical resource in YAML.
   - [javascript.plainenglish.io: Everything You Need To Know About YAML Files](https://javascript.plainenglish.io/everything-you-need-to-know-about-yaml-files-5423358cc5c9) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for javascript.plainenglish.io: Everything You Need To Know About YAML Files covering Introduction. Templating YAML Files in Yaml (javascript.plainenglish.io).
-### JSON. Templating JSON Files
-
-  - [dzone.com: The Ultimate JSON Library: JSON.simple vs. GSON vs. Jackson vs.' JSONP](https://dzone.com/articles/the-ultimate-json-library-jsonsimple-vs-gson-vs-ja)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: The Ultimate JSON Library: JSON.simple vs. GSON vs. Jackson vs.' JSONP covering JSON. Templating JSON Files in Yaml (dzone.com).
-### YAML Validators
-
-  - [jsonformatter.org/yaml-validator](https://jsonformatter.org/yaml-validator)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for jsonformatter.org/yaml-validator covering YAML Validators in Yaml (jsonformatter.org).
 ## Application Platforms
 
 ### Paas Frameworks
@@ -245,9 +230,11 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
 #### Developer Experience
 
   - **(2020)** [theketchio/ketch 🌟](https://github.com/theketchio/ketch) <span class='md-tag md-tag--info'>⭐ 661</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-04-09'>🟢 2025-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An application-focused interface that delivers PaaS-like abstractions directly on top of raw Kubernetes API layers. Ketch handles networking, domain configurations, and ingress controls through unified application interfaces.
-## Introduction. Templating YAML Files (1)
+## Kapitan Generators And OCI Configuration Registries
 
-  - **(2026)** [kubernetestutorials.com: Kubernetes : Introduction to YAML 🌟](https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — kubernetestutorials.com: Kubernetes : Introduction to YAML 🌟: Curated technical resource in YAML.
+  - **(2026)** [kadet-hub](https://kadet-hub.org) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag v2-tag-hidden' hidden>[YAML]</span> — Public OCI registry of composable Kapitan generators for Kubernetes and Terraform configurations.
+- **Supply-Chain Integrity**: Validates generator modules inside sandboxed compile pipelines and publishes artifacts to `ghcr.io` with provenance attestations and an attached SBOM.
+- **Configuration Positioning**: Eliminates brittle string-templated YAML by shipping versioned, verifiable generator packages alongside Kapitan.
 ## Architectural Foundations
 
 ### Git
@@ -255,13 +242,22 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
 #### Git Distributed Version-control System
 
   - [10 useful Git commands you wish existed – and their alternatives](https://github.com/datreeio/datree) <span class='md-tag md-tag--info'>⭐ 6.3k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-04-23'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Technical documentation and implementation reference for 10 useful Git commands you wish existed – and their alternatives covering Git Distributed Version-Control System in Git (github.com).
+## Base64
+
+  - [base64encode.org](https://www.base64encode.org)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for base64encode.org covering Base64 in Yaml (base64encode.org).
 ## Configuration
 
-### YAML (1)
+### YAML
 
 #### Pitfalls
 
   - **(2023)** [ruudvanasseldonk.com: The yaml document from hell](https://ruuda.nl/2023/the-yaml-document-from-hell)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An analysis detailing edge cases, confusing specifications, and common syntactical pitfalls inherent to the YAML standard. It highlights issues such as Norway country-code confusion (`NO` parsed as boolean `false`), string coercion, and massive object graph vulnerabilities, promoting defensive configuration practices.
+## JSON. Templating JSON Files
+
+  - [dzone.com: The Ultimate JSON Library: JSON.simple vs. GSON vs. Jackson vs.' JSONP](https://dzone.com/articles/the-ultimate-json-library-jsonsimple-vs-gson-vs-ja)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: The Ultimate JSON Library: JSON.simple vs. GSON vs. Jackson vs.' JSONP covering JSON. Templating JSON Files in Yaml (dzone.com).
+## YAML Validators
+
+  - [jsonformatter.org/yaml-validator](https://jsonformatter.org/yaml-validator)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for jsonformatter.org/yaml-validator covering YAML Validators in Yaml (jsonformatter.org).
 
 ---
 💡 **Explore Related:** [Cloud Data Platforms & Open Lakehouse](./lakehouse-data-platforms.md) | [Databricks & Lakehouse Platform](./databricks.md) | [Snowflake AI Data Cloud](./snowflake.md)

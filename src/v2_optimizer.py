@@ -155,6 +155,26 @@ def deduplicate_markdown_headings(md: str) -> str:
     return "\n".join(out) + trailing_nl
 
 
+def _canon_sec_key(name: str) -> str:
+    """Canonical section key for merging punctuation/plural/conjunction variants."""
+    raw = clean_toc_text(str(name or "")).lower()
+    raw = re.sub(r"\band\b", " ", raw)
+    raw = re.sub(r"[^a-z0-9]+", " ", raw)
+    keep_plural = {"ss", "us", "is"}
+    keep_exact = {"ops", "k8s", "aws"}
+    tokens = []
+    for w in raw.split():
+        if w in keep_exact:
+            tokens.append(w)
+        elif len(w) > 4 and w.endswith("ies"):
+            tokens.append(w[:-3] + "y")
+        elif len(w) > 3 and w.endswith("s") and w[-2:] not in keep_plural:
+            tokens.append(w[:-1])
+        else:
+            tokens.append(w)
+    return " ".join(tokens)
+
+
 def clean_hierarchy_section_name(name: str) -> str:
     """Normalizes hierarchy names to standard canonical versions to avoid redundant sections."""
     if not name: return ""
@@ -1690,8 +1710,8 @@ class V2VisionEngine:
 
     @staticmethod
     def _compact_content_tree(node: Dict, f_name: str, exempt_files: Set[str]) -> Dict:
-        """Flatten overly deep leaves and collapse 1-item H4 / redundant 1-child H3 micro-headings."""
-        if f_name in exempt_files:
+        """Merge canonical H2/H3 aliases, flatten deep leaves, and fold 1-link singletons on Mega-Hubs."""
+        if f_name in (exempt_files | {"lakehouse-data-platforms.md", "databricks.md", "snowflake.md"}):
             return node
 
         def _link_sort_key(x: Dict):
@@ -1722,8 +1742,59 @@ class V2VisionEngine:
                     acc.extend(_gather_all(v))
             return acc
 
+        def _merge_subtrees(dst: Dict, src: Dict) -> None:
+            if src.get("__links__"):
+                dst.setdefault("__links__", []).extend(src["__links__"])
+            for k, v in src.items():
+                if k == "__links__" or not isinstance(v, dict):
+                    continue
+                if k not in dst or not isinstance(dst[k], dict):
+                    dst[k] = v
+                else:
+                    _merge_subtrees(dst[k], v)
+
+        def _merge_canonical_siblings(parent: Dict) -> None:
+            buckets: Dict[str, List[str]] = {}
+            for k, v in list(parent.items()):
+                if k == "__links__" or not isinstance(v, dict):
+                    continue
+                ck = _canon_sec_key(k)
+                if not ck:
+                    continue
+                buckets.setdefault(ck, []).append(k)
+            for _ck, keys in buckets.items():
+                if len(keys) < 2:
+                    continue
+                keys_sorted = sorted(
+                    keys,
+                    key=lambda key: (
+                        -len(_dedupe_links(_gather_all(parent[key]))),
+                        key.lower(),
+                    ),
+                )
+                primary = keys_sorted[0]
+                for dup_k in keys_sorted[1:]:
+                    _merge_subtrees(parent[primary], parent[dup_k])
+                    del parent[dup_k]
+
         tree = copy.deepcopy(node)
-        # Process H2 nodes
+        _fallback_names = {"general reference", "miscellaneous", "other", "standard reference", "uncategorized"}
+
+        # Pass A: Normalize fallback top-level H2s to root __links__ and merge canonical H2/H3 aliases
+        for h2_key in list(tree.keys()):
+            if h2_key == "__links__" or not isinstance(tree[h2_key], dict):
+                continue
+            if clean_toc_text(h2_key).lower() in _fallback_names:
+                tree.setdefault("__links__", []).extend(_gather_all(tree[h2_key]))
+                del tree[h2_key]
+
+        _merge_canonical_siblings(tree)
+        for h2_key in list(tree.keys()):
+            if h2_key == "__links__" or not isinstance(tree[h2_key], dict):
+                continue
+            _merge_canonical_siblings(tree[h2_key])
+
+        # Pass B: Flatten overly deep leaves and collapse 1-item H4 / redundant 1-child H3 micro-headings
         for h2_key in list(tree.keys()):
             if h2_key == "__links__" or not isinstance(tree[h2_key], dict):
                 continue
@@ -1761,6 +1832,53 @@ class V2VisionEngine:
                     h2_node["__links__"] = _dedupe_links(h3_links)
                     del h2_node[only_h3_key]
             h2_node["__links__"] = _dedupe_links(h2_node.get("__links__", []))
+
+        # Pass C: Long-tail 1-link H2 consolidation on Mega-Hubs (> 18 H2s)
+        top_h2_keys = [k for k, v in tree.items() if k != "__links__" and isinstance(v, dict)]
+        h2_counts = {k: len(_dedupe_links(_gather_all(tree[k]))) for k in top_h2_keys}
+        anchors = [k for k in top_h2_keys if h2_counts[k] >= 2 or re.match(r"^\d+\.\s+", k)]
+        singletons = [k for k in top_h2_keys if k not in anchors]
+        if len(anchors) + len(singletons) > 18 and len(anchors) >= 5:
+            stop_tokens = {
+                "and", "for", "the", "with", "in", "on", "to", "of", "from", "by",
+                "vs", "via", "using", "based", "modern", "cloud", "native", "enterprise",
+                "general", "standard", "reference", "tools", "tool", "guide", "guides",
+                "overview", "architecture",
+            }
+            slug_canon = _canon_sec_key(f_name[:-3].replace("-", " ") if f_name.endswith(".md") else f_name)
+            stop_tokens.update(slug_canon.split())
+
+            def _sig_tokens(lbl: str) -> Set[str]:
+                return {t for t in _canon_sec_key(lbl).split() if len(t) >= 3 and t not in stop_tokens}
+
+            anchor_tokens = {ak: _sig_tokens(ak) for ak in anchors}
+            for s_key in singletons:
+                s_links = _gather_all(tree[s_key])
+                s_toks = _sig_tokens(s_key)
+                best_anchor = None
+                best_score = None
+                if s_toks:
+                    for a_key in anchors:
+                        a_toks = anchor_tokens[a_key]
+                        if not a_toks:
+                            continue
+                        overlap = s_toks & a_toks
+                        if not overlap:
+                            continue
+                        score = (len(overlap), len(overlap) / max(1, len(s_toks)), h2_counts[a_key])
+                        if best_score is None or score > best_score:
+                            best_score = score
+                            best_anchor = a_key
+                if best_anchor is not None:
+                    tree[best_anchor].setdefault("__links__", []).extend(s_links)
+                    tree[best_anchor]["__links__"] = _dedupe_links(tree[best_anchor]["__links__"])
+                    h2_counts[best_anchor] = len(_dedupe_links(_gather_all(tree[best_anchor])))
+                else:
+                    tree.setdefault("__links__", []).extend(s_links)
+                del tree[s_key]
+
+        if tree.get("__links__"):
+            tree["__links__"] = _dedupe_links(tree["__links__"])
 
         return tree
 
@@ -1927,9 +2045,23 @@ class V2VisionEngine:
                     hierarchy = [dim, v2_structure[orig_file]["title"], item.get("v1_section") or "General Reference"]
                 elif not hierarchy:
                     hierarchy = [dim, v2_structure[orig_file]["title"], item.get("v1_section") or "General Reference"]
-                # Skip redundant top-level labels
-                while hierarchy and (hierarchy[0] == dim or hierarchy[0] == v2_structure[orig_file]["title"]):
+                # Expand unsplit breadcrumb strings and skip redundant top-level labels
+                if orig_file not in ("agentic-ai-stack.md", "lakehouse-data-platforms.md", "databricks.md", "snowflake.md"):
+                    hierarchy = [
+                        seg.strip()
+                        for raw in hierarchy
+                        for seg in re.split(r"\s*(?:->|>|»)\s*", str(raw))
+                        if seg.strip()
+                    ]
+                redundant_roots = {
+                    _canon_sec_key(dim),
+                    _canon_sec_key(v2_structure[orig_file]["title"]),
+                    _canon_sec_key(v2_structure[orig_file].get("long_title", "")),
+                } - {""}
+                while len(hierarchy) > 1 and _canon_sec_key(hierarchy[0]) in redundant_roots:
                     hierarchy = hierarchy[1:]
+                if len(hierarchy) == 1 and _canon_sec_key(hierarchy[0]) in redundant_roots:
+                    hierarchy = [item.get("v1_section") or "General Reference"]
                 
                 current = v2_structure[orig_file]["content"]
                 cleaned_hierarchy = []
@@ -7444,10 +7576,6 @@ class V2VisionEngine:
 
             if f_name == "enterprise-ai-platforms.md":
                 enterprise_blueprint = """
-1. [Architectural Paradigm Shift: The Managed Agentic Control Plane](#architectural-paradigm-shift-the-managed-agentic-control-plane-2026)
-2. [Architectural Comparison Matrix: Managed Cloud AI vs Hybrid K8s AI vs DIY Kubernetes](#architectural-comparison-matrix-managed-cloud-ai-vs-hybrid-k8s-ai-vs-diy-kubernetes)
-3. [Strategic Verdict and Decision Framework](#strategic-verdict-when-enterprise-ai-platforms-beat-kubernetes-and-when-k8s-wins)
-
 ### Architectural Paradigm Shift: The Managed Agentic Control Plane (2026)
 
 !!! info "The 2026 Architectural Shift: Public Cloud AI Platforms vs DIY Kubernetes"
@@ -7543,10 +7671,6 @@ Invoke-ARI -TenantID <Tenant-ID> -AppId <App-ID> -Secret <Secret> -Automation -S
 
             if f_name == "elearning.md":
                 elearning_blueprint = """## AI Courses and NVIDIA 2026 Certification Guide
-
-1. [Viral 8 NVIDIA AI Courses 2026 Audit and Successors](#viral-8-nvidia-ai-courses-2026-audit-and-successors)
-2. [NVIDIA Courses vs Leading AI Alternatives Comparison Matrix](#nvidia-courses-vs-leading-ai-alternatives-comparison-matrix)
-3. [Placement Strategy and Infrastructure Fit on Nubenetes](#placement-strategy-and-infrastructure-fit-on-nubenetes)
 
 !!! info "Verified 2026 Curriculum Audit (Pricing in USD and EUR — `1 USD ≈ 0.92 EUR`)"
     This guide audits NVIDIA's 2026 Deep Learning Institute (`DLI`), **NVIDIA Academy**, and **NVDLI Open-Source** catalogs against leading AI training ecosystems (**Hugging Face**, **Anthropic Academy**, **Microsoft**, **Google**, **DeepLearning.AI**, **fast.ai**, and **OpenAI Academy**). Every link, duration, retirement date, and price is live-verified in both USD (`$`) and EUR (`€`, excl. local VAT where applicable).
@@ -7980,30 +8104,9 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
         )
 
         # Label Heatmap at the top of the Tags page (same-page anchors).
+        # The sticky 2-level right-sidebar taxonomy tree replaces the old in-page
+        # "## Table of Contents" block.
         md += self._render_tag_heatmap(sorted_tags, tag_meta, href_base="")
-
-        # Build a grouped TOC: maturity as a clean numbered list; domains and the
-        # language/format tail as compact, count-sorted inline pill rows.
-        md += "## Table of Contents\n\n"
-        if maturity_tags:
-            md += "### Maturity and Quality\n\n"
-            for t in maturity_tags:
-                m = tag_meta[t]
-                md += f"1. [{m['display']}](#{m['slug']}) ({_count_label(m['count'])})\n"
-            md += "\n"
-        if other_tags:
-            md += "### Technical Domains\n\n"
-            md += " · ".join(
-                f"[{tag_meta[t]['display']}](#{tag_meta[t]['slug']}) ({tag_meta[t]['count']})"
-                for t in other_tags
-            ) + "\n\n"
-        if lang_tags:
-            md += "### Language and Format\n\n"
-            md += "Resources indexed by their primary source language or document format.\n\n"
-            md += " · ".join(
-                f"[{tag_meta[t]['display'].replace(' Content', '')}](#{tag_meta[t]['slug']}) ({tag_meta[t]['count']})"
-                for t in lang_tags
-            ) + "\n\n"
 
         for tag in sorted_tags:
             m = tag_meta[tag]

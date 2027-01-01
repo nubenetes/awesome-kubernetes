@@ -229,6 +229,7 @@ search:
 ### Directory Services
 
   - **(2026)** [**kalilinuxtutorials.com: Ldsview : Offline search tool for LDAP directory dumps in LDIF format**](https://kalilinuxtutorials.com/ldsview) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Guide for Ldsview, an offline parsing tool for LDIF format directory dumps. Excellent utility for security assessments, privilege escalation audits, and schema inspection of legacy corporate infrastructure databases.
+  - **(2026)** [==How-To Secure A Linux Server==](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) <span class='md-tag md-tag--info'>⭐ 32k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-09-07'>🟢 2026-09</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC-BY-SA-4.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A highly comprehensive, widely reference-validated repository providing detailed, step-by-step instructions for securing enterprise Linux installations. Key configurations cover SSH daemon hardening, secure user boundaries, kernel performance optimizations, and automated intrusion monitoring. In modern 2026 operations, this guide remains a vital source for building secure base golden images inside automated IaC pipelines.
 ## Software Engineering
 
 ### Development Tools
@@ -243,18 +244,6 @@ search:
   - **(2026)** [**systemcodegeeks.com**](https://www.systemcodegeeks.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A specialized portal focused on systems architecture, development, and operational design patterns for backend engineers. Offers articles detailing the performance optimization of core infrastructure services and software integrations.
   - **(2026)** [**Timezone Bullshit**](https://blog.wesleyac.com/posts/timezone-bullshit) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A technical exploration of the systemic complexities and failure modes inherent to international timezones and UTC serialization. Essential reading for system designers building distributed microservices tracking strict historical audit logs.
   - **(2026)** [metacpan.org: a2p - Awk to Perl translator](https://metacpan.org/pod/App::a2p) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — The classic a2p (Awk-to-Perl) translator utility documentation. Retained for historical compatibility and migrating legacy log-parsing pipelines into more robust Perl frameworks.
-## Productivity
-
-### Text Editors
-
-#### Vim
-
-  - **(2021)** [**thevaluable.dev: A Vim Guide for Advanced Users**](https://thevaluable.dev/vim-advanced) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An excellent advanced guide explaining complex Vim paradigms including registers, markers, text objects, global commands, and multi-file project refactoring techniques designed to maximize developer efficiency.
-  - **(2020)** [redhat.com: Recursive Vim macros: One step further into automating repetitive tasks](https://www.redhat.com/en/blog/recursive-vim-macros) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Technical tutorial focusing on writing, debugging, and executing recursive Vim macros. Teaches how to automate highly complex, repetitive multi-line editing patterns efficiently without leaving the terminal.
-  - **(2025)** [==neovim==](https://neovim.io) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Official landing page for Neovim, the highly extensible, modernized refactoring of Vim. Highlighted by its built-in LSP client, Lua configuration ecosystem, and rich asynchronous execution capabilities, establishing itself as the modern CLI standard.
-  - **(2024)** [==VimWiki==](https://github.com/vimwiki/vimwiki) <span class='md-tag md-tag--info'>⭐ 9.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-04-30'>🟢 2026-04</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An incredibly powerful, native Vim plugin that transforms Vim into a personal wiki engine. It manages plain-text files, automates list formatting, links diary entries, and exports to HTML dynamically. Double-Evidence: The repository establishes local, high-speed terminal note-taking; live grounding shows it is a legendary choice for terminal-based power users who value zero-latency knowledge capture.
-  - **(2023)** [blog.ashwinchat.com: 9 Months of Full Time Neovim + Tmux](https://blog.ashwinchat.com/9-months-of-full-time-vim) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly reflective engineering journal detailing a 9-month migration from IDEs to a unified Neovim and Tmux terminal setup. Evaluates configuration complexity, speed gains, and terminal ergonomics.
-  - **(2021)** [openvim.com](https://openvim.com) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An interactive web-based simulator designed to teach essential Vim commands. Helps beginners break the learning curve via immediate terminal-like visual feedback directly within the browser.
 ## Networking (1)
 
 ### Diagnostics
@@ -287,6 +276,19 @@ search:
 ### Security
 
   - **(2022)** [linuxteck.com: 15 basic useful firewall-cmd commands in Linux](https://www.linuxteck.com/basic-useful-firewall-cmd-commands-in-linux)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A practical reference manual for configuring Linux firewalld using the firewall-cmd CLI client. Demonstrates dynamic rule configuration, permanent zone assignments, service associations, and port forwarding structures. Simplifies low-level firewall administration for Red Hat Enterprise Linux and CentOS environments.
+  - **(2026)** [howdns.works](https://dnsimple.com/comics/how-dns-works) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — A fun and colorful explanation of how DNS works.
+## Productivity
+
+### Text Editors
+
+#### Vim
+
+  - **(2021)** [**thevaluable.dev: A Vim Guide for Advanced Users**](https://thevaluable.dev/vim-advanced) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An excellent advanced guide explaining complex Vim paradigms including registers, markers, text objects, global commands, and multi-file project refactoring techniques designed to maximize developer efficiency.
+  - **(2020)** [redhat.com: Recursive Vim macros: One step further into automating repetitive tasks](https://www.redhat.com/en/blog/recursive-vim-macros) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Technical tutorial focusing on writing, debugging, and executing recursive Vim macros. Teaches how to automate highly complex, repetitive multi-line editing patterns efficiently without leaving the terminal.
+  - **(2025)** [==neovim==](https://neovim.io) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Official landing page for Neovim, the highly extensible, modernized refactoring of Vim. Highlighted by its built-in LSP client, Lua configuration ecosystem, and rich asynchronous execution capabilities, establishing itself as the modern CLI standard.
+  - **(2024)** [==VimWiki==](https://github.com/vimwiki/vimwiki) <span class='md-tag md-tag--info'>⭐ 9.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-04-30'>🟢 2026-04</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An incredibly powerful, native Vim plugin that transforms Vim into a personal wiki engine. It manages plain-text files, automates list formatting, links diary entries, and exports to HTML dynamically. Double-Evidence: The repository establishes local, high-speed terminal note-taking; live grounding shows it is a legendary choice for terminal-based power users who value zero-latency knowledge capture.
+  - **(2023)** [blog.ashwinchat.com: 9 Months of Full Time Neovim + Tmux](https://blog.ashwinchat.com/9-months-of-full-time-vim) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly reflective engineering journal detailing a 9-month migration from IDEs to a unified Neovim and Tmux terminal setup. Evaluates configuration complexity, speed gains, and terminal ergonomics.
+  - **(2021)** [openvim.com](https://openvim.com) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An interactive web-based simulator designed to teach essential Vim commands. Helps beginners break the learning curve via immediate terminal-like visual feedback directly within the browser.
 ## Infrastructure
 
 ### Ecosystem
@@ -364,9 +366,19 @@ search:
 ### Task Scheduling
 
   - **(2021)** [opensource.com: Linux tips for using cron to schedule tasks](https://opensource.com/article/21/11/cron-linux)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explains the syntactic composition of crontabs, scheduling structures, and environment constraints. Crucial for designing local host cleanups, log rotations, and scheduled backup strategies outside dedicated cloud orchestration planes.
-## Security and Compliance
+## Performance
 
-  - **(2026)** [==How-To Secure A Linux Server==](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) <span class='md-tag md-tag--info'>⭐ 32k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-09-07'>🟢 2026-09</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC-BY-SA-4.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A highly comprehensive, widely reference-validated repository providing detailed, step-by-step instructions for securing enterprise Linux installations. Key configurations cover SSH daemon hardening, secure user boundaries, kernel performance optimizations, and automated intrusion monitoring. In modern 2026 operations, this guide remains a vital source for building secure base golden images inside automated IaC pipelines.
+### Monitoring (1)
+
+  - **(2022)** [itsfoss.com: 5 htop Alternatives to Enhance Your Linux System Monitoring Experience](https://itsfoss.com/htop-alternatives)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Evaluates advanced alternative monitoring frameworks like `btop`, `glances`, and `gtop`. Discusses graphic layouts, remote API telemetry integration, and individual performance profiling capabilities.
+  - **(2021)** [linuxteck.com: 13 Top command in Linux (Monitor Linux Server Processes) 🌟](https://www.linuxteck.com/13-top-command-in-linux)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Provides deep-dive instructions for interacting with the native `top` interface. Outlines memory tracking, swapping processes, sorting states, and prioritizing kernel runtime executions dynamically during service brownouts.
+  - **(2021)** [makeuseof.com: The 6 Best Command Line Tools to Monitor Linux Performance in the Terminal](https://www.makeuseof.com/best-cli-tools-to-monitor-linux-performance-terminal)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curates top command-line performance tracking agents including htop, glances, and dstat. Helps sysadmins build live dashboards directly within terminal layers to monitor CPU, memory, network, and disk performance.
+### Memory Monitoring
+
+  - **(2021)** [opensource.com: Get memory use statistics with this Linux command-line tool](https://opensource.com/article/21/10/memory-stats-linux-smem) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Highlights `smem`, a tool dedicated to calculating proportional set size (PSS), unique set size (USS), and resident set size (RSS). Offers a mathematically sound approach to understanding memory allocation in shared library environments.
+  - **(2026)** [github.com/vpshostreview/vhr-vps-benchmark](https://github.com/vpshostreview/vhr-vps-benchmark) <span class='md-tag md-tag--info'>⭐ 3</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-16'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LINUX]</span> — Open-source MIT-licensed Linux shell benchmarking suite designed for rapid reproducibility across virtual private servers and cloud worker nodes.
+- **Telemetry Coverage**: Measures single- and multi-core CPU throughput, memory bandwidth, NVMe/disk IOPS, and network transfer speeds with optional automated report publishing.
+- **Cloud-Native Use Case**: Useful for qualifying bare-metal and VPS instances prior to provisioning lightweight Kubernetes distributions such as k3s or k0s.
 ## Text Processing (2)
 
 ### Comparison
@@ -411,23 +423,6 @@ search:
 
   - **(2022)** [dev.to: 50 Linux Commands every developer NEED to know with example](https://dev.to/kanani_nirav/50-linux-commands-every-developer-need-to-know-with-example-mc)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A comprehensive directory detailing basic, intermediate, and advanced CLI operations. Translates abstract Linux patterns into functional scripts for managing permissions, finding logs, and inspecting networks.
   - **(2020)** [freecodecamp.org: The Linux Command Handbook 🌟](https://www.freecodecamp.org/news/the-linux-commands-handbook)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An exhaustive reference manual containing primary command patterns, user permissions, shell navigation commands, and simple scripting techniques. Ideal for junior developers or administrators seeking to build a robust mental model of standard UNIX/Linux environments.
-## Development
-
-  - **(2026)** [makefiletutorial.com 🌟](https://makefiletutorial.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An intensive reference manual detailing Makefile rules, pattern matching, dependencies, and shell automation. Vital for designing deterministic local compilation processes, testing flows, and Docker building protocols.
-## Networking Protocols
-
-  - **(2026)** [howdns.works](https://dnsimple.com/comics/how-dns-works) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — A fun and colorful explanation of how DNS works.
-## Performance Benchmarking
-
-  - **(2026)** [github.com/vpshostreview/vhr-vps-benchmark](https://github.com/vpshostreview/vhr-vps-benchmark) <span class='md-tag md-tag--info'>⭐ 3</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-16'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LINUX]</span> — Open-source MIT-licensed Linux shell benchmarking suite designed for rapid reproducibility across virtual private servers and cloud worker nodes.
-- **Telemetry Coverage**: Measures single- and multi-core CPU throughput, memory bandwidth, NVMe/disk IOPS, and network transfer speeds with optional automated report publishing.
-- **Cloud-Native Use Case**: Useful for qualifying bare-metal and VPS instances prior to provisioning lightweight Kubernetes distributions such as k3s or k0s.
-## Rocky Linux
-
-  - **(2026)** [cloudsavvyit.com: Is Rocky Linux the new CentOS?](https://www.howtogeek.com/devops/is-rocky-linux-the-new-centos) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — cloudsavvyit.com: Is Rocky Linux the new CentOS?: Curated technical resource in Linux.
-## Storage
-
-  - **(2026)** [Rclone 🌟🌟🌟](https://rclone.org) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Rclone acts as an open-source command-line tool designed for managing and syncing file systems across over 40 cloud storage providers. It supports complex operations such as server-side transfers, encryption, and mounting remote storage systems directly as local file systems.
 ## File System
 
 ### Storage Monitoring
@@ -443,16 +438,6 @@ search:
 ### Metadata
 
   - **(2021)** [opensource.com: Check file status on Linux with the stat command](https://opensource.com/article/21/8/linux-stat-file-status)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Outlines the usage of `stat` to fetch highly detailed filesystem metadata. Explains decoding octal permissions, inode reference indexes, and birth-time/modification timestamps, aiding forensics and system auditing pipelines.
-## Performance
-
-### Monitoring (1)
-
-  - **(2022)** [itsfoss.com: 5 htop Alternatives to Enhance Your Linux System Monitoring Experience](https://itsfoss.com/htop-alternatives)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Evaluates advanced alternative monitoring frameworks like `btop`, `glances`, and `gtop`. Discusses graphic layouts, remote API telemetry integration, and individual performance profiling capabilities.
-  - **(2021)** [linuxteck.com: 13 Top command in Linux (Monitor Linux Server Processes) 🌟](https://www.linuxteck.com/13-top-command-in-linux)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Provides deep-dive instructions for interacting with the native `top` interface. Outlines memory tracking, swapping processes, sorting states, and prioritizing kernel runtime executions dynamically during service brownouts.
-  - **(2021)** [makeuseof.com: The 6 Best Command Line Tools to Monitor Linux Performance in the Terminal](https://www.makeuseof.com/best-cli-tools-to-monitor-linux-performance-terminal)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curates top command-line performance tracking agents including htop, glances, and dstat. Helps sysadmins build live dashboards directly within terminal layers to monitor CPU, memory, network, and disk performance.
-### Memory Monitoring
-
-  - **(2021)** [opensource.com: Get memory use statistics with this Linux command-line tool](https://opensource.com/article/21/10/memory-stats-linux-smem) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Highlights `smem`, a tool dedicated to calculating proportional set size (PSS), unique set size (USS), and resident set size (RSS). Offers a mathematically sound approach to understanding memory allocation in shared library environments.
 ## Process Management
 
 ### Java JVM
@@ -491,27 +476,18 @@ search:
 
   - [blog.devgenius.io: DevOps in Linux — Systemd Introduction](https://blog.devgenius.io/devops-in-linux-systemd-introduction-db7f49cb566b) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: DevOps in Linux — Systemd Introduction covering Linux Commands and Tools in Linux (blog.devgenius.io).
   - [CLImagic subscription](https://www.patreon.com/climagic)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for CLImagic subscription covering Linux Commands and Tools in Linux (patreon.com).
-## Developer Ecosystem
+## Standard Reference
 
+  - **(2026)** [cloudsavvyit.com: Is Rocky Linux the new CentOS?](https://www.howtogeek.com/devops/is-rocky-linux-the-new-centos) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — cloudsavvyit.com: Is Rocky Linux the new CentOS?: Curated technical resource in Linux.
   - [blog.flipkart.tech: The Art of System Debugging — Decoding CPU Utilization 🌟](https://blog.flipkart.tech/the-art-of-system-debugging-decoding-cpu-utilization-da75f09ef1ff) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Learn how to debug CPU utilization issues in a Java app using asynchronous programming techniques like CompletableFuture Discover how to identify and resolve CPU bottlenecks using JVM arguments and container resource allocation Another workaround for this issue was to set the “-XX: ActiveProcessorCount” JVM argument to the number of cores that are allocated to the java container. We found this recommendation in a comment on the openjdk issue tracker. The application team validated this and the central Load Tests were run with this workaround. Post the load tests, the application team upgraded the java version to 17 where these issues were already resolved.
-## Developer Workspace
-
-  - **(2022)** [jvns.ca: A list of new(ish) command line tools](https://jvns.ca/blog/2022/04/12/a-list-of-new-ish--command-line-tools)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A handpicked inventory of modern terminal applications (jq, jc, fx, yq, and jless). Simplifies querying, visualizes nested payloads, and reformats plain configuration text directly in local shell environments.
-## Kubernetes
-
-  - **(2024)** [CPU Limits in Kubernetes: Deep Dive into Pod Throttling and Kernel Interactions](https://www.linkedin.com/pulse/cpu-limits-kubernetes-why-your-pod-idle-still-deep-dive-lazarev-k3m7f) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An exceptionally detailed deep dive into kernel interactions, Linux control groups (cgroups), and the Completely Fair Scheduler (CFS) quota mechanism inside Kubernetes. It demystifies why pods experience severe throttling even when aggregate CPU metrics appear healthy, analyzing the impact of short-duration burst workloads. It provides essential mathematical formulas and kernel parameters to fine-tune pod limits safely.
-## Linux Blogs
-
-  - [linux.com 🌟](https://www.linux.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for linux.com 🌟 covering Linux Blogs in Linux (linux.com).
-## Packaging
-
-  - **(2021)** [developers.redhat.com: Build your own RPM package with a sample Go program to simplify installing, updating, or removing a piece of software](https://developers.redhat.com/articles/2021/05/21/build-your-own-rpm-package-sample-go-program) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Walkthrough detailing how to compile a Go-based binary and pack it into a redistributable RPM using SPEC files. Crucial for enterprise deployments on RHEL-based target nodes, bridging the gap between local application builds and native package lifecycle management.
-## Reddit
-
-  - [reddit.com/r/linuxadmin](https://www.reddit.com/r/linuxadmin)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for reddit.com/r/linuxadmin covering Reddit in Linux (reddit.com).
-## VIM (1)
-
   - [levelup.gitconnected.com: Vim: A How-To Guide](https://levelup.gitconnected.com/vim-a-how-to-guide-55f63bfdcff) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Vim: A How-To Guide covering VIM in Linux (levelup.gitconnected.com).
+  - **(2026)** [makefiletutorial.com 🌟](https://makefiletutorial.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An intensive reference manual detailing Makefile rules, pattern matching, dependencies, and shell automation. Vital for designing deterministic local compilation processes, testing flows, and Docker building protocols.
+  - **(2026)** [Rclone 🌟🌟🌟](https://rclone.org) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Rclone acts as an open-source command-line tool designed for managing and syncing file systems across over 40 cloud storage providers. It supports complex operations such as server-side transfers, encryption, and mounting remote storage systems directly as local file systems.
+  - **(2024)** [CPU Limits in Kubernetes: Deep Dive into Pod Throttling and Kernel Interactions](https://www.linkedin.com/pulse/cpu-limits-kubernetes-why-your-pod-idle-still-deep-dive-lazarev-k3m7f) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An exceptionally detailed deep dive into kernel interactions, Linux control groups (cgroups), and the Completely Fair Scheduler (CFS) quota mechanism inside Kubernetes. It demystifies why pods experience severe throttling even when aggregate CPU metrics appear healthy, analyzing the impact of short-duration burst workloads. It provides essential mathematical formulas and kernel parameters to fine-tune pod limits safely.
+  - **(2022)** [jvns.ca: A list of new(ish) command line tools](https://jvns.ca/blog/2022/04/12/a-list-of-new-ish--command-line-tools)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A handpicked inventory of modern terminal applications (jq, jc, fx, yq, and jless). Simplifies querying, visualizes nested payloads, and reformats plain configuration text directly in local shell environments.
+  - **(2021)** [developers.redhat.com: Build your own RPM package with a sample Go program to simplify installing, updating, or removing a piece of software](https://developers.redhat.com/articles/2021/05/21/build-your-own-rpm-package-sample-go-program) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Walkthrough detailing how to compile a Go-based binary and pack it into a redistributable RPM using SPEC files. Crucial for enterprise deployments on RHEL-based target nodes, bridging the gap between local application builds and native package lifecycle management.
+  - [linux.com 🌟](https://www.linux.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for linux.com 🌟 covering Linux Blogs in Linux (linux.com).
+  - [reddit.com/r/linuxadmin](https://www.reddit.com/r/linuxadmin)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for reddit.com/r/linuxadmin covering Reddit in Linux (reddit.com).
 
 ---
 💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)

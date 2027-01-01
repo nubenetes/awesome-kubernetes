@@ -126,7 +126,7 @@ Ultimately, an IBM Cloud landing zone is not merely a VPC topology—it is the e
 ## IBM Cloud Paks And Openshift
 
   - **(2026)** [IBM Cloud Pak Playbook: cloudpak8s.io](https://www.ibm.com/products/cloud-paks) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — IBM Cloud Pak Playbook: cloudpak8s.io: Curated technical resource in IBM Cloud.
-## Ibm_cloud
+## Websphere Liberty With Support Of Java Microservices And Cloud Native Apps
 
   - [Download WAS Liberty](https://openliberty.io/downloads) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Download WAS Liberty covering WebSphere Liberty with support of Java Microservices and Cloud Native Apps in Ibm_Cloud (openliberty.io).
 

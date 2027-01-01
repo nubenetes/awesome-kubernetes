@@ -65,7 +65,7 @@ description: "Top Pulumi resources for 2026, AI-ranked: Pulumi, Pulumi VS Terraf
 
   - **(2026)** [How FIPS led to leaner container images for everyone](https://www.pulumi.com/blog/fips-images-ga) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Engineering deep-dive on shipping four generally available FIPS 140 container images for self-hosted Pulumi Cloud and runners by migrating to Go cryptographic modules and distroless bases.
   - **(2026)** [Least privilege by default: what's new in Pulumi Cloud RBAC](https://www.pulumi.com/blog/pulumi-cloud-rbac-least-privilege-by-default) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Overhaul of Pulumi Cloud access control introducing restricted-by-default permission mode, dedicated service principals for automation, single-stack sharing, and three built-in roles.
-## General Reference
+## Standard Reference
 
   - [pulumi.com: Convert Your Terraform to Pulumi](https://www.pulumi.com/docs/iac/guides/migration/migrating-to-pulumi/from-terraform) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for pulumi.com: Convert Your Terraform to Pulumi in the Pulumi ecosystem (pulumi.com).
   - [pulumi.com: Running Containers on ECS Fargate](https://www.pulumi.com/dev/examples/aws-ts-hello-fargate) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for pulumi.com: Running Containers on ECS Fargate in the Pulumi ecosystem (pulumi.com).

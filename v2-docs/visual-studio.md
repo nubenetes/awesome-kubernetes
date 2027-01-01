@@ -113,15 +113,17 @@ search:
 ### Version Control
 
   - **(2026)** [**Local History**](https://marketplace.visualstudio.com/items?itemName=xyz.local-history) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Maintains an independent local timeline of file changes, acting as a fallback when code modifications have not yet been committed to Git. This local safety net helps prevent accidental data loss during local refactoring.
-### Debugging
-
-  - **(2026)** [Turbo Console Log](https://marketplace.visualstudio.com/items?itemName=ChakrounAnas.turbo-console-log) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Automates the insertion of descriptive console log statements to speed up debugging in JavaScript and TypeScript. While useful for local exploration, production-ready microservices should prioritize structured logging using standards like OpenTelemetry over unstructured print statements.
 ### Cloud IDE
 
   - **(2021)** [github1s.com 🌟](https://github1s.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A popular community utility that opens any GitHub repository inside a lightweight, browser-based VS Code interface by appending '1s' to the github.com URL. Essential for fast, clone-free codebase assessments.
   - **(2021)** [Gitpod Open Sources a ‘Holistic IDE’](https://thenewstack.io/gitpod-open-sources-a-holistic-ide)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Chronicles Gitpod's transition to open source, highlighting pre-configured, ephemeral development environments running as secure containerized workspaces. It serves as a core model for modern cloud-based development environments (CDE).
   - **(2021)** [thenewstack.io: Are Cloud-Based IDEs the Future of Software Engineering?](https://thenewstack.io/are-cloud-based-ides-the-future-of-software-engineering)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Analyzes the shift from high-compute developer laptops to cloud-hosted development environments (CDEs). Evaluates performance gains, corporate IP security improvements, and simplified onboarding pipelines.
   - **(2021)** [vscode.dev 🌟](https://vscode.dev)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official cloud-hosted, zero-install iteration of VS Code operating inside modern web browsers. Employs HTML5 File System Access APIs for direct local workspace folder manipulation and remote repository synchronization.
+  - **(2019)** [gitpod.io 🌟🌟](https://ona.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Gitpod provides Ephemeral Cloud Development Environments (CDEs) automated by Git triggers. It prebuilds workspaces with dependencies, licenses, and compilers, letting engineers begin writing code instantly.
+  - **(2016)** [Repl.it](https://replit.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — An interactive, collaborative cloud workspace supporting over fifty languages. Replit incorporates instant deployment engines, hosting layers, and AI pairing models to democratize software construction.
+### Debugging
+
+  - **(2026)** [Turbo Console Log](https://marketplace.visualstudio.com/items?itemName=ChakrounAnas.turbo-console-log) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Automates the insertion of descriptive console log statements to speed up debugging in JavaScript and TypeScript. While useful for local exploration, production-ready microservices should prioritize structured logging using standards like OpenTelemetry over unstructured print statements.
 ### IDE Extensions
 
 #### Git Integration
@@ -142,6 +144,7 @@ search:
 ### Operating Systems
 
   - **(2023)** [Linux on Chrome OS, sometimes called Crostini 🌟](https://chromeos.dev/en/linux)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Documentation on Crostini, the native Linux container ecosystem on ChromeOS. Enables execution of heavy developer tooling, full-scale IDEs, compilers, and container runtimes (Docker) on lightweight Chrome hardware.
+  - **(2022)** [gitlab.com: VS Code extension development with GitLab](https://about.gitlab.com/blog/vscode-extension-development-with-gitlab)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores how developers can construct VS Code extensions integrated with GitLab CI/CD and APIs. The post showcases best practices for extension design, testing automation, and deployment mechanisms, streamlining local-to-cloud workspace automation.
 ## Cloud Native
 
 ### Kubernetes
@@ -336,34 +339,6 @@ search:
     - **(2020)** [dev.to: Using VS Code to git rebase](https://dev.to/colbygarland/using-vs-code-to-git-rebase-1lc)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Illustrates how to utilize VS Code as the default editor for interactive Git rebasing. Replaces traditional terminal editors with a graphic UI to ease tasks like commit squashing, dropping, and message rewriting during history cleaning cycles.
     - **(2020)** [thenewstack.io: This Week in Programming: All Hail Visual Studio Code](https://thenewstack.io/this-week-in-programming-all-hail-visual-studio-code)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This programmatic review explores VS Code's ascent to market dominance. It analyzes the underlying lightweight Electron architecture, dynamic ecosystem scaling, and multi-language support that enable the platform to function effectively across diverse programming environments.
 
-## Developer Tools
-
-### IDE
-
-  - **(2026)** [==Awesome Visual Studio Code==](https://github.com/viatsko/awesome-vscode) <span class='md-tag md-tag--info'>⭐ 29k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-21'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A massive directory of extensions, themes, and configuration recipes designed to turn VS Code into a productivity powerhouse. Highly relevant for cloud-native developers seeking extensions for Kubernetes, Terraform, Docker, and remote workspace development. Serves as a daily driver resource for developer enablement teams.
-### IDE Extensions (1)
-
-  - **(2024)** [marketplace.visualstudio.com: Learn Cloud 🌟](https://marketplace.visualstudio.com/items?itemName=azurepaas-tools.vscode-learncloud)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Visual Studio Code extension designed to accelerate cloud onboarding directly within the developer workspace. It streamlines access to Azure training modules and sandboxed labs, reducing cognitive context switching during technical training.
-## Engineering Productivity
-
-  - **(2026)** [==Draw.io Integration==](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Embeds a Draw.io editor directly inside VS Code, allowing users to store diagrams as XML, SVG, or PNG inside project repositories. It supports a 'Diagrams as Code' methodology, aligning software design documents directly with git commit histories.
-## Frontend Development
-
-### Local Server
-
-  - **(2026)** [**Live Server:**](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Launches a local development server with live reload capability for static and dynamic frontend web pages. Ideal for rapid prototyping and mock integrations. However, in enterprise microservices, developers typically rely on reverse proxies or HMR-integrated bundlers for local testing.
-### React Utility
-
-  - **(2026)** [React Pure To Class](https://marketplace.visualstudio.com/items?itemName=angryobject.react-pure-to-class-vscode) 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Converts pure functional React components to class-based components. With the widespread adoption of Hooks and functional architectures in modern UI development, this tool has become a legacy helper primarily used for maintaining older web codebases.
-## Documentation (2)
-
-### Developer Tooling
-
-#### IDE Platforms
-
-  - **(2026)** [code.visualstudio.com: Visual Studio Code](https://code.visualstudio.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — VS Code stands as the preeminent local-to-cloud development environment, offering comprehensive extensibility for managing containerized applications and cloud infrastructure. By integrating terminal shells, GitOps pipelines, and YAML linting directly into the UI, it accelerates standard development workflows. It is the core platform around which modern cloud-native developer environments are built.
-  - **(2026)** [vscode.github.com: GitHub and Visual Studio Code 🌟](https://vscode.github.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The GitHub integration for VS Code provides seamless connection to remote source control hosts, automated testing pipelines, and real-time pull request reviews. It bridges the developer's local coding workspace directly with collaborative version control and continuous integration systems. Platform engineers use this integrated workflow to execute continuous GitOps deployments directly from their workspace.
-  - **(2026)** [With the Edge (Chromium) Tools for VS Code you can see the browser's Inspector and Dev Tools within VSCode, to debug your front-end code](https://gist.github.com/hxlnt/60d0e62efdb973e221e585e2b990bfd6) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This reference Gist documents configurations and methods for integrating Edge browser tools and frontend debuggers directly inside the VS Code editor. It enables developers to debug application user interfaces, run JavaScript profiles, and inspect network requests without leaving their IDE. This configuration streamlines development workflows when creating microservice management dashboards.
 ## Developer Productivity
 
 ### Short Videos
@@ -410,12 +385,36 @@ search:
 ### Version Control (2)
 
   - **(2022)** [Hacking GitHub?](https://www.youtube.com/shorts/nMJBbH7g1M4) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/nMJBbH7g1M4' data-yt-raw='https://www.youtube.com/shorts/nMJBbH7g1M4' data-yt-short='1' data-yt-title='Hacking GitHub?'>▶ Short</button> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Covers high-impact shortcuts on the GitHub interface, focusing on the browser-based VS Code environment launcher. Streamlines remote file traversal and light code reviews without requiring a local clone.
-## Data Science
+  - **(2026)** [==Draw.io Integration==](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Embeds a Draw.io editor directly inside VS Code, allowing users to store diagrams as XML, SVG, or PNG inside project repositories. It supports a 'Diagrams as Code' methodology, aligning software design documents directly with git commit histories.
+## Developer Tools
 
-  - **(2023)** [**Getting Started with Data Wrangler in VS Code**](https://code.visualstudio.com/docs/datascience/data-wrangler) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Curator Insight outlines VS Code's visual data preparation extension. Live Grounding shows that Data Wrangler bridges the visual gap in exploratory data analysis (EDA), generating reproducible Python code in Pandas and Polars dialects directly inside Jupyter environments.
+### IDE
+
+  - **(2026)** [==Awesome Visual Studio Code==](https://github.com/viatsko/awesome-vscode) <span class='md-tag md-tag--info'>⭐ 29k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-21'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A massive directory of extensions, themes, and configuration recipes designed to turn VS Code into a productivity powerhouse. Highly relevant for cloud-native developers seeking extensions for Kubernetes, Terraform, Docker, and remote workspace development. Serves as a daily driver resource for developer enablement teams.
+### IDE Extensions (1)
+
+  - **(2024)** [marketplace.visualstudio.com: Learn Cloud 🌟](https://marketplace.visualstudio.com/items?itemName=azurepaas-tools.vscode-learncloud)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Visual Studio Code extension designed to accelerate cloud onboarding directly within the developer workspace. It streamlines access to Azure training modules and sandboxed labs, reducing cognitive context switching during technical training.
+## Frontend Development
+
+### Local Server
+
+  - **(2026)** [**Live Server:**](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Launches a local development server with live reload capability for static and dynamic frontend web pages. Ideal for rapid prototyping and mock integrations. However, in enterprise microservices, developers typically rely on reverse proxies or HMR-integrated bundlers for local testing.
+### React Utility
+
+  - **(2026)** [React Pure To Class](https://marketplace.visualstudio.com/items?itemName=angryobject.react-pure-to-class-vscode) 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Converts pure functional React components to class-based components. With the widespread adoption of Hooks and functional architectures in modern UI development, this tool has become a legacy helper primarily used for maintaining older web codebases.
+## Documentation (2)
+
+### Developer Tooling
+
+#### IDE Platforms
+
+  - **(2026)** [code.visualstudio.com: Visual Studio Code](https://code.visualstudio.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — VS Code stands as the preeminent local-to-cloud development environment, offering comprehensive extensibility for managing containerized applications and cloud infrastructure. By integrating terminal shells, GitOps pipelines, and YAML linting directly into the UI, it accelerates standard development workflows. It is the core platform around which modern cloud-native developer environments are built.
+  - **(2026)** [vscode.github.com: GitHub and Visual Studio Code 🌟](https://vscode.github.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The GitHub integration for VS Code provides seamless connection to remote source control hosts, automated testing pipelines, and real-time pull request reviews. It bridges the developer's local coding workspace directly with collaborative version control and continuous integration systems. Platform engineers use this integrated workflow to execute continuous GitOps deployments directly from their workspace.
+  - **(2026)** [With the Edge (Chromium) Tools for VS Code you can see the browser's Inspector and Dev Tools within VSCode, to debug your front-end code](https://gist.github.com/hxlnt/60d0e62efdb973e221e585e2b990bfd6) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This reference Gist documents configurations and methods for integrating Edge browser tools and frontend debuggers directly inside the VS Code editor. It enables developers to debug application user interfaces, run JavaScript profiles, and inspect network requests without leaving their IDE. This configuration streamlines development workflows when creating microservice management dashboards.
 ## Vscode
 
   - **(2026)** [VScode run from WSL in Linux: Cannot activate the 'Atlassian for VSCode (Official)' extension because 'git' extension is not loaded](https://github.com/atlassian/atlascode/pull/112) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — VScode run from WSL in Linux: Cannot activate the 'Atlassian for VSCode (Official)' extension because 'git' extension is not loaded: Curated technical resource in Visual Studio.
+  - [blog.stackademic.com: Debugging Microservices Locally with mirrord](https://blog.stackademic.com/mastering-local-microservices-debugging-with-mirrord-0a99443c1544) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.stackademic.com: Debugging Microservices Locally with mirrord covering Debugging in VScode in Visual Studio (blog.stackademic.com).
   - [levelup.gitconnected.com: 12 Visual Studio Code Shortcuts That Every Developer Must Know](https://levelup.gitconnected.com/12-visual-studio-code-shortcuts-that-every-developer-must-know-8d6ce5fc3631) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: 12 Visual Studio Code Shortcuts That Every Developer Must Know covering VSCode in Visual Studio (levelup.gitconnected.com).
   - [docker.com: How to Develop Inside a Container Using Visual Studio Code Remote' Containers 🌟](https://www.docker.com/blog/how-to-develop-inside-a-container-using-visual-studio-code-remote-containers)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docker.com: How to Develop Inside a Container Using Visual Studio Code Remote' Containers 🌟 covering VSCode in Visual Studio (docker.com).
 ## CICD (1)
@@ -434,38 +433,22 @@ search:
 ### Configuration As Code
 
   - **(2024)** [Visual Studio Code JCasC-Plugin 🌟](https://marketplace.visualstudio.com/items?itemName=jcasc-developers.jcasc-plugin)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A high-performance developer editor tool designed to provide autocompletion, real-time schema linting, and context-aware validation syntax checks specifically for managing complex Jenkins Configuration as Code declarations.
-## Alternatives
-
-  - **(2026)** [Fleet](https://www.jetbrains.com/air/ides) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Next-generation IDE by JetBrains
-## Learning Resources
-
-  - **(2026)** [devblogs.microsoft.com: Need an Intro to VS Code? Let Tech with Tim Help!](https://devblogs.microsoft.com/python/need-an-intro-to-vs-code-let-tech-with-tim-help) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This introductory tutorial provides developers with a step-by-step onboarding guide to master the VS Code environment, emphasizing performance tuning and shortcut configurations. It simplifies the setup of extension ecosystems, debugging configurations, and integrated terminal sessions. The resource acts as an essential bootstrapper for engineers preparing for complex, cloud-native development.
-## Development Environments
-
-  - **(2019)** [gitpod.io 🌟🌟](https://ona.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Gitpod provides Ephemeral Cloud Development Environments (CDEs) automated by Git triggers. It prebuilds workspaces with dependencies, licenses, and compilers, letting engineers begin writing code instantly.
-  - **(2016)** [Repl.it](https://replit.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — An interactive, collaborative cloud workspace supporting over fifty languages. Replit incorporates instant deployment engines, hosting layers, and AI pairing models to democratize software construction.
 ## Online Vscode
 
   - [github.dev](https://vscode.dev/github/github/dev) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for github.dev covering Online VSCode in Visual Studio (vscode.dev).
   - [gitpod.io: VS Code in the browser for everyone](https://ona.com/stories/gitpod-is-now-ona)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [thenewstack.io: GitPod OpenVSCode Server Brings Visual Studio Code to the Browser](https://thenewstack.io/gitpod-openvscode-server-brings-visual-studio-code-to-the-browser)
-## Cloud Native Languages
+## Standard Reference
 
+  - **(2023)** [**Getting Started with Data Wrangler in VS Code**](https://code.visualstudio.com/docs/datascience/data-wrangler) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Curator Insight outlines VS Code's visual data preparation extension. Live Grounding shows that Data Wrangler bridges the visual gap in exploratory data analysis (EDA), generating reproducible Python code in Pandas and Polars dialects directly inside Jupyter environments.
+  - **(2026)** [Fleet](https://www.jetbrains.com/air/ides) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Next-generation IDE by JetBrains
+  - **(2026)** [devblogs.microsoft.com: Need an Intro to VS Code? Let Tech with Tim Help!](https://devblogs.microsoft.com/python/need-an-intro-to-vs-code-let-tech-with-tim-help) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This introductory tutorial provides developers with a step-by-step onboarding guide to master the VS Code environment, emphasizing performance tuning and shortcut configurations. It simplifies the setup of extension ecosystems, debugging configurations, and integrated terminal sessions. The resource acts as an essential bootstrapper for engineers preparing for complex, cloud-native development.
   - [blog.getambassador.io: Debugging Go Microservices in Kubernetes with VScode](https://blog.getambassador.io/debugging-go-microservices-in-kubernetes-with-vscode-a36beb48ef1) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explores techniques for real-time remote debugging of Go microservices running inside a Kubernetes cluster using Telepresence and VSCode, bridging local development environments with cloud resources.
-## Cloud Platform
-
-  - **(2021)** [AWS Toolkits for Cloud9, JetBrains and VS Code now support interaction with over 200 new resource types 🌟](https://aws.amazon.com/about-aws/whats-new/2021/11/aws-toolkits-cloud9-jetbrains-vs-code)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An AWS announcement highlighting the release of updated AWS Toolkits for popular IDEs (Cloud9, JetBrains, VS Code), expanding interaction capabilities to over 200 resource types. This update greatly reduced context switching for developers, enabling local generation of IAM, DynamoDB, and CloudFormation schemas without visiting the AWS web console.
-## Debugging In Vscode
-
-  - [blog.stackademic.com: Debugging Microservices Locally with mirrord](https://blog.stackademic.com/mastering-local-microservices-debugging-with-mirrord-0a99443c1544) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.stackademic.com: Debugging Microservices Locally with mirrord covering Debugging in VScode in Visual Studio (blog.stackademic.com).
-## Development
-
-  - **(2022)** [gitlab.com: VS Code extension development with GitLab](https://about.gitlab.com/blog/vscode-extension-development-with-gitlab)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores how developers can construct VS Code extensions integrated with GitLab CI/CD and APIs. The post showcases best practices for extension design, testing automation, and deployment mechanisms, streamlining local-to-cloud workspace automation.
-## Extensions
-
   - [dzone.com: 10 VS Code Extensions to Fight Technical Debt](https://dzone.com/articles/10-vs-code-extensions-to-fight-technical-debt)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: 10 VS Code Extensions to Fight Technical Debt covering Extensions in Visual Studio (dzone.com).
-## Kubernetes (2)
 
-  - **(2020)** [openshift.com: Visual Web Terminal - A Turbocharged Command Line for Kubernetes and OpenShift](https://www.redhat.com/en/blog/visual-web-terminal-a-turbocharged-command-line-for-kubernetes-and-openshift)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Introduces Red Hat's Visual Web Terminal, combining standard CLI controls with graphical elements for OpenShift. It maps cluster payloads dynamically to decrease complex command cognitive loads.
+??? archive "Historical and Legacy References (2 pre-2022 or legacy items)"
+
+    - **(2021)** [AWS Toolkits for Cloud9, JetBrains and VS Code now support interaction with over 200 new resource types 🌟](https://aws.amazon.com/about-aws/whats-new/2021/11/aws-toolkits-cloud9-jetbrains-vs-code)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An AWS announcement highlighting the release of updated AWS Toolkits for popular IDEs (Cloud9, JetBrains, VS Code), expanding interaction capabilities to over 200 resource types. This update greatly reduced context switching for developers, enabling local generation of IAM, DynamoDB, and CloudFormation schemas without visiting the AWS web console.
+    - **(2020)** [openshift.com: Visual Web Terminal - A Turbocharged Command Line for Kubernetes and OpenShift](https://www.redhat.com/en/blog/visual-web-terminal-a-turbocharged-command-line-for-kubernetes-and-openshift)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Introduces Red Hat's Visual Web Terminal, combining standard CLI controls with graphical elements for OpenShift. It maps cluster payloads dynamically to decrease complex command cognitive loads.
 
 ---
 💡 **Explore Related:** [JavaScript](./javascript.md) | [Golang](./golang.md) | [Python](./python.md)

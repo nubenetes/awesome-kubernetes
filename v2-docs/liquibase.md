@@ -29,6 +29,12 @@ description: "Curated, AI-ranked Liquibase resources for the 2026 Cloud Native a
 ## Liquibase Vs. Flyway
 
   - **(2026)** [liquibase.org: Liquibase vs. Flyway](https://www.liquibase.com/resources/whitepapers/liquibase-vs-flyway-comparison-guide) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — liquibase.org: Liquibase vs. Flyway: Curated technical resource in Liquibase.
+## Liquibase (1)
+
+  - [liquibase.org](https://www.liquibase.com/community) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for liquibase.org in the Liquibase ecosystem (liquibase.com).
+  - [dzone: Executing Liquibase: 3 Use Cases](https://dzone.com/articles/executing-liquibase-3-use-cases)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Executing Liquibase: 3 Use Cases in the Liquibase ecosystem (dzone.com).
+  - [dzone: Introduction to Liquibase and Managing Your Database Source Code](https://dzone.com/articles/introduction-to-liquibase-and-managing-your-databa)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Introduction to Liquibase and Managing Your Database Source Code in the Liquibase ecosystem (dzone.com).
+  - [dzone: Managing Your Database With Liquibase and Gradle](https://dzone.com/articles/managing-your-database-with-liquibase-and-gradle)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Managing Your Database With Liquibase and Gradle in the Liquibase ecosystem (dzone.com).
 ## Flyway
 
   - [dzone: Build a Spring Boot App With Flyway and Postgres](https://dzone.com/articles/build-a-spring-boot-app-with-flyway-and-postgres)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Build a Spring Boot App With Flyway and Postgres covering Flyway in Liquibase (dzone.com).
@@ -39,12 +45,6 @@ description: "Curated, AI-ranked Liquibase resources for the 2026 Cloud Native a
 ## Infrastructure As Code
 
   - **(2023)** [martinfowler.com](https://martinfowler.com/articles/evodb.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A seminal essay on evolutionary database architectures. Highlights methods for treating database schemas as declarative code, versioning migrations, and automating data migrations safely inside unified application delivery pipelines.
-## Standard Reference
-
-  - [liquibase.org](https://www.liquibase.com/community) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for liquibase.org in the Liquibase ecosystem (liquibase.com).
-  - [dzone: Executing Liquibase: 3 Use Cases](https://dzone.com/articles/executing-liquibase-3-use-cases)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Executing Liquibase: 3 Use Cases in the Liquibase ecosystem (dzone.com).
-  - [dzone: Introduction to Liquibase and Managing Your Database Source Code](https://dzone.com/articles/introduction-to-liquibase-and-managing-your-databa)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Introduction to Liquibase and Managing Your Database Source Code in the Liquibase ecosystem (dzone.com).
-  - [dzone: Managing Your Database With Liquibase and Gradle](https://dzone.com/articles/managing-your-database-with-liquibase-and-gradle)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Managing Your Database With Liquibase and Gradle in the Liquibase ecosystem (dzone.com).
 
 ---
 💡 **Explore Related:** [IaC](./iac.md) | [Terraform](./terraform.md) | [Pulumi](./pulumi.md)

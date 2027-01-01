@@ -1937,6 +1937,107 @@ console.log(JSON.stringify(result));
         self.assertTrue(r_dg["aiZero"])
         self.assertEqual(r_dg["restored"], "2")
 
+    def test_toc_empty_collapse_section_jump_filter_and_mobile_drawer(self):
+        sections_html = []
+        for i in range(1, 13):
+            extra_h3 = ""
+            if i == 1:
+                extra_h3 = "".join(
+                    f'<h3 id="sub-1-{j}">Subitem {j}</h3><ul><li><strong>(2026)</strong> <a href="https://example.com/s1-{j}">Tool 1-{j}</a></li></ul>'
+                    for j in range(1, 8)
+                )
+            needle = "TargetNeedle" if i == 4 else f"Item{i}"
+            sections_html.append(
+                f'<h2 id="sec-{i}">Chapter {i}</h2>{extra_h3}'
+                f'<ul><li><strong>(2026)</strong> <a href="https://example.com/{i}">{needle}</a></li></ul>'
+            )
+        page_html = (
+            '<div class="md-sidebar md-sidebar--secondary"><nav class="md-nav md-nav--secondary"></nav></div>'
+            '<h1>Mega Hub</h1>'
+            '<div id="curated-resources" class="v2-resources-start"></div>'
+            + "".join(sections_html)
+        )
+        res = self._run_node_harness(
+            """
+            const { doc, content } = createEnv(
+              "https://nubenetes.com/mega-hub/",
+              """ + json.dumps(page_html) + """
+            );
+            const secSidebar = doc.querySelector(".md-sidebar--secondary");
+            const secNav = secSidebar.querySelector(".md-nav--secondary");
+            const toc = doc.querySelector("#nb-page-toc");
+
+            // 1. Mini-filter exists because total TOC entries >= 18 (12 H2 + 7 H3 = 19)
+            const jumpInput = toc.querySelector("#nb-page-toc-filter-input");
+            const hasJumpFilter = Boolean(jumpInput);
+
+            // Jump filter hides non-matching TOC rows without hiding main page li items
+            jumpInput.value = "subitem 5";
+            jumpInput.dispatchEvent({ type: "input", target: jumpInput });
+            const sec2HiddenInToc = toc.querySelector('[data-page-toc-group="0-1"]').classList.contains("is-toc-search-hidden");
+            const sub5ParentOpen = toc.querySelector('[data-page-toc-group="0-0"]').classList.contains("is-open");
+            const pageLisStillVisible = content.querySelectorAll("li").filter(li => li.classList.contains("v2-filtered-hidden")).length === 0;
+
+            // Escape clears mini-filter
+            jumpInput.dispatchEvent({ type: "keydown", key: "Escape", preventDefault() {} });
+            const sec2Restored = !toc.querySelector('[data-page-toc-group="0-1"]').classList.contains("is-toc-search-hidden");
+
+            // 2. Main search filter collapses empty >10 groups and shows +N empty toggle
+            const mainSearch = content.querySelector("#v2-search-input");
+            mainSearch.value = "targetneedle";
+            mainSearch.dispatchEvent({ type: "input", target: mainSearch });
+            const emptyToggle = toc.querySelector("#nb-page-toc-empty-toggle");
+            const emptyToggleShown = !emptyToggle.hidden;
+            const emptyToggleText = emptyToggle.textContent;
+            const sec1Collapsed = toc.querySelector('[data-page-toc-group="0-0"]').classList.contains("is-filter-collapsed");
+            const sec4Visible = !toc.querySelector('[data-page-toc-group="0-3"]').classList.contains("is-filter-collapsed");
+            const mobCountFiltered = doc.querySelector("#nb-mob-toc-count").textContent;
+
+            // Toggle empty sections open
+            emptyToggle.click();
+            const sec1ShownAfterToggle = !toc.querySelector('[data-page-toc-group="0-0"]').classList.contains("is-filter-collapsed");
+
+            // Reset restores everything
+            toc.querySelector("#nb-page-toc-reset").click();
+            const emptyToggleHiddenAfterReset = emptyToggle.hidden;
+            const mobCountReset = doc.querySelector("#nb-mob-toc-count").textContent;
+
+            // 3. Mobile drawer moves #nb-page-toc into dialog and returns it on link click
+            const mobBtn = doc.querySelector("#nb-mob-toc-btn");
+            const mobDlg = doc.querySelector("#nb-mob-toc-dialog");
+            mobBtn.click();
+            const dlgOpened = Boolean(mobDlg.open);
+            const tocMovedIntoSheet = Boolean(mobDlg.querySelector(".nb-mob-toc-sheet__body").querySelector("#nb-page-toc"));
+            mobDlg.querySelector('[data-page-toc-link="sec-4"]').click();
+            const dlgClosedAfterNav = !mobDlg.open;
+            const tocReturnedHome = Boolean(secNav.querySelector("#nb-page-toc"));
+
+            return {
+              hasJumpFilter, sec2HiddenInToc, sub5ParentOpen, pageLisStillVisible, sec2Restored,
+              emptyToggleShown, emptyToggleText, sec1Collapsed, sec4Visible, mobCountFiltered,
+              sec1ShownAfterToggle, emptyToggleHiddenAfterReset, mobCountReset,
+              dlgOpened, tocMovedIntoSheet, dlgClosedAfterNav, tocReturnedHome
+            };
+            """
+        )
+        self.assertTrue(res["hasJumpFilter"])
+        self.assertTrue(res["sec2HiddenInToc"])
+        self.assertTrue(res["sub5ParentOpen"])
+        self.assertTrue(res["pageLisStillVisible"])
+        self.assertTrue(res["sec2Restored"])
+        self.assertTrue(res["emptyToggleShown"])
+        self.assertIn("empty sections hidden", res["emptyToggleText"])
+        self.assertTrue(res["sec1Collapsed"])
+        self.assertTrue(res["sec4Visible"])
+        self.assertEqual(res["mobCountFiltered"], "1")
+        self.assertTrue(res["sec1ShownAfterToggle"])
+        self.assertTrue(res["emptyToggleHiddenAfterReset"])
+        self.assertEqual(res["mobCountReset"], "19")
+        self.assertTrue(res["dlgOpened"])
+        self.assertTrue(res["tocMovedIntoSheet"])
+        self.assertTrue(res["dlgClosedAfterNav"])
+        self.assertTrue(res["tocReturnedHome"])
+
     def test_css_and_js_compatibility_guards(self):
         css = ELITE_CSS.read_text(encoding="utf-8")
         for token in (
@@ -1963,6 +2064,10 @@ console.log(JSON.stringify(result));
             ".nb-bp-toc__cat-link",
             ".nb-bp-toc__zone-label",
             ".nb-native-toc-suppressed",
+            ".nb-bp-toc__filter-input",
+            ".nb-bp-toc__empty-toggle",
+            ".nb-mob-toc-btn",
+            "dialog.nb-mob-toc-dialog:modal",
             ".video-lazy-playlist-bg",
             "overscroll-behavior: contain",
             "@media (pointer: coarse)",
@@ -1984,6 +2089,7 @@ console.log(JSON.stringify(result));
             "initDigestFilter",
             "initTagsIndexFilter",
             "initUniversalRightSidebarToc",
+            "initMobileTocDrawer",
             "nb-page-toc",
             ".v2-resources-start",
             "focusgroup=\"toolbar wrap\"",
