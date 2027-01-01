@@ -81,25 +81,23 @@
 - [Dzone refcard: Getting started with Git](https://dzone.com/refcardz/getting-started-git)
 - [Oh shit, git!](https://ohshitgit.com)
 - [freecodecamp.org: Learn Git Fundamentals – A Handbook on Day-to-Day Development Tasks 🌟](https://www.freecodecamp.org/news/learn-git-basics)
-- [How to Get More Out of Your Git Commit Message](https://www.datree.io/resources/git-commit-message)
 - [10 useful Git commands you wish existed – and their alternatives](https://github.com/datreeio/datree)
-- [github.blog: How to undo (almost) anything with Git](https://github.blog/open-source/git/how-to-undo-almost-anything-with-git)
+- [github.blog: How to undo (almost) anything with Git](https://blog.github.com/open-source/git/how-to-undo-almost-anything-with-git)
 - [dev.to: Git Explained - The Basics](https://dev.to/milu_franz/git-explained-the-basics-igc)
 - [medium: 7 Best Courses to Master Git and Github for Programmers](https://medium.com/javarevisited/7-best-courses-to-master-git-and-github-for-programmers-d671859a68b2) These are the best courses to learn Git from scratch and also advanced concepts like branching and merging. It also includes a free course to learn git.
 - [medium: Top 7 Cloud Source Code Management Tools Features and Pricing Plans](https://medium.com/@atif.ramzan89/top-7-cloud-source-code-management-tools-features-and-pricing-plans-105f4eb88a3a)
 - [dev.to: Git Concepts I Wish I Knew Years Ago 🌟](https://dev.to/g_abud/advanced-git-reference-1o9j)
 - [opensource.com: 6 best practices for managing Git repos](https://opensource.com/article/20/7/git-repos-best-practices) Resist the urge to add things in Git that will make it harder to manage; here's what to do instead.
 - [codeburst.io: Debug your code using git bisect](https://codeburst.io/debug-your-code-using-git-bisect-45db2983cc69?gi=5eebf9ca49ef)
-- [github.blog: Highlights from Git 2.28](https://github.blog/open-source/git/highlights-from-git-2-28)
+- [github.blog: Highlights from Git 2.28](https://blog.github.com/open-source/git/highlights-from-git-2-28)
 - [codeburst.io: A Resource for all Things Git](https://codeburst.io/a-resource-for-all-things-git-b63d6626beca?gi=0befbb18f6be)
-- [Things You Want to Do in Git and How to Do Them](https://stu2b50.dev/posts/things-you-wante9665)
 - [thenextweb.com: A beginner’s guide to the most popular Git commands](https://thenextweb.com/news/a-beginners-guide-to-the-most-popular-git-commands)
 - [julien.danjou.info: Stop merging your pull requests manually 🌟](https://julien.danjou.info/stop-merging-your-pull-request-manually) -> [mergify 🌟](https://mergify.io)
 - [gitlab.com: How to keep your Git history clean with interactive rebase](https://about.gitlab.com/blog/keep-git-history-clean-with-interactive-rebase) Interactive rebase is one of Git’s most versatile tools. Here's how to use it to correct commit messages, fix mistakes, and more.
 - [gitkraken.com: Git Tutorials: Instructional Training Videos 🌟](https://www.gitkraken.com/learn/git/tutorials)
-- [github.blog: Token authentication requirements for Git operations](https://github.blog/security/application-security/token-authentication-requirements-for-git-operations)
-- [github.blog: Commits are snapshots, not diffs](https://github.blog/open-source/git/commits-are-snapshots-not-diffs)
-- [github.blog: Get up to speed with partial clone and shallow clone](https://github.blog/open-source/git/get-up-to-speed-with-partial-clone-and-shallow-clone)
+- [github.blog: Token authentication requirements for Git operations](https://blog.github.com/security/application-security/token-authentication-requirements-for-git-operations)
+- [github.blog: Commits are snapshots, not diffs](https://blog.github.com/open-source/git/commits-are-snapshots-not-diffs)
+- [github.blog: Get up to speed with partial clone and shallow clone](https://blog.github.com/open-source/git/get-up-to-speed-with-partial-clone-and-shallow-clone)
 - [about.gitlab.com: How Git Partial Clone lets you fetch only the large file you need](https://about.gitlab.com/blog/partial-clone-for-massive-repositories)
 - [intellipaat.com: Git Tutorial - Learn Git 🌟](https://intellipaat.com/blog/tutorial/devops-tutorial/git-tutorial)
 - [freecodecamp.org: How to Use Multiple Git Configs on One Computer 🌟](https://www.freecodecamp.org/news/how-to-handle-multiple-git-configurations-in-one-machine)
@@ -142,7 +140,7 @@
     - [css-tricks.com: Using the Reflog to Restore Lost Commits](https://css-tricks.com/using-the-reflog-to-restore-lost-commits)
 - [cloudbees.com: Git Reset Clearly Explained: How to Undo Your Changes 🌟](https://www.cloudbees.com/blog/git-reset-undo-changes)
 - [c-sharpcorner.com: Top 15 Git Commands With Examples For Every Developers💪](https://www.c-sharpcorner.com/article/top-15-git-commands-with-examples-for-every-developers)
-- [==cloudsavvyit.com: Should You Use HTTPS or SSH For Git?== 🌟](https://www.cloudsavvyit.com/14822/should-you-use-https-or-ssh-for-git)
+- [==cloudsavvyit.com: Should You Use HTTPS or SSH For Git?== 🌟](https://www.howtogeek.com/devops/should-you-use-https-or-ssh-for-git)
 - [==marklodato.github.io: A Visual Git Reference== 🌟](https://marklodato.github.io/visual-git-guide/index-en.html)
 - [dev.to: Get lazy with lazygit](https://dev.to/tahsinature/get-lazy-with-lazygit-4h37)
 - [levelup.gitconnected.com: Top 30 Git Commands You Should Know To Master Git CLI](https://levelup.gitconnected.com/top-30-git-commands-you-should-know-to-master-git-cli-f04e041779bc?gi=e66f5b8d2431) Learn the most essential Git commands to boost your productivity, and become a master in managing the GitHub repositories.
@@ -161,10 +159,10 @@
 - [opensource.com: Make your own Git subcommands](https://opensource.com/article/22/4/customize-git-subcommands) Creating your own Git subcommand makes your custom scripts feel like natural components of Git.
 - [betterprogramming.pub: 2 Use Cases of Python Pre-commit Hooks to Tidy Up Your Git Repositories](https://betterprogramming.pub/2-use-cases-of-python-pre-commit-hooks-to-tidy-up-your-git-repositories-8d86c9c4f06b) Strategies to have a better-organized codebase
 - [==betterprogramming.pub: Recovering From Common Git Errors==](https://betterprogramming.pub/recovering-from-common-git-errors-eccda7ec6180)
-- [github.blog: Improve Git monorepo performance with a file system monitor 🌟](https://github.blog/engineering/improve-git-monorepo-performance-with-a-file-system-monitor) **Monorepo performance can suffer due to the sheer number of files in your working directory. Git’s new builtin file system monitor makes it easy to speed up monorepo performance.**
+- [github.blog: Improve Git monorepo performance with a file system monitor 🌟](https://blog.github.com/engineering/improve-git-monorepo-performance-with-a-file-system-monitor) **Monorepo performance can suffer due to the sheer number of files in your working directory. Git’s new builtin file system monitor makes it easy to speed up monorepo performance.**
 - [java67.com: Top 10 Free Git Courses and Tutorials for Beginners in 2022 - Best of Lot](https://www.java67.com/2022/07/10-best-free-git-courses-and-tutorials.html)
 - [==medium.com/@ladoui.bilal: 10 Git commands every DevOps should know== 🌟](https://medium.com/@ladoui.bilal/10-git-commands-should-every-devops-should-know-6ae07f5e1989)
-- [polarsquad.com: Stop doing pull requests](https://polarsquad.com/blog/stop-doing-pull-requests)
+- [polarsquad.com: Stop doing pull requests](https://www.polarsquad.com/blog/stop-doing-pull-requests)
 - [medium.com/@datosh18: Gitsign in remote environments](https://medium.com/@datosh18/gitsign-in-remote-environments-6f40f47d289f)
 - [medium.com/qe-unit: How Google Does Monorepo (Revisited)](https://medium.com/qe-unit/how-google-does-monorepo-revisited-8c793be20344)
 - [dev.to: How atomic Git commits dramatically increased my productivity - and will increase yours too 🌟](https://dev.to/samuelfaure/how-atomic-git-commits-dramatically-increased-my-productivity-and-will-increase-yours-too-4a84)
@@ -179,7 +177,7 @@
 
 ## Git Releases
 
-- [github.blog: Highlights from Git 2.40](https://github.blog/open-source/git/highlights-from-git-2-40) The first Git release of the year is here! Take a look at some of our highlights on what's new in Git 2.40.
+- [github.blog: Highlights from Git 2.40](https://blog.github.com/open-source/git/highlights-from-git-2-40) The first Git release of the year is here! Take a look at some of our highlights on what's new in Git 2.40.
 
 ## Git stash
 
@@ -203,9 +201,7 @@
 - [opensource.com: 4 tips for context switching in Git](https://opensource.com/article/21/4/context-switching-git) Compare the pros and cons of four options to switch branches while working in Git.
 - [freecodecamp.org: Git Push to Remote Branch – How to Push a Local Branch to Origin](https://www.freecodecamp.org/news/git-push-to-remote-branch-how-to-push-a-local-branch-to-origin)
 - [freecodecamp.org: How Git Branches Work](https://www.freecodecamp.org/news/how-git-branches-work)
-- [cloudsavvyit.com: How to Delete Git Branches on Local and Remote Repositories](https://www.cloudsavvyit.com/14289/how-to-delete-git-branches-on-local-and-remote-repositories)
 - [dev.to: Open Source: Multiple branches and git merges](https://dev.to/okimotomizuho/open-source-multiple-branches-and-git-merges-2f69)
-- [cloudsavvyit.com: How to Move Changes to Another Branch in Git](https://www.cloudsavvyit.com/14710/how-to-move-changes-to-another-branch-in-git)
 - [css-tricks.com: Git: Switching Unstaged Changes to a New Branch](https://css-tricks.com/git-switching-unstaged-changes-to-a-new-branch)
 - [betterprogramming.pub: Leave Aside Git Checkout. Consider Git Switch for a Change](https://betterprogramming.pub/leave-aside-git-checkout-consider-git-switch-for-a-change-7849df8714b0) Switch between branches without checking out
 - [freecodecamp.org: Git List Branches – How to Show All Remote and Local Branch Names](https://www.freecodecamp.org/news/git-list-branches-how-to-show-all-remote-and-local-branch-names)
@@ -228,7 +224,6 @@
 
 - [opensource.com: 8 Git aliases that make me more efficient](https://opensource.com/article/20/11/git-aliases) Use aliases to create shortcuts for your most-used or complex Git commands.
 - [davidwalsh.name: More Awesome Git Aliases](https://davidwalsh.name/more-awesome-git-aliases)
-- [blog.mimacom.com: The Git Commands You Wish You Always Had](https://blog.mimacom.com/git-aliases-you-wished-you-had)
 
 ## Git Rebase
 
@@ -300,7 +295,6 @@ It prescribes that software designers should define formal, precise and verifiab
 
 - ```git help workflows```
 - [atlassian.com: Comparing Workflows 🌟](https://www.atlassian.com/git/tutorials/comparing-workflows)
-- [GitLab Flow](https://docs.gitlab.com/ee/topics/gitlab_flow.html)
 - [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow)
 - [Git Flow](https://nvie.com/posts/a-successful-git-branching-model)
 - [Git DMZ Flow](https://gist.github.com/djspiewak/9f2f91085607a4859a66)
@@ -326,7 +320,7 @@ It prescribes that software designers should define formal, precise and verifiab
 - [devopszone.info: An Introduction To Git-flow Workflow](https://www.devopszone.info/post/an-introduction-to-git-flow-workflow)
 - [atlassian.com: Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 - [gitkraken.com: GitFlow](https://help.gitkraken.com/gitkraken-desktop/git-flow) is a list of rules to keep a repo’s history organized, and is used to make the release process, bug fixes, and feature creation easier.
-- [git-flow.readthedocs.io](https://git-flow.readthedocs.io/en/latest)
+- [git-flow.readthedocs.io](https://nvie.com/posts/a-successful-git-branching-model)
 - [medium.com: Gitflow — Branch Guide](https://medium.com/@rafavinnce/gitflow-branch-guide-8a523360c053)
 - [medium.com: Git Flow for Beginners](https://medium.com/@thibault60000/git-flow-for-beginners-d7a152b2c1f9)
 - [medium.com: What is GitFlow?](https://medium.com/@okandavut/what-is-gitflow-c0be7a659992)
@@ -360,7 +354,6 @@ It prescribes that software designers should define formal, precise and verifiab
 - [martinfowler.com: Feature Toggles (aka Feature Flags)](https://martinfowler.com/articles/feature-toggles.html)
 - [#FeatureFlags](https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fhashtag%2Ffeatureflag&mode=login)
 - [CloudBees Releases Another Industry First: Feature Flagging for On-Premise Use 🌟](https://www.previous.cloudbees.com/press/cloudbees-releases-another-industry-first-feature-flagging-premise-use)
-- [cioperu.pe: 5 formas de impulsar la utilización de feature flags](https://cioperu.pe/articulo/30477/devops-5-formas-de-impulsar-la-utilizacion-de-feature-flags)
 - [cloudbees.com: Testing with Feature Flags to Improve Developer Productivity](https://www.cloudbees.com/blog/feature-flag-lifecycle)
 - [cloudbees.com: Goodbye Sleepless Nights: De-Risking Deployments with Feature Flags](https://www.cloudbees.com/customers)
 - [thenewstack.io: Wave Goodbye to Release Nights](https://thenewstack.io/wave-goodbye-to-release-nights)
@@ -368,7 +361,7 @@ It prescribes that software designers should define formal, precise and verifiab
 - [cloudbees.com: How to Grow Continuous Delivery Maturity Using Feature Flags](https://www.cloudbees.com/blog/feature-flag-best-practices?db3id=5cbb319628bb0-506b2cc6-5e5c)
 - [cloudbees.com: Feature Flag Best Practices: Change Management in Production](https://www.cloudbees.com/blog/feature-flag-best-practices?pk_campaign=power-by-eventxtra&pk_source=reg-form&wmediaid=mmuymougl1)
 - [cloudbees.com: Feature Flag Best Practices: Understanding the Feature Flag Lifecycle](https://www.cloudbees.com/blog/feature-flag-lifecycle)
-- [github.blog: How we ship code faster and safer with feature flags](https://github.blog/engineering/ship-code-faster-safer-feature-flags)
+- [github.blog: How we ship code faster and safer with feature flags](https://blog.github.com/engineering/ship-code-faster-safer-feature-flags)
 - [cloudbees.com: The Importance of Feature Flags in CI/CD](https://www.cloudbees.com/blog/feature-flag-best-practices)
 - [infoworld.com: 5 devops use cases for developing with feature flags](https://www.infoworld.com/article/2270518/5-devops-use-cases-for-developing-with-feature-flags.html) Feature flags boost integrations with analytics, provide feature controls to product owners, and improve app rollouts.
 - [reflectoring.io: Feature Flags with Spring Boot](https://reflectoring.io/spring-boot-feature-flags)
@@ -444,7 +437,6 @@ git rebase -i HEAD~5
 - [about.gitlab.com: How to use GitLab CI to deploy to multiple environments](https://about.gitlab.com/blog/ci-deployment-and-environments)
 - [about.gitlab.com: Meet Pipeline Editor, your one-stop-shop for building a CI/CD pipeline](https://about.gitlab.com/blog/pipeline-editor-overview)
 - [about.gitlab.com: A new era of Kubernetes integrations on GitLab.com](https://about.gitlab.com/blog/gitlab-kubernetes-agent-on-gitlab-com) The GitLab Kubernetes Agent enables secure deployments from GitLab SaaS to your Kubernetes cluster and provides deep integrations of your cluster to GitLab.
-- [docs.gitlab.com: Install GitLab Runner on Red Hat OpenShift](https://docs.gitlab.com/runner/install/openshift.html)
 - [devclass.com: Git a March on: GitLab 13.10 ramps up security, adds support for OpenShift, DORA](https://www.devclass.com/ci-cd/2021/03/23/git-a-march-on-gitlab-1310-ramps-up-security-adds-support-for-openshift-dora/1619889)
 - [lambdatest.com: How To Use GitLab CI To Run Tests Locally? 🌟](https://www.testmuai.com/blog/use-gitlab-ci-to-run-test-locally)
 - [sdtimes: GitLab 14 aims to do away with DIY DevOps toolchains 🌟](https://sdtimes.com/devops/gitlab-14-aims-to-do-away-with-diy-devops-toolchains)
@@ -472,7 +464,7 @@ git rebase -i HEAD~5
 - [stackoverflow.blog: GitLab launches Collective on Stack Overflow](https://stackoverflow.blog/2021/09/22/gitlab-launches-collective-on-stack-overflow)
 
 ## GitHub
-  - [GitHub for Beginners: Getting Started with OSS Contributions](https://github.blog/developer-skills/github/github-for-beginners-getting-started-with-oss-contributions) - A guide for beginners on how to contribute to open-source software (OSS) projects using GitHub. It covers finding suitable projects, understanding repositories, and making initial contributions. The article emphasizes that OSS has freely available source code, encouraging developers to learn and build upon existing projects.
+  - [GitHub for Beginners: Getting Started with OSS Contributions](https://blog.github.com/developer-skills/github/github-for-beginners-getting-started-with-oss-contributions) - A guide for beginners on how to contribute to open-source software (OSS) projects using GitHub. It covers finding suitable projects, understanding repositories, and making initial contributions. The article emphasizes that OSS has freely available source code, encouraging developers to learn and build upon existing projects.
   - [What is a GitHub Wiki and How Do You Use it?](https://www.freecodecamp.org/news/what-is-github-wiki-and-how-do-you-use-it) - *(Related to developerportals topic)*
 
 - [githubstatus.com 🌟](https://www.githubstatus.com)
@@ -482,32 +474,31 @@ git rebase -i HEAD~5
     - [infoworld.com: GitHub Codespaces freely available to all GitHub users](https://www.infoworld.com/article/2337405/github-codespaces-freely-available-to-all-github-users.html) All GitHub users can use the GitHub-hosted development environments free for up to 60 hours per month. Codespaces also added JetBrains IDE, JupyterLab, and GPU support.
 - [GitHub CLI](https://cli.github.com)
     - [github.com/cli/cli](https://github.com/cli/cli)
-    - [github.blog: GitHub CLI allows you to close, reopen, and add metadata to issues and pull requests](https://github.blog/changelog/2020-05-11-github-cli-allows-you-to-close-reopen-and-add-metadata-to-issues-and-pull-requests)
-    - [github.blog: Mark pull requests as ready for review, view the diff, review, and merge from GitHub CLI](https://github.blog/changelog/2020-05-26-mark-pull-requests-as-ready-for-review-review-and-merge-from-github-cli)
+    - [github.blog: GitHub CLI allows you to close, reopen, and add metadata to issues and pull requests](https://blog.github.com/changelog/2020-05-11-github-cli-allows-you-to-close-reopen-and-add-metadata-to-issues-and-pull-requests)
+    - [github.blog: Mark pull requests as ready for review, view the diff, review, and merge from GitHub CLI](https://blog.github.com/changelog/2020-05-26-mark-pull-requests-as-ready-for-review-review-and-merge-from-github-cli)
 - [githubstatus.com/uptime 🌟](https://www.githubstatus.com/uptime)
-- [github.blog: How we launched docs.github.com](https://github.blog/engineering/how-we-launched-docs-github-com)
-- [Introducing GitHub’s OpenAPI Description](https://github.blog/news-insights/product-news/introducing-githubs-openapi-description)
+- [github.blog: How we launched docs.github.com](https://blog.github.com/engineering/how-we-launched-docs-github-com)
+- [Introducing GitHub’s OpenAPI Description](https://blog.github.com/news-insights/product-news/introducing-githubs-openapi-description)
 - [GitHub public roadmap 🌟](https://github.com/github/roadmap)
-- [Token authentication requirements for API and Git operations](https://github.blog/news-insights/company-news/token-authentication-requirements-for-api-and-git-operations)
-- [GitHub Chaos Actions in Your CI/CD workflow](https://blog.mayadata.io/github-chaos-actions-in-your-ci/cd-workflow-part-1)
+- [Token authentication requirements for API and Git operations](https://blog.github.com/news-insights/company-news/token-authentication-requirements-for-api-and-git-operations)
 - [GitHub's OpenAPI Spec Open-Sourced in Beta](https://www.infoq.com/news/2020/08/GitHub-open-api-spec)
-- [Things you didn't know you could diff in GitHub](https://sebastiandedeyne.com/things-you-didnt-know-you-could-diff-in-github)
-- [github.blog: Set the default branch for newly-created repositories](https://github.blog/changelog/2020-08-26-set-the-default-branch-for-newly-created-repositories)
+- [Things you didn't know you could diff in GitHub](https://information-overload.net/things-you-didnt-know-you-could-diff-in-github)
+- [github.blog: Set the default branch for newly-created repositories](https://blog.github.com/changelog/2020-08-26-set-the-default-branch-for-newly-created-repositories)
 - [grafana.com: How we use the Grafana GitHub plugin to track outstanding pull requests](https://grafana.com/blog/how-we-use-the-grafana-github-plugin-to-track-outstanding-pull-requests)
 - [itnext.io: Build & Ship: GitHub Container Registry & Kubernetes](https://itnext.io/build-ship-github-container-registry-kubernetes-aa06029b3f21?gi=9f7750cf6700)
 - [grafana: How we use the Grafana GitHub plugin to track outstanding pull requests](https://grafana.com/blog/how-we-use-the-grafana-github-plugin-to-track-outstanding-pull-requests)
 - [itnext.io: Build & Ship: GitHub Container Registry & Kubernetes](https://itnext.io/build-ship-github-container-registry-kubernetes-aa06029b3f21?gi=9f7750cf6700)
 - [theregister.com: Passwords begone: GitHub will ban them next year for authenticating Git operations](https://www.theregister.com/security/2020/12/17/passwords-begone-github-will-ban-them-next-year-for-authenticating-git-operations/958514)
-- [github.blog: Learn about ghapi, a new third-party Python client for the GitHub API](https://github.blog/developer-skills/programming-languages-and-frameworks/learn-about-ghapi-a-new-third-party-python-client-for-the-github-api)
-- [github.blog: Improving how we deploy GitHub](https://github.blog/enterprise-software/devops/improving-how-we-deploy-github)
-- [github.blog: Deployment reliability at GitHub](https://github.blog/developer-skills/github/deployment-reliability-at-github)
-- [github.blog: Extending GitOps to reliability-as-code with GitHub and StackPulse](https://github.blog/enterprise-software/devops/extending-gitops-to-reliability-as-code-with-github-and-stackpulse)
+- [github.blog: Learn about ghapi, a new third-party Python client for the GitHub API](https://blog.github.com/developer-skills/programming-languages-and-frameworks/learn-about-ghapi-a-new-third-party-python-client-for-the-github-api)
+- [github.blog: Improving how we deploy GitHub](https://blog.github.com/enterprise-software/devops/improving-how-we-deploy-github)
+- [github.blog: Deployment reliability at GitHub](https://blog.github.com/developer-skills/github/deployment-reliability-at-github)
+- [github.blog: Extending GitOps to reliability-as-code with GitHub and StackPulse](https://blog.github.com/enterprise-software/devops/extending-gitops-to-reliability-as-code-with-github-and-stackpulse)
 - [GitHub public roadmap 🌟](https://github.com/github/roadmap)
-- [github.blog: Solving the innersource discovery problem - Discoverability](https://github.blog/enterprise-software/devops/solving-the-innersource-discovery-problem)
+- [github.blog: Solving the innersource discovery problem - Discoverability](https://blog.github.com/enterprise-software/devops/solving-the-innersource-discovery-problem)
 - [blog.gruntwork.io: Introducing git-xargs: an open source tool to update multiple GitHub repos](https://www.gruntwork.io/blog/introducing-git-xargs-an-open-source-tool-to-update-multiple-github-repos)
-- [github.blog: Security keys are now supported for SSH Git operations 🌟](https://github.blog/engineering/security-keys-supported-ssh-git-operations)
+- [github.blog: Security keys are now supported for SSH Git operations 🌟](https://blog.github.com/engineering/security-keys-supported-ssh-git-operations)
 - [education.github.com](https://github.com/education) Real-world tools, engaged students. GitHub Education helps students, teachers, and schools access the tools and events they need to shape the next generation of software development.
-- [github.blog: GitHub brings supply chain security features to the Go community](https://github.blog/security/supply-chain-security/github-supply-chain-security-features-go-community)
+- [github.blog: GitHub brings supply chain security features to the Go community](https://blog.github.com/security/supply-chain-security/github-supply-chain-security-features-go-community)
 - [dev.to: How to never type passwords when using Git](https://dev.to/github/how-to-never-type-passwords-when-using-git-18bb) We're deprecating password support for Git operations to keep you more secure. You can authenticate Git actions using:
     - SSH keys
     - Personal Access Tokens
@@ -517,31 +508,31 @@ git rebase -i HEAD~5
     - GH CLI
     - Physical keys
 - [dev.to: 10 Fun Things You Can Do With GitHub.dev 😎](https://dev.to/lostintangent/10-awesome-things-you-can-do-with-github-dev-5fm7)
-- [github.blog: GitHub CLI 2.0 includes extensions!](https://github.blog/news-insights/product-news/github-cli-2-0-includes-extensions)
+- [github.blog: GitHub CLI 2.0 includes extensions!](https://blog.github.com/news-insights/product-news/github-cli-2-0-includes-extensions)
 - [dev.to: Git and GitHub: The Complete Guides - Chapter 6: GitHub Merging](https://dev.to/warakateng/git-and-github-the-complete-guides-chapter-6-2c74)
-- [github.blog: Improved pull request file filtering](https://github.blog/changelog/2021-09-27-improved-pull-request-file-filtering) Filtered files on the Pull Request Files Changed tab are now completely hidden from view (not just collapsed). This helps decrease distractions and lets you focus on just the files you need to review.
+- [github.blog: Improved pull request file filtering](https://blog.github.com/changelog/2021-09-27-improved-pull-request-file-filtering) Filtered files on the Pull Request Files Changed tab are now completely hidden from view (not just collapsed). This helps decrease distractions and lets you focus on just the files you need to review.
 - [dev.to: Git and GitHub Series' Articles - The Complete Guides 🌟](https://dev.to/ifierygod/series/14420)
 - [infoworld.com: GitHub introduces code review controls 🌟](https://www.infoworld.com/article/2270808/github-introduces-code-review-controls.html) New controls in the popular code-sharing site are designed to deal with ‘drive-by‘ pull request approvals and ‘spammy’ change requests.
 - [returngis.net: Migrar un repositorio de un BitBucket Server local a GitHub](https://www.returngis.net/2021/11/migrar-un-repositorio-de-un-bitbucket-server-local-a-github)
 - [freecodecamp.org: Git and GitHub Tutorial – Version Control for Beginners 🌟](https://www.freecodecamp.org/news/git-and-github-for-beginners)
 - [github/hub 🌟](https://github.com/mislav/hub) A command-line tool that makes git easier to use with GitHub.
-- [cloudsavvyit.com: How To Properly Fork a Github Repository](https://www.cloudsavvyit.com/14640/how-to-properly-fork-a-github-repository)
+- [cloudsavvyit.com: How To Properly Fork a Github Repository](https://www.howtogeek.com/devops/how-to-properly-fork-a-github-repository)
 - [==dev.to: New GitHub Rules Guide [git push -u origin main]==](https://dev.to/bekbrace/new-rules-in-github-git-push-u-origin-main-2k82) This post explains very quickly how to push your code to your GitHub repository following the new rules imposed by GitHub.
 - [==dev.to: Learn how to use Git and GitHub in a team like a pro==](https://dev.to/colocodes/learn-how-to-use-git-and-github-in-a-team-like-a-pro-2dk7)
     - [==dev.to: Learn how to use Git and GitHub in a team like a pro (part 2)==](https://dev.to/colocodes/learn-how-to-use-git-and-github-in-a-team-like-a-pro-part-2-11j)
 - [==dev.to: Git and GitHub for beginners==](https://dev.to/ericawanja/git-and-github-for-beginners-33a0)
 - [==adamtheautomator.com: How to Manage GitHub Actions Environment Variables and Secrets==](https://adamtheautomator.com/github-actions-environment-variables)
 - [dev.to: Introduction to Git and GitHub](https://dev.to/estherwanjiru/introduction-to-git-and-github-25ei)
-- [github.blog: Improving GitHub code search](https://github.blog/engineering/improving-github-code-search)
-- [github.blog: Lists are now available as a public beta](https://github.blog/changelog/2021-12-09-lists-are-now-available-as-a-public-beta) Lists level up the starring experience by making it easy to organize and curate your favorite repositories on GitHub. You can create public lists that appear on your stars page at https://github.com/USERNAME?tab=stars.
+- [github.blog: Improving GitHub code search](https://blog.github.com/engineering/improving-github-code-search)
+- [github.blog: Lists are now available as a public beta](https://blog.github.com/changelog/2021-12-09-lists-are-now-available-as-a-public-beta) Lists level up the starring experience by making it easy to organize and curate your favorite repositories on GitHub. You can create public lists that appear on your stars page at https://github.com/USERNAME?tab=stars.
 - [freecodecamp.org: How to Use the .github Repository](https://www.freecodecamp.org/news/how-to-use-the-dot-github-repository)
 - [==about.gitlab.com: How to install and use the GitLab Kubernetes Operator (on OCP)==](https://about.gitlab.com/blog/gko-on-ocp)
 - [alsmola.medium.com: Securing GitHub organizations](https://alsmola.medium.com/securing-github-organizations-9c33c850638)
-- [github.blog: Dependency graph now supports GitHub Actions](https://github.blog/news-insights/product-news/dependency-graph-now-supports-github-actions) The dependency graph helps developers and maintainers understand the code they depend on, and now includes GitHub Actions!
-- [==github.blog: How to build a CI/CD pipeline with GitHub Actions in four simple steps==](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps) A quick guide on the advantages of using GitHub Actions as your preferred CI/CD tool—and how to build a CI/CD pipeline with it.
-- [cloudsavvyit.com: How to Use Github Actions to Automate Your Repository Builds](https://www.cloudsavvyit.com/15207/how-to-use-github-actions-to-automate-your-repository-builds)
-- [github.blog: How to start using reusable workflows with GitHub Actions](https://github.blog/developer-skills/github/using-reusable-workflows-github-actions) Reusable workflows offer a simple and powerful way to avoid copying and pasting workflows across your repositories.
-- [github.blog: Getting started with project planning on GitHub](https://github.blog/developer-skills/github/getting-started-with-project-planning-on-github) Stop context switching. Keep your team’s project planning next to your code.
+- [github.blog: Dependency graph now supports GitHub Actions](https://blog.github.com/news-insights/product-news/dependency-graph-now-supports-github-actions) The dependency graph helps developers and maintainers understand the code they depend on, and now includes GitHub Actions!
+- [==github.blog: How to build a CI/CD pipeline with GitHub Actions in four simple steps==](https://blog.github.com/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps) A quick guide on the advantages of using GitHub Actions as your preferred CI/CD tool—and how to build a CI/CD pipeline with it.
+- [cloudsavvyit.com: How to Use Github Actions to Automate Your Repository Builds](https://www.howtogeek.com/devops/how-to-use-github-actions-to-automate-your-repository-builds)
+- [github.blog: How to start using reusable workflows with GitHub Actions](https://blog.github.com/developer-skills/github/using-reusable-workflows-github-actions) Reusable workflows offer a simple and powerful way to avoid copying and pasting workflows across your repositories.
+- [github.blog: Getting started with project planning on GitHub](https://blog.github.com/developer-skills/github/getting-started-with-project-planning-on-github) Stop context switching. Keep your team’s project planning next to your code.
 - [freecodecamp.org: How to Fork a GitHub Repository – A Complete Workflow](https://www.freecodecamp.org/news/how-to-fork-a-github-repository)
 - [==levelup.gitconnected.com: GitHub may replace DockerHub==](https://levelup.gitconnected.com/github-may-replace-dockerhub-a5da5e547f01?gi=25c85281a862)
 - [==github.com/Lightning-AI/engineering-class: Lightning Bits: Engineering for Researchers== 🌟](https://github.com/Lightning-AI/engineering-class) **This repository contains additional materials and show notes for the Lightning Bits: Engineering for Researchers video series.**
@@ -565,7 +556,7 @@ git rebase -i HEAD~5
 
 ### GitHub Lab
 
-- [==lab.github.com== 🌟](https://lab.github.com) With GitHub Learning Lab, grow your skills by completing fun, realistic projects. Get advice and helpful feedback from our friendly Learning Lab bot.
+- [==lab.github.com== 🌟](https://skills.github.com) With GitHub Learning Lab, grow your skills by completing fun, realistic projects. Get advice and helpful feedback from our friendly Learning Lab bot.
 
 ### GitHub Code Scanner
 
@@ -580,33 +571,30 @@ git rebase -i HEAD~5
   - **(2025)** [github.blog: Continuous Delivery with GitHub Actions](https://github.blog/enterprise-software/ci-cd/continuous-delivery-github-actions-best-practices) 🌟 - Enterprise-level guidelines and best practices for scaling continuous delivery workflows safely and securely using GitHub Actions.
   - [Gama: Terminal UI for GitHub Actions](https://github.com/termkit/gama) - *(Related to cicd topic)*
 
-- [github.blog: Testing cloud apps with GitHub Actions and cloud-native open source tools](https://github.blog/enterprise-software/devops/devops-cloud-testing)
+- [github.blog: Testing cloud apps with GitHub Actions and cloud-native open source tools](https://blog.github.com/enterprise-software/devops/devops-cloud-testing)
 - [docker.com: Docker Github Actions](https://www.docker.com/blog/docker-github-actions)
 - [laravel-news.com: Generate GitHub Actions Config for Laravel Projects with Ghygen](https://laravel-news.com/generate-github-actions-config-for-laravel-projects-with-ghygen)
 - [blog.codecentric.de: Stop re-writing pipelines! Why GitHub Actions drive the future of CI/CD](https://www.codecentric.de/en/knowledge-hub/blog/github-actions-nextgen-cicd)
-- [particule.io: CI/CD using Github Actions, AWS ECR and ECS Fargate](https://particule.io/en/blog/cicd-ecr-ecs)
 - [proandroiddev.com: “Continuous Integration/Delivery” for Android with GitHub Actions — Part 1](https://proandroiddev.com/continuous-integration-delivery-for-android-with-github-actions-part-1-b232ed2b1740?gi=3d91f7af88ce)
-- [github.blog: Implementing least privilege for secrets in GitHub Actions](https://github.blog/security/application-security/implementing-least-privilege-for-secrets-in-github-actions)
-- [github.blog: Work with GitHub Actions in your terminal with GitHub CLI](https://github.blog/news-insights/product-news/work-with-github-actions-in-your-terminal-with-github-cli)
-- [github.blog: GitHub Actions: Control permissions for GITHUB_TOKEN 🌟](https://github.blog/changelog/2021-04-20-github-actions-control-permissions-for-github_token)
-- [github.blog: GitHub Actions update: Helping maintainers combat bad actors](https://github.blog/open-source/maintainers/github-actions-update-helping-maintainers-combat-bad-actors)
-- [github.blog: How we use GitHub Actions to manage GitHub Docs](https://github.blog/engineering/use-github-actions-manage-docs)
+- [github.blog: Implementing least privilege for secrets in GitHub Actions](https://blog.github.com/security/application-security/implementing-least-privilege-for-secrets-in-github-actions)
+- [github.blog: Work with GitHub Actions in your terminal with GitHub CLI](https://blog.github.com/news-insights/product-news/work-with-github-actions-in-your-terminal-with-github-cli)
+- [github.blog: GitHub Actions: Control permissions for GITHUB_TOKEN 🌟](https://blog.github.com/changelog/2021-04-20-github-actions-control-permissions-for-github_token)
+- [github.blog: GitHub Actions update: Helping maintainers combat bad actors](https://blog.github.com/open-source/maintainers/github-actions-update-helping-maintainers-combat-bad-actors)
+- [github.blog: How we use GitHub Actions to manage GitHub Docs](https://blog.github.com/engineering/use-github-actions-manage-docs)
 - [vimeo.com: How to Create a CI/CD Pipeline with GitHub Actions and K8s Like a Boss](https://vimeo.com/552276182)
 - [medium: Create CI/CD with Github Actions + AWS EC2, CodeDeploy and S3](https://medium.com/codemonday/github-actions-for-ci-cd-with-ec2-codedeploy-and-s3-e93e75bf1ce0)
 - [actions-runner-controller 🌟](https://github.com/actions/actions-runner-controller) Kubernetes controller for GitHub Actions self-hosted runnners
 - [itnext.io: GitHub Actions for Android Developers](https://itnext.io/github-actions-for-android-developers-9ae606df2bfa?gi=07935813b9e8)
 - [github.com: Branch Cleanup Action 🌟](https://github.com/jessfraz/branch-cleanup-action) A GitHub action to automatically delete the branch after a pull request has been merged.
-- [blog.thundra.io: How to Set Up a CI Pipeline in GitHub Actions](https://blog.thundra.io/how-to-set-up-a-ci-pipeline-in-github-actions)
-- [github.blog: GitHub Actions: Ephemeral self-hosted runners & new webhooks for auto-scaling](https://github.blog/changelog/2021-09-20-github-actions-ephemeral-self-hosted-runners-new-webhooks-for-auto-scaling)
-- [github.blog: Showing code scanning alerts on pull requests](https://github.blog/changelog/2021-09-27-showing-code-scanning-alerts-on-pull-requests)
-- [blog.thundra.io: Top 10 GitHub Actions You Should Use to set up your CI/CD Pipeline](https://blog.thundra.io/top-10-github-actions-you-should-use-to-set-up-your-ci/cd-pipeline)
-- [github.blog: 10 GitHub Actions resources to bookmark from the basics to CI/CD](https://github.blog/developer-skills/github/10-github-actions-resources-basics-ci-cd)
+- [github.blog: GitHub Actions: Ephemeral self-hosted runners & new webhooks for auto-scaling](https://blog.github.com/changelog/2021-09-20-github-actions-ephemeral-self-hosted-runners-new-webhooks-for-auto-scaling)
+- [github.blog: Showing code scanning alerts on pull requests](https://blog.github.com/changelog/2021-09-27-showing-code-scanning-alerts-on-pull-requests)
+- [github.blog: 10 GitHub Actions resources to bookmark from the basics to CI/CD](https://blog.github.com/developer-skills/github/10-github-actions-resources-basics-ci-cd)
 - [==resources.github.com: What is GitHub Actions? How automation & CI/CD work on GitHub (whitepaper/pdf)==](https://github.com/resources/whitepapers/actions)
-- [==github.blog: Container signing added to the Publish Docker Container workflow for GitHub Actions==](https://github.blog/changelog/2021-12-06-container-signing-added-to-the-publish-docker-container-workflow-for-github-actions) We have added support for [sigstore](https://www.sigstore.dev) container signing to the default GitHub Actions starter workflow for publishing container images. New workflows on public repositories will use this by default. If you have an existing workflow, you will need to update your workflow to take advantage of this capability.
+- [==github.blog: Container signing added to the Publish Docker Container workflow for GitHub Actions==](https://blog.github.com/changelog/2021-12-06-container-signing-added-to-the-publish-docker-container-workflow-for-github-actions) We have added support for [sigstore](https://www.sigstore.dev) container signing to the default GitHub Actions starter workflow for publishing container images. New workflows on public repositories will use this by default. If you have an existing workflow, you will need to update your workflow to take advantage of this capability.
 - [dev.to: What's the difference between a GitHub Action and a Workflow?](https://dev.to/github/whats-the-difference-between-a-github-action-and-a-workflow-2gba)
-- [github.blog: 5 automations every developer should be running](https://github.blog/developer-skills/github/5-automations-every-developer-should-be-running)
-- [==github.blog: Getting started with GitHub Actions just got easier!==](https://github.blog/news-insights/product-news/getting-started-with-github-actions-just-got-easier)
-- [github.blog: GitHub Actions: Improvements to GitHub Actions starter experience](https://github.blog/changelog/2021-12-17-github-actions-improvements-to-github-actions-starter-experience)
+- [github.blog: 5 automations every developer should be running](https://blog.github.com/developer-skills/github/5-automations-every-developer-should-be-running)
+- [==github.blog: Getting started with GitHub Actions just got easier!==](https://blog.github.com/news-insights/product-news/getting-started-with-github-actions-just-got-easier)
+- [github.blog: GitHub Actions: Improvements to GitHub Actions starter experience](https://blog.github.com/changelog/2021-12-17-github-actions-improvements-to-github-actions-starter-experience)
 - [==levelup.gitconnected.com: GitHub may replace DockerHub==](https://levelup.gitconnected.com/github-may-replace-dockerhub-a5da5e547f01?gi=25c85281a862)
 - [blog.fleetdm.com: 4 tips for GitHub Actions usability (+2 bonus tips for debugging)](https://fleetdm.com/engineering/tips-for-github-actions-usability)
 - [==freecodecamp.org: How to Build Your First JavaScript GitHub Action==](https://www.freecodecamp.org/news/build-your-first-javascript-github-action)
@@ -648,7 +636,7 @@ git rebase -i HEAD~5
 </center>
 
 > **Architectural Blueprint — Human-in-the-Loop PR Review With GitHub Copilot CLI ([V2 Deep Dive: 5-Stage Terminal Loop, Runbook and Control Plane](/git/#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last))**: Clear queued PRs with the golden rule *agents review first, humans verify last*: run **[GitHub Copilot CLI](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli)** for a first-pass review against `.github/copilot-instructions.md` and `AGENTS.md`, mount the branch locally (`gh pr checkout <N>`), verify live UI/runtime behavior yourself, and merge from the terminal (`gh pr merge --squash --delete-branch`) behind **[GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)** and **[`CODEOWNERS`](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)**. Featured official training (~40 min): **[Foundations of Agentic AI in GitHub — Microsoft Learn (EN)](https://learn.microsoft.com/en-us/training/modules/foundations-agentic-ai/)** · **[Fundamentos de la IA Agéntica en GitHub (ES)](https://learn.microsoft.com/es-es/training/modules/foundations-agentic-ai/)**.
-- [GitHub Copilot 🌟](https://github.com/copilot) Your AI pair programmer. With GitHub Copilot, get suggestions for whole lines or entire functions right inside your editor.
+- [GitHub Copilot 🌟](https://github.com/features/copilot?ref=copilot_redirect) Your AI pair programmer. With GitHub Copilot, get suggestions for whole lines or entire functions right inside your editor.
 - [hipertextual.com: GitHub une fuerzas con OpenIA para crear una inteligencia artificial capaz de autocompletar código](https://hipertextual.com/2021/06/github-inteligencia-artificial-autocompletar-codigo) GitHub Copilot funciona con la inteligencia artificial de OpenAI. La herramienta busca mejorar el aprendizaje de lenguajes de programación.
 - [xataka.com: Para qué programar cuando una máquina lo hace (un poco) por ti: así es Github Copilot, un sistema que se nutre del prodigioso GPT-3](https://www.xataka.com/robotica-e-ia/programar-cuando-maquina-hace-poco-ti-asi-github-copilot-sistema-que-se-nutre-prodigioso-gpt-3)
 - [thenewstack.io: GitHub Copilot: A Powerful, Controversial Autocomplete for Developers](https://thenewstack.io/github-copilot-a-powerful-controversial-autocomplete-for-developers)
@@ -658,14 +646,14 @@ git rebase -i HEAD~5
 - [towardsdatascience.com: Generating Python Scripts with OpenAi’s Github Copilot](https://towardsdatascience.com/generating-python-scripts-with-openais-github-copilot-da0b3fdd989) Using AI to generate Python scripts for simple neural networks, data visualization and more
 - [dev.to: GitHub Copilot blew my mind on a code-along exercise](https://dev.to/colocodes/github-copilot-blew-my-mind-on-a-code-along-exercise-186n)
 - [medium.com/@eriky: Copilot Is Genuinely Scary And Fascinating At The Same Time](https://medium.com/@eriky/copilot-is-genuinely-scary-and-fascinating-at-the-same-time-63ebcbf80899) It knows more than just programming languages
-- [GitHub Copilot is generally available to all developers](https://github.blog/news-insights/product-news/github-copilot-is-generally-available-to-all-developers) **We’re making GitHub Copilot, an AI pair programmer that suggests code in your editor, generally available to all developers for $10 USD/month or $100 USD/year. It will also be free to use for verified students and maintainers of popular open source projects.**
+- [GitHub Copilot is generally available to all developers](https://blog.github.com/news-insights/product-news/github-copilot-is-generally-available-to-all-developers) **We’re making GitHub Copilot, an AI pair programmer that suggests code in your editor, generally available to all developers for $10 USD/month or $100 USD/year. It will also be free to use for verified students and maintainers of popular open source projects.**
 - [xataka.com: GitHub Copilot, el asistente para programar basado en IA, ya está disponible para todos: cuánto cuesta y quienes lo pueden usar gratis](https://www.xataka.com/aplicaciones/github-copilot-asistente-para-escribir-codigo-basado-ia-esta-disponible-para-todos-esto-que-costara)
 - [genbeta.com: Ya hay organizaciones pro-software libre abandonando GitHub por su uso comercial de proyectos open source en Copilot](https://www.genbeta.com/desarrollo/hay-organizaciones-pro-software-libre-abandonando-github-su-uso-comercial-proyectos-open-source-copilot)
 - [xataka.com: Copilot ya escribe el 40% del código de lenguajes como Java o Python que llega a GitHub. En cinco años llegará al 80%](https://www.xataka.com/aplicaciones/copilot-escribe-40-codigo-lenguajes-como-java-python-que-llega-a-github-cinco-anos-llegara-al-80)
 - [xataka.com: Copilot es una revolución para programadores (pero también un potencial problema legal para Microsoft)](https://www.xataka.com/robotica-e-ia/copilot-revolucion-para-programadores-tambien-potencial-problema-legal-para-microsoft)
-- [github.blog: GitHub Copilot X: The AI-powered developer experience](https://github.blog/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience) GitHub Copilot is evolving to bring chat and voice interfaces, support pull requests, answer questions on docs, and adopt OpenAI’s GPT-4 for a more personalized developer experience.
+- [github.blog: GitHub Copilot X: The AI-powered developer experience](https://blog.github.com/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience) GitHub Copilot is evolving to bring chat and voice interfaces, support pull requests, answer questions on docs, and adopt OpenAI’s GPT-4 for a more personalized developer experience.
 - [techcommunity.microsoft.com: Coding Frameworks and languages are no longer the point, prompting is](https://techcommunity.microsoft.com/blog/educatordeveloperblog/coding-frameworks-and-languages-are-no-longer-the-point-prompting-is/3820265)
-- [github.blog/developer-skills: 10 unexpected ways to use GitHub Copilot](https://github.blog/developer-skills/programming-languages-and-frameworks/10-unexpected-ways-to-use-github-copilot) GitHub Copilot is widely known for its code generation feature. Learn how the AI assistant’s abilities can extend beyond just code generation.
+- [github.blog/developer-skills: 10 unexpected ways to use GitHub Copilot](https://blog.github.com/developer-skills/programming-languages-and-frameworks/10-unexpected-ways-to-use-github-copilot) GitHub Copilot is widely known for its code generation feature. Learn how the AI assistant’s abilities can extend beyond just code generation.
 
 #### GitHub CoPilot VS GPT-3
 
@@ -698,10 +686,10 @@ git rebase -i HEAD~5
 
 - [Atlassian Sourcetree](https://www.sourcetreeapp.com)
     - [Sourcetree Cheat Sheet](https://kapeli.com/cheat_sheets/Sourcetree.docset/Contents/Resources/Documents/index)
-- [gitkraken.com](https://gitkraken.com)
+- [gitkraken.com](https://www.gitkraken.com)
     - [GitKraken Git Cheat](https://gitkraken.com/pdfs/gitkraken-git-gui-cheat-sheet)
     - [youtube: GitKraken Tutorials and Tips](https://www.youtube.com/watch?v=gjtXTm_TvvE&list=PLe6EXFvnTV78WqGmGSq8JPnafR3lAa55n)
-- [gmaster](https://gmaster.io)
+- [gmaster](https://github.com/gmaster)
 - [Visual Studio Code (Git Extensions)](visual-studio.md)
 - [Visual Studio Online](https://github.com/features/codespaces)
 - [git-lfs/git-lfs: Git Large File Storage](https://github.com/git-lfs/git-lfs) Git extension for versioning large files
@@ -712,7 +700,7 @@ git rebase -i HEAD~5
 
 - [==Git Credential Manager==](https://github.com/git-ecosystem/git-credential-manager) **Secure, cross-platform Git credential storage with authentication to GitHub, Azure Repos, and other popular Git hosting services.**
 - Git Credential Manager (GCM) is a secure Git credential helper built on .NET that runs on Windows, macOS, and Linux.
-- [github.blog: Git Credential Manager: authentication for everyone](https://github.blog/security/application-security/git-credential-manager-authentication-for-everyone) Ensuring secure access to your source code is more important than ever. Git Credential Manager helps make that easy.
+- [github.blog: Git Credential Manager: authentication for everyone](https://blog.github.com/security/application-security/git-credential-manager-authentication-for-everyone) Ensuring secure access to your source code is more important than ever. Git Credential Manager helps make that easy.
 
 ### Semantic-release. CI/CD semantic release workflow (semantic Versioning, commit format and releases)
 
@@ -763,7 +751,6 @@ git rebase -i HEAD~5
 - [Code Dog](https://code-dog.app) Merge your Pull Requests sooner. Some of the Slack messages your team sends are critical for productivity.
 Automate them.
 - [Jenkins Plugin: Bitbucket Push and Pull Request](https://plugins.jenkins.io/bitbucket-push-and-pull-request)
-- [How to Implement the Automerge feature that is missing from BitBucket cloud](https://poolofthought.com/how-to-implement-the-automerge-feature-that-is-missing-from-bitbucket-cloud)
 - [Configure bitbucket-pipelines.yml to automatically merge feature branch to master?](https://community.atlassian.com/forums/discussion/793222/configure-bitbucket-pipelines-yml-to-automatically-merge-feature-branch-to-master)
 
 ### GitLab for git merges
@@ -808,7 +795,6 @@ Automate them.
 - [github-merge-bot](https://github.com/sdduursma/github-merge-bot) Automates the process of merging pull requests and keeping them up-to-date.
 - [github.com/squalrus/merge-bot: PR Merge Bot](https://github.com/squalrus/merge-bot) A GitHub action that manages pull request integrations
 - [Odoo Mergebot](https://github.com/odoo/odoo/wiki/Mergebot)
-- [gmaster.io - Mergedroid: Automate merging just by analyzing your GitHub repo.](https://gmaster.io/mergedroid) A BOT that solves conflicts in pull requests without manual intervention.
 - [Kodiak](https://kodiakhq.com) GitHub bot for updating and merging pull requests
 - [Rultor](https://www.rultor.com) A merging bot for Github pull requests
     - [Rultor, a Merging Bot](https://www.yegor256.com/2014/07/24/rultor-automated-merging.html)
