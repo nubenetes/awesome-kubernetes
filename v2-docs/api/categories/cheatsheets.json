@@ -110,6 +110,19 @@
       "summary": "The canonical reference documentation for the kubectl command-line utility. Provides up-to-date syntax patterns for resource creation, patch edits, formatting outputs, and real-time container log analysis across active nodes."
     },
     {
+      "title": "kubernetes.io: Kubernetes API",
+      "url": "https://kubernetes.io/docs/reference/kubernetes-api",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official documentation reference for the Kubernetes REST API. Maps core concepts, path definitions, custom resources, authorization structures, and api resource versions across stable and beta branches."
+    },
+    {
       "title": "terraform.io: Terraform Commands",
       "url": "https://developer.hashicorp.com/terraform/cli/commands",
       "year": "2026",
@@ -660,19 +673,6 @@
         "[EMERGING]"
       ],
       "summary": "A community-contributed aggregation of software-specific cheat sheets designed for Dash. Provides immediate keybinding and structural shortcuts across various developer tools, languages, and container technologies."
-    },
-    {
-      "title": "iximiuz.com: Prometheus Cheat Sheet - How to Join Multiple Metrics (Vector Matching) 🌟",
-      "url": "https://labs.iximiuz.com/blog/prometheus-vector-matching",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "iximiuz.com: Prometheus Cheat Sheet - How to Join Multiple Metrics (Vector Matching) 🌟: Curated technical resource in Cheatsheets."
     }
   ]
 }

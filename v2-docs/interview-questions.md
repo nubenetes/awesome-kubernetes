@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Interview Questions"
 dimension: "Career & Industry"
-resource_count: 50
-fresh_2025_2026_count: 23
+resource_count: 49
+fresh_2025_2026_count: 22
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/interview-questions.md"
@@ -15,7 +15,7 @@ search:
 # Interview Questions
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Career%20%26%20Industry" title="Explore all Career &amp; Industry categories">Career &amp; Industry</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>50</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>23</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-beyond-culture-fit-anti-echo-chamber-hiring-generative-it-culture-and-the-dead-sea-effect">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 50 Links ↓</a><a class="v2-intel-v1" href="/v1/interview-questions/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Career%20%26%20Industry" title="Explore all Career &amp; Industry categories">Career &amp; Industry</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>49</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>22</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-beyond-culture-fit-anti-echo-chamber-hiring-generative-it-culture-and-the-dead-sea-effect">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 49 Links ↓</a><a class="v2-intel-v1" href="/v1/interview-questions/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Architectural Blueprint: Beyond Culture Fit — Anti-Echo-Chamber Hiring, Generative IT Culture and the Dead Sea Effect
@@ -231,9 +231,6 @@ dimensions:
 
   - **(2026)** [prepare.sh: 100+ DevOps Interview Questions with Answers](https://prepare.sh/interview-questions/devops) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[DEVOPS]</span> — Curated bank of 100+ practical DevOps, Linux, CI/CD, and Kubernetes interview questions paired with architectural explanations and hands-on lab environments.
 - **Practical Assessment**: Moves beyond static theory flashcards by enabling engineers to validate troubleshooting and automation skills inside interactive scenarios.
-## Python Interview Questions
-
-  - **(2026)** [Python mini-quiz](https://utsuwafd.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Python mini-quiz: Curated technical resource in Interview Questions.
 ## Software Engineering
 
 ### Data Formats

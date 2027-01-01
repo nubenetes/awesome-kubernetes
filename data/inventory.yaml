@@ -314860,8 +314860,10 @@ https://kubernetes.io/docs/reference/kubernetes-api:
   - '[DE FACTO STANDARD]'
   v1_locations:
   - docs/kubernetes.md
+  - docs/cheatsheets.md
   v2_locations:
   - kubernetes.md
+  - cheatsheets.md
   youtube_mosaic: {}
   category: kubernetes
 https://kubernetes.io/docs/reference/scheduling:
@@ -817872,26 +817874,104 @@ https://pavoracloud.com/blog/post-quantum-cryptography-aws:
     that need an opt-in TLS policy (ALB/NLB, API Gateway, Transfer Family, Site-to-Site
     VPN), the minimum SDK, runtime and OpenSSL versions per language, and how to detect
     silent fallback to classic key exchange through CloudTrail `tlsDetails.keyExchange`.'
+  year: '2026'
+  stars: 3
   ai_summary: Checklist for hybrid ML-KEM TLS (`X25519MLKEM768`) on AWS, organised
     by the two layers that decide whether a connection is protected. Covers the endpoints
     that need an opt-in TLS policy (ALB/NLB, API Gateway, Transfer Family, Site-to-Site
     VPN), the minimum SDK, runtime and OpenSSL versions per language, and how to detect
     silent fallback to classic key exchange through CloudTrail `tlsDetails.keyExchange`.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2027-01-01T11:33:21.171757+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - Hardened Infrastructure
   - DevSecOps
   - Post-Quantum Cryptography
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/devsecops.md
   v2_locations:
   - devsecops.md
+  youtube_mosaic: {}
+https://github.com/dekorateio/dekorate:
+  title: Dekorate
+  description: Java library, has a Spring Boot support
+  ai_summary: Java library, has a Spring Boot support
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
+  hierarchy:
+  - Developer Ecosystem
+  - Java Frameworks
+  - SpringBoot Tools
+  v1_locations:
+  - docs/java_frameworks.md
+  - docs/kubernetes-tools.md
+  v2_locations:
+  - java_frameworks.md
+  - kubernetes-tools.md
   addition_method: manual
-  discovered_at: '2027-01-01T11:33:21.171757+01:00'
+  discovered_at: '2027-01-01T11:54:01.694946+01:00'
+  tags:
+  - '[EMERGING]'
+https://github.com/kubestone/kubestone:
+  title: kubestone.io
+  description: ''
+  ai_summary: 'kubestone.io: Curated technical resource in OCP 4.'
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
+  hierarchy:
+  - The Container Stack
+  - OCP 4
+  - Kubestone. Benchmarking Operator for K8s and OpenShift
+  v1_locations:
+  - docs/ocp4.md
+  v2_locations:
+  - ocp4.md
+  addition_method: manual
+  discovered_at: '2027-01-01T11:54:01.779580+01:00'
+  tags:
+  - '[EMERGING]'
+https://github.com/NexClipper/exporterhub.io:
+  title: "exporterhub.io \U0001F31F"
+  description: Exporterhub is a curated List of Prometheus Exporters
+  ai_summary: Exporterhub is a curated List of Prometheus Exporters
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
+  hierarchy:
+  - Platform & Site Reliability
+  - Prometheus
+  - Prometheus Exporters. Plug-in architecture and extensibility with Prometheus Exporters
+    collectors
+  v1_locations:
+  - docs/prometheus.md
+  v2_locations:
+  - prometheus.md
+  addition_method: manual
+  discovered_at: '2027-01-01T11:54:01.789530+01:00'
   tags:
   - '[EMERGING]'

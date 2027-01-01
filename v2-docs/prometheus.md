@@ -324,7 +324,7 @@ search:
   - **(2026)** [Prometheus Demo: prometheus.demo.do.prometheus.io 🌟](https://prometheus.io/community) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Prometheus Demo: prometheus.demo.do.prometheus.io 🌟: Curated technical resource in Prometheus.
 ## Prometheus Exporters. Plug-in Architecture And Extensibility With Prometheus Exporters Collectors (1)
 
-  - **(2026)** [exporterhub.io 🌟](https://xoilacvae.cc) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Exporterhub is a curated List of Prometheus Exporters
+  - **(2026)** [exporterhub.io 🌟](https://github.com/NexClipper/exporterhub.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Exporterhub is a curated List of Prometheus Exporters
 ## Cloud Providers hyperscalers
 
   - [logz.io: A Guide to Monitoring AWS Lambda Metrics with Prometheus & Logz.io](https://logz.io/blog/aws-lambda-metrics-monitoring-guide)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for logz.io: A Guide to Monitoring AWS Lambda Metrics with Prometheus & Logz.io covering Metrics in AWS (logz.io).

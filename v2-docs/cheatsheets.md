@@ -42,14 +42,14 @@ search:
   <p class="v2-pick-card__desc">The canonical reference documentation for the kubectl command-line utility. Provides up-to-date syntax patterns for resource creation, patch...</p>
 </article>
 <article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟🌟 · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://kubernetes.io/docs/reference/kubernetes-api" target="_blank" rel="noopener noreferrer">kubernetes.io: Kubernetes API</a></div>
+  <p class="v2-pick-card__desc">The official documentation reference for the Kubernetes REST API. Maps core concepts, path definitions, custom resources, authorization...</p>
+</article>
+<article class="v2-pick-card">
   <div class="v2-pick-card__head"><span class="v2-pick-card__badge">LEGACY</span><span class="v2-pick-card__meta">⭐ 60k · 2026</span></div>
   <div class="v2-pick-card__title"><a href="https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet" target="_blank" rel="noopener noreferrer">Markdown Cheat Sheet 4</a></div>
   <p class="v2-pick-card__desc">One of the most starred and utilized Markdown references on GitHub. Curator Insight emphasizes its extreme offline utility. Live Grounding...</p>
-</article>
-<article class="v2-pick-card">
-  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">⭐ 47k · 2026</span></div>
-  <div class="v2-pick-card__title"><a href="https://github.com/typescript-cheatsheets/react" target="_blank" rel="noopener noreferrer">React+TypeScript Cheatsheets</a></div>
-  <p class="v2-pick-card__desc">The premier open-source guide for integrating React with TypeScript securely. Resolves complex enterprise type-safety challenges, targeting typed...</p>
 </article>
 </div>
 
@@ -391,10 +391,9 @@ search:
 ### Terminal Environment
 
   - **(2008)** [**CommandLineFu 🌟**](https://www.commandlinefu.com/commands/browse) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An interactive, crowd-sourced catalog of advanced Linux command execution scripts, categorized by utility and syntax goals. Live Grounding confirms it is widely used by system administrators to query fast fixes and operational bash templates.
-## Kubernetes Knowledge Hubs And Glossary
+## API Server
 
-  - [==manifests.io 🌟==](https://www.manifests.io/kubernetes/1.37) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — [manifests.io/kubernetes/1.28](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.28/)
-  - **(2026)** [k8sref.io](https://tintucbongda.biz) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Kubernetes Reference - [dev-k8sref-io.web.app 🌟](https://kubernetes.io/docs/reference/kubernetes-api/) Imports paths are not always easy to find for a resource. Get some help from this doc.
+  - **(2026)** [==kubernetes.io: Kubernetes API==](https://kubernetes.io/docs/reference/kubernetes-api) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official documentation reference for the Kubernetes REST API. Maps core concepts, path definitions, custom resources, authorization structures, and api resource versions across stable and beta branches.
 ## Frontend Development (1)
 
   - **(2026)** [==React+TypeScript Cheatsheets==](https://github.com/typescript-cheatsheets/react) <span class='md-tag md-tag--info'>⭐ 47k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-09-09'>🟢 2026-09</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The premier open-source guide for integrating React with TypeScript securely. Resolves complex enterprise type-safety challenges, targeting typed props, generic components, hook lifecycles, and advanced context configurations.
@@ -410,6 +409,9 @@ search:
 ### General References
 
   - **(2023)** [cmcrowell.com/cheat-sheet 🌟](https://cmcrowell.com/cheat-sheet) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A concise aggregate cheat sheet mapping Linux sysadmin syntax, database queries, and cloud orchestration scripts. Simplifies multi-tool engineering routines by locating key operations under a single landing page.
+## Kubernetes Knowledge Hubs And Glossary
+
+  - [==manifests.io 🌟==](https://www.manifests.io/kubernetes/1.37) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — [manifests.io/kubernetes/1.28](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.28/)
 ## Architecture
 
 ### Data Pipelines

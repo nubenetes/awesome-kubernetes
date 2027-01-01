@@ -65,7 +65,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#ci-cd" data-tag-kind="domain" data-tag-slug="ci-cd" title="11 resources">Ci-Cd<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#cloud-ai" data-tag-kind="domain" data-tag-slug="cloud-ai" title="89 resources">CLOUD-AI<span class="v2-heat-n">89</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#code-generation" data-tag-kind="domain" data-tag-slug="code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-6" href="#community-tool" data-tag-kind="maturity" data-tag-slug="community-tool" title="7936 resources">Community-Tool<span class="v2-heat-n">7936</span></a>
+<a class="v2-heat-tag v2-heat-6" href="#community-tool" data-tag-kind="maturity" data-tag-slug="community-tool" title="7935 resources">Community-Tool<span class="v2-heat-n">7935</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#compliance" data-tag-kind="domain" data-tag-slug="compliance" title="12 resources">Compliance<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#computer-use" data-tag-kind="domain" data-tag-slug="computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#computer-vision" data-tag-kind="domain" data-tag-slug="computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
@@ -86,7 +86,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#edge-ai" data-tag-kind="domain" data-tag-slug="edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#edge-computing" data-tag-kind="domain" data-tag-slug="edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#embeddings" data-tag-kind="domain" data-tag-slug="embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#emerging" data-tag-kind="maturity" data-tag-slug="emerging" title="1134 resources">Emerging<span class="v2-heat-n">1134</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#emerging" data-tag-kind="maturity" data-tag-slug="emerging" title="1132 resources">Emerging<span class="v2-heat-n">1132</span></a>
 <a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" data-tag-kind="maturity" data-tag-slug="enterprise-stable" title="1391 resources">Enterprise-Stable<span class="v2-heat-n">1391</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#etcd" data-tag-kind="domain" data-tag-slug="etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#evaluation" data-tag-kind="domain" data-tag-slug="evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
@@ -199,10 +199,10 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 1. [De Facto Standard](#de-facto-standard) (1365 resources)
 1. [Enterprise-Stable](#enterprise-stable) (1391 resources)
-1. [Emerging](#emerging) (1134 resources)
+1. [Emerging](#emerging) (1132 resources)
 1. [Guide](#guide) (1223 resources)
 1. [Case Study](#case-study) (178 resources)
-1. [Community-Tool](#community-tool) (7936 resources)
+1. [Community-Tool](#community-tool) (7935 resources)
 1. [Legacy](#legacy) (664 resources)
 1. [Spanish Content](#spanish-content) (205 resources)
 
@@ -367,7 +367,7 @@ Resources indexed by their primary source language or document format.
 ## Emerging {#emerging}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1134 resources under Emerging</summary>
+<summary>Click to view top 60 of 1132 resources under Emerging</summary>
 
   - **(2026)** [Perses v0.55.1 Release](https://github.com/perses/perses/releases/tag/v0.55.1) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./aws.md)*
   - **(2026)** [TinyFish Cookbook](https://github.com/tinyfish-io/tinyfish-cookbook) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[TOOLS]</span> — *Go to [Section](./agentic-ai-stack.md)*
@@ -408,7 +408,6 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [Firefox DevTools](https://source.firefox.dev/docs/devtools-user/tools_toolbox/index.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ChromeDevTools.md)*
   - **(2026)** [What's new with Google Cloud](https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [Dash Cheat Sheets](https://kapeli.com/cheatsheets) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./cheatsheets.md)*
-  - **(2026)** [k8sref.io](https://tintucbongda.biz) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./cheatsheets.md)*
   - **(2026)** [searchitoperations.techtarget.com: Terraform cheat sheet: Notable commands, HCL and more](https://www.techtarget.com/news/Terraform-cheat-sheet-Notable-commands-HCL-and-more/862361) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./cheatsheets.md)*
   - **(2026)** [iximiuz.com: Prometheus Cheat Sheet - How to Join Multiple Metrics (Vector Matching) 🌟](https://labs.iximiuz.com/blog/prometheus-vector-matching) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./cheatsheets.md)*
   - **(2026)** [iximiuz.com: Prometheus Cheat Sheet - Moving Average, Max, Min, etc (Aggregation Over Time)](https://labs.iximiuz.com/blog/prometheus-functions-agg-over-time) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./cheatsheets.md)*
@@ -429,8 +428,9 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [1984 Theme](https://marketplace.visualstudio.com/items?itemName=juanmnl.vscode-theme-1984) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
   - **(2026)** [Codey Midnight Theme](https://marketplace.visualstudio.com/items?itemName=salesforce.codey-midnight) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
   - **(2026)** [c-sharpcorner.com: The Best VS Code Extensions To Supercharge Git](https://www.c-sharpcorner.com/article/the-best-vs-code-extensions-to-supercharge-git) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
+  - **(2026)** [dev.to/gitlive: GitLive now works with any Git repository in VS Code!](https://dev.to/gitlive/gitlive-now-works-with-any-git-repository-in-vs-code-304o) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
 
-*... and 1074 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1072 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -586,7 +586,7 @@ Resources indexed by their primary source language or document format.
 ## Community-Tool {#community-tool}
 
 <details markdown="1">
-<summary>Click to view top 60 of 7936 resources under Community-Tool</summary>
+<summary>Click to view top 60 of 7935 resources under Community-Tool</summary>
 
   - **(2023)** [tensorchord/envd: Reproducible development environment for AI/ML 🌟](https://github.com/tensorchord/envd) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./mlops.md)*
   - **(2024)** [github.com/idoavrah/terraform-tui: TFTUI - The Terraform textual UI](https://github.com/idoavrah/terraform-tui) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
@@ -649,7 +649,7 @@ Resources indexed by their primary source language or document format.
   - **(2024)** [techcommunity.microsoft.com: Azure Pricing: How to navigate Azure pricing options and resources 🌟](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/azure-pricing-how-to-navigate-azure-pricing-options-and-resources/4166276) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./finops.md)*
   - **(2024)** [techcommunity.microsoft.com: Azure Pricing: How to estimate Azure project costs 🌟](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/azure-pricing-how-to-estimate-azure-project-costs/4166297) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./finops.md)*
 
-*... and 7876 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 7875 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>

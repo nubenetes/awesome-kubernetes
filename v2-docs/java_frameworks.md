@@ -370,7 +370,7 @@ search:
   - **(2026)** [Spring Boot: ¿war o jar? Ambos](https://beyondtechnotes.com/2018/12/13/spring-boot-war-o-jar-ambos) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Spring Boot: ¿war o jar? Ambos: Curated technical resource in Java Frameworks.
 ## Springboot Tools
 
-  - **(2026)** [Dekorate](https://gavang18.tv) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Java library, has a Spring Boot support
+  - **(2026)** [Dekorate](https://github.com/dekorateio/dekorate) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Java library, has a Spring Boot support
 ## Kubernetes and Cloud Native
 
 ### CICD

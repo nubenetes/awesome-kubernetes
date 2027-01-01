@@ -230,7 +230,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-5" href="/message-queue/" data-dim="Data &amp; Advanced Analytics" title="Message Queue — 226 resources"><span class="topic-heatcell__name">Message Queue</span><span class="topic-heatcell__n">226</span></a>
 <a class="topic-heatcell th-5" href="/databases/" data-dim="Data &amp; Advanced Analytics" title="Databases — 148 resources"><span class="topic-heatcell__name">Databases</span><span class="topic-heatcell__n">148</span></a>
-<a class="topic-heatcell th-4" href="/yaml/" data-dim="Data &amp; Advanced Analytics" title="YAML — 73 resources"><span class="topic-heatcell__name">YAML</span><span class="topic-heatcell__n">73</span></a>
+<a class="topic-heatcell th-4" href="/yaml/" data-dim="Data &amp; Advanced Analytics" title="YAML — 72 resources"><span class="topic-heatcell__name">YAML</span><span class="topic-heatcell__n">72</span></a>
 <a class="topic-heatcell th-4" href="/crunchydata/" data-dim="Data &amp; Advanced Analytics" title="Crunchy Data — 62 resources"><span class="topic-heatcell__name">Crunchy Data</span><span class="topic-heatcell__n">62</span></a>
 <a class="topic-heatcell th-3" href="/nosql/" data-dim="Data &amp; Advanced Analytics" title="NoSQL — 35 resources"><span class="topic-heatcell__name">NoSQL</span><span class="topic-heatcell__n">35</span></a>
 <a class="topic-heatcell th-3" href="/lakehouse-data-platforms/" data-dim="Data &amp; Advanced Analytics" title="Cloud Data Platforms & Open Lakehouse — 26 resources"><span class="topic-heatcell__name">Cloud Data Platforms & Open Lakehouse</span><span class="topic-heatcell__n">26</span></a>
@@ -286,7 +286,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-4" href="/elearning/" data-dim="Career &amp; Industry" title="E-Learning — 72 resources"><span class="topic-heatcell__name">E-Learning</span><span class="topic-heatcell__n">72</span></a>
 <a class="topic-heatcell th-4" href="/finops/" data-dim="Career &amp; Industry" title="FinOps — 71 resources"><span class="topic-heatcell__name">FinOps</span><span class="topic-heatcell__n">71</span></a>
 <a class="topic-heatcell th-4" href="/recruitment/" data-dim="Career &amp; Industry" title="Recruitment — 62 resources"><span class="topic-heatcell__name">Recruitment</span><span class="topic-heatcell__n">62</span></a>
-<a class="topic-heatcell th-4" href="/interview-questions/" data-dim="Career &amp; Industry" title="Interview Questions — 50 resources"><span class="topic-heatcell__name">Interview Questions</span><span class="topic-heatcell__n">50</span></a>
+<a class="topic-heatcell th-4" href="/interview-questions/" data-dim="Career &amp; Industry" title="Interview Questions — 49 resources"><span class="topic-heatcell__name">Interview Questions</span><span class="topic-heatcell__n">49</span></a>
 <a class="topic-heatcell th-4" href="/freelancing/" data-dim="Career &amp; Industry" title="Freelancing — 37 resources"><span class="topic-heatcell__name">Freelancing</span><span class="topic-heatcell__n">37</span></a>
 <a class="topic-heatcell th-3" href="/newsfeeds/" data-dim="Career &amp; Industry" title="Newsfeeds — 29 resources"><span class="topic-heatcell__name">Newsfeeds</span><span class="topic-heatcell__n">29</span></a>
 <a class="topic-heatcell th-3" href="/workfromhome/" data-dim="Career &amp; Industry" title="Work From Home — 22 resources"><span class="topic-heatcell__name">Work From Home</span><span class="topic-heatcell__n">22</span></a>
@@ -507,7 +507,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Message Queue](./message-queue.md)** <span class="topic-count">226</span>
 - **[NoSQL](./nosql.md)** <span class="topic-count">35</span>
 - **[Snowflake AI Data Cloud](./snowflake.md)** <span class="topic-count">14</span>
-- **[YAML](./yaml.md)** <span class="topic-count">73</span>
+- **[YAML](./yaml.md)** <span class="topic-count">72</span>
 
 </section>
 
@@ -566,7 +566,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[FinOps](./finops.md)** <span class="topic-count">71</span>
 - **[Freelancing](./freelancing.md)** <span class="topic-count">37</span>
 - **[HR](./hr.md)** <span class="topic-count">3</span>
-- **[Interview Questions](./interview-questions.md)** <span class="topic-count">50</span>
+- **[Interview Questions](./interview-questions.md)** <span class="topic-count">49</span>
 - **[Newsfeeds](./newsfeeds.md)** <span class="topic-count">29</span>
 - **[Recruitment](./recruitment.md)** <span class="topic-count">62</span>
 - **[Remote Tech Jobs](./remote-tech-jobs.md)** <span class="topic-count">8</span>

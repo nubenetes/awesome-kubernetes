@@ -1643,7 +1643,7 @@ search:
   - **(2024)** [El Carro: The Oracle Operator for Kubernetes 🌟](https://github.com/GoogleCloudPlatform/elcarro-oracle-operator) <span class='md-tag md-tag--info'>⭐ 213</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-07-10'>🟢 2026-07</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An open-source Kubernetes operator developed by Google Cloud that automates the provisioning, lifecycle management, backup, restore, and monitoring of Oracle databases. It leverages Custom Resource Definitions (CRDs) to orchestrate complex Oracle database tasks in a declarative, cloud-native manner. In 2026, it continues to be a crucial tool for enterprises modernizing legacy database infrastructure.
 ## Developer Ecosystem
 
-  - **(2026)** [Dekorate](https://gavang18.tv) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Java library, has a Spring Boot support
+  - **(2026)** [Dekorate](https://github.com/dekorateio/dekorate) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Java library, has a Spring Boot support
 ## Documentation
 
   - **(2026)** [ASCIIFlow](https://asciiflow.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — ASCIIFlow is a highly practical, browser-based editor used to design clear, text-based ASCII flowcharts and architecture diagrams. It is widely valued by software engineers and systems architects for embedding clean diagrams directly into markdown readme files, codebases, and configuration headers. This straightforward design utility simplifies collaborative technical documentation across teams.

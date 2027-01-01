@@ -3,7 +3,7 @@ type: curation-hub
 okf_version: "0.3"
 name: "YAML and JSON. Templating YAML with YAML Processors. Static Checking of Kubernetes YAML Files"
 dimension: "Data & Advanced Analytics"
-resource_count: 73
+resource_count: 72
 fresh_2025_2026_count: 17
 trust: verified
 freshness: active
@@ -13,7 +13,7 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
 # YAML and JSON. Templating YAML with YAML Processors. Static Checking of Kubernetes YAML Files
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>73</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>17</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 73 Links ↓</a><a class="v2-intel-v1" href="/v1/yaml/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>72</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>17</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 72 Links ↓</a><a class="v2-intel-v1" href="/v1/yaml/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -235,9 +235,6 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
 ### JSON. Templating JSON Files
 
   - [dzone.com: The Ultimate JSON Library: JSON.simple vs. GSON vs. Jackson vs.' JSONP](https://dzone.com/articles/the-ultimate-json-library-jsonsimple-vs-gson-vs-ja)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: The Ultimate JSON Library: JSON.simple vs. GSON vs. Jackson vs.' JSONP covering JSON. Templating JSON Files in Yaml (dzone.com).
-### Static Checking Of Kubernetes YAML Files. Kubernetes YAML Validation Tools
-
-  - [Kubeval](https://liveslot168-rtpp.cyou/ls168-fld) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [Kube-score 🌟](https://github.com/zegl/kube-score) **Kubernetes object analysis with recommendations for improved reliability and security. kube-score is a opensource tool that performs static code analysis of Kubernetes object definitions. The output is a list of recommendations where one can improve to make application more secure and resilient.** [Config-lint](https://stelligent.github.io/config-lint) [Copper](https://github.com/cloud66-oss/copper) [Conftest](https://www.conftest.dev) [Polaris](https://github.com/FairwindsOps/polaris)
 ### YAML Validators
 
   - [jsonformatter.org/yaml-validator](https://jsonformatter.org/yaml-validator)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for jsonformatter.org/yaml-validator covering YAML Validators in Yaml (jsonformatter.org).
