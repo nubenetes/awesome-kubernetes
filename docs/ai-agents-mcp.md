@@ -628,6 +628,14 @@ While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](ht
 
 </center>
 
+> **Visual Architecture Blueprint (Microsoft Foundry End-to-End Agent Runtime):** Pick the governed platform first instead of bolting identity, guardrails, and FinOps onto raw model APIs. Explore the **6-tile Foundry Control Plane**, **Model Router** (`11,000+` models), **Agent Service**, **Foundry IQ**, **MCP Toolboxes**, **Entra Agent ID**, **Purview**, **Defender for Cloud**, and **OpenTelemetry → Insights** evals in the **[V2 Microsoft Foundry Deep Dive](/ai-agents-mcp/#architectural-blueprint-how-enterprise-ai-agents-run-end-to-end-on-microsoft-foundry-control-plane-services-security-and-opentelemetry)** and **[official Foundry docs](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry)**.
+
+<center markdown="1">
+
+[![How Enterprise AI Agents Run End-to-End on Microsoft Foundry — Control Plane, Services, Security and OpenTelemetry by Nubenetes](/images/nubenetes_microsoft_foundry_end_to_end_agent_runtime_control_plane.svg)](/images/nubenetes_microsoft_foundry_end_to_end_agent_runtime_control_plane.svg)
+
+</center>
+
   - **(2026)** [OpenAI Frontier Governance Framework](https://openai.com/index/openai-frontier-governance-framework) 🌟 - OpenAI's formal Frontier Governance Framework outlining processes for systemic risk assessment, model reporting, incident response, and regulatory alignment.
   - **(2026)** [Election information and safeguards in 2026](https://openai.com/index/election-safeguards-2026) 🌟 - Ahead of global elections, we're helping people access information, supporting cyber defenders, and increasing AI transparency.
   - **(2026)** [Introducing OpenAI for Singapore](https://openai.com/index/introducing-openai-for-singapore) 🌟 - Today at the ATx Summit in Singapore, we're launching OpenAI for Singapore, a partnership with the Ministry of Digital Development and Information (MDDI) to support Singapore's National AI strategy.
