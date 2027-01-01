@@ -46,7 +46,6 @@
 - [dani-izquierdo95.medium.com: Batch processing using Cron Jobs. MySQL automated backup on Openshift/K8s](https://dani-izquierdo95.medium.com/mysql-automated-backup-on-openshift-k8s-3690280d304f)
 - [itnext.io: Backup and Restore of Kubernetes Stateful Application Data with CSI Volume Snapshots](https://itnext.io/backup-and-restore-of-kubernetes-stateful-application-data-with-csi-volume-snapshots-14ce9e6f3778?gi=4feb0aba9780)
 - [dev.to: Kubernetes Backup & Restore made easy! 🌟](https://dev.to/techworld_with_nana/kubernetes-backup-restore-made-easy-2nlg)
-- [blog.kasten.io: 10 Key Takeaways from Kubernetes Backup & Recovery For Dummies](https://blog.kasten.io/10-key-takeaways-from-kubernetes-backup-recovery-for-dummies)
 - [k8up.io](https://k8up.io) Kubernetes Backup Operator distributed via a Helm chart, compatible with OpenShift and plain Kubernetes.
 - [medium.com/@amitabhprasad: Kubernetes volume backup for disaster recovery](https://medium.com/@amitabhprasad/kubernetes-volume-backup-for-disaster-recovery-56a5facee7fe)
 - [thenewstack.io: K8s Backup and Disaster Recovery Is More Important Than Ever](https://thenewstack.io/k8s-backup-and-disaster-recovery-is-more-important-than-ever) Here are some considerations of a successful Kubernetes data protection strategy.
@@ -73,8 +72,7 @@
 
 ## Backup with Kasten K10
 
-- [Kasten](https://www.veeam.com/products/cloud/kubernetes-data-protection.html)
-- [blog.kasten.io: Extending Kubernetes Application Backup and Mobility to the Edge with Kasten K10 V4.5](https://blog.kasten.io/posts/extending-kubernetes-application-backup-and-mobility-to-the-edge-with-kasten-k10-v4.5)
+- [Kasten](https://www.veeam.com/environments/containers/kubernetes-backup)
 - [thenewstack.io: Kasten K10 V4.5: Grafana Observability, More Edge Support](https://thenewstack.io/kasten-k10-v4-5-grafana-observability-more-edge-support)
 - [faun.pub: Kasten K10 on KubeSphere to Ensure Kubernetes Backup and Restore](https://faun.pub/kasten-k10-on-kubesphere-to-ensure-kubernetes-backup-and-restore-1bc59a0b91aa?gi=42a89428618b)
 
@@ -95,7 +93,7 @@
 
 ## Backup with Portworx PX-Backup
 
-- [PX-Backup](https://portworx.com/products/px-backup)
+- [PX-Backup](https://portworx.com/products/portworx-backup)
 - [PX-Backup: docs](https://docs.portworx.com/portworx-backup-on-prem)
 - With PX-Backup, backups of OpenShift applications can also be provided in a secure, self-service environment.
 
@@ -107,7 +105,6 @@
 
 - [github.com/konveyor 🌟](https://github.com/konveyor) - [konveyor.io](https://konveyor.io) A community to build tools and document best practices to modernize workloads and bring them to Kubernetes.
 - [containerjournal.com: Red Hat, IBM Launch Konveyor to Aggregate Kubernetes Tools](https://cloudnativenow.com/features/red-hat-ibm-launch-konveyor-to-aggregate-kubernetes-tools)
-- [engineering.konveyor.io: Konveyor Engineering Knowledgebase](https://engineering.konveyor.io) Engineers working on Konveyor have started putting their own kbase articles here.
 - [github.com/konveyor/crane: Crane 2.0 🌟](https://github.com/migtools/crane) Crane 2, a tool for rehosting cloud workloads for Kubernetes.
     - [youtube: Crane 2 Preview: Introduction and Demo](https://www.youtube.com/watch?v=esIZS7PVrvs&ab_channel=Konveyor) Migrating workloads across clusters, from one k8s distro to another, will be the focus of open-source tool Crane 2.0. (A tool that's part of the Konveyor community.)
 - [kubebyexample.com: Migrating to Kubernetes with Open Source Tools (Konveyor, Tackle, KubeVirt, Forklift) 🌟](https://kubebyexample.com/community/blog/migrating-to-kubernetes-with-open-source-tools) **KubeByExample's newest learning path applies open source tools to help you rehost, replatform, and refractor your applications to Kubernetes.**
