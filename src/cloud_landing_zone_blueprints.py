@@ -982,6 +982,87 @@ az rest --method GET \
 
 *Cross-Linked Hubs: [Azure AuthN vs. AuthZ and RBAC Triad](azure.md#architectural-blueprint-azure-authentication-vs-authorization-and-the-azure-rbac-triad-control-plane-vs-data-plane-scope-hierarchy-and-least-privilege) · [Secretless Cross-Tenant Azure Auth](azure.md#architectural-blueprint-secretless-cross-tenant-authentication-on-azure-managed-identities-multitenant-app-registrations-workload-identity-federation-and-azure-container-apps) · [Active Directory vs. Microsoft Entra ID](azure.md#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls) · [Microsoft CAF for AI Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance) · [Zero-Trust Workload Identity and PKI](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire).*
 
+## Architectural Blueprint: Microsoft Entra Connect Sync vs. Entra Cloud Sync — Hybrid Identity Architecture, Verified Feature Parity and Migration Criteria
+
+!!! info "Choose Cloud-Managed Multi-Agent Resilience by Default — Keep Server-Based Connect Sync Only for Scale or Complex Rules"
+    Both **[Microsoft Entra Connect Sync](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/whatis-azure-ad-connect-v2)** and **[Microsoft Entra Cloud Sync](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/what-is-cloud-sync)** synchronize on-premises Active Directory with Microsoft Entra ID — but Microsoft is concentrating new hybrid-identity investment in **Cloud Sync**. Outdated comparisons frequently claim Cloud Sync lacks writeback; per Microsoft Learn's live **[Decision Guide](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/connect-to-cloud-sync-decision-guide)**, Cloud Sync **already supports SSPR Password Writeback**, **Group Writeback V1**, **Cloud-to-AD Group Provisioning**, **Exchange Hybrid attributes**, and **Device Sync** (enabled separately). Keep Connect Sync strictly for domains `> 150K` objects, groups `> 50K` members, cross-forest attribute merging, or complex custom sync rules.
+
+<center markdown="1">
+
+[![Microsoft Entra Connect Sync vs. Entra Cloud Sync Architecture Blueprint by Nubenetes](/images/nubenetes_entra_connect_sync_vs_cloud_sync.svg)](/images/nubenetes_entra_connect_sync_vs_cloud_sync.svg)
+
+</center>
+
+### 1. Verified Capability Matrix (Aligned With Microsoft Learn Decision Guide)
+
+| Feature / Capability | Entra Connect Sync *(Server-Based)* | Entra Cloud Sync *(Cloud-Managed Agents)* | Architectural Notes |
+| :--- | :--- | :--- | :--- |
+| **Architecture and Management** | On-prem Windows Server + local console | **Cloud-managed in Entra admin center** + lightweight agents | Cloud Sync eliminates VPN access for sync administration |
+| **High Availability and Updates** | Manual **Staging Server** + manual upgrades | **Multiple active agents** (auto-failover) + auto-updates | Deploy `>= 2` Cloud Sync agents on separate hosts |
+| **Disconnected Forests (M&amp;A)** | Not supported | **Native support** | Sync isolated AD forests without trusts or consolidation |
+| **Domain Scale Limit** | **Unlimited** objects/domain | Up to **`150,000`** objects/domain | Audit object counts before planning migration |
+| **Large Group Support** | **`250,000`** members/group | **`50,000`** members/group | Keep ultra-large groups on Connect Sync if needed |
+| **Objects and Device Sync** | Users, groups, contacts &amp; devices (hybrid join) | Users, groups, contacts &amp; devices *(enabled separately)* | Guided migration tool flags device sync as a current blocker |
+| **Password Hash Sync (PHS) &amp; SSO** | Supported | Supported | Full parity for `PHS` and Seamless SSO |
+| **SSPR Password Writeback** | Supported | **Supported** ([Official Tutorial](https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback)) | Common myth corrected — Cloud Sync supports SSPR writeback |
+| **Group Writeback &amp; Cloud-to-AD** | Group Writeback V1 only | Group WB V1 + **Cloud-to-AD Group Provisioning** | Modern Entra-to-AD group governance is **Cloud Sync only** |
+| **PTA / AD FS Configuration** | Configured inside Connect wizard | Managed separately | Existing PTA / Seamless SSO persists post-migration |
+| **Sync Rules &amp; Attribute Merge** | Full rule engine, cross-forest refs &amp; merging | Cloud expression builder + OU scoping | Complex multi-domain attribute merges stay on Connect Sync |
+| **Exchange Hybrid &amp; Testing** | Exchange Hybrid · `30 min` delta cycle | Exchange Hybrid · **On-Demand Provisioning** + `2 min` cycle | Instant single-object sync validation inside Entra portal |
+
+### 2. Three Common Myths Corrected (Plus Side-by-Side Coexistence)
+
+1. **"Cloud Sync does not support writeback":** Outdated. Entra Cloud Sync supports **SSPR Password Writeback** and **Group Writeback V1**, and is the **only** engine supporting modern **[Cloud-to-AD Group Provisioning](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-configure-entra-to-active-directory)**. Legacy *Device Writeback* is discontinued in favor of **Cloud Kerberos Trust**.
+2. **"Cloud Sync cannot sync hybrid-joined devices":** Outdated. Cloud Sync supports computer-object sync for **Microsoft Entra hybrid join** (configured separately), though the automated guided migration tool currently treats active device sync as a migration blocker.
+3. **"You must rip-and-replace Connect Sync overnight":** Incorrect. **Connect Sync and Cloud Sync can coexist side-by-side** in the same tenant as long as their OU/forest scopes do **not** overlap — enabling safe pilot-first phased migrations.
+
+### 3. Hybrid Sync Migration Readiness Baseline (Placeholder-Only YAML)
+
+```yaml
+# Placeholder pre-flight checklist before migrating Connect Sync -> Cloud Sync
+apiVersion: identity.example.com/v1
+kind: HybridSyncReadinessPlan
+metadata:
+  name: corp-ad-to-entra-cloud-sync
+spec:
+  domainAudit:
+    objectsPerDomain: 42000        # Must be <= 150000 for Cloud Sync
+    maxGroupMembers: 18000         # Must be <= 50000 for Cloud Sync
+    disconnectedForests: true      # Strong signal for Cloud Sync
+  highAvailability:
+    provisioningAgents: 3          # Active-active multi-agent failover (auto-updated)
+    hostSeparation: "distinct-vms-or-dcs"
+  parityChecks:
+    passwordHashSync: true
+    ssprPasswordWriteback: true
+    exchangeHybridAttributes: true
+    deviceWritebackReplacement: "cloud-kerberos-trust"
+    guidedMigrationDeviceSyncBlockerReviewed: true
+  coexistencePilot:
+    nonOverlappingOUs: ["OU=Pilot-CloudSync,DC=corp,DC=example,DC=com"]
+    verifyOnDemandProvisioning: true
+```
+
+### 4. What to Notice: 5 Production Hybrid Identity Pitfalls
+
+1. **Relying on Outdated Feature Matrices:** Verify capabilities against Microsoft's live **[Connect Sync vs. Cloud Sync Decision Guide](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/connect-to-cloud-sync-decision-guide)** before rejecting Cloud Sync over writeback or Exchange Hybrid myths.
+2. **Overlapping OU Scopes During Coexistence:** Pointing Connect Sync and Cloud Sync at the same OU triggers duplicate provisioning and attribute conflicts — strictly partition pilot OUs before enabling Cloud Sync.
+3. **Ignoring Domain Object and Group Size Ceilings:** Check `150K` objects/domain and `50K` members/group before cutover; large enterprises can run Connect Sync for core massive domains while using Cloud Sync for M&amp;A or subsidiary forests.
+4. **Deploying Only One Provisioning Agent:** A single Cloud Sync agent creates a single point of failure; install `>= 2` active agents across separate hosts for automatic failover.
+5. **Overlooking Guided Migration Tool Blockers:** Review device-sync flags, custom Connect sync rules, cross-forest references, and PTA/AD FS dependencies using the **[Migration FAQ](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/cloud-sync-migration-faq)** before scheduling cutover.
+
+### Official Documentation and References
+
+- **[Microsoft Entra Connect Sync vs. Cloud Sync Decision Guide](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/connect-to-cloud-sync-decision-guide)** *(Primary Reference)* — Authoritative 31-row feature parity matrix covering scale limits, writeback, device sync, PTA/AD FS, and coexistence.
+- **[What Is Microsoft Entra Cloud Sync?](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/what-is-cloud-sync)** &amp; **[Cloud Sync Prerequisites](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-prerequisites)** — Lightweight agent architecture, multi-agent HA, and deployment requirements.
+- **[Enable Microsoft Entra Cloud Sync SSPR Password Writeback](https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback)** — Official step-by-step tutorial enabling password writeback with Cloud Sync.
+- **[Provision Groups to Active Directory (Entra-to-AD)](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-configure-entra-to-active-directory)** — Cloud-to-AD group provisioning unique to Entra Cloud Sync.
+- **[Migrate From Connect Sync to Cloud Sync](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/migrate-azure-ad-connect-to-cloud-sync)**, **[Guided Migration Tool](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/migrate-connect-sync-cloud-sync-tool)** &amp; **[Migration FAQ](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/cloud-sync-migration-faq)** — Safe pilot scoping, prerequisites, and phased cutover workflows.
+- **[Microsoft Entra Connect V2 Overview](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/whatis-azure-ad-connect-v2)** &amp; **[Connect Sync Staging Server](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sync-staging-server)** — Server-based engine and staging HA/DR setup.
+- **[Password Hash Synchronization (PHS)](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-password-hash-synchronization)**, **[Pass-Through Authentication (PTA)](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-pta)** &amp; **[Microsoft Entra Hybrid Join](https://learn.microsoft.com/en-us/entra/identity/devices/how-to-hybrid-join)** — Authentication methods and hybrid device join guidance.
+
+*Cross-Linked Hubs: [Active Directory vs. Microsoft Entra ID](azure.md#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls) · [Azure AuthN vs. AuthZ and RBAC Triad](azure.md#architectural-blueprint-azure-authentication-vs-authorization-and-the-azure-rbac-triad-control-plane-vs-data-plane-scope-hierarchy-and-least-privilege) · [Block High-Risk Service Principals (Entra CA)](azure.md#architectural-blueprint-microsoft-managed-conditional-access-block-high-risk-service-principals-and-pre-enforcement-workload-identity-readiness) · [Secretless Cross-Tenant Azure Auth](azure.md#architectural-blueprint-secretless-cross-tenant-authentication-on-azure-managed-identities-multitenant-app-registrations-workload-identity-federation-and-azure-container-apps) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db).*
+
 ## Architectural Blueprint: Azure App Service vs. Azure Container Apps vs. AKS — Choose by What Your Team Can Operate
 
 !!! info "Three Ways to Run the Exact Same Container Image — Ordered From Most Managed to Most Control"
