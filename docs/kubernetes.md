@@ -1052,6 +1052,7 @@
 - [==github.com/alexellis/run-job==](https://github.com/alexellis/run-job) Run a Kubernetes Job and get the logs when it's done 🏃‍♂️
 - [blog.devops.dev: Understanding Jobs and CronJobs in Kubernetes](https://blog.devops.dev/understanding-jobs-and-cronjobs-in-kubernetes-9db379562da?gi=b9b86fcd492b)
 - [infoq.com: The Great Lambda Migration to Kubernetes Jobs—a Journey in Three Parts 🌟](https://www.infoq.com/articles/lambda-migration-k8s-jobs)
+- [jarbaslabs.dev: Kubernetes CronJob Schedule & Timezone Checker](https://jarbaslabs.dev/cron/kubernetes-cronjob/) Browser-only checker for a CronJob spec.schedule: lets you pick an IANA spec.timeZone, lists the next 10 runs, flags CRON_TZ/TZ prefixes in the schedule (not supported) and outputs the CronJob YAML.
 
 #### Kubernetes Services
 
