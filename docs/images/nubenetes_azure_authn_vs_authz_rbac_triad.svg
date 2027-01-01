@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Azure Authentication vs. Authorization and the Azure RBAC Triad</title>
+  <desc id="desc">Nubenetes architecture blueprint contrasting Microsoft Entra ID Authentication (Azure CLI, Service Principal with OIDC federation, Managed Identity) with Azure RBAC Authorization (Control Plane vs. Data Plane, 4-level scope hierarchy, ABAC conditions, Deny assignments) and illustrating least-privilege access control.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0C1527"/>
+      <stop offset="100%" stop-color="#080D18"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#101D35"/>
+      <stop offset="55%" stop-color="#0E233A"/>
+      <stop offset="100%" stop-color="#101B31"/>
+    </linearGradient>
+    <linearGradient id="authNGate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C2A47"/>
+      <stop offset="100%" stop-color="#0A192D"/>
+    </linearGradient>
+    <linearGradient id="authZGate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B332C"/>
+      <stop offset="100%" stop-color="#0A1C1B"/>
+    </linearGradient>
+    <linearGradient id="redCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B141D"/>
+      <stop offset="100%" stop-color="#150D15"/>
+    </linearGradient>
+    <linearGradient id="greenCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D2B24"/>
+      <stop offset="100%" stop-color="#0A181A"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#18253F" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2DD4BF"/>
+    </marker>
+    <style>
+      text { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#grid)"/>
+
+  <!-- BAND 1: Header Banner (y=24..116) -->
+  <rect x="32" y="24" width="1536" height="92" rx="14" fill="url(#headerGrad)" stroke="#1F3558" stroke-width="1.4"/>
+  <rect x="52" y="39" width="484" height="22" rx="11" fill="#0B2D48" stroke="#38BDF8" stroke-width="1"/>
+  <text x="68" y="54" fill="#7DD3FC" font-size="11.2" font-weight="700" letter-spacing="0.9">NUBENETES ARCHITECTURE BLUEPRINT · TRACK 1 · AZURE IAM &amp; ZERO-TRUST SECURITY</text>
+  <text x="52" y="83" fill="#F8FAFC" font-size="25.5" font-weight="800" letter-spacing="-0.3">Azure Authentication ≠ Authorization &amp; The Azure RBAC Triad</text>
+  <text x="52" y="104" fill="#94A3B8" font-size="13.5" font-weight="500">Identity Verification (Entra ID Tokens) vs. Least-Privilege Access Control (Control Plane vs. Data Plane &amp; Scope Hierarchy)</text>
+
+  <rect x="1264" y="42" width="282" height="56" rx="10" fill="#0A1E1C" stroke="#2DD4BF" stroke-width="1.2"/>
+  <path d="M 1291 58 L 1303 62 L 1303 72 C 1303 79 1297 83 1291 86 C 1285 83 1279 79 1279 72 L 1279 62 Z" fill="#134E4A" stroke="#2DD4BF" stroke-width="1.5"/>
+  <path d="M 1286 71.5 L 1290 75.5 L 1297 67.5" fill="none" stroke="#5EEAD4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1316" y="65" fill="#99F6E4" font-size="10.8" font-weight="700" letter-spacing="0.7">SECURITY PRINCIPLE</text>
+  <text x="1316" y="85" fill="#F0FDFA" font-size="16.5" font-weight="800">LEAST PRIVILEGE · 0 SECRETS</text>
+
+  <!-- BAND 2: Two-Gate Flow (01 Authentication >>> 02 Authorization) (y=134..432) -->
+  <!-- Left Card: 01 Authentication -->
+  <rect x="32" y="134" width="468" height="298" rx="14" fill="#0E172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="52" y="152" width="38" height="24" rx="7" fill="#0EA5E9"/>
+  <text x="71" y="168.5" text-anchor="middle" fill="#04101D" font-size="12.5" font-weight="800">01</text>
+  <text x="102" y="169" fill="#F8FAFC" font-size="17" font-weight="800">Authentication (AuthN)</text>
+  <text x="102" y="187" fill="#7DD3FC" font-size="11.5" font-weight="600">Get an Identity Token from Microsoft Entra ID</text>
+
+  <!-- Auth Row 1: Azure CLI -->
+  <rect x="52" y="204" width="428" height="62" rx="9" fill="#111F38" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="66" y="217" width="36" height="36" rx="7" fill="#0C2A47" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="84" y="240" text-anchor="middle" fill="#7DD3FC" font-size="13.5" font-weight="800" class="mono">&gt;_</text>
+  <text x="116" y="229" fill="#F8FAFC" font-size="14" font-weight="700">Azure CLI</text>
+  <text x="200" y="229" fill="#7DD3FC" font-size="11.5" class="mono">az login</text>
+  <text x="116" y="249" fill="#94A3B8" font-size="11.4">Interactive Entra ID user auth for local dev &amp; learning (also SPN/MI)</text>
+
+  <!-- Auth Row 2: Service Principal -->
+  <rect x="52" y="276" width="428" height="62" rx="9" fill="#111F38" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="66" y="289" width="36" height="36" rx="7" fill="#1E2942" stroke="#60A5FA" stroke-width="1.2"/>
+  <circle cx="80" cy="306" r="5" fill="none" stroke="#93C5FD" stroke-width="1.8"/>
+  <line x1="85" y1="306" x2="94" y2="306" stroke="#93C5FD" stroke-width="1.8"/>
+  <line x1="91" y1="306" x2="91" y2="311" stroke="#93C5FD" stroke-width="1.8"/>
+  <text x="116" y="301" fill="#F8FAFC" font-size="14" font-weight="700">Service Principal (SPN)</text>
+  <text x="294" y="301" fill="#FDE68A" font-size="10.8" font-weight="700">App / CI-CD Automation</text>
+  <text x="116" y="321" fill="#94A3B8" font-size="11.4">Prefer Workload Identity Federation (OIDC) or certs over secrets</text>
+
+  <!-- Auth Row 3: Managed Identity -->
+  <rect x="52" y="348" width="428" height="66" rx="9" fill="#0E292A" stroke="#2DD4BF" stroke-width="1.2"/>
+  <rect x="66" y="363" width="36" height="36" rx="7" fill="#134E4A" stroke="#2DD4BF" stroke-width="1.2"/>
+  <rect x="74" y="371" width="20" height="20" rx="4" fill="none" stroke="#5EEAD4" stroke-width="1.7"/>
+  <circle cx="84" cy="378" r="3" fill="#5EEAD4"/>
+  <path d="M 78 387 C 79 383 89 383 90 387" fill="none" stroke="#5EEAD4" stroke-width="1.6"/>
+  <text x="116" y="374" fill="#F8FAFC" font-size="14" font-weight="700">Managed Identity</text>
+  <text x="255" y="374" fill="#5EEAD4" font-size="10.8" font-weight="700">PREFERRED FOR AZURE</text>
+  <text x="116" y="394" fill="#CBD5E1" font-size="11.4">System- or User-Assigned · Zero stored credentials or rotation toil</text>
+
+  <!-- Center Dual-Gate Illustration (x=520..1080, y=134..432) -->
+  <rect x="520" y="134" width="560" height="298" rx="14" fill="#0B1324" stroke="#25385A" stroke-width="1.2"/>
+  <text x="800" y="162" text-anchor="middle" fill="#94A3B8" font-size="11.2" font-weight="700" letter-spacing="1">TWO SEPARATE SECURITY GATES — A VALID TOKEN ALONE GRANTS NO ACCESS</text>
+
+  <!-- Gate 1: Authentication -->
+  <rect x="556" y="184" width="194" height="196" rx="13" fill="url(#authNGate)" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="582" y="198" width="142" height="26" rx="13" fill="#0EA5E9"/>
+  <text x="653" y="215" text-anchor="middle" fill="#04101D" font-size="12" font-weight="800" letter-spacing="0.4">AUTHENTICATION</text>
+  <!-- Gate bars + ID card icon -->
+  <rect x="615" y="242" width="76" height="58" rx="8" fill="#0F2942" stroke="#7DD3FC" stroke-width="1.8"/>
+  <circle cx="653" cy="264" r="10" fill="#38BDF8"/>
+  <path d="M 636 290 C 638 278 668 278 670 290" fill="#38BDF8"/>
+  <text x="653" y="328" text-anchor="middle" fill="#7DD3FC" font-size="11.5" font-weight="600">Prove</text>
+  <text x="653" y="348" text-anchor="middle" fill="#F8FAFC" font-size="16" font-weight="800">WHO YOU ARE</text>
+  <text x="653" y="366" text-anchor="middle" fill="#94A3B8" font-size="10.8">(Entra ID JWT Identity)</text>
+
+  <!-- Chevrons >>> -->
+  <g transform="translate(766, 263)">
+    <path d="M 0 0 L 16 19 L 0 38" fill="none" stroke="#38BDF8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.55"/>
+    <path d="M 22 0 L 38 19 L 22 38" fill="none" stroke="#22D3EE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/>
+    <path d="M 44 0 L 60 19 L 44 38" fill="none" stroke="#2DD4BF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="796" y="322" text-anchor="middle" fill="#94A3B8" font-size="9.8" font-weight="700" class="mono">JWT TOKEN</text>
+  <text x="796" y="336" text-anchor="middle" fill="#64748B" font-size="9.2">0 access yet</text>
+
+  <!-- Gate 2: Authorization -->
+  <rect x="850" y="184" width="194" height="196" rx="13" fill="url(#authZGate)" stroke="#2DD4BF" stroke-width="2"/>
+  <rect x="876" y="198" width="142" height="26" rx="13" fill="#14B8A6"/>
+  <text x="947" y="215" text-anchor="middle" fill="#042F2E" font-size="12" font-weight="800" letter-spacing="0.4">AUTHORIZATION</text>
+  <!-- Shield + Key icon -->
+  <path d="M 947 240 L 980 250 L 980 274 C 980 290 965 301 947 308 C 929 301 914 290 914 274 L 914 250 Z" fill="#114039" stroke="#5EEAD4" stroke-width="1.8"/>
+  <circle cx="947" cy="267" r="7" fill="none" stroke="#FDE68A" stroke-width="2.2"/>
+  <line x1="947" y1="274" x2="947" y2="292" stroke="#FDE68A" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="947" y1="285" x2="954" y2="285" stroke="#FDE68A" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="947" y="328" text-anchor="middle" fill="#5EEAD4" font-size="11.5" font-weight="600">Define</text>
+  <text x="947" y="348" text-anchor="middle" fill="#F8FAFC" font-size="15.2" font-weight="800">WHAT YOU CAN DO</text>
+  <text x="947" y="366" text-anchor="middle" fill="#94A3B8" font-size="10.8">(Permissions via Azure RBAC)</text>
+
+  <!-- Subtle note under dual gate -->
+  <rect x="556" y="392" width="488" height="26" rx="6" fill="#101E35" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="800" y="409" text-anchor="middle" fill="#CBD5E1" font-size="10.8"><tspan fill="#7DD3FC" font-weight="700">AuthN ≠ AuthZ:</tspan> Authentication issues the token; RBAC decides every allowed API action.</text>
+
+  <!-- Right Card: 02 Authorization -->
+  <rect x="1100" y="134" width="468" height="298" rx="14" fill="#0E172A" stroke="#2DD4BF" stroke-width="1.5"/>
+  <rect x="1120" y="152" width="38" height="24" rx="7" fill="#14B8A6"/>
+  <text x="1139" y="168.5" text-anchor="middle" fill="#042F2E" font-size="12.5" font-weight="800">02</text>
+  <text x="1170" y="169" fill="#F8FAFC" font-size="17" font-weight="800">Authorization (AuthZ)</text>
+  <text x="1170" y="187" fill="#5EEAD4" font-size="11.5" font-weight="600">Grant Least-Privilege Access via Azure RBAC</text>
+
+  <!-- AuthZ Row 1: Role Assignment -->
+  <rect x="1120" y="204" width="428" height="62" rx="9" fill="#0F1F29" stroke="#1E4D4B" stroke-width="1"/>
+  <rect x="1134" y="217" width="36" height="36" rx="7" fill="#0D3431" stroke="#2DD4BF" stroke-width="1.2"/>
+  <path d="M 1152 224 L 1164 228 L 1164 236 C 1164 242 1158 245 1152 248 C 1146 245 1140 242 1140 236 L 1140 228 Z" fill="none" stroke="#5EEAD4" stroke-width="1.6"/>
+  <path d="M 1147 235 L 1151 239 L 1158 231" fill="none" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="1184" y="229" fill="#F8FAFC" font-size="14" font-weight="700">Azure RBAC Role Assignment</text>
+  <text x="1184" y="249" fill="#94A3B8" font-size="11.4">Additive allow rules + ABAC conditions &amp; Deny Assignments</text>
+
+  <!-- AuthZ Row 2: Permission Plane -->
+  <rect x="1120" y="276" width="428" height="62" rx="9" fill="#0F1F29" stroke="#1E4D4B" stroke-width="1"/>
+  <rect x="1134" y="289" width="36" height="36" rx="7" fill="#1C1938" stroke="#A78BFA" stroke-width="1.2"/>
+  <polygon points="1152,296 1164,302 1152,308 1140,302" fill="none" stroke="#C4B5FD" stroke-width="1.6"/>
+  <polyline points="1140,308 1152,314 1164,308" fill="none" stroke="#C4B5FD" stroke-width="1.6"/>
+  <polyline points="1140,314 1152,320 1164,314" fill="none" stroke="#A78BFA" stroke-width="1.6"/>
+  <text x="1184" y="301" fill="#F8FAFC" font-size="14" font-weight="700">Permission Plane</text>
+  <text x="1184" y="321" fill="#94A3B8" font-size="11.4">Control Plane (<tspan class="mono" fill="#7DD3FC">actions</tspan>) vs. Data Plane (<tspan class="mono" fill="#C4B5FD">dataActions</tspan>)</text>
+
+  <!-- AuthZ Row 3: Scope -->
+  <rect x="1120" y="348" width="428" height="66" rx="9" fill="#0F1F29" stroke="#1E4D4B" stroke-width="1"/>
+  <rect x="1134" y="363" width="36" height="36" rx="7" fill="#2A2210" stroke="#FBBF24" stroke-width="1.2"/>
+  <circle cx="1152" cy="381" r="10" fill="none" stroke="#FDE68A" stroke-width="1.5"/>
+  <circle cx="1152" cy="381" r="5" fill="none" stroke="#FBBF24" stroke-width="1.5"/>
+  <circle cx="1152" cy="381" r="2" fill="#FDE68A"/>
+  <text x="1184" y="374" fill="#F8FAFC" font-size="14" font-weight="700">Scope Boundary</text>
+  <text x="1184" y="394" fill="#94A3B8" font-size="11.4">MG → Subscription → Resource Group → Single Resource</text>
+
+  <!-- Connectors from Band 2 -> Band 3 Triad Header -->
+  <line x1="800" y1="432" x2="800" y2="454" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrowAmber)"/>
+
+  <!-- BAND 3: THE AZURE RBAC TRIAD (y=456..766) -->
+  <rect x="498" y="456" width="604" height="44" rx="22" fill="#241D0D" stroke="#FBBF24" stroke-width="1.6"/>
+  <text x="800" y="483" text-anchor="middle" fill="#FDE68A" font-size="14" font-weight="800" letter-spacing="0.6">THE AZURE RBAC TRIAD — EVALUATE ALL THREE: WHO × WHAT × WHERE</text>
+
+  <!-- Branch lines from pill to 3 triad cards -->
+  <path d="M 800 500 L 800 518 M 280 518 L 1320 518" fill="none" stroke="#FBBF24" stroke-width="1.6" stroke-opacity="0.75"/>
+  <line x1="280" y1="518" x2="280" y2="536" stroke="#FBBF24" stroke-width="1.6" marker-end="url(#arrowAmber)"/>
+  <line x1="800" y1="518" x2="800" y2="536" stroke="#FBBF24" stroke-width="1.6" marker-end="url(#arrowAmber)"/>
+  <line x1="1320" y1="518" x2="1320" y2="536" stroke="#FBBF24" stroke-width="1.6" marker-end="url(#arrowAmber)"/>
+
+  <!-- Triad Card 1: WHO (x=32..528, y=540..766) -->
+  <rect x="32" y="540" width="496" height="226" rx="13" fill="#0E172A" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="32" y="540" width="496" height="5" rx="3" fill="#38BDF8"/>
+  <rect x="234" y="558" width="92" height="26" rx="13" fill="#0B2D48" stroke="#38BDF8" stroke-width="1"/>
+  <text x="280" y="575.5" text-anchor="middle" fill="#7DD3FC" font-size="12.5" font-weight="800" letter-spacing="0.8">WHO</text>
+  <text x="280" y="606" text-anchor="middle" fill="#F8FAFC" font-size="16.5" font-weight="800">Security Principal</text>
+
+  <rect x="54" y="622" width="452" height="124" rx="9" fill="#101D34" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="74" y="647" fill="#E2E8F0" font-size="12.4">• <tspan font-weight="700" fill="#7DD3FC">Entra User</tspan> — Local dev / break-glass (avoid direct RBAC)</text>
+  <text x="74" y="672" fill="#E2E8F0" font-size="12.4">• <tspan font-weight="700" fill="#5EEAD4">Entra Group</tspan> — Preferred target for human teams + PIM</text>
+  <text x="74" y="697" fill="#E2E8F0" font-size="12.4">• <tspan font-weight="700" fill="#93C5FD">Service Principal</tspan> — External CI/CD via OIDC federation</text>
+  <text x="74" y="722" fill="#E2E8F0" font-size="12.4">• <tspan font-weight="700" fill="#5EEAD4">Managed Identity</tspan> — Preferred for Azure-hosted workloads</text>
+
+  <!-- Triad Card 2: WHAT (x=552..1048, y=540..766) -->
+  <rect x="552" y="540" width="496" height="226" rx="13" fill="#0E172A" stroke="#A78BFA" stroke-width="1.4"/>
+  <rect x="552" y="540" width="496" height="5" rx="3" fill="#A78BFA"/>
+  <rect x="754" y="558" width="92" height="26" rx="13" fill="#231D42" stroke="#A78BFA" stroke-width="1"/>
+  <text x="800" y="575.5" text-anchor="middle" fill="#C4B5FD" font-size="12.5" font-weight="800" letter-spacing="0.8">WHAT</text>
+  <text x="800" y="606" text-anchor="middle" fill="#F8FAFC" font-size="16.5" font-weight="800">Role &amp; Permission Plane</text>
+
+  <!-- Control Plane sub-box -->
+  <rect x="574" y="622" width="452" height="56" rx="8" fill="#111F38" stroke="#38BDF8" stroke-width="1"/>
+  <text x="592" y="643" fill="#7DD3FC" font-size="11.5" font-weight="800">CONTROL PLANE (<tspan class="mono">actions</tspan>)</text>
+  <text x="592" y="663" fill="#CBD5E1" font-size="11.5">Reader, Contributor — manages ARM resources (not Entra blob data)</text>
+
+  <!-- Data Plane sub-box -->
+  <rect x="574" y="688" width="452" height="58" rx="8" fill="#1A1633" stroke="#A78BFA" stroke-width="1"/>
+  <text x="592" y="709" fill="#C4B5FD" font-size="11.5" font-weight="800">DATA PLANE (<tspan class="mono">dataActions</tspan>)</text>
+  <text x="592" y="729" fill="#CBD5E1" font-size="11.5">Storage Blob Data Reader, Key Vault Secrets User (+ ABAC conditions)</text>
+
+  <!-- Triad Card 3: WHERE (x=1072..1568, y=540..766) -->
+  <rect x="1072" y="540" width="496" height="226" rx="13" fill="#0E172A" stroke="#2DD4BF" stroke-width="1.4"/>
+  <rect x="1072" y="540" width="496" height="5" rx="3" fill="#2DD4BF"/>
+  <rect x="1274" y="558" width="92" height="26" rx="13" fill="#0D3431" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="1320" y="575.5" text-anchor="middle" fill="#5EEAD4" font-size="12.5" font-weight="800" letter-spacing="0.8">WHERE</text>
+  <text x="1320" y="606" text-anchor="middle" fill="#F8FAFC" font-size="16.5" font-weight="800">4-Level Scope Hierarchy</text>
+
+  <!-- Vertical Scope Cascade (x=1100..1360) -->
+  <rect x="1104" y="622" width="236" height="24" rx="5" fill="#172033" stroke="#475569" stroke-width="1"/>
+  <text x="1222" y="638.5" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="700">1. Management Group</text>
+  <line x1="1222" y1="646" x2="1222" y2="653" stroke="#2DD4BF" stroke-width="1.5"/>
+
+  <rect x="1118" y="654" width="208" height="24" rx="5" fill="#172033" stroke="#64748B" stroke-width="1"/>
+  <text x="1222" y="670.5" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="700">2. Subscription</text>
+  <line x1="1222" y1="678" x2="1222" y2="685" stroke="#2DD4BF" stroke-width="1.5"/>
+
+  <rect x="1132" y="686" width="180" height="24" rx="5" fill="#0F2A33" stroke="#22D3EE" stroke-width="1"/>
+  <text x="1222" y="702.5" text-anchor="middle" fill="#E0F2FE" font-size="11.5" font-weight="700">3. Resource Group</text>
+  <line x1="1222" y1="710" x2="1222" y2="717" stroke="#2DD4BF" stroke-width="1.5"/>
+
+  <rect x="1146" y="718" width="152" height="26" rx="5" fill="#0D3D35" stroke="#2DD4BF" stroke-width="1.5"/>
+  <text x="1222" y="735" text-anchor="middle" fill="#5EEAD4" font-size="11.6" font-weight="800">4. Individual Resource</text>
+
+  <!-- Right side note inside WHERE -->
+  <rect x="1364" y="622" width="184" height="122" rx="8" fill="#0F1F29" stroke="#1E4D4B" stroke-width="1"/>
+  <text x="1456" y="647" text-anchor="middle" fill="#5EEAD4" font-size="11.2" font-weight="800">INHERITANCE RULE</text>
+  <text x="1456" y="669" text-anchor="middle" fill="#CBD5E1" font-size="11">Permissions flow</text>
+  <text x="1456" y="685" text-anchor="middle" fill="#CBD5E1" font-size="11">downward automatically.</text>
+  <text x="1456" y="708" text-anchor="middle" fill="#FDE68A" font-size="10.8" font-weight="700">Narrowest scope =</text>
+  <text x="1456" y="724" text-anchor="middle" fill="#FDE68A" font-size="10.8" font-weight="700">smallest blast radius.</text>
+
+  <!-- BAND 4: Anti-Pattern vs. Best Practice Cards (y=786..996) -->
+  <!-- Left Card: Red Flag -->
+  <rect x="32" y="786" width="756" height="210" rx="14" fill="url(#redCard)" stroke="#F87171" stroke-width="1.6"/>
+  <circle cx="68" cy="820" r="16" fill="#EF4444"/>
+  <path d="M 62 814 L 74 826 M 74 814 L 62 826" stroke="#FEF2F2" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="96" y="818" fill="#FCA5A5" font-size="13.5" font-weight="800" letter-spacing="0.5">ANTI-PATTERN (RED FLAG)</text>
+  <text x="96" y="836" fill="#FDA4AF" font-size="11">Over-privileged assignment for a blob-reading workload</text>
+
+  <rect x="56" y="852" width="708" height="46" rx="9" fill="#3B1520" stroke="#F87171" stroke-width="1.1"/>
+  <text x="74" y="881" fill="#FEE2E2" font-size="19.5" font-weight="800" class="mono">Contributor @ Subscription</text>
+
+  <text x="64" y="924" fill="#FECACA" font-size="12.5">• <tspan font-weight="700" fill="#FEF2F2">Wide blast radius:</tspan> grants write/delete rights over every resource in the subscription.</text>
+  <text x="64" y="950" fill="#FECACA" font-size="12.5">• <tspan font-weight="700" fill="#FEF2F2">Wrong permission plane:</tspan> control-plane role, not data-plane blob read.</text>
+  <text x="64" y="976" fill="#FECACA" font-size="12.5">• <tspan font-weight="700" fill="#FEF2F2">Shared Key exposure:</tspan> can list Storage access keys if <tspan class="mono" fill="#FDE68A">allowSharedKeyAccess: true</tspan>.</text>
+
+  <!-- Right Card: Best Practice -->
+  <rect x="812" y="786" width="756" height="210" rx="14" fill="url(#greenCard)" stroke="#2DD4BF" stroke-width="1.6"/>
+  <circle cx="848" cy="820" r="16" fill="#10B981"/>
+  <path d="M 841 820 L 846 825.5 L 856 814" fill="none" stroke="#052E16" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="876" y="818" fill="#5EEAD4" font-size="13.5" font-weight="800" letter-spacing="0.5">PRODUCTION BEST PRACTICE (LEAST PRIVILEGE)</text>
+  <text x="876" y="836" fill="#99F6E4" font-size="11">Managed Identity + Data Plane role + exact resource scope</text>
+
+  <rect x="836" y="852" width="708" height="46" rx="9" fill="#0D362D" stroke="#2DD4BF" stroke-width="1.1"/>
+  <text x="854" y="881" fill="#ECFDF5" font-size="18.2" font-weight="800" class="mono">Storage Blob Data Reader @ Storage Account</text>
+
+  <text x="844" y="924" fill="#CCFBF1" font-size="12.5">• <tspan font-weight="700" fill="#F0FDFA">Exact Data Plane role:</tspan> <tspan class="mono" fill="#5EEAD4">dataActions</tspan> read-only — zero ARM management or write rights.</text>
+  <text x="844" y="950" fill="#CCFBF1" font-size="12.5">• <tspan font-weight="700" fill="#F0FDFA">Narrowest scope:</tspan> bound to one Storage Account (or container + ABAC condition).</text>
+  <text x="844" y="976" fill="#CCFBF1" font-size="12.5">• <tspan font-weight="700" fill="#F0FDFA">Zero-secret hardening:</tspan> pair Managed Identity with <tspan class="mono" fill="#5EEAD4">allowSharedKeyAccess: false</tspan>.</text>
+
+  <!-- Bottom Takeaway Bar (y=1016..1094) -->
+  <rect x="32" y="1016" width="1536" height="78" rx="13" fill="#0E1729" stroke="#FBBF24" stroke-width="1.3"/>
+  <rect x="52" y="1034" width="290" height="42" rx="10" fill="#241D0D" stroke="#FBBF24" stroke-width="1"/>
+  <circle cx="78" cy="1055" r="10" fill="none" stroke="#FBBF24" stroke-width="1.8"/>
+  <circle cx="78" cy="1055" r="4" fill="#FDE68A"/>
+  <text x="100" y="1060" fill="#FDE68A" font-size="13" font-weight="800" letter-spacing="0.5">CORE ARCHITECTURAL RULE</text>
+  <text x="372" y="1060" fill="#F8FAFC" font-size="15.5" font-weight="700">Verify Identity <tspan fill="#7DD3FC">(AuthN: Managed Identity / OIDC)</tspan>  →  Bound Plane &amp; Scope <tspan fill="#5EEAD4">(RBAC Triad)</tspan>  →  Shrink Blast Radius <tspan fill="#FDE68A">(Groups + PIM + ABAC)</tspan></text>
+</svg>
