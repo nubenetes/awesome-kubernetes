@@ -15,7 +15,13 @@ import hashlib
 import logging
 import os
 import subprocess
-from mkdocs.plugins import event_priority
+try:
+    from mkdocs.plugins import event_priority
+except ImportError:
+    def event_priority(_priority):
+        def _decorator(fn):
+            return fn
+        return _decorator
 
 log = logging.getLogger("mkdocs.hooks")
 

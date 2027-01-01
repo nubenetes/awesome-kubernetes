@@ -2402,10 +2402,15 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertEqual(mkdocs_txt.count("devops-tools.md"), 1)
 
     def test_mkdocs_hooks_post_build_minifies_static_assets_in_place(self):
+        import importlib.util
         import shutil
         import subprocess
         import tempfile
         from scripts.mkdocs_hooks import on_post_build
+
+        has_css = importlib.util.find_spec("csscompressor") is not None
+        has_js = importlib.util.find_spec("jsmin") is not None
+        has_node = shutil.which("node") is not None
 
         targets = ("extra.css", "v2_elite.css", "v2_filter.js", "ai_atlas.js")
         with tempfile.TemporaryDirectory() as tmpdir:
@@ -2425,10 +2430,13 @@ class TestPipelineInvariants(unittest.TestCase):
                 self.assertTrue(os.path.isfile(dst), f"Expected {fn} preserved in-place")
                 self.assertFalse(os.path.exists(dst.replace(".js", ".min.js").replace(".css", ".min.css")))
                 new_size = os.path.getsize(dst)
-                self.assertLess(new_size, orig_sizes[fn], f"Expected {fn} to shrink ({new_size} >= {orig_sizes[fn]})")
-                if fn.endswith(".js"):
-                    chk = subprocess.run(["node", "--check", dst], capture_output=True, text=True)
-                    self.assertEqual(chk.returncode, 0, f"Minified {fn} failed syntax check: {chk.stderr}")
+                if fn.endswith(".css") and has_css:
+                    self.assertLess(new_size, orig_sizes[fn], f"Expected {fn} to shrink ({new_size} >= {orig_sizes[fn]})")
+                if fn.endswith(".js") and has_js:
+                    self.assertLess(new_size, orig_sizes[fn], f"Expected {fn} to shrink ({new_size} >= {orig_sizes[fn]})")
+                    if has_node:
+                        chk = subprocess.run(["node", "--check", dst], capture_output=True, text=True)
+                        self.assertEqual(chk.returncode, 0, f"Minified {fn} failed syntax check: {chk.stderr}")
 
 
 if __name__ == "__main__":

@@ -6,6 +6,7 @@ on:
       - master
     paths:
       - 'src/**'
+      - 'scripts/**'
       - 'tests/**'
       - '.github/workflows/**'
       - 'mkdocs.yml'
@@ -49,7 +50,7 @@ jobs:
 
       - name: Install test dependencies
         run: |
-          pip install --no-cache-dir pyyaml httpx PyGithub tenacity pytz python-dotenv beautifulsoup4 fake-useragent aiohttp markdown pymdown-extensions 'twikit>=2.1.2'
+          pip install --no-cache-dir pyyaml httpx PyGithub tenacity pytz python-dotenv beautifulsoup4 fake-useragent aiohttp markdown pymdown-extensions 'twikit>=2.1.2' csscompressor jsmin
 
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
