@@ -383,6 +383,45 @@ assert.equal(pList.result.prompts.length, 2);
 const pGet = await (await post({ jsonrpc: "2.0", id: 11, method: "prompts/get", params: { name: "recommend-cloud-native-stack", arguments: { use_case: "eBPF CNI", last_years: "2" } } })).json();
 assert.ok(pGet.result.messages[0].content.text.includes("eBPF CNI"));
 
+// Security & anti-DoS hardening guards
+assert.equal(optR.headers.get("X-Content-Type-Options"), "nosniff");
+assert.equal(optR.headers.get("X-Frame-Options"), "DENY");
+assert.ok(optR.headers.get("Content-Security-Policy")?.includes("default-src 'none'"));
+
+const badCt = await handleMcpHttpRequest(
+  new Request("https://mcp.example.test/mcp", { method: "POST", headers: { "Content-Type": "text/plain" }, body: '{"jsonrpc":"2.0","id":1,"method":"ping"}' }),
+  { fetchImpl: fPrimary }
+);
+assert.equal(badCt.status, 415);
+
+const bigBody = JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "search_resources", arguments: { query: "a".repeat(34_000) } } });
+const tooBig = await handleMcpHttpRequest(
+  new Request("https://mcp.example.test/mcp", { method: "POST", headers: { "Content-Type": "application/json" }, body: bigBody }),
+  { fetchImpl: fPrimary }
+);
+assert.equal(tooBig.status, 413);
+
+const tooManyBatch = Array.from({ length: 11 }, (_, i) => ({ jsonrpc: "2.0", id: i + 1, method: "ping" }));
+const batchErr = await post(tooManyBatch);
+assert.equal(batchErr.status, 400);
+assert.equal((await batchErr.json()).error.code, -32600);
+
+const tooManyTools = Array.from({ length: 26 }, (_, i) => `tool-${i}`);
+const audErr = await (await post({ jsonrpc: "2.0", id: 99, method: "tools/call", params: { name: "audit_stack_governance", arguments: { tools: tooManyTools } } })).json();
+assert.equal(audErr.error.code, -32602);
+
+// Per-IP rate limiter (120/min default; tested with maxReqPerMin=3)
+const ipReq = () => handleMcpHttpRequest(
+  new Request("https://mcp.example.test/mcp", { method: "POST", headers: { "Content-Type": "application/json", "CF-Connecting-IP": "203.0.113.42" }, body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "ping" }) }),
+  { fetchImpl: fPrimary, maxReqPerMin: 3 }
+);
+assert.equal((await ipReq()).status, 200);
+assert.equal((await ipReq()).status, 200);
+assert.equal((await ipReq()).status, 200);
+const rl4 = await ipReq();
+assert.equal(rl4.status, 429);
+assert.equal(rl4.headers.get("Retry-After"), "60");
+
 // Automatic 404 fallback to index.json + blueprints.json
 resetMcpCachesForTest();
 const fFallback = makeFetch({ exploreOk: false });

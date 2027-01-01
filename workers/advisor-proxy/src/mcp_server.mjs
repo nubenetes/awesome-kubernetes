@@ -39,8 +39,20 @@ const GH_ROOT_RE = /^https?:\/\/(?:www\.)?github\.com\/([^/]+)\/([^/#?]+)(?:\/(.
 const EXPLORE_MEM_TTL_MS = 15 * 60 * 1000;
 const FALLBACK_MEM_TTL_MS = 2 * 60 * 1000;
 
+const MAX_BODY_BYTES = 32_768;
+const MAX_BATCH_SIZE = 10;
+const MAX_AUDIT_TOOLS = 25;
+const MAX_TOOL_NAME_LEN = 120;
+const MAX_QUERY_LEN = 400;
+const MAX_DSL_TOKENS = 16;
+const MAX_MCP_REQ_PER_MIN = 120;
+const MAX_IP_BUCKETS = 2048;
+const MAX_CAT_CACHE_ENTRIES = 200;
+
 let _catalogCache = null; // { expiresAt, data }
+let _last404RetryBucket = 0;
 const _catMemCache = new Map(); // slug -> { expiresAt, data }
+const _ipRateMap = new Map(); // ip:minuteBucket -> count
 
 export function mcpCorsHeaders() {
   return {
@@ -49,7 +61,30 @@ export function mcpCorsHeaders() {
     "Access-Control-Allow-Headers": "Content-Type, Accept, Authorization, Mcp-Session-Id, MCP-Protocol-Version, Last-Event-ID",
     "Access-Control-Expose-Headers": "Mcp-Session-Id, MCP-Protocol-Version",
     "Access-Control-Max-Age": "86400",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Referrer-Policy": "no-referrer",
+    "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'",
   };
+}
+
+function checkMcpIpRateLimit(request, maxPerMin = MAX_MCP_REQ_PER_MIN) {
+  const ip = String(request.headers.get("CF-Connecting-IP") || request.headers.get("X-Test-Client-IP") || "").trim();
+  if (!ip) return { allowed: true };
+  const minuteBucket = Math.floor(Date.now() / 60_000);
+  if (_ipRateMap.size > MAX_IP_BUCKETS) {
+    for (const key of _ipRateMap.keys()) {
+      const b = Number(key.slice(key.lastIndexOf(":") + 1));
+      if (!Number.isFinite(b) || b < minuteBucket) _ipRateMap.delete(key);
+    }
+    if (_ipRateMap.size > MAX_IP_BUCKETS) {
+      _ipRateMap.clear();
+    }
+  }
+  const bucketKey = `${ip}:${minuteBucket}`;
+  const count = (_ipRateMap.get(bucketKey) || 0) + 1;
+  _ipRateMap.set(bucketKey, count);
+  return { allowed: count <= maxPerMin };
 }
 
 export function isMcpPathname(pathname) {
@@ -362,9 +397,11 @@ export async function loadCatalogData(fetchImpl = fetch) {
 
   try {
     let exp = await fetchJsonSafe(EXPLORE_URL, fetchImpl, 3600);
-    // Bypass any stale edge-cached 404 entry from before explore-index.json was published
-    if (!exp.ok && exp.status === 404) {
-      exp = await fetchJsonSafe(`${EXPLORE_URL}?t=${Math.floor(now / 60_000)}`, fetchImpl, 60);
+    // Bypass any stale edge-cached 404 entry at most once per 60s bucket per isolate
+    const retryBucket = Math.floor(now / 60_000);
+    if (!exp.ok && exp.status === 404 && retryBucket !== _last404RetryBucket) {
+      _last404RetryBucket = retryBucket;
+      exp = await fetchJsonSafe(`${EXPLORE_URL}?t=${retryBucket}`, fetchImpl, 60);
     }
     if (exp.ok && exp.data && Array.isArray(exp.data.resources)) {
       const unpacked = unpackExplorePayload(exp.data);
@@ -395,35 +432,44 @@ async function loadCategoryJson(slug, fetchImpl = fetch) {
   if (hit && hit.expiresAt > now) return hit.data;
   const res = await fetchJsonSafe(`${API_BASE}/categories/${encodeURIComponent(clean)}.json`, fetchImpl, 3600);
   if (!res.ok || !res.data) return null;
+  if (_catMemCache.size >= MAX_CAT_CACHE_ENTRIES) {
+    const oldestKey = _catMemCache.keys().next().value;
+    if (oldestKey !== undefined) _catMemCache.delete(oldestKey);
+  }
   _catMemCache.set(clean, { expiresAt: now + EXPLORE_MEM_TTL_MS, data: res.data });
   return res.data;
 }
 
 export function resetMcpCachesForTest() {
   _catalogCache = null;
+  _last404RetryBucket = 0;
   _catMemCache.clear();
+  _ipRateMap.clear();
 }
 
 function parseSimpleDsl(rawQuery) {
   const terms = [];
   const excluded = [];
   const ops = [];
+  const clipped = String(rawQuery || "").slice(0, MAX_QUERY_LEN);
   const re = /(-)?(?:([a-z]+):(?:"([^"]+)"|(\S+))|"([^"]+)"|(\S+))/gi;
   const knownOps = new Set(["year", "y", "last", "pub", "published", "license", "lic", "cncf", "pushed", "stars", "impact", "archived", "type", "lang"]);
   let m;
-  while ((m = re.exec(String(rawQuery || ""))) !== null) {
+  while ((m = re.exec(clipped)) !== null) {
     const neg = Boolean(m[1]);
     const ok = m[2];
     const ov = m[3] || m[4];
     const ph = m[5];
     const wd = m[6];
     if (ok && ov && knownOps.has(ok.toLowerCase())) {
-      ops.push({ key: ok.toLowerCase(), val: ov.toLowerCase(), neg });
+      if (ops.length < MAX_DSL_TOKENS) {
+        ops.push({ key: ok.toLowerCase(), val: ov.toLowerCase(), neg });
+      }
     } else {
       const tok = String(ph || wd || "").trim().toLowerCase();
       if (tok) {
-        if (neg) excluded.push(tok);
-        else terms.push(tok);
+        if (neg && excluded.length < MAX_DSL_TOKENS) excluded.push(tok);
+        else if (!neg && terms.length < MAX_DSL_TOKENS) terms.push(tok);
       }
     }
   }
@@ -602,7 +648,7 @@ export async function searchResources(args = {}, fetchImpl = fetch) {
 
 export async function searchBlueprints(args = {}, fetchImpl = fetch) {
   const data = await loadCatalogData(fetchImpl);
-  const qToks = String(args.query || "").toLowerCase().split(/\s+/).filter(Boolean);
+  const qToks = String(args.query || "").slice(0, MAX_QUERY_LEN).toLowerCase().split(/\s+/).filter(Boolean).slice(0, MAX_DSL_TOKENS);
   const trackFilter = args.track !== undefined && args.track !== null ? parseInt(args.track, 10) : null;
   const catLow = String(args.category || "").trim().toLowerCase();
   const cloudLow = String(args.cloud || "").trim().toLowerCase();
@@ -663,8 +709,8 @@ export async function getCategoryHub(args = {}, fetchImpl = fetch) {
 
 export async function listCategories(args = {}, fetchImpl = fetch) {
   const data = await loadCatalogData(fetchImpl);
-  const dimLow = String(args.dimension || "").trim().toLowerCase();
-  const qLow = String(args.query || "").trim().toLowerCase();
+  const dimLow = String(args.dimension || "").slice(0, MAX_TOOL_NAME_LEN).trim().toLowerCase();
+  const qLow = String(args.query || "").slice(0, MAX_QUERY_LEN).trim().toLowerCase();
   const limit = Math.max(1, Math.min(300, parseInt(args.limit || 200, 10) || 200));
 
   const matches = data.categories.filter((c) => {
@@ -695,12 +741,17 @@ function compareTuples(a, b) {
 
 export async function auditStackGovernance(args = {}, fetchImpl = fetch) {
   const tools = Array.isArray(args.tools) ? args.tools : [];
+  if (tools.length > MAX_AUDIT_TOOLS) {
+    const err = new Error(`Maximum ${MAX_AUDIT_TOOLS} tools per audit_stack_governance call`);
+    err.code = -32602;
+    throw err;
+  }
   const data = await loadCatalogData(fetchImpl);
   const items = data.resources;
   const report = [];
 
   for (const rawTool of tools) {
-    const needle = String(rawTool || "").trim().toLowerCase();
+    const needle = String(rawTool || "").slice(0, MAX_TOOL_NAME_LEN).trim().toLowerCase();
     if (!needle) continue;
     const isPathQuery = needle.includes("/");
     const wbRe = isPathQuery ? null : new RegExp(`\\b${escapeRegExp(needle)}\\b`, "i");
@@ -786,7 +837,7 @@ export const MCP_TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        query: { type: "string", description: "Free text and/or DSL operators (e.g. 'cilium last:3y license:permissive -bsl', 'year:2021-2024', 'pub:2020-2022')" },
+        query: { type: "string", maxLength: 400, description: "Free text and/or DSL operators (e.g. 'cilium last:3y license:permissive -bsl', 'year:2021-2024', 'pub:2020-2022')" },
         min_year: { type: "integer" },
         max_year: { type: "integer" },
         last_years: { type: "integer", description: "Shortcut rolling horizon in years (e.g. 1, 2, 3, 4)" },
@@ -812,7 +863,7 @@ export const MCP_TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        query: { type: "string" },
+        query: { type: "string", maxLength: 400 },
         track: { type: "integer", minimum: 1, maximum: 8 },
         category: { type: "string" },
         cloud: { type: "string" },
@@ -841,7 +892,7 @@ export const MCP_TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        tools: { type: "array", items: { type: "string" } },
+        tools: { type: "array", maxItems: 25, items: { type: "string", maxLength: 120 } },
       },
       required: ["tools"],
     },
@@ -853,8 +904,8 @@ export const MCP_TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        dimension: { type: "string" },
-        query: { type: "string" },
+        dimension: { type: "string", maxLength: 120 },
+        query: { type: "string", maxLength: 400 },
         limit: { type: "integer", default: 200, maximum: 300 },
       },
     },
@@ -1002,6 +1053,9 @@ export async function handleMcpRpcMessage(msg, fetchImpl = fetch) {
         },
       };
     } catch (exc) {
+      if (exc?.code === -32602) {
+        return { jsonrpc: "2.0", id, error: { code: -32602, message: String(exc.message) } };
+      }
       return {
         jsonrpc: "2.0",
         id,
@@ -1075,9 +1129,9 @@ export async function handleMcpRpcMessage(msg, fetchImpl = fetch) {
     const name = String(params.name || "");
     const pArgs = params.arguments && typeof params.arguments === "object" ? params.arguments : {};
     if (name === "recommend-cloud-native-stack") {
-      const useCase = String(pArgs.use_case || "Kubernetes production platform").trim();
-      const lastY = pArgs.last_years ? ` within the last ${pArgs.last_years} year(s)` : "";
-      const lic = pArgs.license_policy ? ` prioritizing ${pArgs.license_policy} licenses` : "";
+      const useCase = String(pArgs.use_case || "Kubernetes production platform").slice(0, MAX_QUERY_LEN).trim();
+      const lastY = pArgs.last_years ? ` within the last ${String(pArgs.last_years).slice(0, 8)} year(s)` : "";
+      const lic = pArgs.license_policy ? ` prioritizing ${String(pArgs.license_policy).slice(0, 40)} licenses` : "";
       return {
         jsonrpc: "2.0",
         id,
@@ -1096,7 +1150,7 @@ export async function handleMcpRpcMessage(msg, fetchImpl = fetch) {
       };
     }
     if (name === "audit-bill-of-materials") {
-      const toolsStr = String(pArgs.tools || "cilium,terraform,redis,argocd").trim();
+      const toolsStr = String(pArgs.tools || "cilium,terraform,redis,argocd").slice(0, MAX_QUERY_LEN).trim();
       return {
         jsonrpc: "2.0",
         id,
@@ -1120,13 +1174,25 @@ export async function handleMcpRpcMessage(msg, fetchImpl = fetch) {
   return { jsonrpc: "2.0", id, error: { code: -32601, message: `Method not found: ${method}` } };
 }
 
-export async function handleMcpHttpRequest(request, { fetchImpl = fetch } = {}) {
+export async function handleMcpHttpRequest(request, { fetchImpl = fetch, maxReqPerMin = MAX_MCP_REQ_PER_MIN } = {}) {
   const url = new URL(request.url);
   const cors = mcpCorsHeaders();
   const publicMcpUrl = `${url.origin}/mcp`;
 
   if (request.method === "OPTIONS") {
     return new Response(null, { status: 204, headers: cors });
+  }
+
+  const rl = checkMcpIpRateLimit(request, maxReqPerMin);
+  if (!rl.allowed) {
+    return Response.json(
+      {
+        jsonrpc: "2.0",
+        id: null,
+        error: { code: -32005, message: `Rate limit exceeded (max ${maxReqPerMin} requests/minute per IP)` },
+      },
+      { status: 429, headers: { ...cors, "Retry-After": "60" } }
+    );
   }
 
   if (url.pathname === "/.well-known/mcp.json") {
@@ -1166,9 +1232,32 @@ export async function handleMcpHttpRequest(request, { fetchImpl = fetch } = {}) 
     });
   }
 
+  const contentType = String(request.headers.get("Content-Type") || "").toLowerCase();
+  if (!contentType.includes("application/json")) {
+    return Response.json(
+      { jsonrpc: "2.0", error: { code: -32700, message: "Content-Type must be application/json" }, id: null },
+      { status: 415, headers: cors }
+    );
+  }
+
+  const declaredLen = Number(request.headers.get("Content-Length") || 0);
+  if (Number.isFinite(declaredLen) && declaredLen > MAX_BODY_BYTES) {
+    return Response.json(
+      { jsonrpc: "2.0", error: { code: -32600, message: "Payload too large (max 32 KB)" }, id: null },
+      { status: 413, headers: cors }
+    );
+  }
+
   let body;
   try {
-    body = await request.json();
+    const rawText = await request.text();
+    if (new TextEncoder().encode(rawText).byteLength > MAX_BODY_BYTES) {
+      return Response.json(
+        { jsonrpc: "2.0", error: { code: -32600, message: "Payload too large (max 32 KB)" }, id: null },
+        { status: 413, headers: cors }
+      );
+    }
+    body = JSON.parse(rawText);
   } catch {
     return Response.json(
       { jsonrpc: "2.0", error: { code: -32700, message: "Parse error" }, id: null },
@@ -1180,6 +1269,12 @@ export async function handleMcpHttpRequest(request, { fetchImpl = fetch } = {}) 
     if (body.length === 0) {
       return Response.json(
         { jsonrpc: "2.0", error: { code: -32600, message: "Empty batch" }, id: null },
+        { status: 400, headers: cors }
+      );
+    }
+    if (body.length > MAX_BATCH_SIZE) {
+      return Response.json(
+        { jsonrpc: "2.0", error: { code: -32600, message: `Batch size exceeds limit (max ${MAX_BATCH_SIZE})` }, id: null },
         { status: 400, headers: cors }
       );
     }
