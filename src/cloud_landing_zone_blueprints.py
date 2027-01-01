@@ -821,6 +821,94 @@ var credential = new ClientAssertionCredential(
 
 *Cross-Linked Hubs:* [Active Directory vs. Microsoft Entra ID](azure.md#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Azure Storage Architecture](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Zero-Trust Workload Identity and PKI (cert-manager and SPIFFE/SPIRE)](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire) · [Microsoft Foundry Prompt vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps).
 
+## Architectural Blueprint: Azure Authentication vs. Authorization and the Azure RBAC Triad (Control Plane vs. Data Plane, Scope Hierarchy and Least Privilege)
+
+!!! info "Core IAM Rule: Authenticating to Microsoft Entra ID Proves Identity — Never Permission"
+    Successfully signing in to Azure only answers **who you are (`AuthN`)** and returns a signed **Microsoft Entra ID** token. By itself, that token grants **zero access**. **Azure RBAC (`AuthZ`)** independently decides every permitted operation across three mandatory dimensions — **`WHO` (Security Principal) × `WHAT` (Role and Plane) × `WHERE` (Scope)** — so compromised or misconfigured identities stay bounded by least privilege.
+
+<center markdown="1">
+
+[![Azure Authentication vs. Authorization and the Azure RBAC Triad by Nubenetes](/images/nubenetes_azure_authn_vs_authz_rbac_triad.svg)](/images/nubenetes_azure_authn_vs_authz_rbac_triad.svg)
+
+</center>
+
+### 1. Three Azure Authentication Patterns Compared (`AuthN`)
+
+| Authentication Method | Identity Type | Credential Lifecycle | Primary Use Case | Security Posture |
+| :--- | :--- | :--- | :--- | :--- |
+| **Azure CLI (`az login`)** | Interactive Entra ID user (also supports SPN/MI flags) | Short-lived OAuth tokens via MFA / Conditional Access | Local engineering, troubleshooting, learning | Strong when paired with MFA, Conditional Access &amp; Entra PIM |
+| **Service Principal (`SPN`)** | Application / Enterprise App identity decoupled from humans | **Workload Identity Federation (`OIDC`)** or X.509 cert preferred over static client secrets | External CI/CD pipelines (GitHub Actions / Azure DevOps) or non-Azure apps | Zero-secret with `OIDC`; high rotation risk if using client secrets |
+| **Managed Identity (`MI`)** | Azure-managed Service Principal (`System-` or `User-Assigned`) | Managed automatically by Azure — **zero stored credentials** | Azure-hosted workloads (App Service, ACA, Functions, AKS, VMs) | **Recommended default** for all workloads inside Azure |
+
+### 2. The Azure RBAC Triad (`WHO × WHAT × WHERE`) and Control Plane vs. Data Plane
+
+| Triad Axis | Question Answered | Options / Examples | Architectural Guidance |
+| :--- | :--- | :--- | :--- |
+| **`WHO`** *(Security Principal)* | Who receives the permission? | Entra **User**, **Group**, **Service Principal**, or **Managed Identity** | Assign human access to **Entra Security Groups** (never individual users); use **Managed Identity** for Azure workloads |
+| **`WHAT`** *(Role and Plane)* | What exact actions are allowed? | **Control Plane (`actions`)**: `Reader`, `Contributor`<br>**Data Plane (`dataActions`)**: `Storage Blob Data Reader`, `Key Vault Secrets User` | Match the exact plane: ARM management roles do **not** grant Entra-authenticated blob reads; layer **ABAC Conditions** for container/tag filtering |
+| **`WHERE`** *(Scope Hierarchy)* | Where does the assignment apply? | `Management Group → Subscription → Resource Group → Individual Resource` | Permissions flow **downward** by inheritance (subject to **Deny Assignments**). Always pick the **narrowest viable scope** |
+
+> **Least-Privilege Comparison (Blob-Reading Workload):** An Azure-hosted app only needs to read blobs from one Storage Account. Assigning **`Contributor @ Subscription`** fails on all three axes — wide subscription blast radius, wrong permission plane (control plane instead of data plane), and risk of Shared Key access if `allowSharedKeyAccess` remains enabled. Assigning **`Storage Blob Data Reader @ Storage Account`** to its **Managed Identity** (with `allowSharedKeyAccess: false`) enforces exact data-plane read-only access on a single resource.
+
+### 3. Reference Least-Privilege Azure CLI and Bicep (Placeholder-Only)
+
+```bash
+# Assign a Data Plane role at the exact Storage Account scope (zero Control Plane write access)
+# Pass --assignee-principal-type to prevent Entra replication race conditions in automation
+az role assignment create \
+  --assignee-object-id "00000000-0000-0000-0000-000000000001" \
+  --assignee-principal-type ServicePrincipal \
+  --role "Storage Blob Data Reader" \
+  --scope "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-app-prod/providers/Microsoft.Storage/storageAccounts/stappprod001"
+```
+
+```bicep
+// Harden Storage Account against Shared Key bypass & bind Data Plane RBAC to a Managed Identity
+param managedIdentityPrincipalId string
+param storageAccountName string = 'stappprod001'
+
+resource storage 'Microsoft.Storage/storageAccounts@2023-05-01' existing = {
+  name: storageAccountName
+}
+
+// Built-in role ID: Storage Blob Data Reader
+var blobDataReaderRoleId = subscriptionResourceId(
+  'Microsoft.Authorization/roleDefinitions',
+  '2a2b9908-6ea1-4ae2-8e65-a410df84e7d1'
+)
+
+resource blobReaderAssignment 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
+  name: guid(storage.id, managedIdentityPrincipalId, blobDataReaderRoleId)
+  scope: storage
+  properties: {
+    principalId: managedIdentityPrincipalId
+    principalType: 'ServicePrincipal'
+    roleDefinitionId: blobDataReaderRoleId
+  }
+}
+```
+
+### 4. What to Notice: 5 Production Azure RBAC Pitfalls
+
+1. **Control Plane vs. Data Plane Confusion (and Shared Key Bypass):** `Contributor` manages Azure ARM resources (`actions`) rather than Entra blob reads (`dataActions`) — yet it can still list Storage Account keys and bypass Entra RBAC unless **`allowSharedKeyAccess: false`** is enforced via Azure Policy.
+2. **Direct User Role Assignments Instead of Entra Groups and PIM:** Granting roles to individuals creates orphaned privileges during team changes. Assign roles to **Entra security groups** and protect `Owner` / `User Access Administrator` behind **Microsoft Entra PIM (Just-in-Time activation)**.
+3. **Static Service Principal Client Secrets in CI/CD:** Expiring secrets cause production outages and leak risk. Replace them with **Managed Identities** inside Azure or **Workload Identity Federation (`OIDC`)** in GitHub Actions and Azure DevOps.
+4. **Subscription-Scope Sprawl and the 4,000 Assignment Limit:** Over-scoping widens blast radius, while thousands of ungrouped per-resource user assignments can exhaust Azure's **`4,000` role assignments per subscription** quota.
+5. **Automation Race Conditions and Missing ABAC Guardrails:** Always declare `principalType: 'ServicePrincipal'` when assigning RBAC to freshly provisioned Managed Identities, and adopt **Azure ABAC Conditions** to scope delegated admins or restrict reads to specific blob containers or tags.
+
+### Official Documentation and References
+
+- **[Azure RBAC Overview](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview)** &amp; **[Azure RBAC Best Practices](https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices)** — Core authorization model, least-privilege design, and group-based assignment guidance.
+- **[Understand Scope for Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/scope-overview)** — Inheritance rules across Management Groups, Subscriptions, Resource Groups, and individual resources.
+- **[Azure Built-In Roles](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles)** &amp; **[Understand Azure Role Definitions (`actions` vs. `dataActions`)](https://learn.microsoft.com/en-us/azure/role-based-access-control/role-definitions)** — Control-plane vs. data-plane permission anatomy and custom role design.
+- **[Azure ABAC Role Assignment Conditions](https://learn.microsoft.com/en-us/azure/role-based-access-control/conditions-overview)** — Fine-grained attribute-based conditions on blob containers, tags, and delegated role assignments.
+- **[Assign an Azure Role for Access to Blob Data](https://learn.microsoft.com/en-us/azure/storage/blobs/assign-azure-role-data-access)** — Official guidance for Entra-authenticated Blob Storage access without shared keys.
+- **[Managed Identities for Azure Resources](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)** &amp; **[Workload Identity Federation (`OIDC`)](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)** — Secretless authentication for Azure-hosted workloads and CI/CD pipelines.
+- **[Sign in with Azure CLI](https://learn.microsoft.com/en-us/cli/azure/authenticate-azure-cli)** — Interactive, Service Principal, and Managed Identity login options.
+- **[Microsoft Entra Privileged Identity Management (`PIM`)](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure)** &amp; **[Azure Identity Management Security Best Practices](https://learn.microsoft.com/en-us/azure/security/fundamentals/identity-management-best-practices)** — Just-in-time elevation and enterprise IAM hardening.
+
+*Cross-Linked Hubs: [Active Directory vs. Microsoft Entra ID](azure.md#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls) · [Secretless Cross-Tenant Azure Auth](azure.md#architectural-blueprint-secretless-cross-tenant-authentication-on-azure-managed-identities-multitenant-app-registrations-workload-identity-federation-and-azure-container-apps) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Azure Blob Storage Top-to-Bottom](azure.md#architectural-blueprint-azure-blob-storage-top-to-bottom-hierarchy-storage-account-containers-block-vs-append-vs-page-blobs-access-tiers-and-zero-trust-non-negotiables) · [Zero-Trust Workload Identity and PKI](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire).*
+
 ## Architectural Blueprint: Azure App Service vs. Azure Container Apps vs. AKS — Choose by What Your Team Can Operate
 
 !!! info "Three Ways to Run the Exact Same Container Image — Ordered From Most Managed to Most Control"

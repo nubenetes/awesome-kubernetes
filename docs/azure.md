@@ -560,6 +560,14 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 > **Architectural Blueprint ([V2 Azure Hub — 10-Row Matrix, 4-Phase Playbook & JSON/Graph Snippets](/azure/#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls) · [Entra ID Compare](https://learn.microsoft.com/en-us/entra/fundamentals/compare) · [Hybrid Identity Docs](https://learn.microsoft.com/en-us/entra/identity/hybrid/whatis-hybrid-identity)):** Maps on-premises **AD DS** concepts directly to **Microsoft Entra ID** (`Domain Controller → Tenant`, `OUs → AUs/RMAUs`, `GPO → Intune + Conditional Access`, `Kerberos/NTLM → OAuth/OIDC/SAML + Passkeys`, `LDAP → Microsoft Graph API`, `Domain-Joined PC → Entra Joined`, `AD FS → Cloud Auth`), plus **PIM + Break-Glass FIDO2**, **Entra Cloud Sync + Workload Identity Federation**, a **4-phase hybrid-to-cloud cutover**, and key migration pitfalls.
 
+<center markdown="1">
+
+[![Azure Authentication vs. Authorization and the Azure RBAC Triad by Nubenetes](/images/nubenetes_azure_authn_vs_authz_rbac_triad.svg)](/images/nubenetes_azure_authn_vs_authz_rbac_triad.svg)
+
+</center>
+
+> **Architectural Blueprint ([V2 Azure Hub — AuthN vs. AuthZ, RBAC Triad, CLI/Bicep & Pitfalls](/azure/#architectural-blueprint-azure-authentication-vs-authorization-and-the-azure-rbac-triad-control-plane-vs-data-plane-scope-hierarchy-and-least-privilege) · [Azure RBAC Overview](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview) · [Azure RBAC Best Practices](https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices) · [Managed Identities](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)):** Separates **Authentication** (`az login`, Service Principal with `OIDC`, Managed Identity) from **Authorization** (`WHO × WHAT × WHERE`), distinguishing **Control Plane (`actions`)** from **Data Plane (`dataActions`)**, 4-level scope inheritance, `allowSharedKeyAccess: false`, Entra Groups + PIM, and ABAC conditions.
+
 ### Register applications in Azure AD. Authenticate apps and services
 
 - [==agrenpoint.com: Azure AD & Microsoft Graph permission scopes, with Azure CLI==](https://www.agrenpoint.com/azcli-adscope) In this small post, we will look at a scenario where we want to register an Azure AD Application using specific scopes. When adding scopes for service principals using the Azure CLI we need to use the internal Ids. And one way would be to manually create one registration, get that app and then print out the scopes and then copy and paste.
