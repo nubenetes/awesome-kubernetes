@@ -5,28 +5,9 @@ expires_at: '2027-01-31'
 window_days: 30
 visible_per_language: 3
 english_count: 9
-spanish_count: 6
-total_videos: 15
+spanish_count: 9
+total_videos: 18
 english_videos:
-- video_id: -Qmmi5t2E0A
-  url: https://www.youtube.com/watch?v=-Qmmi5t2E0A
-  title: 'Mastering AI Inference: Beyond vLLM serve'
-  channel_id: UCp6NUFV9mSEK6RxUiEVymVg
-  channel_handle: '@RedHat'
-  channel_name: Red Hat
-  badge: RED HAT ✓
-  vendor_group: redhat
-  language: en
-  published_at: '2026-12-16'
-  expires_at: '2027-01-31'
-  views: 1879
-  likes: 49
-  comments: 1
-  duration_sec: 2261
-  relevance_score: 22.0
-  radar_score: 21.428
-  summary: Quantization and speculative decoding are the two fastest wins you can
-    get when deploying an large language models (LLMs), and in this session, Red Hat…
 - video_id: nrBZwPj3Rr0
   url: https://www.youtube.com/watch?v=nrBZwPj3Rr0
   title: 'OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents -
@@ -40,13 +21,32 @@ english_videos:
   published_at: '2026-12-16'
   expires_at: '2027-01-31'
   views: 2674
-  likes: 10
+  likes: 0
   comments: 0
-  duration_sec: 475
+  duration_sec: 474
   relevance_score: 22.0
-  radar_score: 21.368
+  radar_score: 21.003
   summary: 'OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents
     - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…'
+- video_id: -Qmmi5t2E0A
+  url: https://www.youtube.com/watch?v=-Qmmi5t2E0A
+  title: 'Mastering AI Inference: Beyond vLLM serve'
+  channel_id: UCp6NUFV9mSEK6RxUiEVymVg
+  channel_handle: '@RedHat'
+  channel_name: Red Hat
+  badge: RED HAT ✓
+  vendor_group: redhat
+  language: en
+  published_at: '2026-12-16'
+  expires_at: '2027-01-31'
+  views: 1879
+  likes: 0
+  comments: 0
+  duration_sec: 2261
+  relevance_score: 22.0
+  radar_score: 20.828
+  summary: Quantization and speculative decoding are the two fastest wins you can
+    get when deploying an large language models (LLMs), and in this session, Red Hat…
 - video_id: Kn3ngqw96ZM
   url: https://www.youtube.com/watch?v=Kn3ngqw96ZM
   title: Beyond Agentic Reasoning with Calibrated Decisions | GenerAIly Speaking
@@ -59,11 +59,11 @@ english_videos:
   published_at: '2027-01-01'
   expires_at: '2027-01-31'
   views: 20358
-  likes: 15
-  comments: 1
-  duration_sec: 598
+  likes: 0
+  comments: 0
+  duration_sec: 597
   relevance_score: 17.05
-  radar_score: 19.382
+  radar_score: 18.943
   summary: Decisions, decisions, decisions. In this clip from GenerAIly Speaking,
     Jay and Bharathi are joined by Michael Reinhold as he explains what Decision…
 - video_id: jiMTU8y0sJ8
@@ -79,11 +79,11 @@ english_videos:
   published_at: '2026-12-16'
   expires_at: '2027-01-31'
   views: 3254
-  likes: 32
-  comments: 2
-  duration_sec: 2949
+  likes: 0
+  comments: 0
+  duration_sec: 2948
   relevance_score: 18.25
-  radar_score: 18.837
+  radar_score: 18.288
   summary: Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL,
     cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy
     for…
@@ -100,11 +100,11 @@ english_videos:
   published_at: '2026-12-21'
   expires_at: '2027-01-31'
   views: 508
-  likes: 6
+  likes: 0
   comments: 0
-  duration_sec: 382
+  duration_sec: 381
   relevance_score: 18.5
-  radar_score: 18.052
+  radar_score: 17.756
   summary: In the final This Month in Datadog episode of 2026, we take a closer look
     at Datadog announcements from AWS re:Invent.
 - video_id: CkHcZ-rwULw
@@ -119,12 +119,12 @@ english_videos:
   language: en
   published_at: '2026-12-16'
   expires_at: '2027-01-31'
-  views: 1676
-  likes: 34
-  comments: 1
-  duration_sec: 209
+  views: 1675
+  likes: 0
+  comments: 0
+  duration_sec: 208
   relevance_score: 17.05
-  radar_score: 17.607
+  radar_score: 17.058
   summary: '*Challenge:* Historically, London insurance brokers and carriers relied
     on fragmented, manual workflows to evaluate high-value specialty risks and…'
 - video_id: 9KntbclXQDs
@@ -139,11 +139,11 @@ english_videos:
   published_at: '2026-12-10'
   expires_at: '2027-01-31'
   views: 1083
-  likes: 8
-  comments: 2
-  duration_sec: 616
+  likes: 0
+  comments: 0
+  duration_sec: 615
   relevance_score: 15.5
-  radar_score: 15.829
+  radar_score: 15.439
   summary: Discover how Microsoft Azure and Intel Xeon processors can run the AI behind
     a robot arm that follows plain-language commands.
 - video_id: TYL6oKhUDLY
@@ -158,11 +158,11 @@ english_videos:
   published_at: '2026-12-09'
   expires_at: '2027-01-31'
   views: 817
-  likes: 8
-  comments: 1
-  duration_sec: 286
+  likes: 0
+  comments: 0
+  duration_sec: 285
   relevance_score: 11.35
-  radar_score: 12.512
+  radar_score: 12.148
   summary: Learn how the human review feature in Agent Observability in Grafana Cloud
     lets domain experts check real agent conversations next to LLM judge scores…
 - video_id: 88iUjrr3LQo
@@ -176,12 +176,12 @@ english_videos:
   language: en
   published_at: '2026-12-27'
   expires_at: '2027-01-31'
-  views: 6986
-  likes: 53
-  comments: 6
+  views: 6988
+  likes: 0
+  comments: 0
   duration_sec: 628
   relevance_score: 8.55
-  radar_score: 12.471
+  radar_score: 11.834
   summary: Keep building while GitHub Copilot handles development tasks outside your
     local environment.
 spanish_videos:
@@ -196,12 +196,12 @@ spanish_videos:
   language: es
   published_at: '2026-12-30'
   expires_at: '2027-01-31'
-  views: 22130
-  likes: 587
-  comments: 17
-  duration_sec: 1066
+  views: 22179
+  likes: 0
+  comments: 0
+  duration_sec: 1065
   relevance_score: 19.05
-  radar_score: 21.382
+  radar_score: 20.406
   summary: 'Si estás creando aplicaciones, ya no basta con el login, el panel y la
     base de datos: eso hoy lo hace cualquiera con una IA.'
 - video_id: dQZQOSHqdCc
@@ -216,11 +216,11 @@ spanish_videos:
   published_at: '2026-12-19'
   expires_at: '2027-01-31'
   views: 14650
-  likes: 366
-  comments: 18
+  likes: 0
+  comments: 0
   duration_sec: 722
   relevance_score: 18.1
-  radar_score: 19.958
+  radar_score: 19.046
   summary: Qué es el context rot, cómo funciona la ingeniería de contexto en agentes
     y por qué delegar en subagentes aunque tu agente tenga un millón de tokens de…
 - video_id: sQRZcQ493Dc
@@ -235,11 +235,11 @@ spanish_videos:
   published_at: '2026-12-31'
   expires_at: '2027-01-31'
   views: 21617
-  likes: 481
-  comments: 14
+  likes: 0
+  comments: 0
   duration_sec: 872
   relevance_score: 15.25
-  radar_score: 18.53
+  radar_score: 17.583
   summary: Skills y servidores MCP que SÍ vale la pena instalar (y por qué menos es
     más) Seguro ya instalaste un montón de skills y servidores MCP, y aun así tu…
 - video_id: TnEy2v-HanE
@@ -253,12 +253,12 @@ spanish_videos:
   language: es
   published_at: '2026-12-06'
   expires_at: '2027-01-31'
-  views: 144849
-  likes: 89
-  comments: 4
+  views: 144857
+  likes: 0
+  comments: 0
   duration_sec: 2467
   relevance_score: 11.8
-  radar_score: 15.642
+  radar_score: 14.945
   summary: En este video aprenderás ✔ Administrar tu instancia de n8n desde el servidor
     ✔ Conectar tu propio dominio y gestionar el DNS ✔ Configurar HTTPS para tu…
 - video_id: MYMNTd8mv90
@@ -273,11 +273,11 @@ spanish_videos:
   published_at: '2026-12-02'
   expires_at: '2027-01-31'
   views: 3318
-  likes: 70
-  comments: 7
-  duration_sec: 939
+  likes: 0
+  comments: 0
+  duration_sec: 938
   relevance_score: 12.5
-  radar_score: 14.101
+  radar_score: 13.426
   summary: '¡Hola developer 👋🏻! En este vídeo te enseño Nix, un gestor de paquetes
     que funciona en Mac y Linux (gratis y open source), y sobre todo sus Flakes: un…'
 - video_id: Z3QJjVkY13s
@@ -293,10 +293,66 @@ spanish_videos:
   published_at: '2026-12-16'
   expires_at: '2027-01-31'
   views: 14266
-  likes: 177
-  comments: 9
+  likes: 0
+  comments: 0
   duration_sec: 3933
   relevance_score: 3.8
-  radar_score: 8.99
+  radar_score: 8.188
   summary: Estamos con Sergi en directo analizando cómo usa su Software Factory para
     crear Yarrtube.
+- video_id: lKXgcjdhUWY
+  url: https://www.youtube.com/watch?v=lKXgcjdhUWY
+  title: 'Hermes en mi servidor: mi configuración y mis usos reales'
+  channel_id: UCJgGc8pQO1lv04VXrBxA_Hg
+  channel_handle: '@carlosazaustre'
+  channel_name: Carlos Azaustre
+  badge: ES · CARLOS AZAUSTRE
+  vendor_group: azaustre
+  language: es
+  published_at: '2026-11-04'
+  expires_at: '2027-01-31'
+  views: 2480
+  likes: 0
+  comments: 0
+  duration_sec: 556
+  relevance_score: 10.0
+  radar_score: 11.832
+  summary: Te enseño cómo tengo configurado Hermes en Dharma, mi servidor doméstico,
+    y cómo lo uso desde Telegram para desarrollar y depurar herramientas para casa.
+- video_id: rG69bWsIL10
+  url: https://www.youtube.com/watch?v=rG69bWsIL10
+  title: 'Adiós al código sin documentar: así uso Archify con mis agentes'
+  channel_id: UC140iBrEZbOtvxWsJ-Tb0lQ
+  channel_handle: '@ReturnGIS'
+  channel_name: return(GiS);
+  badge: ES · RETURN(GIS)
+  vendor_group: returngis
+  language: es
+  published_at: '2026-12-09'
+  expires_at: '2027-01-31'
+  views: 4966
+  likes: 0
+  comments: 0
+  duration_sec: 1036
+  relevance_score: 5.6
+  radar_score: 9.038
+  summary: '¡Hola developer 👋🏻! Esta semana toca combo: te enseño Archify, una herramienta
+    open source con dos skills para tu agente que te pintan la arquitectura de…'
+- video_id: 3UPv1g7jLNk
+  url: https://www.youtube.com/watch?v=3UPv1g7jLNk
+  title: Agent Harness en 15 minutos
+  channel_id: UC9IKtxn9AIGelnYmwYr0Lxw
+  channel_handle: '@CodelyTV'
+  channel_name: CodelyTV
+  badge: ES · CODELYTV
+  vendor_group: codelytv
+  language: es
+  published_at: '2026-11-24'
+  expires_at: '2027-01-31'
+  views: 24821
+  likes: 0
+  comments: 0
+  duration_sec: 968
+  relevance_score: 4.75
+  radar_score: 8.803
+  summary: El Agent Harness es una de las piezas más importantes de nuestros agentes.
