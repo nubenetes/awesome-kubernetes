@@ -223,7 +223,6 @@ While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](ht
   - **(2026)** [Extending Azure VM Image Automation with an MCP Operations Layer](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/extending-azure-vm-image-automation-with-an-mcp-operations-layer/4570121) 🌟 - Implementation guide for wrapping Packer, Azure DevOps, and Azure Compute Gallery VM image pipelines with a guarded Model Context Protocol (MCP) server.
   - **(2026)** [Your Coding Agent Can Read the Code. Give It the History with Relate by Neo4j](https://neo4j.com/blog/developer/your-coding-agent-can-read-the-code-give-it-the-history-with-relate-by-neo4j) 🌟 - Technical guide to indexing git commit history into an embedded Rust graph database (Relate) and exposing co-change and authorship graphs to coding agents via MCP.
   - **(2026)** [Release: datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp) 🌟 - Model Context Protocol server plugin exposing a /-/mcp Streamable HTTP endpoint for schema inspection, read-only SQL, and permissioned canned queries in Datasette.
-  - [Testing five remote MCP servers without API keys](https://agentparts.dev/data/mcp-without-api-keys/) - Compares HTTP status with application-level checks on five public MCP reads. An AWS service catalog example shows how a client must handle both a single availability value and a map keyed by region.
 
 ## LLM Operators and Infrastructure
 - [Kube-Ray](https://github.com/kuberay-project/kuberay) - A toolkit to run Ray applications on Kubernetes.
