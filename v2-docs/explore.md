@@ -150,7 +150,7 @@ search:
     <button type="button" id="nb-exp-more" class="nb-exp-more-btn" hidden>Load more results</button>
   </div>
 
-  <dialog id="nb-mcp-dialog" class="nb-mcp-dialog" closedby="any" aria-labelledby="nb-mcp-dialog-title" data-mcp-url="https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp">
+  <dialog id="nb-mcp-dialog" class="nb-mcp-dialog" closedby="any" aria-labelledby="nb-mcp-dialog-title" data-mcp-url="https://mcp.nubenetes.workers.dev/mcp">
     <div class="nb-mcp-dialog__head">
       <div>
         <h1 id="nb-mcp-dialog-title" class="nb-mcp-dialog__title">Connect Nubenetes Public MCP Server</h1>
@@ -159,7 +159,7 @@ search:
       <button type="button" class="nb-mcp-dialog__close" command="close" commandfor="nb-mcp-dialog" aria-label="Close MCP connection dialog">&times;</button>
     </div>
     <div class="nb-mcp-endpoint-bar">
-      <code id="nb-mcp-url-code" class="nb-mcp-endpoint-url">https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp</code>
+      <code id="nb-mcp-url-code" class="nb-mcp-endpoint-url">https://mcp.nubenetes.workers.dev/mcp</code>
       <span class="nb-copy-wrap">
         <button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-url-code" aria-label="Copy MCP endpoint URL">Copy URL</button>
         <span class="nb-copy-tip" role="status"></span>
@@ -181,7 +181,7 @@ search:
             <span class="nb-mcp-snippet-label">Claude Code CLI (1 command)</span>
             <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-claude-cli" aria-label="Copy Claude Code command">Copy</button><span class="nb-copy-tip" role="status"></span></span>
           </div>
-          <pre class="nb-mcp-pre"><code id="nb-mcp-snip-claude-cli">claude mcp add --transport http nubenetes https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp</code></pre>
+          <pre class="nb-mcp-pre"><code id="nb-mcp-snip-claude-cli">claude mcp add --transport http nubenetes https://mcp.nubenetes.workers.dev/mcp</code></pre>
           <div class="nb-mcp-snippet-row">
             <span class="nb-mcp-snippet-label">claude_desktop_config.json / .mcp.json</span>
             <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-claude-json" aria-label="Copy Claude JSON config">Copy</button><span class="nb-copy-tip" role="status"></span></span>
@@ -190,7 +190,7 @@ search:
   "mcpServers": {
     "nubenetes": {
       "type": "http",
-      "url": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp"
+      "url": "https://mcp.nubenetes.workers.dev/mcp"
     }
   }
 }</code></pre>
@@ -205,7 +205,7 @@ search:
           <pre class="nb-mcp-pre"><code id="nb-mcp-snip-cursor">{
   "mcpServers": {
     "nubenetes": {
-      "url": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp"
+      "url": "https://mcp.nubenetes.workers.dev/mcp"
     }
   }
 }</code></pre>
@@ -221,7 +221,7 @@ search:
   "servers": {
     "nubenetes": {
       "type": "http",
-      "url": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp"
+      "url": "https://mcp.nubenetes.workers.dev/mcp"
     }
   }
 }</code></pre>
@@ -236,7 +236,7 @@ search:
           <pre class="nb-mcp-pre"><code id="nb-mcp-snip-gemini">{
   "mcpServers": {
     "nubenetes": {
-      "httpUrl": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp"
+      "httpUrl": "https://mcp.nubenetes.workers.dev/mcp"
     }
   }
 }</code></pre>
@@ -248,7 +248,7 @@ search:
             <span class="nb-mcp-snippet-label">Direct HTTP JSON-RPC 2.0 &amp; Local Python Stdio</span>
             <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-curl" aria-label="Copy cURL and Python commands">Copy</button><span class="nb-copy-tip" role="status"></span></span>
           </div>
-          <pre class="nb-mcp-pre"><code id="nb-mcp-snip-curl">curl -sS -X POST "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp" \
+          <pre class="nb-mcp-pre"><code id="nb-mcp-snip-curl">curl -sS -X POST "https://mcp.nubenetes.workers.dev/mcp" \
   -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'&#10;&#10;# Optional local Python stdlib CLI / stdio server
 python3 -m src.nubenetes_mcp search --query "cilium ebpf" --min-year 2025 --license permissive --limit 10
@@ -261,7 +261,7 @@ python3 -m src.nubenetes_mcp --mcp</code></pre>
 </div>
 
 ??? info "Query Nubenetes From Your IDE or AI Agent (Public Remote MCP & Local CLI)"
-    - **Public Remote Streamable HTTP MCP (zero install, zero auth, €0.00):** `https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp` (manifest: [`/.well-known/mcp.json`](https://nubenetes.com/.well-known/mcp.json)). Click **🔌 Connect MCP** above for ready-to-paste snippets.
+    - **Public Remote Streamable HTTP MCP (zero install, zero auth, €0.00):** `https://mcp.nubenetes.workers.dev/mcp` (manifest: [`/.well-known/mcp.json`](https://nubenetes.com/.well-known/mcp.json)). Click **🔌 Connect MCP** above for ready-to-paste snippets.
     - **Local Python stdlib MCP stdio server & CLI:**
 
     ```bash

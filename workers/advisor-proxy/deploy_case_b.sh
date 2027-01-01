@@ -240,7 +240,7 @@ new_txt, n = re.subn(
 if n != 1:
     print(f"Warning: could not auto-update advisor.endpoint in {path}; set it manually to {ep}", file=sys.stderr)
     sys.exit(0)
-if "mcp_endpoint:" in new_txt:
+if "mcp_endpoint:" in new_txt and "advisor-proxy" in new_txt:
     new_txt = re.sub(
         r'(mcp_endpoint:\s*)"[^"]*"',
         rf'\1"{mcp_ep}"',

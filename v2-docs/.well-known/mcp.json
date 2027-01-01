@@ -6,7 +6,7 @@
   "homepage": "https://nubenetes.com/explore/#connect-mcp",
   "documentation": "https://nubenetes.com/llms.txt",
   "transport": "streamable-http",
-  "url": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp",
+  "url": "https://mcp.nubenetes.workers.dev/mcp",
   "auth": {
     "type": "none"
   },
@@ -40,8 +40,8 @@
     ]
   },
   "endpoints": {
-    "mcp": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp",
-    "legacy_alias": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/api/advisor/mcp",
+    "mcp": "https://mcp.nubenetes.workers.dev/mcp",
+    "legacy_alias": "https://mcp.nubenetes.workers.dev/api/advisor/mcp",
     "explore_index": "https://nubenetes.com/api/explore-index.json",
     "api_index": "https://nubenetes.com/api/index.json",
     "blueprints": "https://nubenetes.com/api/blueprints.json",

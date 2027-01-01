@@ -128,7 +128,7 @@ extra:
     provider: mike # Ready for version switching
   advisor:
     endpoint: "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/api/advisor/chat"
-    mcp_endpoint: "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp"
+    mcp_endpoint: "https://mcp.nubenetes.workers.dev/mcp"
     max_monthly_eur: "3.00"
 
 extra_css:
