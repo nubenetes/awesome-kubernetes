@@ -20,9 +20,9 @@ Global reference hub for **Neoclouds** (GPU-first AI cloud providers and NVIDIA 
 
 ## Sovereign Neoclouds vs Global Bare-Metal GPU Clouds
 
-- **(2026)** [Nscale: European and UK Sovereign AI Hyperscaler](https://nscale.com) 🌟 - Vertically integrated British/European AI cloud building high-density renewable-powered GPU campuses with native Kubernetes, Terraform automation, and sovereign jurisdiction controls.
-- **(2026)** [Crusoe Cloud: Clean-Energy AI Infrastructure](https://crusoe.ai) 🌟 - Energy-first AI cloud co-locating gigawatt-scale NVIDIA and AMD GPU clusters at curtailed renewable and stranded energy sites across North America and Iceland.
-- **(2026)** [Lambda AI Cloud](https://lambda.ai) 🌟 - Deep-learning specialized GPU cloud and cluster engineering provider offering 1-Click Clusters, multi-node InfiniBand HGX/Blackwell systems, and transparent hourly/reserved pricing.
+- **(2026)** [Nscale: European and UK Sovereign AI Hyperscaler](https://www.nscale.com) 🌟 - Vertically integrated British/European AI cloud building high-density renewable-powered GPU campuses with native Kubernetes, Terraform automation, and sovereign jurisdiction controls.
+- **(2026)** [Crusoe Cloud: Clean-Energy AI Infrastructure](https://www.crusoe.ai) 🌟 - Energy-first AI cloud co-locating gigawatt-scale NVIDIA and AMD GPU clusters at curtailed renewable and stranded energy sites across North America and Iceland.
+- **(2026)** [Lambda AI Cloud](https://lambda.com) 🌟 - Deep-learning specialized GPU cloud and cluster engineering provider offering 1-Click Clusters, multi-node InfiniBand HGX/Blackwell systems, and transparent hourly/reserved pricing.
 - **(2026)** [Scaleway GPU Instances and AI Cloud](https://www.scaleway.com/en/gpu-instances) 🌟 - French Iliad Group cloud provider pairing GDPR/EU AI Act data sovereignty with elastic H100/L40S/Blackwell GPUs, Kapsule Kubernetes, and Managed Inference endpoints.
 - **(2026)** [Verda (formerly DataCrunch): European Renewable GPU Cloud](https://verda.com) 🌟 - Helsinki-headquartered European Neocloud running hydro- and wind-powered NVIDIA B200, H200, and H100 clusters across Finland and Iceland under EU/EEA jurisdiction.
 - **(2026)** [Baseten: Dedicated GPU Inference Cloud](https://www.baseten.co) 🌟 - High-performance inference Neocloud combining Truss model packaging, TensorRT-LLM compilation, and multi-region autoscaling across dedicated H100/H200/B200 clusters.
@@ -30,7 +30,7 @@ Global reference hub for **Neoclouds** (GPU-first AI cloud providers and NVIDIA 
 
 ## Multi-Cloud GPU Orchestration and Portability Reference
 
-- **(2026)** [SkyPilot: Multi-Cloud and Neocloud AI Job Broker](https://skypilot.readthedocs.io) 🌟 - Open-source UC Berkeley orchestration layer automating cluster provisioning, spot failover, and job queueing transparently across Neoclouds (Nebius, RunPod, Lambda, Fluidstack) and hyperscalers.
+- **(2026)** [SkyPilot: Multi-Cloud and Neocloud AI Job Broker](https://docs.skypilot.ai/en/latest) 🌟 - Open-source UC Berkeley orchestration layer automating cluster provisioning, spot failover, and job queueing transparently across Neoclouds (Nebius, RunPod, Lambda, Fluidstack) and hyperscalers.
 - **(2026)** [CoreWeave Engineering Documentation](https://docs.coreweave.com) 🌟 - Production technical documentation covering CoreWeave Kubernetes Service (CKS), SUNK (Slurm on Kubernetes), NVIDIA InfiniBand CNI, and high-throughput LOTA/Tensorizer weight loading.
 - **(2026)** [Nebius AI Cloud Documentation and CLI](https://docs.nebius.com) 🌟 - Reference documentation for Nebius Managed Kubernetes (MK8s), Slurm GPU clusters, InfiniBand fabrics, Shared Filesystem, and Terraform automation.
 
