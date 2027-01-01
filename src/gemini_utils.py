@@ -912,6 +912,42 @@ def _extract_html_title_and_meta(response_text: str) -> str:
             snippets.append(m.group(1))
     return re.sub(r"\s+", " ", " ".join(snippets)).strip().lower()
 
+
+_META_REFRESH_URL_RE = re.compile(
+    r'<meta[^>]+http-equiv=["\']?refresh["\']?[^>]+content=["\'][^"\']*url\s*=\s*([^"\'\s>]+)',
+    re.IGNORECASE,
+)
+_JS_LOCATION_REDIRECT_RE = re.compile(
+    r'(?:window\.|top\.|self\.)?location(?:\.href\s*=|\.(?:replace|assign)\s*\()\s*["\'](https?://[^"\']+)["\']',
+    re.IGNORECASE,
+)
+
+
+def _detect_client_side_redirect_cloaking(final_url: str, response_text: str) -> Optional[str]:
+    """Detect <meta http-equiv=refresh> or immediate JS location redirects to unrelated external domains."""
+    from urllib.parse import urlparse
+
+    head = (response_text or "")[:15000]
+    final_host = urlparse(final_url).netloc.lower().split(":", 1)[0].rstrip(".")
+    final_reg = _extract_registrable_domain(final_host)
+
+    candidate_targets = [m.group(1).strip() for m in _META_REFRESH_URL_RE.finditer(head)]
+    for script_m in re.finditer(r"<script\b[^>]*>(.*?)</script>", head, re.IGNORECASE | re.DOTALL):
+        script_body = script_m.group(1)
+        for js_m in _JS_LOCATION_REDIRECT_RE.finditer(script_body):
+            candidate_targets.append(js_m.group(1).strip())
+
+    for target in candidate_targets:
+        if not target.lower().startswith(("http://", "https://")):
+            continue
+        t_host = urlparse(target).netloc.lower().split(":", 1)[0].rstrip(".")
+        t_reg = _extract_registrable_domain(t_host)
+        if HIJACKED_SPAM_HOST_RE.search(t_host) or t_host.endswith(HIJACKED_SPAM_TLDS):
+            return "client_side_redirect_cloaking"
+        if final_reg and t_reg and t_reg != final_reg and t_reg not in TRUSTED_CROSS_DOMAIN_DESTINATIONS:
+            return "client_side_redirect_cloaking"
+    return None
+
 PARKING_TEXT_INDICATORS = (
     "buy this domain",
     "parked free",
@@ -970,13 +1006,16 @@ def is_invalid_or_generic_redirect(
     if final_host.endswith(HIJACKED_SPAM_TLDS_UNCONDITIONAL):
         return True, "hijacked_spam_tld"
 
-    # Layer 2: Multilingual parking, gambling, and pirated-streaming HTML signatures
+    # Layer 2: Multilingual parking, gambling, pirated-streaming HTML signatures & client-side cloaking
     if response_text:
         t_lower = response_text[:15000].lower()
         if any(pk in t_lower for pk in PARKING_TEXT_INDICATORS):
             return True, "parked_domain"
         if any(hc in t_lower for hc in HIJACKED_CONTENT_INDICATORS):
             return True, "hijacked_spam_content"
+        cloaking_reason = _detect_client_side_redirect_cloaking(final_url, response_text)
+        if cloaking_reason:
+            return True, cloaking_reason
 
     # Reject missing-slash domain corruption like https://blog.openshift.comintroduction-...
     if re.search(r"\.(com|io|org|net|dev)[a-z0-9]{3,}-", final_host):

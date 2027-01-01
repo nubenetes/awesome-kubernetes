@@ -2261,6 +2261,49 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertIn("Dead: 404", posted_comments[1])
         self.assertIn("hijacked_spam_content", posted_comments[1])
 
+    def test_client_side_redirect_cloaking_and_pinned_markdownlint(self):
+        from src.gemini_utils import is_invalid_or_generic_redirect
+
+        # Meta refresh to unrelated external domain -> blocked
+        is_bad, reason = is_invalid_or_generic_redirect(
+            "https://innocent-tech.io/guide",
+            "https://innocent-tech.io/guide",
+            '<html><head><meta http-equiv="refresh" content="0;url=https://evil-casino.com/promo"></head></html>',
+        )
+        self.assertTrue(is_bad)
+        self.assertEqual(reason, "client_side_redirect_cloaking")
+
+        # JS window.location.replace to unrelated external domain -> blocked
+        is_bad, reason = is_invalid_or_generic_redirect(
+            "https://innocent-tech.io/guide",
+            "https://innocent-tech.io/guide",
+            '<html><head><script>window.location.replace("https://evil-phish.com/login")</script></head></html>',
+        )
+        self.assertTrue(is_bad)
+        self.assertEqual(reason, "client_side_redirect_cloaking")
+
+        # Same-domain meta refresh -> allowed
+        is_bad, reason = is_invalid_or_generic_redirect(
+            "https://docs.example.com/old",
+            "https://docs.example.com/old",
+            '<html><head><meta http-equiv="refresh" content="0;url=https://docs.example.com/new"></head></html>',
+        )
+        self.assertFalse(is_bad, f"Same-domain meta refresh should be allowed: {reason}")
+
+        # Normal page without redirects -> allowed
+        is_bad, _ = is_invalid_or_generic_redirect(
+            "https://docs.example.com/guide",
+            "https://docs.example.com/guide",
+            "<html><head><title>Guide</title></head><body>Hello Kubernetes</body></html>",
+        )
+        self.assertFalse(is_bad)
+
+        # Verify markdownlint-cli2 is version-pinned in 07.2.markdown_linter.yml
+        linter_path = os.path.join(REPO_ROOT, ".github/workflows/07.2.markdown_linter.yml")
+        with open(linter_path, "r", encoding="utf-8") as f:
+            linter_txt = f.read()
+        self.assertIn("npm install -g markdownlint-cli2@0.25.0", linter_txt)
+
 
 if __name__ == "__main__":
     unittest.main()
