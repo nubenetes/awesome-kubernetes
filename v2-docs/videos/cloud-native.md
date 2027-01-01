@@ -3,21 +3,21 @@
 <div class="v2-cat-intel nb-viddim-intel" markdown="0">
   <nav class="nb-viddim-tabs" aria-label="Video Learning Dimensions">
     <a class="nb-viddim-tab" href="/videos/">🎥 Video Hub</a>
-    <a class="nb-viddim-tab" href="/videos/ai-agents/">🤖 AI Agents &amp; MCP <span class="nb-viddim-tab__n">179</span></a>
-    <a class="nb-viddim-tab" href="/videos/devops-iac/">🛠️ DevOps, IaC &amp; SRE <span class="nb-viddim-tab__n">143</span></a>
-    <a class="nb-viddim-tab nb-viddim-tab--active" href="/videos/cloud-native/" aria-current="page">☁️ Cloud Native Core <span class="nb-viddim-tab__n">142</span></a>
+    <a class="nb-viddim-tab" href="/videos/ai-agents/">🤖 AI Agents &amp; MCP <span class="nb-viddim-tab__n">198</span></a>
+    <a class="nb-viddim-tab" href="/videos/devops-iac/">🛠️ DevOps, IaC &amp; SRE <span class="nb-viddim-tab__n">164</span></a>
+    <a class="nb-viddim-tab nb-viddim-tab--active" href="/videos/cloud-native/" aria-current="page">☁️ Cloud Native Core <span class="nb-viddim-tab__n">159</span></a>
     <a class="nb-viddim-tab" href="/videos/fundamentals/">🏁 Fundamentals <span class="nb-viddim-tab__n">21</span></a>
   </nav>
   <div class="v2-cat-intel__stats">
-    <a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>142</strong> Total</a>
-    <a class="v2-intel-chip v2-intel-chip--dim" href="?f=NUBENETES#curated-resources" data-intel-filter="NUBENETES"><strong>118</strong> @nubenetes</a>
+    <a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>159</strong> Total</a>
+    <a class="v2-intel-chip v2-intel-chip--dim" href="?f=NUBENETES#curated-resources" data-intel-filter="NUBENETES"><strong>135</strong> @nubenetes</a>
     <a class="v2-intel-chip" href="?f=VENDOR#curated-resources" data-intel-filter="VENDOR"><strong>12</strong> Vendor</a>
-    <a class="v2-intel-chip v2-intel-chip--fresh" href="?f=PLAYLIST#curated-resources" data-intel-filter="PLAYLIST"><strong>26</strong> Playlists</a>
+    <a class="v2-intel-chip v2-intel-chip--fresh" href="?f=PLAYLIST#curated-resources" data-intel-filter="PLAYLIST"><strong>23</strong> Playlists</a>
     <a class="v2-intel-chip" href="?f=PODCAST#curated-resources" data-intel-filter="PODCAST"><strong>13</strong> Podcasts</a>
     <a class="v2-intel-chip" href="?f=DEEP-DIVE#curated-resources" data-intel-filter="DEEP-DIVE"><strong>39</strong> Deep Dives</a>
-    <a class="v2-intel-chip" href="?f=SHORT#curated-resources" data-intel-filter="SHORT"><strong>64</strong> Shorts</a>
+    <a class="v2-intel-chip" href="?f=SHORT#curated-resources" data-intel-filter="SHORT"><strong>84</strong> Shorts</a>
     <a class="v2-intel-chip v2-intel-chip--cncf" href="?f=SPANISH#curated-resources" data-intel-filter="SPANISH"><strong>22</strong> Spanish</a>
-    <a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Search &amp; Filter 142 ↓</a>
+    <a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Search &amp; Filter 159 ↓</a>
     <a class="v2-intel-v1" href="/blueprints/">📐 Blueprints →</a>
   </div>
 </div>
@@ -28,17 +28,17 @@
 
 <div id="playlist-PLfdgU1_-HAx8" class="v2-video-anchor"></div>
 
-??? note "🎬 🎓 Microsoft Learn · AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)"
+??? note "🎬 🎓 Microsoft Learn · AKS for IT Admins"
     !!! info "Architectural Summary"
-        This official 36-episode Microsoft Learn video course serves as an architectural bridge for traditional IT/Ops and VM administrators transitioning to container orchestration on Azure Kubernetes Service (AKS). It systematically maps legacy infrastructure primitives—such as virtual machines, networking, storage, and identity—to cloud-native Kubernetes constructs, while introducing modern operational tooling including AKS Automatic, Azure Copilot, and Azure SRE Agent. As a vendor-specific managed service curriculum, it trades multi-cloud portability for deep Azure ecosystem integration, making it an ideal onboarding resource for enterprise teams standardizing on CNCF-conformant AKS.
+        This video series bridges the knowledge gap for traditional IT and infrastructure administrators transitioning to cloud-native platforms, mapping familiar virtualization, networking, storage, and identity concepts directly to Azure Kubernetes Service (AKS). It empowers operations teams to leverage their existing IT expertise to manage, secure, and monitor enterprise container deployments in a modern cloud environment.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLfdgU1_-HAx8" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLfdgU1_-HAx8" data-watch-url="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" data-thumb="https://img.youtube.com/vi/U-0idLC4JKA/hqdefault.jpg" data-channel="vendor" data-format="playlist" data-duration-sec="-1" data-year="" data-tags="VENDOR|PLAYLIST|AZURE|KUBERNETES|AI-MCP" data-hub-url="/monitoring/" data-hub-label="Observability Hub" data-takeaway="This official 36-episode Microsoft Learn video course serves as an architectural bridge for traditional IT/Ops and VM administrators transitioning to container…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/U-0idLC4JKA/hqdefault.jpg" alt="AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLfdgU1_-HAx8" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLfdgU1_-HAx8" data-watch-url="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" data-thumb="https://img.youtube.com/vi/U-0idLC4JKA/hqdefault.jpg" data-channel="vendor" data-format="playlist" data-duration-sec="-1" data-year="" data-tags="VENDOR|PLAYLIST|AZURE|KUBERNETES" data-hub-url="/azure/" data-hub-label="Azure Hub" data-takeaway="This video series bridges the knowledge gap for traditional IT and infrastructure administrators transitioning to cloud-native platforms, mapping familiar…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/U-0idLC4JKA/hqdefault.jpg" alt="AKS for IT Admins" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
       <div class="video-lazy-playlist-poster">
         <span class="video-lazy-playlist-badge">Microsoft Learn · Official Vendor Video Playlist</span>
-        <div class="video-lazy-playlist-title">AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)</div>
+        <div class="video-lazy-playlist-title">AKS for IT Admins</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
@@ -48,7 +48,7 @@
 
     </center>
 
-    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="VENDOR">[OFFICIAL VENDOR]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLfdgU1_-HAx8" data-yt-raw="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" data-yt-title="AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLfdgU1_-HAx8">🔗 Copy Link</button><a href="/monitoring/" class="v2-video-hub-link">📂 Observability Hub →</a><a href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="VENDOR">[OFFICIAL VENDOR]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLfdgU1_-HAx8" data-yt-raw="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" data-yt-title="AKS for IT Admins" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLfdgU1_-HAx8">🔗 Copy Link</button><a href="/azure/" class="v2-video-hub-link">📂 Azure Hub →</a><a href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 ## Amazon EKS and Kubernetes on AWS
 
@@ -221,16 +221,17 @@
 
 <div id="playlist-PLDUUxWPCUnQs" class="v2-video-anchor"></div>
 
-??? note "🎬 Nubenetes Cloud Data & Open Lakehouse: Iceberg, ClickHouse, Trino, Airflow 3 & K8s"
+??? note "🎬 ⭐ Nubenetes Cloud Data & Open Lakehouse: Iceberg, ClickHouse, Trino, Airflow 3 & K8s"
     !!! info "Architectural Summary"
-        21-part progressive masterclass (7 Long Deep Dives + 2 Two-Host Podcasts EN/ES + 12 Technical Shorts) companion to Blueprint #98 — Cloud Data Platforms & Open Lakehouse: DevOps/SRE mental models, Apache Iceberg v3, Delta UniForm, Apache Hudi, Unity Catalog vs. Apache Polaris, 8-platform matrix, sovereign air-gapped Kubernetes & Red Hat OpenShift 5, Apache Airflow 3 vs. Dagster/Lakeflow/Dynamic Tables, Multi-IaC & Multi-CI/CD, governed MCP semantic layers, EU Data Act (Jan 2027), and EUR FinOps.
+        This masterclass provides an advanced architectural blueprint for building sovereign, open lakehouse data platforms on Kubernetes and OpenShift. It integrates modern table formats (Apache Iceberg, Delta UniForm, Hudi), catalog governance (Unity Catalog, Apache Polaris), high-performance query engines (Trino, ClickHouse, DuckDB), and workflow orchestration (Airflow 3) aligned with 2026 EU data sovereignty mandates and Euro FinOps frameworks.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLDUUxWPCUnQs" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLDUUxWPCUnQs" data-watch-url="https://www.youtube.com/playlist?list=PLDUUxWPCUnQs" data-thumb="" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2026" data-tags="NUBENETES|PLAYLIST|OPENSHIFT|KUBERNETES|AI-MCP|TERRAFORM-IAC" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="21-part progressive masterclass (7 Long Deep Dives + 2 Two-Host Podcasts EN/ES + 12 Technical Shorts) companion to Blueprint #98 — Cloud Data Platforms &amp; Open…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLDUUxWPCUnQs" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLDUUxWPCUnQs" data-watch-url="https://www.youtube.com/playlist?list=PLDUUxWPCUnQs" data-thumb="https://img.youtube.com/vi/xq0R3D11G4g/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2027" data-tags="NUBENETES|PLAYLIST|OPENSHIFT|KUBERNETES|FINOPS|SOVEREIGN-EU" data-hub-url="/finops/" data-hub-label="FinOps Hub" data-takeaway="This masterclass provides an advanced architectural blueprint for building sovereign, open lakehouse data platforms on Kubernetes and OpenShift." style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/xq0R3D11G4g/hqdefault.jpg" alt="⭐ Nubenetes Cloud Data &amp; Open Lakehouse: Iceberg, ClickHouse, Trino, Airflow 3 &amp; K8s" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
       <div class="video-lazy-playlist-poster">
         <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
-        <div class="video-lazy-playlist-title">Nubenetes Cloud Data &amp; Open Lakehouse: Iceberg, ClickHouse, Trino, Airflow 3 &amp; K8s</div>
+        <div class="video-lazy-playlist-title">⭐ Nubenetes Cloud Data &amp; Open Lakehouse: Iceberg, ClickHouse, Trino, Airflow 3 &amp; K8s</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
@@ -240,77 +241,7 @@
 
     </center>
 
-    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLDUUxWPCUnQs" data-yt-raw="https://www.youtube.com/playlist?list=PLDUUxWPCUnQs" data-yt-title="Nubenetes Cloud Data &amp; Open Lakehouse: Iceberg, ClickHouse, Trino, Airflow 3 &amp; K8s" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLDUUxWPCUnQs">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/playlist?list=PLDUUxWPCUnQs" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
-
-<div id="playlist-PLSiV_fcUcoHc" class="v2-video-anchor"></div>
-
-??? note "🎬 Nubenetes Databricks Architecture: Unity Catalog, Terraform, DABs, K8s & Mosaic AI"
-    !!! info "Architectural Summary"
-        18-part progressive masterclass (6 Long Deep Dives + 2 Two-Host Podcasts EN/ES + 10 Technical Shorts) companion to Blueprint #99 — Databricks Enterprise Reference Architecture: split Control vs. Compute Planes across AWS, Azure Databricks, and GCP, Delta Lake Liquid Clustering & UniForm Iceberg, Unity Catalog & Metric Views MCP, Multi-IaC (Terraform, OpenTofu, Bicep/AVM, Pulumi) & DABs, keyless OIDC CI/CD, Airflow 3, AKS/EKS/GKE/OpenShift 5, Mosaic AI, MLflow 3, and DBU FinOps in Euros.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLSiV_fcUcoHc" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLSiV_fcUcoHc" data-watch-url="https://www.youtube.com/playlist?list=PLSiV_fcUcoHc" data-thumb="" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2026" data-tags="NUBENETES|PLAYLIST|AZURE|AWS|GCP|OPENSHIFT" data-hub-url="/ocp5/" data-hub-label="OpenShift 5 Hub" data-takeaway="18-part progressive masterclass (6 Long Deep Dives + 2 Two-Host Podcasts EN/ES + 10 Technical Shorts) companion to Blueprint #99 — Databricks Enterprise Reference…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
-        <div class="video-lazy-playlist-title">Nubenetes Databricks Architecture: Unity Catalog, Terraform, DABs, K8s &amp; Mosaic AI</div>
-        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
-      </div>
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLSiV_fcUcoHc" data-yt-raw="https://www.youtube.com/playlist?list=PLSiV_fcUcoHc" data-yt-title="Nubenetes Databricks Architecture: Unity Catalog, Terraform, DABs, K8s &amp; Mosaic AI" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLSiV_fcUcoHc">🔗 Copy Link</button><a href="/ocp5/" class="v2-video-hub-link">📂 OpenShift 5 Hub →</a><a href="https://www.youtube.com/playlist?list=PLSiV_fcUcoHc" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
-
-<div id="playlist-PLWWYjsdvUwVE" class="v2-video-anchor"></div>
-
-??? note "🎬 Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes, IaC & Cortex AI"
-    !!! info "Architectural Summary"
-        18-part progressive masterclass (6 Long Deep Dives + 2 Two-Host Podcasts EN/ES + 10 Technical Shorts) companion to Blueprint #100 — Snowflake AI Data Cloud Reference Architecture: 3-layer shared-data SaaS architecture, native Apache Iceberg tables & Apache Polaris REST Catalog, Snowpark Container Services (SPCS) managed Kubernetes vs. AKS/EKS/GKE/OpenShift 5, zero-ACCOUNTADMIN Multi-IaC (Terraform, OpenTofu, Pulumi), snow CLI, Schemachange, dbt Slim CI, Zero-Copy Clone PR pipelines, Snowflake Native Git, Apache Airflow 3 vs. Dynamic Tables, Cortex AI & MCP, and Credit FinOps in Euros.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLWWYjsdvUwVE" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLWWYjsdvUwVE" data-watch-url="https://www.youtube.com/playlist?list=PLWWYjsdvUwVE" data-thumb="" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2026" data-tags="NUBENETES|PLAYLIST|AZURE|AWS|GCP|OPENSHIFT" data-hub-url="/ocp5/" data-hub-label="OpenShift 5 Hub" data-takeaway="18-part progressive masterclass (6 Long Deep Dives + 2 Two-Host Podcasts EN/ES + 10 Technical Shorts) companion to Blueprint #100 — Snowflake AI Data Cloud…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
-        <div class="video-lazy-playlist-title">Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes, IaC &amp; Cortex AI</div>
-        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
-      </div>
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLWWYjsdvUwVE" data-yt-raw="https://www.youtube.com/playlist?list=PLWWYjsdvUwVE" data-yt-title="Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes, IaC &amp; Cortex AI" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLWWYjsdvUwVE">🔗 Copy Link</button><a href="/ocp5/" class="v2-video-hub-link">📂 OpenShift 5 Hub →</a><a href="https://www.youtube.com/playlist?list=PLWWYjsdvUwVE" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
-
-<div id="playlist-PLXtR-bPJqsng" class="v2-video-anchor"></div>
-
-??? note "🎬 Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity & Workload Federation"
-    !!! info "Architectural Summary"
-        13-part progressive masterclass (5 Long Deep Dives + 2 Two-Host Podcasts EN/ES + 6 Technical Shorts) companion to Blueprint #102 — Secretless Cross-Tenant Authentication on Azure: User-Assigned Managed Identities (UAMI), Multitenant App Registrations (AzureADMultipleOrgs), Entra Workload Identity Federation (api://AzureADTokenExchange), Azure Container Apps, Functions, Automation Accounts, and AKS, Python/.NET ClientAssertionCredential auto-refresh, 5 enterprise scenarios, Azure Lighthouse vs. Entra B2B decision rules, AADSTS troubleshooting, and €0.00 token-exchange FinOps.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLXtR-bPJqsng" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLXtR-bPJqsng" data-watch-url="https://www.youtube.com/playlist?list=PLXtR-bPJqsng" data-thumb="https://img.youtube.com/vi/jwASueLUzhI/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2026" data-tags="NUBENETES|PLAYLIST|AZURE|KUBERNETES|FINOPS|SECURITY" data-hub-url="/finops/" data-hub-label="FinOps Hub" data-takeaway="13-part progressive masterclass (5 Long Deep Dives + 2 Two-Host Podcasts EN/ES + 6 Technical Shorts) companion to Blueprint #102 — Secretless Cross-Tenant…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jwASueLUzhI/hqdefault.jpg" alt="Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity &amp; Workload Federation" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
-      <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
-        <div class="video-lazy-playlist-title">Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity &amp; Workload Federation</div>
-        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
-      </div>
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLXtR-bPJqsng" data-yt-raw="https://www.youtube.com/playlist?list=PLXtR-bPJqsng" data-yt-title="Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity &amp; Workload Federation" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLXtR-bPJqsng">🔗 Copy Link</button><a href="/finops/" class="v2-video-hub-link">📂 FinOps Hub →</a><a href="https://www.youtube.com/playlist?list=PLXtR-bPJqsng" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span><span class="md-tag" data-vtag="SOVEREIGN-EU">[SOVEREIGN-EU]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLDUUxWPCUnQs" data-yt-raw="https://www.youtube.com/playlist?list=PLDUUxWPCUnQs" data-yt-title="⭐ Nubenetes Cloud Data &amp; Open Lakehouse: Iceberg, ClickHouse, Trino, Airflow 3 &amp; K8s" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLDUUxWPCUnQs">🔗 Copy Link</button><a href="/finops/" class="v2-video-hub-link">📂 FinOps Hub →</a><a href="https://www.youtube.com/playlist?list=PLDUUxWPCUnQs" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="playlist-PLNtKxnT9mK7g" class="v2-video-anchor"></div>
 
@@ -448,6 +379,63 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/D_twmWLrBbI" data-yt-raw="https://www.youtube.com/watch?v=D_twmWLrBbI" data-yt-title="Karpenter vs. Cluster Autoscaler: Deep Dive on Node Autoscaling &amp; Consolidation" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-D_twmWLrBbI">🔗 Copy Link</button><a href="/finops/" class="v2-video-hub-link">📂 FinOps Hub →</a><a href="https://www.youtube.com/watch?v=D_twmWLrBbI" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-n-hNJcDVrNs" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · Lakehouse Explained in 60s Using Kubernetes Analogies (1:34)"
+    !!! info "Architectural Summary"
+        This video maps core modern Open Lakehouse concepts directly to familiar Kubernetes primitives, likening Apache Iceberg metadata and data formats to standard cloud-native architectures like etcd, OCI images, and stateless Pods. By bridging distributed data storage patterns with Kubernetes paradigms, it provides cloud architects with an intuitive mental model for scaling analytical data platforms in cloud-native environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="n-hNJcDVrNs" data-video-url="https://www.youtube-nocookie.com/embed/n-hNJcDVrNs" data-watch-url="https://www.youtube.com/shorts/n-hNJcDVrNs" data-thumb="https://i.ytimg.com/vi/n-hNJcDVrNs/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="94" data-year="2027" data-tags="NUBENETES|SHORT|KUBERNETES" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="This video maps core modern Open Lakehouse concepts directly to familiar Kubernetes primitives, likening Apache Iceberg metadata and data formats to standard…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/n-hNJcDVrNs/hqdefault.jpg" alt="Lakehouse Explained in 60s Using Kubernetes Analogies" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/n-hNJcDVrNs" data-yt-raw="https://www.youtube.com/shorts/n-hNJcDVrNs" data-yt-title="Lakehouse Explained in 60s Using Kubernetes Analogies" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-n-hNJcDVrNs">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/n-hNJcDVrNs" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-sAGOMvIS8iY" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S05/12] Can You Run Databricks or Snowflake On-Prem Air-Gapped? [Short] (1:33)"
+    !!! info "Architectural Summary"
+        This architectural breakdown evaluates the feasibility of running modern SaaS-native data platforms like Databricks and Snowflake in fully isolated, on-premises air-gapped environments. It contrasts SaaS-only control planes with sovereign open-source Kubernetes and OpenShift stacks required for regulated edge and on-prem deployments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="sAGOMvIS8iY" data-video-url="https://www.youtube-nocookie.com/embed/sAGOMvIS8iY" data-watch-url="https://www.youtube.com/shorts/sAGOMvIS8iY" data-thumb="https://i.ytimg.com/vi/sAGOMvIS8iY/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="93" data-year="2027" data-tags="NUBENETES|SHORT|OPENSHIFT|KUBERNETES|SOVEREIGN-EU" data-hub-url="/ocp5/" data-hub-label="OpenShift 5 Hub" data-takeaway="This architectural breakdown evaluates the feasibility of running modern SaaS-native data platforms like Databricks and Snowflake in fully isolated, on-premises…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/sAGOMvIS8iY/hqdefault.jpg" alt="[S05/12] Can You Run Databricks or Snowflake On-Prem Air-Gapped? [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="SOVEREIGN-EU">[SOVEREIGN-EU]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/sAGOMvIS8iY" data-yt-raw="https://www.youtube.com/shorts/sAGOMvIS8iY" data-yt-title="[S05/12] Can You Run Databricks or Snowflake On-Prem Air-Gapped? [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-sAGOMvIS8iY">🔗 Copy Link</button><a href="/ocp5/" class="v2-video-hub-link">📂 OpenShift 5 Hub →</a><a href="https://www.youtube.com/shorts/sAGOMvIS8iY" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-Fkli43OwdJs" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S04/10] SPCS Explained for Kubernetes Engineers [Short] (1:21)"
+    !!! info "Architectural Summary"
+        Snowpark Container Services (SPCS) allows Kubernetes engineers to run OCI-compliant Docker and GPU workloads natively inside Snowflake with zero data egress and default-deny networking. This bridges the gap between cloud-native container orchestration and secure, enterprise-grade data governance for modern data and AI workloads.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Fkli43OwdJs" data-video-url="https://www.youtube-nocookie.com/embed/Fkli43OwdJs" data-watch-url="https://www.youtube.com/shorts/Fkli43OwdJs" data-thumb="https://i.ytimg.com/vi/Fkli43OwdJs/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="81" data-year="2027" data-tags="NUBENETES|SHORT|KUBERNETES" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="Snowpark Container Services (SPCS) allows Kubernetes engineers to run OCI-compliant Docker and GPU workloads natively inside Snowflake with zero data egress and…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Fkli43OwdJs/hqdefault.jpg" alt="[S04/10] SPCS Explained for Kubernetes Engineers [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/Fkli43OwdJs" data-yt-raw="https://www.youtube.com/shorts/Fkli43OwdJs" data-yt-title="[S04/10] SPCS Explained for Kubernetes Engineers [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-Fkli43OwdJs">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/Fkli43OwdJs" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="video-F1wUROEkHyU" class="v2-video-anchor"></div>
 
@@ -1460,6 +1448,25 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="VENDOR">[OFFICIAL VENDOR]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="SOVEREIGN-EU">[SOVEREIGN-EU]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/Tr4onEST70I" data-yt-raw="https://www.youtube.com/watch?v=Tr4onEST70I" data-yt-title="Fran Heeran, Red Hat | Red Hat Summit 2026" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-Tr4onEST70I">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/watch?v=Tr4onEST70I" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-NnKgOBlN3Kc" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S15/20] Azure vs. AWS vs. GCP vs. OpenShift 5.x: FDE Verdict [Short] (1:29)"
+    !!! info "Architectural Summary"
+        This rapid architectural decision guide maps distinct enterprise constraints—such as Microsoft ecosystem alignment, AWS IAM/PrivateLink, GCP VPC-SC/ADK, and sovereign air-gapped environments—to the optimal Forward Deployed Engineering (FDE) Kubernetes stack. It provides clear structural criteria for selecting cloud-native container platforms tailored to complex multi-cloud and regulated deployment topologies.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="NnKgOBlN3Kc" data-video-url="https://www.youtube-nocookie.com/embed/NnKgOBlN3Kc" data-watch-url="https://www.youtube.com/shorts/NnKgOBlN3Kc" data-thumb="https://i.ytimg.com/vi/NnKgOBlN3Kc/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="89" data-year="2027" data-tags="NUBENETES|SHORT|AZURE|AWS|GCP|OPENSHIFT" data-hub-url="/forward-deployed-engineering/" data-hub-label="FDE Hub" data-takeaway="This rapid architectural decision guide maps distinct enterprise constraints—such as Microsoft ecosystem alignment, AWS IAM/PrivateLink, GCP VPC-SC/ADK, and…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/NnKgOBlN3Kc/hqdefault.jpg" alt="[S15/20] Azure vs. AWS vs. GCP vs. OpenShift 5.x: FDE Verdict [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/NnKgOBlN3Kc" data-yt-raw="https://www.youtube.com/shorts/NnKgOBlN3Kc" data-yt-title="[S15/20] Azure vs. AWS vs. GCP vs. OpenShift 5.x: FDE Verdict [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-NnKgOBlN3Kc">🔗 Copy Link</button><a href="/forward-deployed-engineering/" class="v2-video-hub-link">📂 FDE Hub →</a><a href="https://www.youtube.com/shorts/NnKgOBlN3Kc" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="video-F6KbsTZaptk" class="v2-video-anchor"></div>
 
@@ -2653,6 +2660,310 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="EXTERNAL">[COMMUNITY]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="SPANISH">[SPANISH CONTENT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/niuJpAKyb7c" data-yt-raw="https://www.youtube.com/watch?v=niuJpAKyb7c" data-yt-title="Remote VS Code with Dev Tunnels: access the editor from your browser" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-niuJpAKyb7c">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/watch?v=niuJpAKyb7c" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-J0mIHXz3osA" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · GitHub Actions vs. ADO vs. GitLab vs. Jenkins for Data IaC (1:40)"
+    !!! info "Architectural Summary"
+        This architectural comparison evaluates GitHub Actions, Azure DevOps, GitLab, and Jenkins for managing Lakehouse Infrastructure as Code (IaC), focusing on keyless OIDC federation security, pull request preview gates, and automated rollback trade-offs. It provides enterprise data platform architects with a decision framework for choosing secure, modern CI/CD pipelines in a 2026 cloud-native landscape.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="J0mIHXz3osA" data-video-url="https://www.youtube-nocookie.com/embed/J0mIHXz3osA" data-watch-url="https://www.youtube.com/shorts/J0mIHXz3osA" data-thumb="https://i.ytimg.com/vi/J0mIHXz3osA/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="100" data-year="2027" data-tags="NUBENETES|SHORT|AZURE|TERRAFORM-IAC|GITOPS-CICD|SECURITY" data-hub-url="/terraform/" data-hub-label="Terraform Hub" data-takeaway="This architectural comparison evaluates GitHub Actions, Azure DevOps, GitLab, and Jenkins for managing Lakehouse Infrastructure as Code (IaC), focusing on keyless…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/J0mIHXz3osA/hqdefault.jpg" alt="GitHub Actions vs. ADO vs. GitLab vs. Jenkins for Data IaC" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/J0mIHXz3osA" data-yt-raw="https://www.youtube.com/shorts/J0mIHXz3osA" data-yt-title="GitHub Actions vs. ADO vs. GitLab vs. Jenkins for Data IaC" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-J0mIHXz3osA">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/shorts/J0mIHXz3osA" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-YR_XV3zj4hU" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S03/12] Iceberg vs. Delta UniForm vs. Hudi: Which Format Wins? (1:36)"
+    !!! info "Architectural Summary"
+        This architectural comparison evaluates Apache Iceberg v3, Delta UniForm zero-copy interoperability, and Apache Hudi CDC upserts for modern 2026-2027 enterprise lakehouse deployments. It highlights how zero-copy interop layers like UniForm bridge open table formats to eliminate data duplication across multi-engine analytics pipelines.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="YR_XV3zj4hU" data-video-url="https://www.youtube-nocookie.com/embed/YR_XV3zj4hU" data-watch-url="https://www.youtube.com/shorts/YR_XV3zj4hU" data-thumb="https://i.ytimg.com/vi/YR_XV3zj4hU/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="96" data-year="2027" data-tags="NUBENETES|SHORT" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="This architectural comparison evaluates Apache Iceberg v3, Delta UniForm zero-copy interoperability, and Apache Hudi CDC upserts for modern 2026-2027 enterprise…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YR_XV3zj4hU/hqdefault.jpg" alt="[S03/12] Iceberg vs. Delta UniForm vs. Hudi: Which Format Wins?" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/YR_XV3zj4hU" data-yt-raw="https://www.youtube.com/shorts/YR_XV3zj4hU" data-yt-title="[S03/12] Iceberg vs. Delta UniForm vs. Hudi: Which Format Wins?" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-YR_XV3zj4hU">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/YR_XV3zj4hU" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-k2taH4VPyZM" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S01/10] Snowflake 3-Layer Architecture in 60s (XS–6XL) [Short] (1:24)"
+    !!! info "Architectural Summary"
+        Snowflake's 3-layer architecture cleanly decouples centralized storage, elastic multi-cluster virtual warehouses for compute isolation, and a global cloud services layer. This decoupled design enables modern cloud-native data platforms to scale compute from Extra-Small (XS) to 6X-Large independently without storage contention, aligning seamlessly with modern multi-tenant analytical workloads.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="k2taH4VPyZM" data-video-url="https://www.youtube-nocookie.com/embed/k2taH4VPyZM" data-watch-url="https://www.youtube.com/shorts/k2taH4VPyZM" data-thumb="https://i.ytimg.com/vi/k2taH4VPyZM/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="84" data-year="2027" data-tags="NUBENETES|SHORT" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="Snowflake&#x27;s 3-layer architecture cleanly decouples centralized storage, elastic multi-cluster virtual warehouses for compute isolation, and a global cloud services…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/k2taH4VPyZM/hqdefault.jpg" alt="[S01/10] Snowflake 3-Layer Architecture in 60s (XS–6XL) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/k2taH4VPyZM" data-yt-raw="https://www.youtube.com/shorts/k2taH4VPyZM" data-yt-title="[S01/10] Snowflake 3-Layer Architecture in 60s (XS–6XL) [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-k2taH4VPyZM">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/k2taH4VPyZM" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-X9eqAmjjspE" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S03/10] Customer-Bucket Iceberg + Apache Polaris = Zero Lock-In (1:22)"
+    !!! info "Architectural Summary"
+        This architectural pattern decouples open-table storage from analytics engines by maintaining Apache Iceberg Parquet files directly within customer-managed cloud storage buckets (S3, ADLS, GCS) while leveraging Apache Polaris for open catalog governance. In a modern 2026 cloud-native data architecture, this eliminates vendor lock-in and allows seamless, multi-engine interoperability across diverse compute platforms without data duplication.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="X9eqAmjjspE" data-video-url="https://www.youtube-nocookie.com/embed/X9eqAmjjspE" data-watch-url="https://www.youtube.com/shorts/X9eqAmjjspE" data-thumb="https://i.ytimg.com/vi/X9eqAmjjspE/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="82" data-year="2027" data-tags="NUBENETES|SHORT" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="This architectural pattern decouples open-table storage from analytics engines by maintaining Apache Iceberg Parquet files directly within customer-managed cloud…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/X9eqAmjjspE/hqdefault.jpg" alt="[S03/10] Customer-Bucket Iceberg + Apache Polaris = Zero Lock-In" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/X9eqAmjjspE" data-yt-raw="https://www.youtube.com/shorts/X9eqAmjjspE" data-yt-title="[S03/10] Customer-Bucket Iceberg + Apache Polaris = Zero Lock-In" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-X9eqAmjjspE">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/X9eqAmjjspE" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video--7YHt81flaY" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S06/10] Dynamic Tables vs. Apache Airflow 3 on Snowflake [Short] (1:20)"
+    !!! info "Architectural Summary"
+        This architectural comparison evaluates zero-overhead intra-Snowflake lag pipelines using native Dynamic Tables against cross-system data orchestration with Apache Airflow 3. It provides technical guidance for cloud architects designing modern data pipelines to balance autonomous storage-layer compute efficiency with external workflow orchestration requirements.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="-7YHt81flaY" data-video-url="https://www.youtube-nocookie.com/embed/-7YHt81flaY" data-watch-url="https://www.youtube.com/shorts/-7YHt81flaY" data-thumb="https://i.ytimg.com/vi/-7YHt81flaY/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="80" data-year="2027" data-tags="NUBENETES|SHORT" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="This architectural comparison evaluates zero-overhead intra-Snowflake lag pipelines using native Dynamic Tables against cross-system data orchestration with Apache…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-7YHt81flaY/hqdefault.jpg" alt="[S06/10] Dynamic Tables vs. Apache Airflow 3 on Snowflake [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/-7YHt81flaY" data-yt-raw="https://www.youtube.com/shorts/-7YHt81flaY" data-yt-title="[S06/10] Dynamic Tables vs. Apache Airflow 3 on Snowflake [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video--7YHt81flaY">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/-7YHt81flaY" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-bUTmZ29ERXo" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · Airflow 3 vs. Dagster vs. Lakeflow vs. Dynamic Tables [Short] (1:20)"
+    !!! info "Architectural Summary"
+        This architectural breakdown analyzes the trade-offs between modern orchestration engines (Airflow 3, Dagster) and native data platform features (Databricks Lakeflow, Snowflake Dynamic Tables) for cloud data pipelines. It also highlights a critical FinOps optimization rule to bypass costly managed orchestration floors (such as AWS MWAA or Google Cloud Composer) for lightweight, single-warehouse workloads in 2026 enterprise environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="bUTmZ29ERXo" data-video-url="https://www.youtube-nocookie.com/embed/bUTmZ29ERXo" data-watch-url="https://www.youtube.com/shorts/bUTmZ29ERXo" data-thumb="https://i.ytimg.com/vi/bUTmZ29ERXo/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="80" data-year="2027" data-tags="NUBENETES|SHORT|AWS|GCP|FINOPS" data-hub-url="/finops/" data-hub-label="FinOps Hub" data-takeaway="This architectural breakdown analyzes the trade-offs between modern orchestration engines (Airflow 3, Dagster) and native data platform features (Databricks…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/bUTmZ29ERXo/hqdefault.jpg" alt="Airflow 3 vs. Dagster vs. Lakeflow vs. Dynamic Tables [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/bUTmZ29ERXo" data-yt-raw="https://www.youtube.com/shorts/bUTmZ29ERXo" data-yt-title="Airflow 3 vs. Dagster vs. Lakeflow vs. Dynamic Tables [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-bUTmZ29ERXo">🔗 Copy Link</button><a href="/finops/" class="v2-video-hub-link">📂 FinOps Hub →</a><a href="https://www.youtube.com/shorts/bUTmZ29ERXo" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-JQOb5f0wPD8" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S02/10] Why Azure Databricks Feels Native: Entra, VNet & ADLS [Short] (1:19)"
+    !!! info "Architectural Summary"
+        This architectural overview highlights how Azure Databricks achieves a native-feeling integration through first-party ARM deployments, Microsoft Entra SSO/SCIM, Azure Private Link, and seamless ADLS Gen2 connectivity. It emphasizes enterprise-grade security and networking configurations essential for modern cloud-native data platforms.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="JQOb5f0wPD8" data-video-url="https://www.youtube-nocookie.com/embed/JQOb5f0wPD8" data-watch-url="https://www.youtube.com/shorts/JQOb5f0wPD8" data-thumb="https://i.ytimg.com/vi/JQOb5f0wPD8/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="79" data-year="2027" data-tags="NUBENETES|SHORT|AZURE" data-hub-url="/azure/" data-hub-label="Azure Hub" data-takeaway="This architectural overview highlights how Azure Databricks achieves a native-feeling integration through first-party ARM deployments, Microsoft Entra SSO/SCIM…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JQOb5f0wPD8/hqdefault.jpg" alt="[S02/10] Why Azure Databricks Feels Native: Entra, VNet &amp; ADLS [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/JQOb5f0wPD8" data-yt-raw="https://www.youtube.com/shorts/JQOb5f0wPD8" data-yt-title="[S02/10] Why Azure Databricks Feels Native: Entra, VNet &amp; ADLS [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-JQOb5f0wPD8">🔗 Copy Link</button><a href="/azure/" class="v2-video-hub-link">📂 Azure Hub →</a><a href="https://www.youtube.com/shorts/JQOb5f0wPD8" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-vW0R1GORmig" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S10/12] EU Data Act (Jan 2027) & Iceberg Exit Plans (1:18)"
+    !!! info "Architectural Summary"
+        This architectural short outlines strategies for cloud-native data platform portability and provider switching readiness ahead of the January 2027 EU Data Act deadline. It emphasizes leveraging open table formats like Apache Iceberg to prevent vendor lock-in and ensure seamless data lakehouse interoperability.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="vW0R1GORmig" data-video-url="https://www.youtube-nocookie.com/embed/vW0R1GORmig" data-watch-url="https://www.youtube.com/shorts/vW0R1GORmig" data-thumb="https://i.ytimg.com/vi/vW0R1GORmig/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="78" data-year="2027" data-tags="NUBENETES|SHORT" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="This architectural short outlines strategies for cloud-native data platform portability and provider switching readiness ahead of the January 2027 EU Data Act…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/vW0R1GORmig/hqdefault.jpg" alt="[S10/12] EU Data Act (Jan 2027) &amp; Iceberg Exit Plans" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/vW0R1GORmig" data-yt-raw="https://www.youtube.com/shorts/vW0R1GORmig" data-yt-title="[S10/12] EU Data Act (Jan 2027) &amp; Iceberg Exit Plans" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-vW0R1GORmig">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/vW0R1GORmig" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-OPVmczP2hKw" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · Unity Catalog vs. Apache Polaris: Open Metadata [Short] (1:16)"
+    !!! info "Architectural Summary"
+        This video compares Unity Catalog's multimodal data governance capabilities with Apache Polaris's vendor-neutral Iceberg REST catalog architecture featuring credential vending. For 2026 cloud-native lakehouse deployments, understanding this distinction is crucial for architects balancing multi-engine interoperability with enterprise security and fine-grained access control. It highlights how open metadata standards prevent vendor lock-in while supporting modern analytics and AI pipelines.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="OPVmczP2hKw" data-video-url="https://www.youtube-nocookie.com/embed/OPVmczP2hKw" data-watch-url="https://www.youtube.com/shorts/OPVmczP2hKw" data-thumb="https://i.ytimg.com/vi/OPVmczP2hKw/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="76" data-year="2027" data-tags="NUBENETES|SHORT" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="This video compares Unity Catalog&#x27;s multimodal data governance capabilities with Apache Polaris&#x27;s vendor-neutral Iceberg REST catalog architecture featuring…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/OPVmczP2hKw/hqdefault.jpg" alt="Unity Catalog vs. Apache Polaris: Open Metadata [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/OPVmczP2hKw" data-yt-raw="https://www.youtube.com/shorts/OPVmczP2hKw" data-yt-title="Unity Catalog vs. Apache Polaris: Open Metadata [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-OPVmczP2hKw">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/OPVmczP2hKw" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-uLVrcHY6-Ac" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S08/10] Stop the 60s Wake-Up & Staging Credit Leak (€) [Short] (1:16)"
+    !!! info "Architectural Summary"
+        This architectural short outlines cost optimization strategies for Snowflake environments by eliminating chatty polling, enforcing strict Resource Monitor thresholds (at 75%, 95%, and 100%), and marking staging schemas as TRANSIENT. These patterns prevent unnecessary warehouse spin-ups and runaway credit consumption in cloud-native data platforms.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="uLVrcHY6-Ac" data-video-url="https://www.youtube-nocookie.com/embed/uLVrcHY6-Ac" data-watch-url="https://www.youtube.com/shorts/uLVrcHY6-Ac" data-thumb="https://i.ytimg.com/vi/uLVrcHY6-Ac/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="76" data-year="2027" data-tags="NUBENETES|SHORT|FINOPS" data-hub-url="/finops/" data-hub-label="FinOps Hub" data-takeaway="This architectural short outlines cost optimization strategies for Snowflake environments by eliminating chatty polling, enforcing strict Resource Monitor…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/uLVrcHY6-Ac/hqdefault.jpg" alt="[S08/10] Stop the 60s Wake-Up &amp; Staging Credit Leak (€) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/uLVrcHY6-Ac" data-yt-raw="https://www.youtube.com/shorts/uLVrcHY6-Ac" data-yt-title="[S08/10] Stop the 60s Wake-Up &amp; Staging Credit Leak (€) [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-uLVrcHY6-Ac">🔗 Copy Link</button><a href="/finops/" class="v2-video-hub-link">📂 FinOps Hub →</a><a href="https://www.youtube.com/shorts/uLVrcHY6-Ac" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-zG798bZEqQc" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S08/12] Apache Airflow 3 Task Execution API & @asset Scheduling [Short] (1:16)"
+    !!! info "Architectural Summary"
+        Apache Airflow 3 introduces a decoupled Task Execution API that isolates workers from direct metadata database access, enhancing security and architectural scalability in cloud-native deployments. Additionally, it shifts traditional pipelines toward event-driven '@asset' scheduling, optimizing data-centric orchestration workflows for modern distributed data platforms.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="zG798bZEqQc" data-video-url="https://www.youtube-nocookie.com/embed/zG798bZEqQc" data-watch-url="https://www.youtube.com/shorts/zG798bZEqQc" data-thumb="https://i.ytimg.com/vi/zG798bZEqQc/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="76" data-year="2027" data-tags="NUBENETES|SHORT" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="Apache Airflow 3 introduces a decoupled Task Execution API that isolates workers from direct metadata database access, enhancing security and architectural…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/zG798bZEqQc/hqdefault.jpg" alt="[S08/12] Apache Airflow 3 Task Execution API &amp; @asset Scheduling [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/zG798bZEqQc" data-yt-raw="https://www.youtube.com/shorts/zG798bZEqQc" data-yt-title="[S08/12] Apache Airflow 3 Task Execution API &amp; @asset Scheduling [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-zG798bZEqQc">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/zG798bZEqQc" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video--PkUXSR490A" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S07/12] DuckDB Under 500 GB: Cut Warehouse Credits to €0 [Short] (1:14)"
+    !!! info "Architectural Summary"
+        This architectural pattern leverages in-process DuckDB engines inside CI runners, developer laptops, and Kubernetes sidecars to handle sub-500GB analytical workloads locally, effectively eliminating cloud data warehouse credit spend. In a modern 2026 cloud-native context, this approach optimizes costs and reduces network egress by shifting compute to the data source or execution boundary.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="-PkUXSR490A" data-video-url="https://www.youtube-nocookie.com/embed/-PkUXSR490A" data-watch-url="https://www.youtube.com/shorts/-PkUXSR490A" data-thumb="https://i.ytimg.com/vi/-PkUXSR490A/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="74" data-year="2027" data-tags="NUBENETES|SHORT|KUBERNETES" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="This architectural pattern leverages in-process DuckDB engines inside CI runners, developer laptops, and Kubernetes sidecars to handle sub-500GB analytical…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-PkUXSR490A/hqdefault.jpg" alt="[S07/12] DuckDB Under 500 GB: Cut Warehouse Credits to €0 [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/-PkUXSR490A" data-yt-raw="https://www.youtube.com/shorts/-PkUXSR490A" data-yt-title="[S07/12] DuckDB Under 500 GB: Cut Warehouse Credits to €0 [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video--PkUXSR490A">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/-PkUXSR490A" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-IawBWlSYonc" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S09/10] Snowflake PR Pipelines: Zero-Copy Clone + dbt Slim CI [Short] (1:14)"
+    !!! info "Architectural Summary"
+        This video details the implementation of isolated transient pull request clones in Snowflake combined with dbt's state:modified+ and --defer flags to establish rapid, cost-effective CI/CD pipelines across GitHub, GitLab, ADO, and Jenkins. It provides cloud data architects with a blueprint for scaling data transformations without redundant data storage or compute overhead during code reviews.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="IawBWlSYonc" data-video-url="https://www.youtube-nocookie.com/embed/IawBWlSYonc" data-watch-url="https://www.youtube.com/shorts/IawBWlSYonc" data-thumb="https://i.ytimg.com/vi/IawBWlSYonc/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="74" data-year="2027" data-tags="NUBENETES|SHORT|GITOPS-CICD" data-hub-url="/jenkins/" data-hub-label="Jenkins Hub" data-takeaway="This video details the implementation of isolated transient pull request clones in Snowflake combined with dbt&#x27;s state:modified+ and --defer flags to establish…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/IawBWlSYonc/hqdefault.jpg" alt="[S09/10] Snowflake PR Pipelines: Zero-Copy Clone + dbt Slim CI [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/IawBWlSYonc" data-yt-raw="https://www.youtube.com/shorts/IawBWlSYonc" data-yt-title="[S09/10] Snowflake PR Pipelines: Zero-Copy Clone + dbt Slim CI [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-IawBWlSYonc">🔗 Copy Link</button><a href="/jenkins/" class="v2-video-hub-link">📂 Jenkins Hub →</a><a href="https://www.youtube.com/shorts/IawBWlSYonc" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-6iHmOXj0UnE" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · Control Plane vs. Classic & Serverless Compute in 60s (1:12)"
+    !!! info "Architectural Summary"
+        This architectural short breaks down the structural boundary between the Databricks Control Plane, Classic VPC/VNet Compute, and Serverless compute pools. It highlights how separating customer-managed virtual networks from managed serverless infrastructure optimizes data governance and operational overhead in modern cloud-native analytics.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="6iHmOXj0UnE" data-video-url="https://www.youtube-nocookie.com/embed/6iHmOXj0UnE" data-watch-url="https://www.youtube.com/shorts/6iHmOXj0UnE" data-thumb="https://i.ytimg.com/vi/6iHmOXj0UnE/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="72" data-year="2027" data-tags="NUBENETES|SHORT" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="This architectural short breaks down the structural boundary between the Databricks Control Plane, Classic VPC/VNet Compute, and Serverless compute pools." style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/6iHmOXj0UnE/hqdefault.jpg" alt="Control Plane vs. Classic &amp; Serverless Compute in 60s" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/6iHmOXj0UnE" data-yt-raw="https://www.youtube.com/shorts/6iHmOXj0UnE" data-yt-title="Control Plane vs. Classic &amp; Serverless Compute in 60s" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-6iHmOXj0UnE">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/6iHmOXj0UnE" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-dy0Ehko9rf8" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S02/10] Zero-Copy Cloning, Time Travel & Fail-Safe Explained [Short] (1:11)"
+    !!! info "Architectural Summary"
+        This architectural breakdown explores Snowflake's native data management mechanics—Zero-Copy Cloning, 90-day Time Travel, and 7-day Fail-Safe—highlighting their operational efficiencies and storage cost implications for enterprise staging environments in modern cloud data platforms.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="dy0Ehko9rf8" data-video-url="https://www.youtube-nocookie.com/embed/dy0Ehko9rf8" data-watch-url="https://www.youtube.com/shorts/dy0Ehko9rf8" data-thumb="https://i.ytimg.com/vi/dy0Ehko9rf8/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="71" data-year="2027" data-tags="NUBENETES|SHORT" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="This architectural breakdown explores Snowflake&#x27;s native data management mechanics—Zero-Copy Cloning, 90-day Time Travel, and 7-day Fail-Safe—highlighting their…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/dy0Ehko9rf8/hqdefault.jpg" alt="[S02/10] Zero-Copy Cloning, Time Travel &amp; Fail-Safe Explained [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/dy0Ehko9rf8" data-yt-raw="https://www.youtube.com/shorts/dy0Ehko9rf8" data-yt-title="[S02/10] Zero-Copy Cloning, Time Travel &amp; Fail-Safe Explained [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-dy0Ehko9rf8">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/dy0Ehko9rf8" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-IVX9IxBYXr4" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S08/10] Stop the 2–3x All-Purpose Cluster DBU Tax (€) [Short] (0:58)"
+    !!! info "Architectural Summary"
+        This architectural short demonstrates how to cut Databricks ETL DBU consumption by 50-65% by decoupling scheduled workloads from expensive interactive all-purpose clusters and migrating them to dedicated Jobs or Serverless compute. For 2026 cloud-native platforms, optimizing cost efficiency through right-sized execution environments is essential for managing runaway cloud analytics spend.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="IVX9IxBYXr4" data-video-url="https://www.youtube-nocookie.com/embed/IVX9IxBYXr4" data-watch-url="https://www.youtube.com/shorts/IVX9IxBYXr4" data-thumb="https://i.ytimg.com/vi/IVX9IxBYXr4/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="58" data-year="2027" data-tags="NUBENETES|SHORT" data-hub-url="/kubernetes/" data-hub-label="Kubernetes Hub" data-takeaway="This architectural short demonstrates how to cut Databricks ETL DBU consumption by 50-65% by decoupling scheduled workloads from expensive interactive all-purpose…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/IVX9IxBYXr4/hqdefault.jpg" alt="[S08/10] Stop the 2–3x All-Purpose Cluster DBU Tax (€) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/IVX9IxBYXr4" data-yt-raw="https://www.youtube.com/shorts/IVX9IxBYXr4" data-yt-title="[S08/10] Stop the 2–3x All-Purpose Cluster DBU Tax (€) [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-IVX9IxBYXr4">🔗 Copy Link</button><a href="/kubernetes/" class="v2-video-hub-link">📂 Kubernetes Hub →</a><a href="https://www.youtube.com/shorts/IVX9IxBYXr4" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="video-bdVQCwHbLX4" class="v2-video-anchor"></div>
 

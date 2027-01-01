@@ -3,9 +3,9 @@
 <div class="v2-cat-intel nb-viddim-intel" markdown="0">
   <nav class="nb-viddim-tabs" aria-label="Video Learning Dimensions">
     <a class="nb-viddim-tab" href="/videos/">🎥 Video Hub</a>
-    <a class="nb-viddim-tab" href="/videos/ai-agents/">🤖 AI Agents &amp; MCP <span class="nb-viddim-tab__n">179</span></a>
-    <a class="nb-viddim-tab" href="/videos/devops-iac/">🛠️ DevOps, IaC &amp; SRE <span class="nb-viddim-tab__n">143</span></a>
-    <a class="nb-viddim-tab" href="/videos/cloud-native/">☁️ Cloud Native Core <span class="nb-viddim-tab__n">142</span></a>
+    <a class="nb-viddim-tab" href="/videos/ai-agents/">🤖 AI Agents &amp; MCP <span class="nb-viddim-tab__n">198</span></a>
+    <a class="nb-viddim-tab" href="/videos/devops-iac/">🛠️ DevOps, IaC &amp; SRE <span class="nb-viddim-tab__n">164</span></a>
+    <a class="nb-viddim-tab" href="/videos/cloud-native/">☁️ Cloud Native Core <span class="nb-viddim-tab__n">159</span></a>
     <a class="nb-viddim-tab nb-viddim-tab--active" href="/videos/fundamentals/" aria-current="page">🏁 Fundamentals <span class="nb-viddim-tab__n">21</span></a>
   </nav>
   <div class="v2-cat-intel__stats">

@@ -476,7 +476,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2026 · GitHub Copilot Software Factory · 11.1k views · [SPANISH CONTENT]">AI Agents and MCP · 2026 · GitHub Copilot Software Factory · 11.1k views · [SPANISH CONTENT]</div>
+<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2026 · GitHub Copilot Software Factory · 11.3k views · [SPANISH CONTENT]">AI Agents and MCP · 2026 · GitHub Copilot Software Factory · 11.3k views · [SPANISH CONTENT]</div>
 <div class="video-spotlight-card__title"><a href="/videos/ai-agents/#video-AtB588q1j2g">Así monté una Software Factory con GitHub Copilot</a></div>
 <p class="video-spotlight-card__summary">Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and…</p>
 <div class="video-spotlight-card__actions">
@@ -486,69 +486,69 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass in Video Hub">
-<img src="https://i.ytimg.com/vi/jeUSgFSKvmc/hqdefault.jpg" alt="Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open ⭐ Nubenetes Azure SRE Agent: Enterprise Operations, Security &amp; FinOps in Video Hub">
+<img src="https://i.ytimg.com/vi/jeUSgFSKvmc/hqdefault.jpg" alt="⭐ Nubenetes Azure SRE Agent: Enterprise Operations, Security &amp; FinOps" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
 <span class="video-spotlight-card__badge">📌 LAUNCH · AZURE SRE AGENT</span>
 <span class="video-spotlight-card__lang">EN</span>
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Course</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2026 · Azure SRE Agent · 30-Part Masterclass">AI Agents and MCP · 2026 · Azure SRE Agent · 30-Part Masterclass</div>
-<div class="video-spotlight-card__title"><a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass</a></div>
-<p class="video-spotlight-card__summary">30-part architectural and business masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Azure SRE Agent: executive ROI, 3…</p>
+<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2027 · Azure SRE Agent · 30-Part Masterclass">AI Agents and MCP · 2027 · Azure SRE Agent · 30-Part Masterclass</div>
+<div class="video-spotlight-card__title"><a href="/videos/#enterprise-ai-agents-agentic-sre">⭐ Nubenetes Azure SRE Agent: Enterprise Operations, Security &amp; FinOps</a></div>
+<p class="video-spotlight-card__summary">This masterclass series details the architecture of the Azure SRE Agent for enterprise cloud operations, covering autonomous vs.</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta" title="Open Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass in Video Hub">▶ Video Hub</a>
+<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta" title="Open ⭐ Nubenetes Azure SRE Agent: Enterprise Operations, Security &amp; FinOps in Video Hub">▶ Video Hub</a>
 <a href="https://www.youtube.com/playlist?list=PLRghby2v9o6Q" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open AWS Ops Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass in Video Hub">
-<img src="https://i.ytimg.com/vi/GbLb1R9rtm0/hqdefault.jpg" alt="AWS Ops Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open ⭐ Nubenetes AWS Ops Agent: Enterprise Operations, Security &amp; FinOps in Video Hub">
+<img src="https://i.ytimg.com/vi/GbLb1R9rtm0/hqdefault.jpg" alt="⭐ Nubenetes AWS Ops Agent: Enterprise Operations, Security &amp; FinOps" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
 <span class="video-spotlight-card__badge">📌 LAUNCH · AWS OPS AGENT</span>
 <span class="video-spotlight-card__lang">EN</span>
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Course</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2026 · AWS Ops Agent · 30-Part Masterclass">AI Agents and MCP · 2026 · AWS Ops Agent · 30-Part Masterclass</div>
-<div class="video-spotlight-card__title"><a href="/videos/#enterprise-ai-agents-agentic-sre">AWS Ops Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass</a></div>
-<p class="video-spotlight-card__summary">30-part architectural masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering AWS Ops Agent (formerly AWS DevOps Agent, re:Invent…</p>
+<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2027 · AWS Ops Agent · 30-Part Masterclass">AI Agents and MCP · 2027 · AWS Ops Agent · 30-Part Masterclass</div>
+<div class="video-spotlight-card__title"><a href="/videos/#enterprise-ai-agents-agentic-sre">⭐ Nubenetes AWS Ops Agent: Enterprise Operations, Security &amp; FinOps</a></div>
+<p class="video-spotlight-card__summary">This architectural masterclass details the AWS Ops Agent (formerly AWS DevOps Agent), covering enterprise operations, security, and FinOps for 2026 cloud-native…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta" title="Open AWS Ops Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass in Video Hub">▶ Video Hub</a>
+<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta" title="Open ⭐ Nubenetes AWS Ops Agent: Enterprise Operations, Security &amp; FinOps in Video Hub">▶ Video Hub</a>
 <a href="https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP &amp; FinOps (€) — 30-Part Masterclass in Video Hub">
-<img src="https://i.ytimg.com/vi/xmUdNdx7shk/hqdefault.jpg" alt="GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open ⭐ Nubenetes GCP Gemini Cloud Assist: Enterprise Operations, Security &amp; FinOps in Video Hub">
+<img src="https://i.ytimg.com/vi/xmUdNdx7shk/hqdefault.jpg" alt="⭐ Nubenetes GCP Gemini Cloud Assist: Enterprise Operations, Security &amp; FinOps" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
 <span class="video-spotlight-card__badge">📌 LAUNCH · GCP CLOUD ASSIST</span>
 <span class="video-spotlight-card__lang">EN</span>
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Course</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2026 · GCP Gemini Cloud Assist · 30-Part Masterclass">AI Agents and MCP · 2026 · GCP Gemini Cloud Assist · 30-Part Masterclass</div>
-<div class="video-spotlight-card__title"><a href="/videos/#enterprise-ai-agents-agentic-sre">GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP &amp; FinOps (€) — 30-Part Masterclass</a></div>
-<p class="video-spotlight-card__summary">30-part architectural masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Google Cloud Gemini Cloud Assist: ranked source-linked…</p>
+<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2027 · GCP Gemini Cloud Assist · 30-Part Masterclass">AI Agents and MCP · 2027 · GCP Gemini Cloud Assist · 30-Part Masterclass</div>
+<div class="video-spotlight-card__title"><a href="/videos/#enterprise-ai-agents-agentic-sre">⭐ Nubenetes GCP Gemini Cloud Assist: Enterprise Operations, Security &amp; FinOps</a></div>
+<p class="video-spotlight-card__summary">This architectural masterclass provides an exhaustive deep dive into Google Cloud&#x27;s Gemini Cloud Assist, detailing its multi-agent AI operations, SRE workflows…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta" title="Open GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP &amp; FinOps (€) — 30-Part Masterclass in Video Hub">▶ Video Hub</a>
+<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta" title="Open ⭐ Nubenetes GCP Gemini Cloud Assist: Enterprise Operations, Security &amp; FinOps in Video Hub">▶ Video Hub</a>
 <a href="https://www.youtube.com/playlist?list=PLfkep3Pg5NfA" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__media" title="Open AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course) in Video Hub">
-<img src="https://i.ytimg.com/vi/U-0idLC4JKA/hqdefault.jpg" alt="AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__media" title="Open AKS for IT Admins in Video Hub">
+<img src="https://i.ytimg.com/vi/U-0idLC4JKA/hqdefault.jpg" alt="AKS for IT Admins" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
 <span class="video-spotlight-card__badge">📌 OFFICIAL COURSE · MS LEARN</span>
 <span class="video-spotlight-card__lang">EN</span>
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Course</span>
 </a>
 <div class="video-spotlight-card__body">
 <div class="video-spotlight-card__meta" title="Cloud Native Core · Microsoft Learn · AKS for IT Admins (36 Eps)">Cloud Native Core · Microsoft Learn · AKS for IT Admins (36 Eps)</div>
-<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)</a></div>
-<p class="video-spotlight-card__summary">This official 36-episode Microsoft Learn video course serves as an architectural bridge for traditional IT/Ops and VM administrators transitioning to container…</p>
+<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins</a></div>
+<p class="video-spotlight-card__summary">This video series bridges the knowledge gap for traditional IT and infrastructure administrators transitioning to cloud-native platforms, mapping familiar…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__cta" title="Open AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course) in Video Hub">▶ Video Hub</a>
+<a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__cta" title="Open AKS for IT Admins in Video Hub">▶ Video Hub</a>
 <a href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
@@ -617,7 +617,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </a>
 <div class="video-short-card__body">
 <div class="video-short-card__title"><a href="https://www.youtube.com/shorts/cn_lMyaAWk4" target="_blank" rel="noopener noreferrer">The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features</a></div>
-<div class="video-short-card__meta">AI Agents and MCP · 123 views</div>
+<div class="video-short-card__meta">AI Agents and MCP · 125 views</div>
 </div>
 </div>
 <div class="video-short-card">
@@ -633,27 +633,27 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-short-card">
-<a href="https://www.youtube.com/shorts/qMQPEvcdbn8" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch Should You Run PostgreSQL on Kubernetes? Managed DB vs CloudNativePG on YouTube">
-<img src="https://i.ytimg.com/vi/qMQPEvcdbn8/hqdefault.jpg" alt="Should You Run PostgreSQL on Kubernetes? Managed DB vs CloudNativePG" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<a href="https://www.youtube.com/shorts/zMZMVEgTs0k" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch (S10/10) Snowflake Native Git + snow CLI + TF/Pulumi Zero-Secret on YouTube">
+<img src="https://i.ytimg.com/vi/zMZMVEgTs0k/hqdefault.jpg" alt="(S10/10) Snowflake Native Git + snow CLI + TF/Pulumi Zero-Secret" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">🆕 SHORT</span>
-<span class="video-short-card__duration">1:21</span>
+<span class="video-short-card__duration">1:27</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/qMQPEvcdbn8" target="_blank" rel="noopener noreferrer">Should You Run PostgreSQL on Kubernetes? Managed DB vs CloudNativePG</a></div>
-<div class="video-short-card__meta">Cloud Native Core</div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/zMZMVEgTs0k" target="_blank" rel="noopener noreferrer">(S10/10) Snowflake Native Git + snow CLI + TF/Pulumi Zero-Secret</a></div>
+<div class="video-short-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 <div class="video-short-card">
-<a href="https://www.youtube.com/shorts/plkBmgerG54" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch Agent Memory: Short-Term Redis Checkpoints vs Episodic Memory on YouTube">
-<img src="https://i.ytimg.com/vi/plkBmgerG54/hqdefault.jpg" alt="Agent Memory: Short-Term Redis Checkpoints vs Episodic Memory" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<a href="https://www.youtube.com/shorts/OPVmczP2hKw" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch Unity Catalog vs. Apache Polaris: Open Metadata on YouTube">
+<img src="https://i.ytimg.com/vi/OPVmczP2hKw/hqdefault.jpg" alt="Unity Catalog vs. Apache Polaris: Open Metadata" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">🆕 SHORT</span>
-<span class="video-short-card__duration">1:24</span>
+<span class="video-short-card__duration">1:16</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/plkBmgerG54" target="_blank" rel="noopener noreferrer">Agent Memory: Short-Term Redis Checkpoints vs Episodic Memory</a></div>
-<div class="video-short-card__meta">AI Agents and MCP</div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/OPVmczP2hKw" target="_blank" rel="noopener noreferrer">Unity Catalog vs. Apache Polaris: Open Metadata</a></div>
+<div class="video-short-card__meta">Cloud Native Core</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
@@ -681,63 +681,63 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
-<a href="https://www.youtube.com/shorts/f1e3zbMt5ds" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch AI Engines &amp; LLMs in Containers: Shared VMs vs Serverless GPU vs K8s MIG on YouTube">
-<img src="https://i.ytimg.com/vi/f1e3zbMt5ds/hqdefault.jpg" alt="AI Engines &amp; LLMs in Containers: Shared VMs vs Serverless GPU vs K8s MIG" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<a href="https://www.youtube.com/shorts/0PpAToSuID8" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch (S06/10) Databricks Asset Bundles (DABs) &amp; Airflow 3 OIDC on YouTube">
+<img src="https://i.ytimg.com/vi/0PpAToSuID8/hqdefault.jpg" alt="(S06/10) Databricks Asset Bundles (DABs) &amp; Airflow 3 OIDC" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">🆕 SHORT</span>
-<span class="video-short-card__duration">1:24</span>
+<span class="video-short-card__duration">1:14</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/f1e3zbMt5ds" target="_blank" rel="noopener noreferrer">AI Engines &amp; LLMs in Containers: Shared VMs vs Serverless GPU vs K8s MIG</a></div>
-<div class="video-short-card__meta">AI Agents and MCP</div>
-</div>
-</div>
-<div class="video-short-card video-short-card--extra">
-<a href="https://www.youtube.com/shorts/PLSg1Y2Qc8E" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch Bare Metal, Edge &amp; Sovereign Cloud: Escaping Cloud NAT Fees with K3s &amp; Talos on YouTube">
-<img src="https://i.ytimg.com/vi/PLSg1Y2Qc8E/hqdefault.jpg" alt="Bare Metal, Edge &amp; Sovereign Cloud: Escaping Cloud NAT Fees with K3s &amp; Talos" loading="lazy" decoding="async" class="video-short-card__thumb" />
-<span class="video-short-card__badge">🆕 SHORT</span>
-<span class="video-short-card__duration">1:17</span>
-<span class="video-short-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-short-card__body">
-<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/PLSg1Y2Qc8E" target="_blank" rel="noopener noreferrer">Bare Metal, Edge &amp; Sovereign Cloud: Escaping Cloud NAT Fees with K3s &amp; Talos</a></div>
-<div class="video-short-card__meta">Cloud Native Core</div>
-</div>
-</div>
-<div class="video-short-card video-short-card--extra">
-<a href="https://www.youtube.com/shorts/bdVQCwHbLX4" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch Before Migrating: 4 Hardening Fixes for 1–2 Docker &amp; Podman VMs on YouTube">
-<img src="https://i.ytimg.com/vi/bdVQCwHbLX4/hqdefault.jpg" alt="Before Migrating: 4 Hardening Fixes for 1–2 Docker &amp; Podman VMs" loading="lazy" decoding="async" class="video-short-card__thumb" />
-<span class="video-short-card__badge">🆕 SHORT</span>
-<span class="video-short-card__duration">1:31</span>
-<span class="video-short-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-short-card__body">
-<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/bdVQCwHbLX4" target="_blank" rel="noopener noreferrer">Before Migrating: 4 Hardening Fixes for 1–2 Docker &amp; Podman VMs</a></div>
-<div class="video-short-card__meta">Cloud Native Core</div>
-</div>
-</div>
-<div class="video-short-card video-short-card--extra">
-<a href="https://www.youtube.com/shorts/AOa4Os_NSFU" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch Why Per-Repo Bitbucket SSH Pipelines Break at Scale (&amp; How GitOps Fixes It) on YouTube">
-<img src="https://i.ytimg.com/vi/AOa4Os_NSFU/hqdefault.jpg" alt="Why Per-Repo Bitbucket SSH Pipelines Break at Scale (&amp; How GitOps Fixes It)" loading="lazy" decoding="async" class="video-short-card__thumb" />
-<span class="video-short-card__badge">🆕 SHORT</span>
-<span class="video-short-card__duration">1:24</span>
-<span class="video-short-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-short-card__body">
-<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/AOa4Os_NSFU" target="_blank" rel="noopener noreferrer">Why Per-Repo Bitbucket SSH Pipelines Break at Scale (&amp; How GitOps Fixes It)</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/0PpAToSuID8" target="_blank" rel="noopener noreferrer">(S06/10) Databricks Asset Bundles (DABs) &amp; Airflow 3 OIDC</a></div>
 <div class="video-short-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
-<a href="https://www.youtube.com/shorts/9IwV5d5vBFc" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch The Serverless Stepping Stone: Azure Container Apps vs Cloud Run vs Fargate on YouTube">
-<img src="https://i.ytimg.com/vi/9IwV5d5vBFc/hqdefault.jpg" alt="The Serverless Stepping Stone: Azure Container Apps vs Cloud Run vs Fargate" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<a href="https://www.youtube.com/shorts/-7YHt81flaY" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch (S06/10) Dynamic Tables vs. Apache Airflow 3 on Snowflake on YouTube">
+<img src="https://i.ytimg.com/vi/-7YHt81flaY/hqdefault.jpg" alt="(S06/10) Dynamic Tables vs. Apache Airflow 3 on Snowflake" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">🆕 SHORT</span>
-<span class="video-short-card__duration">1:17</span>
+<span class="video-short-card__duration">1:20</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/9IwV5d5vBFc" target="_blank" rel="noopener noreferrer">The Serverless Stepping Stone: Azure Container Apps vs Cloud Run vs Fargate</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/-7YHt81flaY" target="_blank" rel="noopener noreferrer">(S06/10) Dynamic Tables vs. Apache Airflow 3 on Snowflake</a></div>
 <div class="video-short-card__meta">Cloud Native Core</div>
+</div>
+</div>
+<div class="video-short-card video-short-card--extra">
+<a href="https://www.youtube.com/shorts/IawBWlSYonc" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch (S09/10) Snowflake PR Pipelines: Zero-Copy Clone + dbt Slim CI on YouTube">
+<img src="https://i.ytimg.com/vi/IawBWlSYonc/hqdefault.jpg" alt="(S09/10) Snowflake PR Pipelines: Zero-Copy Clone + dbt Slim CI" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">🆕 SHORT</span>
+<span class="video-short-card__duration">1:14</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/IawBWlSYonc" target="_blank" rel="noopener noreferrer">(S09/10) Snowflake PR Pipelines: Zero-Copy Clone + dbt Slim CI</a></div>
+<div class="video-short-card__meta">Cloud Native Core</div>
+</div>
+</div>
+<div class="video-short-card video-short-card--extra">
+<a href="https://www.youtube.com/shorts/6n2CrdHiw4E" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch (S06/12) ClickHouse, Trino &amp; Spark Operator on OpenShift 5 on YouTube">
+<img src="https://i.ytimg.com/vi/6n2CrdHiw4E/hqdefault.jpg" alt="(S06/12) ClickHouse, Trino &amp; Spark Operator on OpenShift 5" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">🆕 SHORT</span>
+<span class="video-short-card__duration">1:13</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/6n2CrdHiw4E" target="_blank" rel="noopener noreferrer">(S06/12) ClickHouse, Trino &amp; Spark Operator on OpenShift 5</a></div>
+<div class="video-short-card__meta">DevOps, IaC, and SRE</div>
+</div>
+</div>
+<div class="video-short-card video-short-card--extra">
+<a href="https://www.youtube.com/shorts/gR8zCNAyB3A" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch (S13/20) Red Hat OpenShift 5.x: HyperShift, OVN-K8s &amp; Lightspeed on YouTube">
+<img src="https://i.ytimg.com/vi/gR8zCNAyB3A/hqdefault.jpg" alt="(S13/20) Red Hat OpenShift 5.x: HyperShift, OVN-K8s &amp; Lightspeed" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">🆕 SHORT</span>
+<span class="video-short-card__duration">1:23</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/gR8zCNAyB3A" target="_blank" rel="noopener noreferrer">(S13/20) Red Hat OpenShift 5.x: HyperShift, OVN-K8s &amp; Lightspeed</a></div>
+<div class="video-short-card__meta">AI Agents and MCP</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
@@ -776,7 +776,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </a>
 <div class="video-short-card__body">
 <div class="video-short-card__title"><a href="https://www.youtube.com/shorts/7ZerGBHznr8" target="_blank" rel="noopener noreferrer">Cómo Archivar Facturas Seis Años en Azure sin Arruinarte</a></div>
-<div class="video-short-card__meta">DevOps, IaC, and SRE · 387 views</div>
+<div class="video-short-card__meta">DevOps, IaC, and SRE · 390 views</div>
 </div>
 </div>
 </div>
@@ -852,6 +852,32 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-media-card video-media-card--podcast video-media-card--extra">
+<a href="https://www.youtube.com/watch?v=xq0R3D11G4g&amp;list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Snowflake AI Data Cloud: Iceberg, SPCS Kubernetes, IaC y Cortex AI (ES) | Podcast">
+<img src="https://i.ytimg.com/vi/xq0R3D11G4g/mqdefault.jpg" alt="Snowflake AI Data Cloud: Iceberg, SPCS Kubernetes, IaC y Cortex AI (ES) | Podcast" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<span class="video-media-card__badge">🎙️ EN PODCAST</span>
+<span class="video-media-card__lang">EN</span>
+<span class="video-media-card__duration">32:48</span>
+<span class="video-media-card__play" aria-hidden="true">🎙️</span>
+</a>
+<div class="video-media-card__body">
+<div class="video-media-card__title"><a href="https://www.youtube.com/watch?v=xq0R3D11G4g&amp;list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer">Snowflake AI Data Cloud: Iceberg, SPCS Kubernetes, IaC y Cortex AI (ES) | Podcast</a></div>
+<div class="video-media-card__meta">AI Agents and MCP</div>
+</div>
+</div>
+<div class="video-media-card video-media-card--podcast video-media-card--extra">
+<a href="https://www.youtube.com/watch?v=cFwPqIiMjBA&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Autenticación Cross-Tenant Sin Secretos en Azure | Podcast">
+<img src="https://i.ytimg.com/vi/cFwPqIiMjBA/mqdefault.jpg" alt="Autenticación Cross-Tenant Sin Secretos en Azure | Podcast" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<span class="video-media-card__badge">🎙️ ES PODCAST</span>
+<span class="video-media-card__lang">ES</span>
+<span class="video-media-card__duration">22:37</span>
+<span class="video-media-card__play" aria-hidden="true">🎙️</span>
+</a>
+<div class="video-media-card__body">
+<div class="video-media-card__title"><a href="https://www.youtube.com/watch?v=cFwPqIiMjBA&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer">Autenticación Cross-Tenant Sin Secretos en Azure | Podcast</a></div>
+<div class="video-media-card__meta">DevOps, IaC, and SRE</div>
+</div>
+</div>
+<div class="video-media-card video-media-card--podcast video-media-card--extra">
 <a href="https://www.youtube.com/watch?v=yDesSwJUtwM&amp;list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Scaling from 1-2 VMs &amp; Docker to Serverless Containers &amp; Kubernetes">
 <img src="https://i.ytimg.com/vi/yDesSwJUtwM/mqdefault.jpg" alt="Scaling from 1-2 VMs &amp; Docker to Serverless Containers &amp; Kubernetes" loading="lazy" decoding="async" class="video-media-card__thumb" />
 <span class="video-media-card__badge">🎙️ EN PODCAST</span>
@@ -917,15 +943,15 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-media-card video-media-card--podcast video-media-card--extra">
-<a href="https://www.youtube.com/watch?v=cqKceEU8Wv0&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Evita la bancarrota en Datadog por logs en OpenShift">
-<img src="https://i.ytimg.com/vi/cqKceEU8Wv0/mqdefault.jpg" alt="Evita la bancarrota en Datadog por logs en OpenShift" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<a href="https://www.youtube.com/watch?v=YnjO-kRt0jI&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Observabilidad en OpenShift con Grafana Alloy">
+<img src="https://i.ytimg.com/vi/YnjO-kRt0jI/mqdefault.jpg" alt="Observabilidad en OpenShift con Grafana Alloy" loading="lazy" decoding="async" class="video-media-card__thumb" />
 <span class="video-media-card__badge">🎙️ ES PODCAST</span>
 <span class="video-media-card__lang">ES</span>
-<span class="video-media-card__duration">21:06</span>
+<span class="video-media-card__duration">15:23</span>
 <span class="video-media-card__play" aria-hidden="true">🎙️</span>
 </a>
 <div class="video-media-card__body">
-<div class="video-media-card__title"><a href="https://www.youtube.com/watch?v=cqKceEU8Wv0&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer">Evita la bancarrota en Datadog por logs en OpenShift</a></div>
+<div class="video-media-card__title"><a href="https://www.youtube.com/watch?v=YnjO-kRt0jI&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer">Observabilidad en OpenShift con Grafana Alloy</a></div>
 <div class="video-media-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
@@ -943,15 +969,15 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-media-card video-media-card--podcast video-media-card--extra">
-<a href="https://www.youtube.com/watch?v=2U5_TeFImxs&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Recorta un 77% tu factura de Azure: Caso Práctico FinOps">
-<img src="https://i.ytimg.com/vi/2U5_TeFImxs/mqdefault.jpg" alt="Recorta un 77% tu factura de Azure: Caso Práctico FinOps" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<a href="https://www.youtube.com/watch?v=cqKceEU8Wv0&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Evita la bancarrota en Datadog por logs en OpenShift">
+<img src="https://i.ytimg.com/vi/cqKceEU8Wv0/mqdefault.jpg" alt="Evita la bancarrota en Datadog por logs en OpenShift" loading="lazy" decoding="async" class="video-media-card__thumb" />
 <span class="video-media-card__badge">🎙️ ES PODCAST</span>
 <span class="video-media-card__lang">ES</span>
-<span class="video-media-card__duration">17:21</span>
+<span class="video-media-card__duration">21:06</span>
 <span class="video-media-card__play" aria-hidden="true">🎙️</span>
 </a>
 <div class="video-media-card__body">
-<div class="video-media-card__title"><a href="https://www.youtube.com/watch?v=2U5_TeFImxs&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer">Recorta un 77% tu factura de Azure: Caso Práctico FinOps</a></div>
+<div class="video-media-card__title"><a href="https://www.youtube.com/watch?v=cqKceEU8Wv0&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer">Evita la bancarrota en Datadog por logs en OpenShift</a></div>
 <div class="video-media-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
@@ -969,15 +995,15 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-media-card video-media-card--podcast video-media-card--extra">
-<a href="https://www.youtube.com/watch?v=YnjO-kRt0jI&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Observabilidad en OpenShift con Grafana Alloy">
-<img src="https://i.ytimg.com/vi/YnjO-kRt0jI/mqdefault.jpg" alt="Observabilidad en OpenShift con Grafana Alloy" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<a href="https://www.youtube.com/watch?v=2U5_TeFImxs&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Recorta un 77% tu factura de Azure: Caso Práctico FinOps">
+<img src="https://i.ytimg.com/vi/2U5_TeFImxs/mqdefault.jpg" alt="Recorta un 77% tu factura de Azure: Caso Práctico FinOps" loading="lazy" decoding="async" class="video-media-card__thumb" />
 <span class="video-media-card__badge">🎙️ ES PODCAST</span>
 <span class="video-media-card__lang">ES</span>
-<span class="video-media-card__duration">15:23</span>
+<span class="video-media-card__duration">17:21</span>
 <span class="video-media-card__play" aria-hidden="true">🎙️</span>
 </a>
 <div class="video-media-card__body">
-<div class="video-media-card__title"><a href="https://www.youtube.com/watch?v=YnjO-kRt0jI&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer">Observabilidad en OpenShift con Grafana Alloy</a></div>
+<div class="video-media-card__title"><a href="https://www.youtube.com/watch?v=2U5_TeFImxs&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer">Recorta un 77% tu factura de Azure: Caso Práctico FinOps</a></div>
 <div class="video-media-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
@@ -1008,41 +1034,15 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-media-card video-media-card--podcast video-media-card--extra">
-<a href="https://www.youtube.com/watch?v=yhqfo5t4ZKw&amp;list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Scaling Datadog on OpenShift with Operators">
-<img src="https://i.ytimg.com/vi/yhqfo5t4ZKw/mqdefault.jpg" alt="Scaling Datadog on OpenShift with Operators" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<a href="https://www.youtube.com/watch?v=kK_bHjEjlxs&amp;list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Backstage IDP Curing Software Complexity with Golden Paths">
+<img src="https://i.ytimg.com/vi/kK_bHjEjlxs/mqdefault.jpg" alt="Backstage IDP Curing Software Complexity with Golden Paths" loading="lazy" decoding="async" class="video-media-card__thumb" />
 <span class="video-media-card__badge">🎙️ EN PODCAST</span>
 <span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">47:44</span>
+<span class="video-media-card__duration">55:48</span>
 <span class="video-media-card__play" aria-hidden="true">🎙️</span>
 </a>
 <div class="video-media-card__body">
-<div class="video-media-card__title"><a href="https://www.youtube.com/watch?v=yhqfo5t4ZKw&amp;list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer">Scaling Datadog on OpenShift with Operators</a></div>
-<div class="video-media-card__meta">DevOps, IaC, and SRE</div>
-</div>
-</div>
-<div class="video-media-card video-media-card--podcast video-media-card--extra">
-<a href="https://www.youtube.com/watch?v=NdCANtajHOw&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Backstage y la paradoja de la velocidad">
-<img src="https://i.ytimg.com/vi/NdCANtajHOw/mqdefault.jpg" alt="Backstage y la paradoja de la velocidad" loading="lazy" decoding="async" class="video-media-card__thumb" />
-<span class="video-media-card__badge">🎙️ ES PODCAST</span>
-<span class="video-media-card__lang">ES</span>
-<span class="video-media-card__duration">21:42</span>
-<span class="video-media-card__play" aria-hidden="true">🎙️</span>
-</a>
-<div class="video-media-card__body">
-<div class="video-media-card__title"><a href="https://www.youtube.com/watch?v=NdCANtajHOw&amp;list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer">Backstage y la paradoja de la velocidad</a></div>
-<div class="video-media-card__meta">DevOps, IaC, and SRE</div>
-</div>
-</div>
-<div class="video-media-card video-media-card--podcast video-media-card--extra">
-<a href="https://www.youtube.com/watch?v=7k1tBN4s21s&amp;list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-card__media" title="Open Podcast Service Mesh vs. Kernel eBPF: Zero-Code Trace-Log Correlation (OBI)">
-<img src="https://i.ytimg.com/vi/7k1tBN4s21s/mqdefault.jpg" alt="Podcast Service Mesh vs. Kernel eBPF: Zero-Code Trace-Log Correlation (OBI)" loading="lazy" decoding="async" class="video-media-card__thumb" />
-<span class="video-media-card__badge">🎙️ EN PODCAST</span>
-<span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">58:24</span>
-<span class="video-media-card__play" aria-hidden="true">🎙️</span>
-</a>
-<div class="video-media-card__body">
-<div class="video-media-card__title"><a href="https://www.youtube.com/watch?v=7k1tBN4s21s&amp;list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer">Podcast Service Mesh vs. Kernel eBPF: Zero-Code Trace-Log Correlation (OBI)</a></div>
+<div class="video-media-card__title"><a href="https://www.youtube.com/watch?v=kK_bHjEjlxs&amp;list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer">Backstage IDP Curing Software Complexity with Golden Paths</a></div>
 <div class="video-media-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
@@ -1066,15 +1066,15 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <input type="checkbox" id="deepdives-expand-more" class="video-media-expand-toggle" />
 <div class="video-media-grid">
 <div class="video-media-card video-media-card--deepdive">
-<a href="/videos/devops-iac/#video-qj9KBFSyJRk" class="video-media-card__media" title="Open Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance">
-<img src="https://i.ytimg.com/vi/qj9KBFSyJRk/mqdefault.jpg" alt="Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<a href="/videos/devops-iac/#video-oUViU5SdeTU" class="video-media-card__media" title="Open (01/05) Why Cross-Tenant Secrets Fail &amp; How Entra Federation Fixes Them">
+<img src="https://i.ytimg.com/vi/oUViU5SdeTU/mqdefault.jpg" alt="(01/05) Why Cross-Tenant Secrets Fail &amp; How Entra Federation Fixes Them" loading="lazy" decoding="async" class="video-media-card__thumb" />
 <span class="video-media-card__badge">🆕 DEEP DIVE</span>
 <span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">7:41</span>
+<span class="video-media-card__duration">7:07</span>
 <span class="video-media-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-media-card__body">
-<div class="video-media-card__title"><a href="/videos/devops-iac/#video-qj9KBFSyJRk">Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance</a></div>
+<div class="video-media-card__title"><a href="/videos/devops-iac/#video-oUViU5SdeTU">(01/05) Why Cross-Tenant Secrets Fail &amp; How Entra Federation Fixes Them</a></div>
 <div class="video-media-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
@@ -1092,16 +1092,16 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-media-card video-media-card--deepdive">
-<a href="/videos/devops-iac/#video-UI1V9EB7vm4" class="video-media-card__media" title="Open Microsoft Entra Resource Policy Explained: Guardrails, Enforcement &amp; Architecture">
-<img src="https://i.ytimg.com/vi/UI1V9EB7vm4/mqdefault.jpg" alt="Microsoft Entra Resource Policy Explained: Guardrails, Enforcement &amp; Architecture" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<a href="/videos/ai-agents/#video-mAe2wUp4dUE" class="video-media-card__media" title="Open Secretless Cross-Tenant Azure Auth: Managed Identity &amp; WIF">
+<img src="https://i.ytimg.com/vi/mAe2wUp4dUE/mqdefault.jpg" alt="Secretless Cross-Tenant Azure Auth: Managed Identity &amp; WIF" loading="lazy" decoding="async" class="video-media-card__thumb" />
 <span class="video-media-card__badge">🆕 DEEP DIVE</span>
 <span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">5:46</span>
+<span class="video-media-card__duration">21:23</span>
 <span class="video-media-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-media-card__body">
-<div class="video-media-card__title"><a href="/videos/devops-iac/#video-UI1V9EB7vm4">Microsoft Entra Resource Policy Explained: Guardrails, Enforcement &amp; Architecture</a></div>
-<div class="video-media-card__meta">DevOps, IaC, and SRE</div>
+<div class="video-media-card__title"><a href="/videos/ai-agents/#video-mAe2wUp4dUE">Secretless Cross-Tenant Azure Auth: Managed Identity &amp; WIF</a></div>
+<div class="video-media-card__meta">AI Agents and MCP</div>
 </div>
 </div>
 <div class="video-media-card video-media-card--deepdive">
@@ -1118,16 +1118,16 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-media-card video-media-card--deepdive video-media-card--extra">
-<a href="/videos/ai-agents/#video-rwwDHH6CB2I" class="video-media-card__media" title="Open Hybrid AI: AKS Flex Nodes &amp; Microsoft Foundry (9:13)">
-<img src="https://i.ytimg.com/vi/rwwDHH6CB2I/mqdefault.jpg" alt="Hybrid AI: AKS Flex Nodes &amp; Microsoft Foundry (9:13)" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<a href="/videos/devops-iac/#video-zzMvG_9qWH8" class="video-media-card__media" title="Open Inside the 6-Step Token Exchange: UAMI, Multitenant App &amp; FIC">
+<img src="https://i.ytimg.com/vi/zzMvG_9qWH8/mqdefault.jpg" alt="Inside the 6-Step Token Exchange: UAMI, Multitenant App &amp; FIC" loading="lazy" decoding="async" class="video-media-card__thumb" />
 <span class="video-media-card__badge">🆕 DEEP DIVE</span>
 <span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">9:13</span>
+<span class="video-media-card__duration">7:16</span>
 <span class="video-media-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-media-card__body">
-<div class="video-media-card__title"><a href="/videos/ai-agents/#video-rwwDHH6CB2I">Hybrid AI: AKS Flex Nodes &amp; Microsoft Foundry (9:13)</a></div>
-<div class="video-media-card__meta">AI Agents and MCP</div>
+<div class="video-media-card__title"><a href="/videos/devops-iac/#video-zzMvG_9qWH8">Inside the 6-Step Token Exchange: UAMI, Multitenant App &amp; FIC</a></div>
+<div class="video-media-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 <div class="video-media-card video-media-card--deepdive video-media-card--extra">
@@ -1144,15 +1144,15 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-media-card video-media-card--deepdive video-media-card--extra">
-<a href="/videos/ai-agents/#video-wJeUCakwZO0" class="video-media-card__media" title="Open Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps &amp; Trade-Offs">
-<img src="https://i.ytimg.com/vi/wJeUCakwZO0/mqdefault.jpg" alt="Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps &amp; Trade-Offs" loading="lazy" decoding="async" class="video-media-card__thumb" />
-<span class="video-media-card__badge">🎬 DEEP DIVE</span>
+<a href="/videos/ai-agents/#video-y4166k_XVGg" class="video-media-card__media" title="Open (04/05) Top 5 Enterprise Scenarios: SaaS ISVs, M&amp;A, SOC &amp; AI Agents">
+<img src="https://i.ytimg.com/vi/y4166k_XVGg/mqdefault.jpg" alt="(04/05) Top 5 Enterprise Scenarios: SaaS ISVs, M&amp;A, SOC &amp; AI Agents" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<span class="video-media-card__badge">🆕 DEEP DIVE</span>
 <span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">9:49</span>
+<span class="video-media-card__duration">9:46</span>
 <span class="video-media-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-media-card__body">
-<div class="video-media-card__title"><a href="/videos/ai-agents/#video-wJeUCakwZO0">Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps &amp; Trade-Offs</a></div>
+<div class="video-media-card__title"><a href="/videos/ai-agents/#video-y4166k_XVGg">(04/05) Top 5 Enterprise Scenarios: SaaS ISVs, M&amp;A, SOC &amp; AI Agents</a></div>
 <div class="video-media-card__meta">AI Agents and MCP</div>
 </div>
 </div>
@@ -1170,16 +1170,16 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-media-card video-media-card--deepdive video-media-card--extra">
-<a href="/videos/cloud-native/#video-Y4ctPuDIXhY" class="video-media-card__media" title="Open Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 &amp; Failback Runbooks">
-<img src="https://i.ytimg.com/vi/Y4ctPuDIXhY/mqdefault.jpg" alt="Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 &amp; Failback Runbooks" loading="lazy" decoding="async" class="video-media-card__thumb" />
-<span class="video-media-card__badge">🎬 DEEP DIVE</span>
+<a href="/videos/devops-iac/#video-6OhgK80eyOE" class="video-media-card__media" title="Open When to Use vs. Avoid: Lighthouse, B2B &amp; AADSTS Fixes">
+<img src="https://i.ytimg.com/vi/6OhgK80eyOE/mqdefault.jpg" alt="When to Use vs. Avoid: Lighthouse, B2B &amp; AADSTS Fixes" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<span class="video-media-card__badge">🆕 DEEP DIVE</span>
 <span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">7:26</span>
+<span class="video-media-card__duration">6:08</span>
 <span class="video-media-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-media-card__body">
-<div class="video-media-card__title"><a href="/videos/cloud-native/#video-Y4ctPuDIXhY">Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 &amp; Failback Runbooks</a></div>
-<div class="video-media-card__meta">Cloud Native Core</div>
+<div class="video-media-card__title"><a href="/videos/devops-iac/#video-6OhgK80eyOE">When to Use vs. Avoid: Lighthouse, B2B &amp; AADSTS Fixes</a></div>
+<div class="video-media-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 <div class="video-media-card video-media-card--deepdive video-media-card--extra">
@@ -1196,15 +1196,67 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-media-card video-media-card--deepdive video-media-card--extra">
-<a href="/videos/cloud-native/#video-pJ2njiTF5xA" class="video-media-card__media" title="Open Azure Red Hat OpenShift (ARO) vs AKS &amp; Container Apps: Enterprise Kubernetes Strategy">
-<img src="https://i.ytimg.com/vi/pJ2njiTF5xA/mqdefault.jpg" alt="Azure Red Hat OpenShift (ARO) vs AKS &amp; Container Apps: Enterprise Kubernetes Strategy" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<a href="/videos/devops-iac/#video-qj9KBFSyJRk" class="video-media-card__media" title="Open Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance">
+<img src="https://i.ytimg.com/vi/qj9KBFSyJRk/mqdefault.jpg" alt="Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance" loading="lazy" decoding="async" class="video-media-card__thumb" />
 <span class="video-media-card__badge">🎬 DEEP DIVE</span>
 <span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">7:58</span>
+<span class="video-media-card__duration">7:41</span>
 <span class="video-media-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-media-card__body">
-<div class="video-media-card__title"><a href="/videos/cloud-native/#video-pJ2njiTF5xA">Azure Red Hat OpenShift (ARO) vs AKS &amp; Container Apps: Enterprise Kubernetes Strategy</a></div>
+<div class="video-media-card__title"><a href="/videos/devops-iac/#video-qj9KBFSyJRk">Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance</a></div>
+<div class="video-media-card__meta">DevOps, IaC, and SRE</div>
+</div>
+</div>
+<div class="video-media-card video-media-card--deepdive video-media-card--extra">
+<a href="/videos/ai-agents/#video-wJeUCakwZO0" class="video-media-card__media" title="Open Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps &amp; Trade-Offs">
+<img src="https://i.ytimg.com/vi/wJeUCakwZO0/mqdefault.jpg" alt="Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps &amp; Trade-Offs" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<span class="video-media-card__badge">🎬 DEEP DIVE</span>
+<span class="video-media-card__lang">EN</span>
+<span class="video-media-card__duration">9:49</span>
+<span class="video-media-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-media-card__body">
+<div class="video-media-card__title"><a href="/videos/ai-agents/#video-wJeUCakwZO0">Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps &amp; Trade-Offs</a></div>
+<div class="video-media-card__meta">AI Agents and MCP</div>
+</div>
+</div>
+<div class="video-media-card video-media-card--deepdive video-media-card--extra">
+<a href="/videos/ai-agents/#video-rwwDHH6CB2I" class="video-media-card__media" title="Open Hybrid AI: AKS Flex Nodes &amp; Microsoft Foundry (9:13)">
+<img src="https://i.ytimg.com/vi/rwwDHH6CB2I/mqdefault.jpg" alt="Hybrid AI: AKS Flex Nodes &amp; Microsoft Foundry (9:13)" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<span class="video-media-card__badge">🎬 DEEP DIVE</span>
+<span class="video-media-card__lang">EN</span>
+<span class="video-media-card__duration">9:13</span>
+<span class="video-media-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-media-card__body">
+<div class="video-media-card__title"><a href="/videos/ai-agents/#video-rwwDHH6CB2I">Hybrid AI: AKS Flex Nodes &amp; Microsoft Foundry (9:13)</a></div>
+<div class="video-media-card__meta">AI Agents and MCP</div>
+</div>
+</div>
+<div class="video-media-card video-media-card--deepdive video-media-card--extra">
+<a href="/videos/devops-iac/#video-UI1V9EB7vm4" class="video-media-card__media" title="Open Microsoft Entra Resource Policy Explained: Guardrails, Enforcement &amp; Architecture">
+<img src="https://i.ytimg.com/vi/UI1V9EB7vm4/mqdefault.jpg" alt="Microsoft Entra Resource Policy Explained: Guardrails, Enforcement &amp; Architecture" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<span class="video-media-card__badge">🎬 DEEP DIVE</span>
+<span class="video-media-card__lang">EN</span>
+<span class="video-media-card__duration">5:46</span>
+<span class="video-media-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-media-card__body">
+<div class="video-media-card__title"><a href="/videos/devops-iac/#video-UI1V9EB7vm4">Microsoft Entra Resource Policy Explained: Guardrails, Enforcement &amp; Architecture</a></div>
+<div class="video-media-card__meta">DevOps, IaC, and SRE</div>
+</div>
+</div>
+<div class="video-media-card video-media-card--deepdive video-media-card--extra">
+<a href="/videos/cloud-native/#video-Y4ctPuDIXhY" class="video-media-card__media" title="Open Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 &amp; Failback Runbooks">
+<img src="https://i.ytimg.com/vi/Y4ctPuDIXhY/mqdefault.jpg" alt="Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 &amp; Failback Runbooks" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<span class="video-media-card__badge">🎬 DEEP DIVE</span>
+<span class="video-media-card__lang">EN</span>
+<span class="video-media-card__duration">7:26</span>
+<span class="video-media-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-media-card__body">
+<div class="video-media-card__title"><a href="/videos/cloud-native/#video-Y4ctPuDIXhY">Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 &amp; Failback Runbooks</a></div>
 <div class="video-media-card__meta">Cloud Native Core</div>
 </div>
 </div>
@@ -1222,6 +1274,19 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-media-card video-media-card--deepdive video-media-card--extra">
+<a href="/videos/cloud-native/#video-pJ2njiTF5xA" class="video-media-card__media" title="Open Azure Red Hat OpenShift (ARO) vs AKS &amp; Container Apps: Enterprise Kubernetes Strategy">
+<img src="https://i.ytimg.com/vi/pJ2njiTF5xA/mqdefault.jpg" alt="Azure Red Hat OpenShift (ARO) vs AKS &amp; Container Apps: Enterprise Kubernetes Strategy" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<span class="video-media-card__badge">🎬 DEEP DIVE</span>
+<span class="video-media-card__lang">EN</span>
+<span class="video-media-card__duration">7:58</span>
+<span class="video-media-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-media-card__body">
+<div class="video-media-card__title"><a href="/videos/cloud-native/#video-pJ2njiTF5xA">Azure Red Hat OpenShift (ARO) vs AKS &amp; Container Apps: Enterprise Kubernetes Strategy</a></div>
+<div class="video-media-card__meta">Cloud Native Core</div>
+</div>
+</div>
+<div class="video-media-card video-media-card--deepdive video-media-card--extra">
 <a href="/videos/cloud-native/#video-PlwC6Iwo-BU" class="video-media-card__media" title="Open ARO Hosted Control Planes: Deployment, Scaling &amp; Operations">
 <img src="https://i.ytimg.com/vi/PlwC6Iwo-BU/mqdefault.jpg" alt="ARO Hosted Control Planes: Deployment, Scaling &amp; Operations" loading="lazy" decoding="async" class="video-media-card__thumb" />
 <span class="video-media-card__badge">🎬 DEEP DIVE</span>
@@ -1232,58 +1297,6 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="video-media-card__body">
 <div class="video-media-card__title"><a href="/videos/cloud-native/#video-PlwC6Iwo-BU">ARO Hosted Control Planes: Deployment, Scaling &amp; Operations</a></div>
 <div class="video-media-card__meta">Cloud Native Core</div>
-</div>
-</div>
-<div class="video-media-card video-media-card--deepdive video-media-card--extra">
-<a href="/videos/devops-iac/#video-YMkrUNCirwM" class="video-media-card__media" title="Open ARO Hosted Control Planes: Security, Governance &amp; Compliance">
-<img src="https://i.ytimg.com/vi/YMkrUNCirwM/mqdefault.jpg" alt="ARO Hosted Control Planes: Security, Governance &amp; Compliance" loading="lazy" decoding="async" class="video-media-card__thumb" />
-<span class="video-media-card__badge">🎬 DEEP DIVE</span>
-<span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">7:59</span>
-<span class="video-media-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-media-card__body">
-<div class="video-media-card__title"><a href="/videos/devops-iac/#video-YMkrUNCirwM">ARO Hosted Control Planes: Security, Governance &amp; Compliance</a></div>
-<div class="video-media-card__meta">DevOps, IaC, and SRE</div>
-</div>
-</div>
-<div class="video-media-card video-media-card--deepdive video-media-card--extra">
-<a href="/videos/devops-iac/#video-DVzzQofoHLc" class="video-media-card__media" title="Open Demystifying NVKR: Declarative Builds, SBOMs &amp; Verified NVIDIA Releases">
-<img src="https://i.ytimg.com/vi/DVzzQofoHLc/mqdefault.jpg" alt="Demystifying NVKR: Declarative Builds, SBOMs &amp; Verified NVIDIA Releases" loading="lazy" decoding="async" class="video-media-card__thumb" />
-<span class="video-media-card__badge">🎬 DEEP DIVE</span>
-<span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">6:43</span>
-<span class="video-media-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-media-card__body">
-<div class="video-media-card__title"><a href="/videos/devops-iac/#video-DVzzQofoHLc">Demystifying NVKR: Declarative Builds, SBOMs &amp; Verified NVIDIA Releases</a></div>
-<div class="video-media-card__meta">DevOps, IaC, and SRE</div>
-</div>
-</div>
-<div class="video-media-card video-media-card--deepdive video-media-card--extra">
-<a href="/videos/ai-agents/#video-DVWkJ-5Z_zY" class="video-media-card__media" title="Open NVIDIA SkillEvaluator: Three-Tier AI Agent Skills Evaluation &amp; Security Guide">
-<img src="https://i.ytimg.com/vi/DVWkJ-5Z_zY/mqdefault.jpg" alt="NVIDIA SkillEvaluator: Three-Tier AI Agent Skills Evaluation &amp; Security Guide" loading="lazy" decoding="async" class="video-media-card__thumb" />
-<span class="video-media-card__badge">🎬 DEEP DIVE</span>
-<span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">7:09</span>
-<span class="video-media-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-media-card__body">
-<div class="video-media-card__title"><a href="/videos/ai-agents/#video-DVWkJ-5Z_zY">NVIDIA SkillEvaluator: Three-Tier AI Agent Skills Evaluation &amp; Security Guide</a></div>
-<div class="video-media-card__meta">AI Agents and MCP</div>
-</div>
-</div>
-<div class="video-media-card video-media-card--deepdive video-media-card--extra">
-<a href="/videos/ai-agents/#video-5J484Se-Nso" class="video-media-card__media" title="Open From Prompts to Graph Swarms: Andrej Karpathy&#x27;s AI Graph Architecture Masterclass">
-<img src="https://i.ytimg.com/vi/5J484Se-Nso/mqdefault.jpg" alt="From Prompts to Graph Swarms: Andrej Karpathy&#x27;s AI Graph Architecture Masterclass" loading="lazy" decoding="async" class="video-media-card__thumb" />
-<span class="video-media-card__badge">🎬 DEEP DIVE</span>
-<span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">8:44</span>
-<span class="video-media-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-media-card__body">
-<div class="video-media-card__title"><a href="/videos/ai-agents/#video-5J484Se-Nso">From Prompts to Graph Swarms: Andrej Karpathy&#x27;s AI Graph Architecture Masterclass</a></div>
-<div class="video-media-card__meta">AI Agents and MCP</div>
 </div>
 </div>
 <div class="video-media-card video-media-card--deepdive video-media-card--extra">
@@ -1300,29 +1313,16 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-media-card video-media-card--deepdive video-media-card--extra">
-<a href="/videos/ai-agents/#video-wbG4ZO3BF_U" class="video-media-card__media" title="Open Agentic AI on Azure TCO: Serverless, Foundry, AKS &amp; Container Apps FinOps Guide (9:44)">
-<img src="https://i.ytimg.com/vi/wbG4ZO3BF_U/mqdefault.jpg" alt="Agentic AI on Azure TCO: Serverless, Foundry, AKS &amp; Container Apps FinOps Guide (9:44)" loading="lazy" decoding="async" class="video-media-card__thumb" />
+<a href="/videos/devops-iac/#video-DVzzQofoHLc" class="video-media-card__media" title="Open Demystifying NVKR: Declarative Builds, SBOMs &amp; Verified NVIDIA Releases">
+<img src="https://i.ytimg.com/vi/DVzzQofoHLc/mqdefault.jpg" alt="Demystifying NVKR: Declarative Builds, SBOMs &amp; Verified NVIDIA Releases" loading="lazy" decoding="async" class="video-media-card__thumb" />
 <span class="video-media-card__badge">🎬 DEEP DIVE</span>
 <span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">9:44</span>
+<span class="video-media-card__duration">6:43</span>
 <span class="video-media-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-media-card__body">
-<div class="video-media-card__title"><a href="/videos/ai-agents/#video-wbG4ZO3BF_U">Agentic AI on Azure TCO: Serverless, Foundry, AKS &amp; Container Apps FinOps Guide (9:44)</a></div>
-<div class="video-media-card__meta">AI Agents and MCP</div>
-</div>
-</div>
-<div class="video-media-card video-media-card--deepdive video-media-card--extra">
-<a href="/videos/cloud-native/#video-gIBnUR1CHNY" class="video-media-card__media" title="Open Azure Container Strategy: ACI vs ACA vs AKS Architectural Decision Guide">
-<img src="https://i.ytimg.com/vi/gIBnUR1CHNY/mqdefault.jpg" alt="Azure Container Strategy: ACI vs ACA vs AKS Architectural Decision Guide" loading="lazy" decoding="async" class="video-media-card__thumb" />
-<span class="video-media-card__badge">🎬 DEEP DIVE</span>
-<span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">9:14</span>
-<span class="video-media-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-media-card__body">
-<div class="video-media-card__title"><a href="/videos/cloud-native/#video-gIBnUR1CHNY">Azure Container Strategy: ACI vs ACA vs AKS Architectural Decision Guide</a></div>
-<div class="video-media-card__meta">Cloud Native Core</div>
+<div class="video-media-card__title"><a href="/videos/devops-iac/#video-DVzzQofoHLc">Demystifying NVKR: Declarative Builds, SBOMs &amp; Verified NVIDIA Releases</a></div>
+<div class="video-media-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 </div>
@@ -1336,21 +1336,21 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <details class="devops-stack-details video-recent-details" data-video-drawer="nubenetes-en-shorts" markdown="1">
 <summary class="devops-stack-summary video-recent-summary">⚡ Top 15 Nubenetes Shorts (English · Views + Likes + Comments) · Click to expand</summary>
 
-1. **[Why Azure Platform Teams Choose AzAPI Complexity | ALZ 2026 Architecture](/videos/devops-iac/#video-ptetbW0C0P8)** (`DevOps, IaC, and SRE · 2026-10-21 · 1:07 · 460 views · 2 likes`) — This architectural overview explains why enterprise Azure platform teams strategically adopt the Terraform AzAPI provider alongside AzureRM to directly interface with the… · [YouTube](https://www.youtube.com/watch?v=ptetbW0C0P8)
+1. **[Why Azure Platform Teams Choose AzAPI Complexity | ALZ 2026 Architecture](/videos/devops-iac/#video-ptetbW0C0P8)** (`DevOps, IaC, and SRE · 2026-10-21 · 1:07 · 462 views · 2 likes`) — This architectural overview explains why enterprise Azure platform teams strategically adopt the Terraform AzAPI provider alongside AzureRM to directly interface with the… · [YouTube](https://www.youtube.com/watch?v=ptetbW0C0P8)
 2. **[How Kueue Schedules Kubernetes AI Workloads | Fair-Share GPU Queuing](/videos/ai-agents/#video-RHHQJUp21Xk)** (`AI Agents and MCP · 2026-11-07 · 1:14 · 415 views`) — This architectural breakdown explains how Kueue functions as a cloud-native job queue controller on Kubernetes to manage multi-tenant access to scarce GPU accelerators. · [YouTube](https://www.youtube.com/watch?v=RHHQJUp21Xk)
-3. **[Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions](/videos/cloud-native/#video-27qa8ycKKqQ)** (`Cloud Native Core · 2026-11-09 · 1:37 · 275 views · 2 likes`) — This architectural breakdown delineates a strategic decision matrix between Azure Container Apps (ACA) and Azure Kubernetes Service (AKS) across five critical enterprise… · [YouTube](https://www.youtube.com/watch?v=27qa8ycKKqQ)
-4. **[How AVM and AzAPI Beat AzureRM Updates | ALZ 2026 Architecture Takeaway](/videos/devops-iac/#video-Q2fhHPqJnKk)** (`DevOps, IaC, and SRE · 2026-10-21 · 1:10 · 220 views`) — Explains how Azure Verified Modules (AVM) leverage the AzAPI provider under the hood to declare Azure Resource Manager (ARM) API properties directly, eliminating multi-month… · [YouTube](https://www.youtube.com/watch?v=Q2fhHPqJnKk)
+3. **[Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions](/videos/cloud-native/#video-27qa8ycKKqQ)** (`Cloud Native Core · 2026-11-09 · 1:37 · 284 views · 2 likes`) — This architectural breakdown delineates a strategic decision matrix between Azure Container Apps (ACA) and Azure Kubernetes Service (AKS) across five critical enterprise… · [YouTube](https://www.youtube.com/watch?v=27qa8ycKKqQ)
+4. **[How AVM and AzAPI Beat AzureRM Updates | ALZ 2026 Architecture Takeaway](/videos/devops-iac/#video-Q2fhHPqJnKk)** (`DevOps, IaC, and SRE · 2026-10-21 · 1:10 · 224 views`) — Explains how Azure Verified Modules (AVM) leverage the AzAPI provider under the hood to declare Azure Resource Manager (ARM) API properties directly, eliminating multi-month… · [YouTube](https://www.youtube.com/watch?v=Q2fhHPqJnKk)
 5. **[How AzAPI Enables Day Zero Deployments | ALZ 2026 Architecture Takeaway](/videos/devops-iac/#video-O_Mfirh5xqM)** (`DevOps, IaC, and SRE · 2026-10-21 · 1:08 · 216 views`) — Illustrates how the Terraform AzAPI provider enables Day-Zero deployments on Microsoft Azure by communicating directly with the Azure Resource Manager (ARM) REST control… · [YouTube](https://www.youtube.com/watch?v=O_Mfirh5xqM)
-6. **[Deploying Secure Azure Architecture with Verified Modules | AVM Labs](/videos/devops-iac/#video-xIkzOaSfB1c)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:05 · 166 views · 1 likes`) — This video demonstrates how to rapidly provision a hardened, zero-trust Azure foundation using Microsoft's pre-vetted Terraform Azure Verified Modules (AVM) instead of… · [YouTube](https://www.youtube.com/watch?v=xIkzOaSfB1c)
+6. **[Deploying Secure Azure Architecture with Verified Modules | AVM Labs](/videos/devops-iac/#video-xIkzOaSfB1c)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:05 · 167 views · 1 likes`) — This video demonstrates how to rapidly provision a hardened, zero-trust Azure foundation using Microsoft's pre-vetted Terraform Azure Verified Modules (AVM) instead of… · [YouTube](https://www.youtube.com/watch?v=xIkzOaSfB1c)
 7. **[How AzAPI Unlocks Day Zero Azure Features | ALZ 2026 Architecture Takeaway](/videos/devops-iac/#video-YWNUZfYelIM)** (`DevOps, IaC, and SRE · 2026-10-21 · 1:18 · 158 views`) — Details how platform engineers using Azure Verified Modules (AVM) and the AzAPI provider can pass raw ARM JSON payloads directly inside Terraform manifests to unlock preview… · [YouTube](https://www.youtube.com/watch?v=YWNUZfYelIM)
-8. **[How Azure Bastion Secures Virtual Machines | Zero Public IP Access](/videos/devops-iac/#video-QeVoCsTMBOQ)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:18 · 143 views`) — This video explains how Azure Bastion enforces zero-trust network architecture by providing secure, seamless RDP and SSH connectivity to virtual machines directly through… · [YouTube](https://www.youtube.com/watch?v=QeVoCsTMBOQ)
-9. **[How Azure Centralizes Cloud Monitoring | AVM Log Analytics Workspace](/videos/devops-iac/#video-oBkA9k32ECQ)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:26 · 136 views · 1 likes`) — This video demonstrates a 'telemetry-first' infrastructure deployment pattern using Azure Verified Modules (AVM) with Terraform to provision a centralized Log Analytics… · [YouTube](https://www.youtube.com/watch?v=oBkA9k32ECQ)
+8. **[How Azure Bastion Secures Virtual Machines | Zero Public IP Access](/videos/devops-iac/#video-QeVoCsTMBOQ)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:18 · 145 views`) — This video explains how Azure Bastion enforces zero-trust network architecture by providing secure, seamless RDP and SSH connectivity to virtual machines directly through… · [YouTube](https://www.youtube.com/watch?v=QeVoCsTMBOQ)
+9. **[How Azure Centralizes Cloud Monitoring | AVM Log Analytics Workspace](/videos/devops-iac/#video-oBkA9k32ECQ)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:26 · 141 views · 1 likes`) — This video demonstrates a 'telemetry-first' infrastructure deployment pattern using Azure Verified Modules (AVM) with Terraform to provision a centralized Log Analytics… · [YouTube](https://www.youtube.com/watch?v=oBkA9k32ECQ)
 10. **[Inside Microsoft Foundry's New Architecture | Azure AI Migration (Short)](/videos/ai-agents/#video-pPeNvrZUnV8)** (`AI Agents and MCP · 2026-11-09 · 1:11 · 129 views · 2 likes`) — Microsoft AI Foundry unifies Azure AI Studio, Azure OpenAI, and Cognitive Services under a consolidated Microsoft.CognitiveServices/accounts enterprise control plane… · [YouTube](https://www.youtube.com/watch?v=pPeNvrZUnV8)
-11. **[The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features](/videos/ai-agents/#video-cn_lMyaAWk4)** (`AI Agents and MCP · 2026-11-11 · 1:34 · 123 views · 1 likes`) — Red Hat OpenShift 5 establishes a modern enterprise platform foundation built on Kubernetes 1.36 and CRI-O, delivering seamless, non-disruptive in-place upgrades from… · [YouTube](https://www.youtube.com/watch?v=cn_lMyaAWk4)
-12. **[How Azure Key Vault Secures Infrastructure | AVM Secret Management](/videos/devops-iac/#video--JlLcd-4CIs)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:15 · 119 views`) — Demonstrates how the Azure Verified Module for Key Vault (avm-res-keyvault-vault) provisions a hardened vault, generates cryptographic SSH keys in-cloud, and injects virtual… · [YouTube](https://www.youtube.com/watch?v=-JlLcd-4CIs)
-13. **[How Managed Identities Kill Passwords | Azure Zero-Secret Security](/videos/devops-iac/#video-2YlxRtiYll4)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:13 · 109 views`) — This video illustrates how Azure Managed Identities eliminate static credentials and connection strings in cloud-native architectures by binding workloads directly to… · [YouTube](https://www.youtube.com/watch?v=2YlxRtiYll4)
-14. **[How AWS Emulator Fakes the Cloud (Smithy, Router & State) (Short)](/videos/cloud-native/#video-2MNcmkj9PMk)** (`Cloud Native Core · 2026-11-13 · 1:18 · 106 views`) — The open-source AWS Emulator simulates hundreds of AWS services in milliseconds by compiling wire protocols directly from official AWS Smithy models into modular Rust… · [YouTube](https://www.youtube.com/watch?v=2MNcmkj9PMk)
-15. **[How Azure VMs Access Storage Without Passwords | Managed Identity RBAC](/videos/devops-iac/#video-jwASueLUzhI)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:07 · 104 views`) — Shows how an Azure Virtual Machine provisioned with Azure Verified Modules authenticates via its System-Assigned Managed Identity (az login --identity) against the Azure… · [YouTube](https://www.youtube.com/watch?v=jwASueLUzhI)
+11. **[The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features](/videos/ai-agents/#video-cn_lMyaAWk4)** (`AI Agents and MCP · 2026-11-11 · 1:34 · 125 views · 1 likes`) — Red Hat OpenShift 5 establishes a modern enterprise platform foundation built on Kubernetes 1.36 and CRI-O, delivering seamless, non-disruptive in-place upgrades from… · [YouTube](https://www.youtube.com/watch?v=cn_lMyaAWk4)
+12. **[How Azure Key Vault Secures Infrastructure | AVM Secret Management](/videos/devops-iac/#video--JlLcd-4CIs)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:15 · 121 views`) — Demonstrates how the Azure Verified Module for Key Vault (avm-res-keyvault-vault) provisions a hardened vault, generates cryptographic SSH keys in-cloud, and injects virtual… · [YouTube](https://www.youtube.com/watch?v=-JlLcd-4CIs)
+13. **[How Managed Identities Kill Passwords | Azure Zero-Secret Security](/videos/devops-iac/#video-2YlxRtiYll4)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:13 · 110 views`) — This video illustrates how Azure Managed Identities eliminate static credentials and connection strings in cloud-native architectures by binding workloads directly to… · [YouTube](https://www.youtube.com/watch?v=2YlxRtiYll4)
+14. **[How AWS Emulator Fakes the Cloud (Smithy, Router & State) (Short)](/videos/cloud-native/#video-2MNcmkj9PMk)** (`Cloud Native Core · 2026-11-13 · 1:18 · 107 views`) — The open-source AWS Emulator simulates hundreds of AWS services in milliseconds by compiling wire protocols directly from official AWS Smithy models into modular Rust… · [YouTube](https://www.youtube.com/watch?v=2MNcmkj9PMk)
+15. **[How OpenShift 5 Simplifies Cluster Upgrades: In-Place Update from 4.22 (Short)](/videos/ai-agents/#video-sYAEKwUDqJY)** (`AI Agents and MCP · 2026-11-11 · 1:21 · 106 views`) — Red Hat OpenShift 5 eliminates traditional major-version migration friction by introducing non-disruptive, in-place upgrade pathways directly from OpenShift 4.22 treated… · [YouTube](https://www.youtube.com/watch?v=sYAEKwUDqJY)
 
 </details>
 
@@ -1358,27 +1358,27 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <summary class="devops-stack-summary video-recent-summary">🎬 Top 15 Nubenetes Deep Dives (English · Views + Likes + Comments) · Click to expand</summary>
 
 1. **[Red Hat OpenShift 5 Architecture Guide: Kubernetes 1.36, Agentic AI & Virtualization](/videos/ai-agents/#video-1bs9TiAjWO8)** (`AI Agents and MCP · 2026-11-11 · 8:41 · 206 views`) — Red Hat OpenShift 5 introduces a modernized enterprise hybrid cloud platform aligned with Kubernetes 1.36, featuring non-disruptive in-place upgrades from 4.22 and an… · [YouTube](https://www.youtube.com/watch?v=1bs9TiAjWO8)
-2. **[Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps & Trade-Offs](/videos/ai-agents/#video-wJeUCakwZO0)** (`AI Agents and MCP · 2026-11-13 · 9:49 · 85 views · 2 likes`) — This architectural guide details how to integrate Amazon's open-source AWS Emulator into local workflows, Atmos, and CI/CD pipelines to validate Terraform infrastructure… · [YouTube](https://www.youtube.com/watch?v=wJeUCakwZO0)
-3. **[From Prompts to Graph Swarms: Andrej Karpathy's AI Graph Architecture Masterclass](/videos/ai-agents/#video-5J484Se-Nso)** (`AI Agents and MCP · 2026-11-11 · 8:44 · 68 views`) — This masterclass outlines the paradigm shift from fragile prompt engineering to graph-engineered multi-agent swarms, addressing context crashes and AI amnesia through… · [YouTube](https://www.youtube.com/watch?v=5J484Se-Nso)
-4. **[Azure Verified Modules Lab: Complete Terraform End-to-End Walkthrough](/videos/devops-iac/#video-I4s0A1uXEUg)** (`DevOps, IaC, and SRE · 2026-10-24 · 7:02 · 65 views`) — Hands-on technical walkthrough demonstrating how to compose and deploy production Azure infrastructure using Terraform Azure Verified Modules (AVM), enforcing RBAC, private… · [YouTube](https://www.youtube.com/watch?v=I4s0A1uXEUg)
-5. **[NVIDIA SkillEvaluator: Three-Tier AI Agent Skills Evaluation & Security Guide](/videos/ai-agents/#video-DVWkJ-5Z_zY)** (`AI Agents and MCP · 2026-11-13 · 7:09 · 55 views`) — NVIDIA SkillEvaluator establishes an enterprise-grade validation framework for Agent Skills, structuring verification across deterministic static security gates (Tier 1)… · [YouTube](https://www.youtube.com/watch?v=DVWkJ-5Z_zY)
-6. **[Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks](/videos/cloud-native/#video-Y4ctPuDIXhY)** (`Cloud Native Core · 2026-11-14 · 7:26 · 53 views · 1 likes`) — This architectural guide details multi-region disaster recovery for enterprise Apache Kafka deployments, evaluating synchronous stretch clusters versus asynchronous… · [YouTube](https://www.youtube.com/watch?v=Y4ctPuDIXhY)
+2. **[Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps & Trade-Offs](/videos/ai-agents/#video-wJeUCakwZO0)** (`AI Agents and MCP · 2026-11-13 · 9:49 · 86 views · 2 likes`) — This architectural guide details how to integrate Amazon's open-source AWS Emulator into local workflows, Atmos, and CI/CD pipelines to validate Terraform infrastructure… · [YouTube](https://www.youtube.com/watch?v=wJeUCakwZO0)
+3. **[Azure Verified Modules Lab: Complete Terraform End-to-End Walkthrough](/videos/devops-iac/#video-I4s0A1uXEUg)** (`DevOps, IaC, and SRE · 2026-10-24 · 7:02 · 78 views`) — Hands-on technical walkthrough demonstrating how to compose and deploy production Azure infrastructure using Terraform Azure Verified Modules (AVM), enforcing RBAC, private… · [YouTube](https://www.youtube.com/watch?v=I4s0A1uXEUg)
+4. **[From Prompts to Graph Swarms: Andrej Karpathy's AI Graph Architecture Masterclass](/videos/ai-agents/#video-5J484Se-Nso)** (`AI Agents and MCP · 2026-11-11 · 8:44 · 72 views`) — This masterclass outlines the paradigm shift from fragile prompt engineering to graph-engineered multi-agent swarms, addressing context crashes and AI amnesia through… · [YouTube](https://www.youtube.com/watch?v=5J484Se-Nso)
+5. **[Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks](/videos/cloud-native/#video-Y4ctPuDIXhY)** (`Cloud Native Core · 2026-11-14 · 7:26 · 56 views · 1 likes`) — This architectural guide details multi-region disaster recovery for enterprise Apache Kafka deployments, evaluating synchronous stretch clusters versus asynchronous… · [YouTube](https://www.youtube.com/watch?v=Y4ctPuDIXhY)
+6. **[NVIDIA SkillEvaluator: Three-Tier AI Agent Skills Evaluation & Security Guide](/videos/ai-agents/#video-DVWkJ-5Z_zY)** (`AI Agents and MCP · 2026-11-13 · 7:09 · 55 views`) — NVIDIA SkillEvaluator establishes an enterprise-grade validation framework for Agent Skills, structuring verification across deterministic static security gates (Tier 1)… · [YouTube](https://www.youtube.com/watch?v=DVWkJ-5Z_zY)
 7. **[Demystifying NVKR: Declarative Builds, SBOMs & Verified NVIDIA Releases](/videos/devops-iac/#video-DVzzQofoHLc)** (`DevOps, IaC, and SRE · 2026-11-15 · 6:43 · 43 views`) — NVIDIA Kubernetes Recipes (NVKR) provides a declarative, reproducible release factory for constructing NVIDIA Kubernetes Engine (NVKE) and AI Cluster Runtime (AICR)… · [YouTube](https://www.youtube.com/watch?v=DVzzQofoHLc)
 8. **[Azure Container Strategy: ACI vs ACA vs AKS Architectural Decision Guide](/videos/cloud-native/#video-gIBnUR1CHNY)** (`Cloud Native Core · 2026-11-09 · 9:14 · 43 views`) — This architectural guide dissects Azure's container hosting landscape, establishing clear boundaries between Azure Container Instances (ACI), Azure Container Apps (ACA), and… · [YouTube](https://www.youtube.com/watch?v=gIBnUR1CHNY)
 9. **[AKS vs AKS Local vs OpenShift: Enterprise Kubernetes Strategy & Hybrid Cloud](/videos/cloud-native/#video-AdKSA50W4P4)** (`Cloud Native Core · 2026-11-09 · 8:03 · 42 views`) — This architectural guide navigates the enterprise container orchestration spectrum across Azure Container Apps, AKS Automatic, AKS Standard, AKS Local, and Azure Red Hat… · [YouTube](https://www.youtube.com/watch?v=AdKSA50W4P4)
-10. **[Red Hat OpenShift 5 Technical Deep Dive: Enterprise AI, In-Place Upgrades & Virt 5](/videos/ai-agents/#video-4-oLXvCaZiM)** (`AI Agents and MCP · 2026-11-11 · 7:25 · 39 views`) — Red Hat OpenShift 5 introduces seamless in-place major version upgrades paired with Lightspeed AI agentic pre-flight checks to map CRD/API conflicts before maintenance… · [YouTube](https://www.youtube.com/watch?v=4-oLXvCaZiM)
+10. **[Red Hat OpenShift 5 Technical Deep Dive: Enterprise AI, In-Place Upgrades & Virt 5](/videos/ai-agents/#video-4-oLXvCaZiM)** (`AI Agents and MCP · 2026-11-11 · 7:25 · 40 views`) — Red Hat OpenShift 5 introduces seamless in-place major version upgrades paired with Lightspeed AI agentic pre-flight checks to map CRD/API conflicts before maintenance… · [YouTube](https://www.youtube.com/watch?v=4-oLXvCaZiM)
 11. **[Control vs Productivity: AKS, OpenShift, Tanzu & Rancher Multi-Distro Matrix](/videos/cloud-native/#video-kSlp-I6WvqE)** (`Cloud Native Core · 2026-11-09 · 8:17 · 35 views`) — This architectural breakdown navigates enterprise container adoption by evaluating the spectrum between developer-focused serverless platforms (Azure Container Apps with… · [YouTube](https://www.youtube.com/watch?v=kSlp-I6WvqE)
 12. **[Azure Red Hat OpenShift (ARO) vs AKS & Container Apps: Enterprise Kubernetes Strategy](/videos/cloud-native/#video-pJ2njiTF5xA)** (`Cloud Native Core · 2026-11-22 · 7:58 · 29 views`) — This video presents an architectural comparison of Azure Red Hat OpenShift (ARO) with Hosted Control Planes, Azure Kubernetes Service (AKS), and Azure Container Apps (ACA)… · [YouTube](https://www.youtube.com/watch?v=pJ2njiTF5xA)
 13. **[AWS Emulator: Inside Amazon's AI-Built Local AWS Cloud Clone](/videos/ai-agents/#video-e15CNmR8oY0)** (`AI Agents and MCP · 2026-11-13 · 9:50 · 29 views`) — This architectural breakdown explores Amazon's open-source `aws/aws-emulator`, a local AWS cloud clone featuring 436 Rust service crates generated and maintained… · [YouTube](https://www.youtube.com/watch?v=e15CNmR8oY0)
 14. **[Modern Kubernetes Autoscaling Guide: HPA, VPA, KEDA, Knative, CA & Karpenter](/videos/cloud-native/#video-7TaMSrY2LME)** (`Cloud Native Core · 2026-11-09 · 8:41 · 29 views`) — This architectural guide details a complete multi-tier Kubernetes autoscaling framework, contrasting Layer 1 workload mechanics (HPA, VPA with in-place pod resizing, KEDA… · [YouTube](https://www.youtube.com/watch?v=7TaMSrY2LME)
-15. **[Microsoft Foundry Masterclass: Complete End-to-End Enterprise AI Guide](/videos/ai-agents/#video-0jIpmIPxCSs)** (`AI Agents and MCP · 2026-11-09 · 9:08 · 29 views`) — This masterclass provides an architectural blueprint for operationalizing generative AI workloads using Microsoft AI Foundry, spanning foundation model evaluation, Azure AI… · [YouTube](https://www.youtube.com/watch?v=0jIpmIPxCSs)
+15. **[Karpenter vs. Cluster Autoscaler: Deep Dive on Node Autoscaling & Consolidation](/videos/cloud-native/#video-D_twmWLrBbI)** (`Cloud Native Core · 2026-11-09 · 6:39 · 29 views`) — This architectural analysis contrasts traditional Auto Scaling Group-bound Cluster Autoscalers with the group-less, API-driven provisioning engine of Karpenter. · [YouTube](https://www.youtube.com/watch?v=D_twmWLrBbI)
 
 </details>
 
 <details class="devops-stack-details video-recent-details" data-video-drawer="nubenetes-es-shorts" markdown="1">
 <summary class="devops-stack-summary video-recent-summary">⚡ Top 15 Nubenetes Shorts (Spanish · Views + Likes + Comments) · Click to expand</summary>
 
-1. **[Cómo Archivar Facturas Seis Años en Azure sin Arruinarte](/videos/devops-iac/#video-7ZerGBHznr8)** (`DevOps, IaC, and SRE · 2026-10-14 · 1:08 · 387 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: Cómo Archivar Facturas Seis Años en Azure sin Arruinarte. · [YouTube](https://www.youtube.com/watch?v=7ZerGBHznr8)
+1. **[Cómo Archivar Facturas Seis Años en Azure sin Arruinarte](/videos/devops-iac/#video-7ZerGBHznr8)** (`DevOps, IaC, and SRE · 2026-10-14 · 1:08 · 390 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: Cómo Archivar Facturas Seis Años en Azure sin Arruinarte. · [YouTube](https://www.youtube.com/watch?v=7ZerGBHznr8)
 2. **[Cómo ArgoCD orquesta dependencias complejas](/videos/devops-iac/#video-vOAP50bVGRk)** (`DevOps, IaC, and SRE · 2026-09-28 · 1:20 · 261 views · 1 likes`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: Cómo ArgoCD orquesta dependencias complejas. · [YouTube](https://www.youtube.com/watch?v=vOAP50bVGRk)
 3. **[Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies](/videos/cloud-native/#video-ZnUcxt7ADN8)** (`Cloud Native Core · 2026-10-01 · 1:05 · 254 views · 1 likes`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies. · [YouTube](https://www.youtube.com/watch?v=ZnUcxt7ADN8)
 4. **[Cómo Conectar el Frontend con eBPF: Del Navegador al Kernel en Linux](/videos/devops-iac/#video-QdUdLTSOyZE)** (`DevOps, IaC, and SRE · 2026-10-07 · 1:12 · 213 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: Cómo Conectar el Frontend con eBPF: Del Navegador al Kernel en Linux. · [YouTube](https://www.youtube.com/watch?v=QdUdLTSOyZE)
@@ -1389,7 +1389,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 9. **[La Evolución de las Redes en OpenShift 4.20: De Ingress a Gateway API y Ambient](/videos/cloud-native/#video-T9Xv91o_awE)** (`Cloud Native Core · 2026-10-01 · 1:04 · 111 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: La Evolución de las Redes en OpenShift 4.20: De Ingress a Gateway API y Ambient. · [YouTube](https://www.youtube.com/watch?v=T9Xv91o_awE)
 10. **[Cómo Traefik Redirige Hacia Keycloak](/videos/cloud-native/#video-TBkAAdcwoOQ)** (`Cloud Native Core · 2026-09-28 · 1:10 · 101 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: Cómo Traefik Redirige Hacia Keycloak. · [YouTube](https://www.youtube.com/watch?v=TBkAAdcwoOQ)
 11. **[Cómo un clúster aislado engaña a la nube](/videos/cloud-native/#video-_SWMWEVFAtg)** (`Cloud Native Core · 2026-09-28 · 1:22 · 85 views · 1 likes`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: Cómo un clúster aislado engaña a la nube. · [YouTube](https://www.youtube.com/watch?v=_SWMWEVFAtg)
-12. **[Cómo Entra ID y el Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure](/videos/devops-iac/#video-n0WsRakBpZQ)** (`DevOps, IaC, and SRE · 2026-09-30 · 1:02 · 81 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: Cómo Entra ID y el Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure. · [YouTube](https://www.youtube.com/watch?v=n0WsRakBpZQ)
+12. **[Cómo Entra ID y el Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure](/videos/devops-iac/#video-n0WsRakBpZQ)** (`DevOps, IaC, and SRE · 2026-09-30 · 1:02 · 83 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: Cómo Entra ID y el Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure. · [YouTube](https://www.youtube.com/watch?v=n0WsRakBpZQ)
 13. **[Cuándo Usar Istio Ambient Mesh en OpenShift 4.20: Batch Jobs, IA y Aislamiento](/videos/cloud-native/#video-PN98rBaf0vM)** (`Cloud Native Core · 2026-10-01 · 1:10 · 70 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: Cuándo Usar Istio Ambient Mesh en OpenShift 4.20: Batch Jobs, IA y Aislamiento. · [YouTube](https://www.youtube.com/watch?v=PN98rBaf0vM)
 14. **[Cómo dominar Datadog en OpenShift](/videos/devops-iac/#video-L8RF5shI_v4)** (`DevOps, IaC, and SRE · 2026-09-25 · 1:16 · 68 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: Cómo dominar Datadog en OpenShift. · [YouTube](https://www.youtube.com/watch?v=L8RF5shI_v4)
 15. **[Cómo Datadog inyecta librerías en OpenShift](/videos/devops-iac/#video-edros1m5Aoo)** (`DevOps, IaC, and SRE · 2026-09-25 · 1:10 · 42 views · 1 likes`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural Short: Cómo Datadog inyecta librerías en OpenShift. · [YouTube](https://www.youtube.com/watch?v=edros1m5Aoo)
@@ -1409,8 +1409,8 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 8. **[GitOps y Backstage con Jenkins](/videos/fundamentals/#video-9-SEY9DKrFA)** (`Fundamentals · 2026-09-10 · 7:59 · 16 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: GitOps y Backstage con Jenkins. · [YouTube](https://www.youtube.com/watch?v=9-SEY9DKrFA)
 9. **[Azure Terraform 2026: Eliminación de Secretos en CLI con Key Vault y Zero Trust](/videos/devops-iac/#video-MoXkLow-asc)** (`DevOps, IaC, and SRE · 2026-09-30 · 6:19 · 14 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: Azure Terraform 2026: Eliminación de Secretos en CLI con Key Vault y Zero Trust. · [YouTube](https://www.youtube.com/watch?v=MoXkLow-asc)
 10. **[OpenShift East West con Traefik en AWS - Split Horizon de AWS](/videos/cloud-native/#video-b7M_M9dYPsk)** (`Cloud Native Core · 2026-09-10 · 6:32 · 14 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: OpenShift East West con Traefik en AWS - Split Horizon de AWS. · [YouTube](https://www.youtube.com/watch?v=b7M_M9dYPsk)
-11. **[FinOps en Azure: Control de Costes en Telemetría, Logs y Monitorización](/videos/devops-iac/#video-jXgyXSNmXwM)** (`DevOps, IaC, and SRE · 2026-10-15 · 5:33 · 12 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: FinOps en Azure: Control de Costes en Telemetría, Logs y Monitorización. · [YouTube](https://www.youtube.com/watch?v=jXgyXSNmXwM)
-12. **[Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción](/videos/ai-agents/#video-Y5g-xEnYMYw)** (`AI Agents and MCP · 2026-11-09 · 6:18 · 12 views`) `[SPANISH CONTENT]` — Presents a phased architectural framework for migrating generative AI workloads to Microsoft Azure AI Foundry with zero downtime. · [YouTube](https://www.youtube.com/watch?v=Y5g-xEnYMYw)
+11. **[Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción](/videos/ai-agents/#video-Y5g-xEnYMYw)** (`AI Agents and MCP · 2026-11-09 · 6:18 · 13 views`) `[SPANISH CONTENT]` — Presents a phased architectural framework for migrating generative AI workloads to Microsoft Azure AI Foundry with zero downtime. · [YouTube](https://www.youtube.com/watch?v=Y5g-xEnYMYw)
+12. **[FinOps en Azure: Control de Costes en Telemetría, Logs y Monitorización](/videos/devops-iac/#video-jXgyXSNmXwM)** (`DevOps, IaC, and SRE · 2026-10-15 · 5:33 · 12 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: FinOps en Azure: Control de Costes en Telemetría, Logs y Monitorización. · [YouTube](https://www.youtube.com/watch?v=jXgyXSNmXwM)
 13. **[Arquitectura de Microsoft Foundry: Migración Empresarial y Control de Recursos](/videos/ai-agents/#video-jlYcf5S5Wvw)** (`AI Agents and MCP · 2026-11-09 · 6:52 · 12 views`) `[SPANISH CONTENT]` — Analiza la convergencia arquitectónica de Azure AI Studio, Azure OpenAI y Cognitive Services hacia el plano de control unificado de Microsoft AI Foundry bajo el proveedor de… · [YouTube](https://www.youtube.com/watch?v=jlYcf5S5Wvw)
 14. **[Interceptación L7 - Traefik en OpenShift AWS](/videos/cloud-native/#video-pWIy-3vABQo)** (`Cloud Native Core · 2026-09-10 · 6:26 · 11 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: Interceptación L7 - Traefik en OpenShift AWS. · [YouTube](https://www.youtube.com/watch?v=pWIy-3vABQo)
 15. **[Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints](/videos/cloud-native/#video-j9HNF-73zDQ)** (`Cloud Native Core · 2026-10-15 · 7:14 · 10 views · 1 likes`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints. · [YouTube](https://www.youtube.com/watch?v=j9HNF-73zDQ)
@@ -1420,41 +1420,41 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <details class="devops-stack-details video-recent-details" data-video-drawer="nubenetes-podcasts" markdown="1">
 <summary class="devops-stack-summary video-recent-summary">🎙️ Top 15 Nubenetes Podcasts (English & Spanish · Views + Likes + Comments) · Click to expand</summary>
 
-1. 🆕 **[La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast](/videos/devops-iac/#video-cby_y52Z_1I)** (`DevOps, IaC, and SRE · 2026-12-09 · 26:50 · 17 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast. · [YouTube](https://www.youtube.com/watch?v=cby_y52Z_1I)
-2. 🆕 **[Podcast: Azure FinOps Hacks to Save Millions](/videos/cloud-native/#video-M9kpx1CLpJk)** (`Cloud Native Core · 2026-12-08 · 49:21 · 14 views`) — This architectural masterclass details the open-source Azure Hybrid IaaS FinOps Framework, demonstrating how to reduce enterprise cloud spend from $173,000 to $39,000… · [YouTube](https://www.youtube.com/watch?v=M9kpx1CLpJk)
-3. 🆕 **[Scaling from 1-2 VMs & Docker to Serverless Containers & Kubernetes](/videos/cloud-native/#video-yDesSwJUtwM)** (`Cloud Native Core · 2026-12-08 · 26:14 · 12 views · 1 likes`) — This architectural deep dive analyzes the evolutionary path from single VMs running Docker Compose to serverless containers and managed Kubernetes. · [YouTube](https://www.youtube.com/watch?v=yDesSwJUtwM)
-4. 🆕 **[Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI](/videos/devops-iac/#video-pJYsOar1bBE)** (`DevOps, IaC, and SRE · 2026-12-09 · 21:38 · 10 views · 1 likes`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI. · [YouTube](https://www.youtube.com/watch?v=pJYsOar1bBE)
-5. 🆕 **[Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas](/videos/ai-agents/#video-9O1hM2fqfvI)** (`AI Agents and MCP · 2026-12-07 · 26:04 · 9 views · 1 likes`) — This architectural breakdown analyzes the 48-concept, 8-region AI-Agnostic Atlas for production enterprise AI, contrasting naive context window stuffing with advanced… · [YouTube](https://www.youtube.com/watch?v=9O1hM2fqfvI)
-6. 🆕 **[Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks](/videos/devops-iac/#video-O7h70cHnTOM)** (`DevOps, IaC, and SRE · 2026-12-08 · 43:59 · 9 views`) — This masterclass podcast explores OpenTelemetry eBPF Instrumentation (OBI) for extracting native RED metrics at Ring 0 without SDKs, bridging metrics, traces, and logs via… · [YouTube](https://www.youtube.com/watch?v=O7h70cHnTOM)
-7. 🆕 **[Podcast: Air Gapped Observability: 12 Platforms Comparison & TCO](/videos/devops-iac/#video-NNuMbav6Jgo)** (`DevOps, IaC, and SRE · 2026-12-08 · 55:24 · 8 views · 1 likes`) — This architectural masterclass evaluates 12 enterprise observability platforms within strictly disconnected, air-gapped hybrid cloud environments, analyzing operational… · [YouTube](https://www.youtube.com/watch?v=NNuMbav6Jgo)
-8. 🆕 **[Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh](/videos/cloud-native/#video-5uz9Ip04c84)** (`Cloud Native Core · 2026-12-08 · 15:57 · 8 views`) `[SPANISH CONTENT]` — This episode evaluates enterprise routing challenges in Kubernetes and Red Hat OpenShift on AWS, focusing on eliminating the dual-URL antipattern by implementing a Unified… · [YouTube](https://www.youtube.com/watch?v=5uz9Ip04c84)
-9. 🆕 **[Azure Verified Modules Replace Monolithic Architectures | ALZ 2026 Podcast](/videos/cloud-native/#video-eD81hI_Xi28)** (`Cloud Native Core · 2026-12-08 · 39:22 · 8 views`) — This architectural breakdown analyzes the retirement of the monolithic CAF Terraform module and the enterprise shift toward composable Azure Verified Modules (AVM) for blast… · [YouTube](https://www.youtube.com/watch?v=eD81hI_Xi28)
-10. 🆕 **[Podcast: Grafana Alloy Telemetry Pipelines on OpenShift](/videos/devops-iac/#video-EqcQCcN5zgA)** (`DevOps, IaC, and SRE · 2026-12-08 · 36:03 · 6 views`) — This technical masterclass details the enterprise-grade implementation of Grafana Alloy for telemetry pipelines on Red Hat OpenShift 4.x, highlighting declarative… · [YouTube](https://www.youtube.com/watch?v=EqcQCcN5zgA)
-11. 🆕 **[Podcast: 02 Vision 2026 Azure Terraform Blueprint](/videos/devops-iac/#video-gPme_wes-PY)** (`DevOps, IaC, and SRE · 2026-12-08 · 53:36 · 6 views`) — This architectural deep-dive explores the production-grade design of the Vision 2026 Azure Terraform Blueprint, emphasizing sovereign cloud foundations, multi-subscription… · [YouTube](https://www.youtube.com/watch?v=gPme_wes-PY)
-12. 🆕 **[Podcast: The 2026 GKE Golden Path Blueprint](/videos/cloud-native/#video-zEPjw_pf2yw)** (`Cloud Native Core · 2026-12-08 · 46:07 · 6 views`) — An architectural deep-dive into autonomous platform engineering on Google Kubernetes Engine (GKE) for 2026, featuring zero-touch Internal Developer Platforms via Spotify… · [YouTube](https://www.youtube.com/watch?v=zEPjw_pf2yw)
-13. 🆕 **[Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM](/videos/devops-iac/#video-E7WVRMtjptc)** (`DevOps, IaC, and SRE · 2026-12-09 · 23:59 · 6 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM. · [YouTube](https://www.youtube.com/watch?v=E7WVRMtjptc)
-14. 🆕 **[Podcast: How Math Keeps OpenShift 4.20 Alive: P99 Latency & etcd](/videos/cloud-native/#video-t4uOuRq5FSc)** (`Cloud Native Core · 2026-12-08 · 52:15 · 5 views`) — This architectural masterclass deconstructs the mathematical foundations of running Red Hat OpenShift 4.20 at scale, analyzing how queueing theory, statistical tail latency… · [YouTube](https://www.youtube.com/watch?v=t4uOuRq5FSc)
-15. 🆕 **[Podcast: Scaling Datadog on OpenShift with Operators](/videos/devops-iac/#video-yhqfo5t4ZKw)** (`DevOps, IaC, and SRE · 2026-12-08 · 47:44 · 4 views`) — This architectural deep dive analyzes enterprise-scale telemetry collection on Red Hat OpenShift, contrasting Helm deployments with the Kubernetes Operator pattern via OLM… · [YouTube](https://www.youtube.com/watch?v=yhqfo5t4ZKw)
+1. **[La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast](/videos/devops-iac/#video-cby_y52Z_1I)** (`DevOps, IaC, and SRE · 2026-12-09 · 26:50 · 21 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast. · [YouTube](https://www.youtube.com/watch?v=cby_y52Z_1I)
+2. **[Podcast: Azure FinOps Hacks to Save Millions](/videos/cloud-native/#video-M9kpx1CLpJk)** (`Cloud Native Core · 2026-12-08 · 49:21 · 17 views`) — This architectural masterclass details the open-source Azure Hybrid IaaS FinOps Framework, demonstrating how to reduce enterprise cloud spend from $173,000 to $39,000… · [YouTube](https://www.youtube.com/watch?v=M9kpx1CLpJk)
+3. **[Azure Verified Modules Replace Monolithic Architectures | ALZ 2026 Podcast](/videos/cloud-native/#video-eD81hI_Xi28)** (`Cloud Native Core · 2026-12-08 · 39:22 · 13 views`) — This architectural breakdown analyzes the retirement of the monolithic CAF Terraform module and the enterprise shift toward composable Azure Verified Modules (AVM) for blast… · [YouTube](https://www.youtube.com/watch?v=eD81hI_Xi28)
+4. **[Scaling from 1-2 VMs & Docker to Serverless Containers & Kubernetes](/videos/cloud-native/#video-yDesSwJUtwM)** (`Cloud Native Core · 2026-12-08 · 26:14 · 12 views · 1 likes`) — This architectural deep dive analyzes the evolutionary path from single VMs running Docker Compose to serverless containers and managed Kubernetes. · [YouTube](https://www.youtube.com/watch?v=yDesSwJUtwM)
+5. **[Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI](/videos/devops-iac/#video-pJYsOar1bBE)** (`DevOps, IaC, and SRE · 2026-12-09 · 21:38 · 10 views · 1 likes`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI. · [YouTube](https://www.youtube.com/watch?v=pJYsOar1bBE)
+6. **[Podcast: Air Gapped Observability: 12 Platforms Comparison & TCO](/videos/devops-iac/#video-NNuMbav6Jgo)** (`DevOps, IaC, and SRE · 2026-12-08 · 55:24 · 9 views · 1 likes`) — This architectural masterclass evaluates 12 enterprise observability platforms within strictly disconnected, air-gapped hybrid cloud environments, analyzing operational… · [YouTube](https://www.youtube.com/watch?v=NNuMbav6Jgo)
+7. **[Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas](/videos/ai-agents/#video-9O1hM2fqfvI)** (`AI Agents and MCP · 2026-12-07 · 26:04 · 9 views · 1 likes`) — This architectural breakdown analyzes the 48-concept, 8-region AI-Agnostic Atlas for production enterprise AI, contrasting naive context window stuffing with advanced… · [YouTube](https://www.youtube.com/watch?v=9O1hM2fqfvI)
+8. **[Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks](/videos/devops-iac/#video-O7h70cHnTOM)** (`DevOps, IaC, and SRE · 2026-12-08 · 43:59 · 9 views`) — This masterclass podcast explores OpenTelemetry eBPF Instrumentation (OBI) for extracting native RED metrics at Ring 0 without SDKs, bridging metrics, traces, and logs via… · [YouTube](https://www.youtube.com/watch?v=O7h70cHnTOM)
+9. 🆕 **[Snowflake AI Data Cloud: Iceberg, SPCS Kubernetes, IaC y Cortex AI (ES) | Podcast](/videos/ai-agents/#video-xq0R3D11G4g)** (`AI Agents and MCP · 2026-12-29 · 32:48 · 8 views`) — This architectural deep dive explores the evolution of the Snowflake AI Data Cloud across multi-cloud environments, focusing on its 3-layer architecture, native Apache… · [YouTube](https://www.youtube.com/watch?v=xq0R3D11G4g)
+10. **[Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh](/videos/cloud-native/#video-5uz9Ip04c84)** (`Cloud Native Core · 2026-12-08 · 15:57 · 8 views`) `[SPANISH CONTENT]` — This episode evaluates enterprise routing challenges in Kubernetes and Red Hat OpenShift on AWS, focusing on eliminating the dual-URL antipattern by implementing a Unified… · [YouTube](https://www.youtube.com/watch?v=5uz9Ip04c84)
+11. **[Podcast: Grafana Alloy Telemetry Pipelines on OpenShift](/videos/devops-iac/#video-EqcQCcN5zgA)** (`DevOps, IaC, and SRE · 2026-12-08 · 36:03 · 7 views`) — This technical masterclass details the enterprise-grade implementation of Grafana Alloy for telemetry pipelines on Red Hat OpenShift 4.x, highlighting declarative… · [YouTube](https://www.youtube.com/watch?v=EqcQCcN5zgA)
+12. **[Podcast: 02 Vision 2026 Azure Terraform Blueprint](/videos/devops-iac/#video-gPme_wes-PY)** (`DevOps, IaC, and SRE · 2026-12-08 · 53:36 · 6 views`) — This architectural deep-dive explores the production-grade design of the Vision 2026 Azure Terraform Blueprint, emphasizing sovereign cloud foundations, multi-subscription… · [YouTube](https://www.youtube.com/watch?v=gPme_wes-PY)
+13. **[Podcast: The 2026 GKE Golden Path Blueprint](/videos/cloud-native/#video-zEPjw_pf2yw)** (`Cloud Native Core · 2026-12-08 · 46:07 · 6 views`) — An architectural deep-dive into autonomous platform engineering on Google Kubernetes Engine (GKE) for 2026, featuring zero-touch Internal Developer Platforms via Spotify… · [YouTube](https://www.youtube.com/watch?v=zEPjw_pf2yw)
+14. **[Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM](/videos/devops-iac/#video-E7WVRMtjptc)** (`DevOps, IaC, and SRE · 2026-12-09 · 23:59 · 6 views`) `[SPANISH CONTENT]` — Official @nubenetes Spanish architectural deep dive: Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM. · [YouTube](https://www.youtube.com/watch?v=E7WVRMtjptc)
+15. **[Podcast: Backstage IDP Curing Software Complexity with Golden Paths](/videos/devops-iac/#video-kK_bHjEjlxs)** (`DevOps, IaC, and SRE · 2026-12-08 · 55:48 · 5 views`) — This architectural examination explores how Platform Engineering reduces organizational cognitive load and cures enterprise software complexity through standardized 'Golden… · [YouTube](https://www.youtube.com/watch?v=kK_bHjEjlxs)
 
 </details>
 
 <details class="devops-stack-details video-recent-details" data-video-drawer="external-curated" markdown="1">
 <summary class="devops-stack-summary video-recent-summary">🌍 Top 15 Community & External Videos in Nubenetes (Non-NotebookLM · Views + Likes + Comments) · Click to expand</summary>
 
-1. **[Stanford CS229: Building Large Language Models (LLMs)](/videos/ai-agents/#video-9vM4p9NN0Ts)** (`AI Agents and MCP · 2024-08-27 · 1:44:31 · 3.4M views · 81.7k likes · 1.2k comments`) — This Stanford CS229 technical deep-dive deconstructs the transition from raw autoregressive language models to instruction-tuned assistants, focusing on the systems… · [YouTube](https://www.youtube.com/watch?v=9vM4p9NN0Ts)
+1. **[Stanford CS229: Building Large Language Models (LLMs)](/videos/ai-agents/#video-9vM4p9NN0Ts)** (`AI Agents and MCP · 2024-08-27 · 1:44:31 · 3.4M views · 81.8k likes · 1.2k comments`) — This Stanford CS229 technical deep-dive deconstructs the transition from raw autoregressive language models to instruction-tuned assistants, focusing on the systems… · [YouTube](https://www.youtube.com/watch?v=9vM4p9NN0Ts)
 2. **[Mastering Claude Code in 30 minutes](/videos/ai-agents/#video-6eBSHbLKuN0)** (`AI Agents and MCP · 2025-05-22 · 28:07 · 2M views · 42.4k likes`) — This technical session explores the architecture and implementation of Claude Code, Anthropic's agentic CLI designed for autonomous, multi-step engineering tasks. · [YouTube](https://www.youtube.com/watch?v=6eBSHbLKuN0)
-3. **[¿Qué es una Red Neuronal? Parte 1 : La Neurona | DotCSV](/videos/ai-agents/#video-MRIv2IwFTPg)** (`AI Agents and MCP · 2018-03-19 · 9:15 · 882k views · 31k likes · 534 comments`) `[SPANISH CONTENT]` — This video deconstructs the foundational mathematical and algorithmic mechanics of a single artificial neuron, illustrating its direct relationship with linear regression… · [YouTube](https://www.youtube.com/watch?v=MRIv2IwFTPg)
-4. **[Kubernetes: The Documentary (PART 1)](/videos/fundamentals/#video-BE77h7dmoQU)** (`Fundamentals · 2022-01-21 · 24:55 · 530.1k views · 12.8k likes · 345 comments`) — This documentary chronicles the origin of Kubernetes from Google's internal cluster managers Borg and Omega, highlighting the pivotal architectural transition from virtual… · [YouTube](https://www.youtube.com/watch?v=BE77h7dmoQU)
-5. **[The Home Repo: The effortless multi-repo agent setup](/videos/ai-agents/#video-hWe-j78vNpc)** (`AI Agents and MCP · 2026-11-12 · 8:54 · 423k views · 6k likes · 307 comments`) — Architectural walkthrough by Matt Pocock (AI Hero) presenting the "Home Repo" pattern for orchestrating AI coding agents across multiple decoupled Git repositories without… · [YouTube](https://www.youtube.com/watch?v=hWe-j78vNpc)
-6. **[What is DevSecOps? DevSecOps explained in 8 Mins](/videos/devops-iac/#video-nrhxNNH5lt0)** (`DevOps, IaC, and SRE · 2021-05-16 · 8:20 · 318k views · 7.6k likes · 215 comments`) — This video details the transition from traditional, late-stage security audits to DevSecOps, explaining how shifting security left eliminates deployment bottlenecks in… · [YouTube](https://www.youtube.com/watch?v=nrhxNNH5lt0)
-7. **[What is Platform Engineering and how it fits into DevOps and Cloud world](/videos/cloud-native/#video-ghzsBm8vOms)** (`Cloud Native Core · 2023-06-07 · 42:41 · 274.3k views · 5k likes · 212 comments`) — This video details the evolution of cloud operations into Platform Engineering, focusing on the architecture and implementation of Internal Developer Platforms (IDPs) to… · [YouTube](https://www.youtube.com/watch?v=ghzsBm8vOms)
-8. **[Kubernetes: The Documentary (PART 2)](/videos/fundamentals/#video-318elIq37PE)** (`Fundamentals · 2022-01-28 · 31:18 · 233.3k views · 6.1k likes · 164 comments`) — This documentary details the pivotal technical evolution and open governance model that led Kubernetes to win the container orchestration wars over competitors like Docker… · [YouTube](https://www.youtube.com/watch?v=318elIq37PE)
-9. **[Branching Strategies Explained](/videos/cloud-native/#video-U_IFGpJDbeU)** (`Cloud Native Core · 2021-05-10 · 18:19 · 192k views · 5.1k likes · 313 comments`) — This guide provides a comprehensive architectural evaluation of various Git branching strategies, including Trunk-Based Development, Feature Branches, Git Flow, and… · [YouTube](https://www.youtube.com/watch?v=U_IFGpJDbeU)
-10. **[Kubernetes for SysAdmins | Kelsey Hightower at PuppetConf | Talk & Demo](/videos/cloud-native/#video-HlAXp0-M6SY)** (`Cloud Native Core · 2016-11-07 · 44:37 · 153.3k views · 2.5k likes · 59 comments`) — This seminal presentation outlines the paradigm shift from traditional imperative configuration management to declarative, container-orchestrated infrastructure by… · [YouTube](https://www.youtube.com/watch?v=HlAXp0-M6SY)
-11. **[How a Group of Developers Took Back Control from Enterprise Java | Spring: The Documentary](/videos/fundamentals/#video-0Gb1z-2SjHY)** (`Fundamentals · 2026-05-07 · 34:39 · 151.9k views · 2.6k likes · 138 comments`) — This documentary traces the architectural transition from heavyweight, monolithic Java EE application servers to the lightweight, dependency-injection paradigm of the Spring… · [YouTube](https://www.youtube.com/watch?v=0Gb1z-2SjHY)
-12. **[Prometheus: The Documentary](/videos/devops-iac/#video-rT4fJNbfe14)** (`DevOps, IaC, and SRE · 2022-10-25 · 27:01 · 148.3k views · 3.6k likes · 91 comments`) — This documentary explores the architectural genesis of Prometheus at SoundCloud, detailing how the shift to microservices necessitated a fundamental pivot from host-based… · [YouTube](https://www.youtube.com/watch?v=rT4fJNbfe14)
-13. **[The 6 Levels of Claude Code Explained](/videos/ai-agents/#video-TUKYbUIXLOE)** (`AI Agents and MCP · 2026-03-08 · 32:36 · 134.4k views · 3.5k likes · 89 comments`) — This video provides a structured architectural roadmap for mastering Claude Code, Anthropic's agentic CLI tool for software engineering. · [YouTube](https://www.youtube.com/watch?v=TUKYbUIXLOE)
-14. **[David Heinemeier Hansson: Microservices vs. Monolith](/videos/cloud-native/#video-rkXGSLf-rVQ)** (`Cloud Native Core · 2023-09-07 · 2:43 · 105.8k views · 3.9k likes · 184 comments`) — In this discussion, David Heinemeier Hansson critiques the dogmatic adoption of microservices, highlighting how they introduce substantial operational complexity, network… · [YouTube](https://www.youtube.com/watch?v=rkXGSLf-rVQ)
+3. **[¿Qué es una Red Neuronal? Parte 1 : La Neurona | DotCSV](/videos/ai-agents/#video-MRIv2IwFTPg)** (`AI Agents and MCP · 2018-03-19 · 9:15 · 882.4k views · 31k likes · 533 comments`) `[SPANISH CONTENT]` — This video deconstructs the foundational mathematical and algorithmic mechanics of a single artificial neuron, illustrating its direct relationship with linear regression… · [YouTube](https://www.youtube.com/watch?v=MRIv2IwFTPg)
+4. **[Kubernetes: The Documentary (PART 1)](/videos/fundamentals/#video-BE77h7dmoQU)** (`Fundamentals · 2022-01-21 · 24:55 · 530.4k views · 12.9k likes · 345 comments`) — This documentary chronicles the origin of Kubernetes from Google's internal cluster managers Borg and Omega, highlighting the pivotal architectural transition from virtual… · [YouTube](https://www.youtube.com/watch?v=BE77h7dmoQU)
+5. **[The Home Repo: The effortless multi-repo agent setup](/videos/ai-agents/#video-hWe-j78vNpc)** (`AI Agents and MCP · 2026-11-12 · 8:54 · 430.9k views · 6.1k likes · 310 comments`) — Architectural walkthrough by Matt Pocock (AI Hero) presenting the "Home Repo" pattern for orchestrating AI coding agents across multiple decoupled Git repositories without… · [YouTube](https://www.youtube.com/watch?v=hWe-j78vNpc)
+6. **[What is DevSecOps? DevSecOps explained in 8 Mins](/videos/devops-iac/#video-nrhxNNH5lt0)** (`DevOps, IaC, and SRE · 2021-05-16 · 8:20 · 318.6k views · 7.6k likes · 215 comments`) — This video details the transition from traditional, late-stage security audits to DevSecOps, explaining how shifting security left eliminates deployment bottlenecks in… · [YouTube](https://www.youtube.com/watch?v=nrhxNNH5lt0)
+7. **[What is Platform Engineering and how it fits into DevOps and Cloud world](/videos/cloud-native/#video-ghzsBm8vOms)** (`Cloud Native Core · 2023-06-07 · 42:41 · 274.8k views · 5k likes · 212 comments`) — This video details the evolution of cloud operations into Platform Engineering, focusing on the architecture and implementation of Internal Developer Platforms (IDPs) to… · [YouTube](https://www.youtube.com/watch?v=ghzsBm8vOms)
+8. **[Kubernetes: The Documentary (PART 2)](/videos/fundamentals/#video-318elIq37PE)** (`Fundamentals · 2022-01-28 · 31:18 · 233.5k views · 6.1k likes · 164 comments`) — This documentary details the pivotal technical evolution and open governance model that led Kubernetes to win the container orchestration wars over competitors like Docker… · [YouTube](https://www.youtube.com/watch?v=318elIq37PE)
+9. **[Branching Strategies Explained](/videos/cloud-native/#video-U_IFGpJDbeU)** (`Cloud Native Core · 2021-05-10 · 18:19 · 192.1k views · 5.1k likes · 313 comments`) — This guide provides a comprehensive architectural evaluation of various Git branching strategies, including Trunk-Based Development, Feature Branches, Git Flow, and… · [YouTube](https://www.youtube.com/watch?v=U_IFGpJDbeU)
+10. **[Kubernetes for SysAdmins | Kelsey Hightower at PuppetConf | Talk & Demo](/videos/cloud-native/#video-HlAXp0-M6SY)** (`Cloud Native Core · 2016-11-07 · 44:37 · 153.4k views · 2.5k likes · 59 comments`) — This seminal presentation outlines the paradigm shift from traditional imperative configuration management to declarative, container-orchestrated infrastructure by… · [YouTube](https://www.youtube.com/watch?v=HlAXp0-M6SY)
+11. **[How a Group of Developers Took Back Control from Enterprise Java | Spring: The Documentary](/videos/fundamentals/#video-0Gb1z-2SjHY)** (`Fundamentals · 2026-05-07 · 34:39 · 152.2k views · 2.6k likes · 138 comments`) — This documentary traces the architectural transition from heavyweight, monolithic Java EE application servers to the lightweight, dependency-injection paradigm of the Spring… · [YouTube](https://www.youtube.com/watch?v=0Gb1z-2SjHY)
+12. **[Prometheus: The Documentary](/videos/devops-iac/#video-rT4fJNbfe14)** (`DevOps, IaC, and SRE · 2022-10-25 · 27:01 · 148.4k views · 3.6k likes · 91 comments`) — This documentary explores the architectural genesis of Prometheus at SoundCloud, detailing how the shift to microservices necessitated a fundamental pivot from host-based… · [YouTube](https://www.youtube.com/watch?v=rT4fJNbfe14)
+13. **[The 6 Levels of Claude Code Explained](/videos/ai-agents/#video-TUKYbUIXLOE)** (`AI Agents and MCP · 2026-03-08 · 32:36 · 134.5k views · 3.5k likes · 89 comments`) — This video provides a structured architectural roadmap for mastering Claude Code, Anthropic's agentic CLI tool for software engineering. · [YouTube](https://www.youtube.com/watch?v=TUKYbUIXLOE)
+14. **[David Heinemeier Hansson: Microservices vs. Monolith](/videos/cloud-native/#video-rkXGSLf-rVQ)** (`Cloud Native Core · 2023-09-07 · 2:43 · 106.1k views · 3.9k likes · 184 comments`) — In this discussion, David Heinemeier Hansson critiques the dogmatic adoption of microservices, highlighting how they introduce substantial operational complexity, network… · [YouTube](https://www.youtube.com/watch?v=rkXGSLf-rVQ)
 15. **[¿De verdad son necesarios los microservicios?](/videos/cloud-native/#video-L8eJh1sfc1U)** (`Cloud Native Core · 2023-12-26 · 33:04 · 72.4k views · 2.4k likes · 396 comments`) `[SPANISH CONTENT]` — This video critically evaluates the over-engineering of distributed systems, examining whether the operational overhead, network latency, and complexity of microservices are… · [YouTube](https://www.youtube.com/watch?v=L8eJh1sfc1U)
 
 </details>
@@ -1463,10 +1463,10 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <div class="video-spotlight-footer">
 <span class="video-spotlight-note">📌 Pinned talks, Shorts &amp; Podcasts managed in <code>data/pinned_videos.yaml</code> · ⚡ Dynamic picks ranked by recency &amp; YouTube engagement</span>
-<a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all 473 Curated Talks in Video Hub →</a>
+<a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all 536 Curated Talks in Video Hub →</a>
 </div>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Nubenetes Featured Cloud Native and AI Videos","numberOfItems":25,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VideoObject","name":"El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado","description":"Analysis of the Spanish tech job market based on Manfred's Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software engineering.","thumbnailUrl":["https://i.ytimg.com/vi/Duvy6xS8R0k/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Duvy6xS8R0k","contentUrl":"https://www.youtube.com/watch?v=Duvy6xS8R0k","uploadDate":"2026-11-26T16:00:07Z","duration":"PT15M58S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":11775}}},{"@type":"ListItem","position":2,"item":{"@type":"VideoObject","name":"Así monté una Software Factory con GitHub Copilot","description":"Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and developer productivity patterns.","thumbnailUrl":["https://i.ytimg.com/vi/AtB588q1j2g/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/AtB588q1j2g","contentUrl":"https://www.youtube.com/watch?v=AtB588q1j2g","uploadDate":"2026-11-11T18:07:38Z","duration":"PT42M26S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":11075}}},{"@type":"ListItem","position":3,"item":{"@type":"VideoObject","name":"How Memory Snapshots Eliminate Agent Cold Starts (Short) (1:08)","description":"This 1:08 Technical Short explains how Memory Snapshots (announced at Microsoft Ignite 2026) solve cold-start latency for sandboxed AI agents and code interpreters on AKS by restoring agent sessions instantly from a pre-initialized memory…","thumbnailUrl":["https://i.ytimg.com/vi/MO4MDktKsXI/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/MO4MDktKsXI","contentUrl":"https://www.youtube.com/shorts/MO4MDktKsXI","uploadDate":"2026-11-28T20:00:59Z","duration":"PT1M8S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":13}}},{"@type":"ListItem","position":4,"item":{"@type":"VideoObject","name":"The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features","description":"Red Hat OpenShift 5 establishes a modern enterprise platform foundation built on Kubernetes 1.36 and CRI-O, delivering seamless, non-disruptive in-place upgrades from OpenShift 4.22 alongside storage-agnostic Change Block Tracking (CBT)…","thumbnailUrl":["https://i.ytimg.com/vi/cn_lMyaAWk4/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/cn_lMyaAWk4","contentUrl":"https://www.youtube.com/shorts/cn_lMyaAWk4","uploadDate":"2026-11-11T21:28:58Z","duration":"PT1M34S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":123}}},{"@type":"ListItem","position":5,"item":{"@type":"VideoObject","name":"How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway (Short)","description":"Architectural overview of using Federated Model Context Protocol (MCP) in Azure AI Gateway to centralize agent tool discovery, authentication, and governance across enterprise workloads.","thumbnailUrl":["https://i.ytimg.com/vi/iUXoOzv4Wz8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/iUXoOzv4Wz8","contentUrl":"https://www.youtube.com/shorts/iUXoOzv4Wz8","uploadDate":"2026-11-22T09:16:59Z","duration":"PT1M12S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":23}}},{"@type":"ListItem","position":6,"item":{"@type":"VideoObject","name":"Should You Run PostgreSQL on Kubernetes? Managed DB vs CloudNativePG","description":"When migrating workloads off virtual machines, managed PostgreSQL services (such as RDS, Azure Flexible Server, and Cloud SQL) eliminate approximately 80% of operational overhead and risk.","thumbnailUrl":["https://i.ytimg.com/vi/qMQPEvcdbn8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/qMQPEvcdbn8","contentUrl":"https://www.youtube.com/shorts/qMQPEvcdbn8","uploadDate":"2026-12-07T12:02:29Z","duration":"PT1M21S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":20}}},{"@type":"ListItem","position":7,"item":{"@type":"VideoObject","name":"Agent Memory: Short-Term Redis Checkpoints vs Episodic Memory","description":"This architectural overview contrasts fast session scratchpads managed via Redis checkpoints with persistent episodic and semantic long-term memory systems, emphasizing strict tenant Time-To-Live (TTL) controls for enterprise data…","thumbnailUrl":["https://i.ytimg.com/vi/plkBmgerG54/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/plkBmgerG54","contentUrl":"https://www.youtube.com/shorts/plkBmgerG54","uploadDate":"2026-12-07T14:20:20Z","duration":"PT1M24S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":12}}},{"@type":"ListItem","position":8,"item":{"@type":"VideoObject","name":"How Foundry Sandboxes AI Agents (Short) (1:11)","description":"This 1:11 Technical Short details the Agent Sandbox extension for AKS: each Microsoft Foundry agent session runs in its own pod inside a dedicated lightweight VM, providing hardware-level isolation for untrusted or dynamically generated…","thumbnailUrl":["https://i.ytimg.com/vi/Tt26ToufqpY/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Tt26ToufqpY","contentUrl":"https://www.youtube.com/shorts/Tt26ToufqpY","uploadDate":"2026-11-28T20:02:03Z","duration":"PT1M11S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":41}}},{"@type":"ListItem","position":9,"item":{"@type":"VideoObject","name":"How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways","description":"This architectural brief examines how Model Context Protocol (MCP) gateways standardize and secure AI agent interactions with enterprise data stores, serverless APIs, and internal SaaS platforms.","thumbnailUrl":["https://i.ytimg.com/vi/PPpSLpXL1HA/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/PPpSLpXL1HA","contentUrl":"https://www.youtube.com/shorts/PPpSLpXL1HA","uploadDate":"2026-11-07T13:03:12Z","duration":"PT1M9S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":17}}},{"@type":"ListItem","position":10,"item":{"@type":"VideoObject","name":"AI Engines & LLMs in Containers: Shared VMs vs Serverless GPU vs K8s MIG (Short)","description":"This architectural breakdown analyzes how Python AI and RAG workers stress infrastructure across three deployment tiers: managing OOM-kills on shared VMs, tuning cold-starts on Serverless GPUs (Cloud Run and Azure Container Apps), and…","thumbnailUrl":["https://i.ytimg.com/vi/f1e3zbMt5ds/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/f1e3zbMt5ds","contentUrl":"https://www.youtube.com/shorts/f1e3zbMt5ds","uploadDate":"2026-12-07T12:02:25Z","duration":"PT1M24S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":11}}},{"@type":"ListItem","position":11,"item":{"@type":"VideoObject","name":"Bare Metal, Edge & Sovereign Cloud: Escaping Cloud NAT Fees with K3s & Talos","description":"This video outlines an architectural strategy for escaping costly hyperscaler NAT Gateway and egress fees by migrating traditional Docker and Podman workloads onto lightweight CNCF K3s or immutable, API-driven Talos Linux running on…","thumbnailUrl":["https://i.ytimg.com/vi/PLSg1Y2Qc8E/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/PLSg1Y2Qc8E","contentUrl":"https://www.youtube.com/shorts/PLSg1Y2Qc8E","uploadDate":"2026-12-07T12:03:13Z","duration":"PT1M17S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":41}}},{"@type":"ListItem","position":12,"item":{"@type":"VideoObject","name":"Before Migrating: 4 Hardening Fixes for 1–2 Docker & Podman VMs","description":"To prevent premature migration to Kubernetes due to default VM instability, administrators should implement four critical hardening techniques: strict container memory limits, Docker log rotation guards, rootless Podman systemd Quadlets…","thumbnailUrl":["https://i.ytimg.com/vi/bdVQCwHbLX4/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/bdVQCwHbLX4","contentUrl":"https://www.youtube.com/shorts/bdVQCwHbLX4","uploadDate":"2026-12-07T12:01:57Z","duration":"PT1M31S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":36}}},{"@type":"ListItem","position":13,"item":{"@type":"VideoObject","name":"Why Per-Repo Bitbucket SSH Pipelines Break at Scale (& How GitOps Fixes It)","description":"Scaling microservices deployment via individual Bitbucket pipelines SSHing into shared virtual machines creates critical Docker Compose race conditions and environmental configuration drift.","thumbnailUrl":["https://i.ytimg.com/vi/AOa4Os_NSFU/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/AOa4Os_NSFU","contentUrl":"https://www.youtube.com/shorts/AOa4Os_NSFU","uploadDate":"2026-12-07T12:02:01Z","duration":"PT1M24S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":33}}},{"@type":"ListItem","position":14,"item":{"@type":"VideoObject","name":"The Serverless Stepping Stone: Azure Container Apps vs Cloud Run vs Fargate","description":"For teams managing 5–25 microservices, adopting serverless container platforms like Azure Container Apps, Google Cloud Run, and AWS Fargate eliminates day-one cluster operations overhead while cutting idle compute costs by 40–70%.","thumbnailUrl":["https://i.ytimg.com/vi/9IwV5d5vBFc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/9IwV5d5vBFc","contentUrl":"https://www.youtube.com/shorts/9IwV5d5vBFc","uploadDate":"2026-12-07T12:02:12Z","duration":"PT1M17S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":26}}},{"@type":"ListItem","position":15,"item":{"@type":"VideoObject","name":"Cómo ArgoCD orquesta dependencias complejas","description":"Official @nubenetes Spanish architectural Short: Cómo ArgoCD orquesta dependencias complejas.","thumbnailUrl":["https://i.ytimg.com/vi/vOAP50bVGRk/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/vOAP50bVGRk","contentUrl":"https://www.youtube.com/shorts/vOAP50bVGRk","uploadDate":"2026-09-28T12:51:11Z","duration":"PT1M20S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":261}}},{"@type":"ListItem","position":16,"item":{"@type":"VideoObject","name":"Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies","description":"Official @nubenetes Spanish architectural Short: Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies.","thumbnailUrl":["https://i.ytimg.com/vi/ZnUcxt7ADN8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/ZnUcxt7ADN8","contentUrl":"https://www.youtube.com/shorts/ZnUcxt7ADN8","uploadDate":"2026-10-01T16:52:30Z","duration":"PT1M5S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":254}}},{"@type":"ListItem","position":17,"item":{"@type":"VideoObject","name":"Cómo Archivar Facturas Seis Años en Azure sin Arruinarte","description":"Official @nubenetes Spanish architectural Short: Cómo Archivar Facturas Seis Años en Azure sin Arruinarte.","thumbnailUrl":["https://i.ytimg.com/vi/7ZerGBHznr8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/7ZerGBHznr8","contentUrl":"https://www.youtube.com/shorts/7ZerGBHznr8","uploadDate":"2026-10-14T16:25:43Z","duration":"PT1M8S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":387}}},{"@type":"ListItem","position":18,"item":{"@type":"VideoObject","name":"Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas","description":"This architectural breakdown analyzes the 48-concept, 8-region AI-Agnostic Atlas for production enterprise AI, contrasting naive context window stuffing with advanced Context Engineering, Hybrid BM25/Vector/Reranker RAG, and GraphRAG.","thumbnailUrl":["https://i.ytimg.com/vi/9O1hM2fqfvI/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/9O1hM2fqfvI","contentUrl":"https://www.youtube.com/watch?v=9O1hM2fqfvI","uploadDate":"2026-12-07T14:19:41Z","duration":"PT26M4S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":9}}},{"@type":"ListItem","position":19,"item":{"@type":"VideoObject","name":"Azure SRE Agent: Executive ROI, Micro-VM Security, MCP & FinOps (€)","description":"Executive and Staff-level architectural podcast dissecting Microsoft Azure SRE Agent: Review vs.","thumbnailUrl":["https://i.ytimg.com/vi/p9GtEUdZAh8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/p9GtEUdZAh8","contentUrl":"https://www.youtube.com/watch?v=p9GtEUdZAh8","duration":"PT23M21S"}},{"@type":"ListItem","position":20,"item":{"@type":"VideoObject","name":"Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia","description":"Official @nubenetes Spanish architectural deep dive: Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia.","thumbnailUrl":["https://i.ytimg.com/vi/_1Uq6GKiD7g/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/_1Uq6GKiD7g","contentUrl":"https://www.youtube.com/watch?v=_1Uq6GKiD7g","uploadDate":"2026-12-08T16:41:30Z","duration":"PT16M4S"}},{"@type":"ListItem","position":21,"item":{"@type":"VideoObject","name":"La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast","description":"Official @nubenetes Spanish architectural deep dive: La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast.","thumbnailUrl":["https://i.ytimg.com/vi/cby_y52Z_1I/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/cby_y52Z_1I","contentUrl":"https://www.youtube.com/watch?v=cby_y52Z_1I","uploadDate":"2026-12-09T18:38:17Z","duration":"PT26M50S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":17}}},{"@type":"ListItem","position":22,"item":{"@type":"VideoObject","name":"Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance","description":"This guide details an architectural approach to managing Microsoft Entra ID tenant policies as code using the microsoft/msgraph and hashicorp/azuread Terraform providers alongside OPA Rego custom resource policies.","thumbnailUrl":["https://i.ytimg.com/vi/qj9KBFSyJRk/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/qj9KBFSyJRk","contentUrl":"https://www.youtube.com/watch?v=qj9KBFSyJRk","uploadDate":"2026-11-29T17:23:51Z","duration":"PT7M41S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":25}}},{"@type":"ListItem","position":23,"item":{"@type":"VideoObject","name":"Identidad en OpenShift con Keycloak","description":"Official @nubenetes Spanish architectural deep dive: Identidad en OpenShift con Keycloak.","thumbnailUrl":["https://i.ytimg.com/vi/iooz56xSOXA/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/iooz56xSOXA","contentUrl":"https://www.youtube.com/watch?v=iooz56xSOXA","uploadDate":"2026-09-11T10:11:54Z","duration":"PT7M5S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":55}}},{"@type":"ListItem","position":24,"item":{"@type":"VideoObject","name":"Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture","description":"This architectural deep dive explores Microsoft Entra Resource Policy for tenant governance, demonstrating how declarative policies intercept and evaluate incoming Microsoft Graph API requests before state changes are committed.","thumbnailUrl":["https://i.ytimg.com/vi/UI1V9EB7vm4/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/UI1V9EB7vm4","contentUrl":"https://www.youtube.com/watch?v=UI1V9EB7vm4","uploadDate":"2026-11-29T17:23:49Z","duration":"PT5M46S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":15}}},{"@type":"ListItem","position":25,"item":{"@type":"VideoObject","name":"Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints","description":"Official @nubenetes Spanish architectural deep dive: Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints.","thumbnailUrl":["https://i.ytimg.com/vi/j9HNF-73zDQ/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/j9HNF-73zDQ","contentUrl":"https://www.youtube.com/watch?v=j9HNF-73zDQ","uploadDate":"2026-10-15T16:22:37Z","duration":"PT7M14S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":10}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Nubenetes Featured Cloud Native and AI Videos","numberOfItems":25,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VideoObject","name":"El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado","description":"Analysis of the Spanish tech job market based on Manfred's Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software engineering.","thumbnailUrl":["https://i.ytimg.com/vi/Duvy6xS8R0k/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Duvy6xS8R0k","contentUrl":"https://www.youtube.com/watch?v=Duvy6xS8R0k","uploadDate":"2026-11-26T16:00:07Z","duration":"PT15M58S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":11783}}},{"@type":"ListItem","position":2,"item":{"@type":"VideoObject","name":"Así monté una Software Factory con GitHub Copilot","description":"Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and developer productivity patterns.","thumbnailUrl":["https://i.ytimg.com/vi/AtB588q1j2g/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/AtB588q1j2g","contentUrl":"https://www.youtube.com/watch?v=AtB588q1j2g","uploadDate":"2026-11-11T18:07:38Z","duration":"PT42M26S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":11294}}},{"@type":"ListItem","position":3,"item":{"@type":"VideoObject","name":"How Memory Snapshots Eliminate Agent Cold Starts (Short) (1:08)","description":"This 1:08 Technical Short explains how Memory Snapshots (announced at Microsoft Ignite 2026) solve cold-start latency for sandboxed AI agents and code interpreters on AKS by restoring agent sessions instantly from a pre-initialized memory…","thumbnailUrl":["https://i.ytimg.com/vi/MO4MDktKsXI/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/MO4MDktKsXI","contentUrl":"https://www.youtube.com/shorts/MO4MDktKsXI","uploadDate":"2026-11-28T20:00:59Z","duration":"PT1M8S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":13}}},{"@type":"ListItem","position":4,"item":{"@type":"VideoObject","name":"The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features","description":"Red Hat OpenShift 5 establishes a modern enterprise platform foundation built on Kubernetes 1.36 and CRI-O, delivering seamless, non-disruptive in-place upgrades from OpenShift 4.22 alongside storage-agnostic Change Block Tracking (CBT)…","thumbnailUrl":["https://i.ytimg.com/vi/cn_lMyaAWk4/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/cn_lMyaAWk4","contentUrl":"https://www.youtube.com/shorts/cn_lMyaAWk4","uploadDate":"2026-11-11T21:28:58Z","duration":"PT1M34S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":125}}},{"@type":"ListItem","position":5,"item":{"@type":"VideoObject","name":"How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway (Short)","description":"Architectural overview of using Federated Model Context Protocol (MCP) in Azure AI Gateway to centralize agent tool discovery, authentication, and governance across enterprise workloads.","thumbnailUrl":["https://i.ytimg.com/vi/iUXoOzv4Wz8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/iUXoOzv4Wz8","contentUrl":"https://www.youtube.com/shorts/iUXoOzv4Wz8","uploadDate":"2026-11-22T09:16:59Z","duration":"PT1M12S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":25}}},{"@type":"ListItem","position":6,"item":{"@type":"VideoObject","name":"(S10/10) Snowflake Native Git + snow CLI + TF/Pulumi Zero-Secret (Short)","description":"This architectural overview demonstrates how to achieve zero-secret infrastructure deployments by combining Snowflake Native Git integration and the snow CLI with modern Infrastructure as Code tools like Terraform or Pulumi using keyless…","thumbnailUrl":["https://i.ytimg.com/vi/zMZMVEgTs0k/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/zMZMVEgTs0k","contentUrl":"https://www.youtube.com/shorts/zMZMVEgTs0k","uploadDate":"2026-12-28T10:04:39Z","duration":"PT1M27S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":20}}},{"@type":"ListItem","position":7,"item":{"@type":"VideoObject","name":"Unity Catalog vs. Apache Polaris: Open Metadata (Short)","description":"This video compares Unity Catalog's multimodal data governance capabilities with Apache Polaris's vendor-neutral Iceberg REST catalog architecture featuring credential vending.","thumbnailUrl":["https://i.ytimg.com/vi/OPVmczP2hKw/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/OPVmczP2hKw","contentUrl":"https://www.youtube.com/shorts/OPVmczP2hKw","uploadDate":"2026-12-27T14:01:15Z","duration":"PT1M16S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":12}}},{"@type":"ListItem","position":8,"item":{"@type":"VideoObject","name":"How Foundry Sandboxes AI Agents (Short) (1:11)","description":"This 1:11 Technical Short details the Agent Sandbox extension for AKS: each Microsoft Foundry agent session runs in its own pod inside a dedicated lightweight VM, providing hardware-level isolation for untrusted or dynamically generated…","thumbnailUrl":["https://i.ytimg.com/vi/Tt26ToufqpY/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Tt26ToufqpY","contentUrl":"https://www.youtube.com/shorts/Tt26ToufqpY","uploadDate":"2026-11-28T20:02:03Z","duration":"PT1M11S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":42}}},{"@type":"ListItem","position":9,"item":{"@type":"VideoObject","name":"How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways","description":"This architectural brief examines how Model Context Protocol (MCP) gateways standardize and secure AI agent interactions with enterprise data stores, serverless APIs, and internal SaaS platforms.","thumbnailUrl":["https://i.ytimg.com/vi/PPpSLpXL1HA/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/PPpSLpXL1HA","contentUrl":"https://www.youtube.com/shorts/PPpSLpXL1HA","uploadDate":"2026-11-07T13:03:12Z","duration":"PT1M9S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":18}}},{"@type":"ListItem","position":10,"item":{"@type":"VideoObject","name":"(S06/10) Databricks Asset Bundles (DABs) & Airflow 3 OIDC (Short)","description":"This architectural overview demonstrates how to promote Databricks Jobs and Delta Live Tables (DLT) using Databricks Asset Bundles (DABs) via `databricks.yml`.","thumbnailUrl":["https://i.ytimg.com/vi/0PpAToSuID8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/0PpAToSuID8","contentUrl":"https://www.youtube.com/shorts/0PpAToSuID8","uploadDate":"2026-12-27T14:28:31Z","duration":"PT1M14S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":12}}},{"@type":"ListItem","position":11,"item":{"@type":"VideoObject","name":"(S06/10) Dynamic Tables vs. Apache Airflow 3 on Snowflake (Short)","description":"This architectural comparison evaluates zero-overhead intra-Snowflake lag pipelines using native Dynamic Tables against cross-system data orchestration with Apache Airflow 3.","thumbnailUrl":["https://i.ytimg.com/vi/-7YHt81flaY/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/-7YHt81flaY","contentUrl":"https://www.youtube.com/shorts/-7YHt81flaY","uploadDate":"2026-12-28T10:04:31Z","duration":"PT1M20S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":11}}},{"@type":"ListItem","position":12,"item":{"@type":"VideoObject","name":"(S09/10) Snowflake PR Pipelines: Zero-Copy Clone + dbt Slim CI (Short)","description":"This video details the implementation of isolated transient pull request clones in Snowflake combined with dbt's state:modified+ and --defer flags to establish rapid, cost-effective CI/CD pipelines across GitHub, GitLab, ADO, and Jenkins.","thumbnailUrl":["https://i.ytimg.com/vi/IawBWlSYonc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/IawBWlSYonc","contentUrl":"https://www.youtube.com/shorts/IawBWlSYonc","uploadDate":"2026-12-28T10:04:37Z","duration":"PT1M14S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":7}}},{"@type":"ListItem","position":13,"item":{"@type":"VideoObject","name":"(S06/12) ClickHouse, Trino & Spark Operator on OpenShift 5 (Short)","description":"This video explores running distributed OLAP databases and federated SQL engines declaratively using Helm and Argo CD on OpenShift, enabling scalable enterprise data lakehouse architectures.","thumbnailUrl":["https://i.ytimg.com/vi/6n2CrdHiw4E/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/6n2CrdHiw4E","contentUrl":"https://www.youtube.com/shorts/6n2CrdHiw4E","uploadDate":"2026-12-27T14:01:20Z","duration":"PT1M13S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":30}}},{"@type":"ListItem","position":14,"item":{"@type":"VideoObject","name":"(S13/20) Red Hat OpenShift 5.x: HyperShift, OVN-K8s & Lightspeed (Short)","description":"Red Hat OpenShift 5.x leverages Hosted Control Planes (HyperShift), OVN-Kubernetes networking, and Red Hat Lightspeed to optimize hybrid and regulated enterprise environments for rapid, embedded Forward-Deployed Engineering (FDE) rollouts.","thumbnailUrl":["https://i.ytimg.com/vi/gR8zCNAyB3A/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/gR8zCNAyB3A","contentUrl":"https://www.youtube.com/shorts/gR8zCNAyB3A","uploadDate":"2026-12-25T15:41:17Z","duration":"PT1M23S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":25}}},{"@type":"ListItem","position":15,"item":{"@type":"VideoObject","name":"Cómo ArgoCD orquesta dependencias complejas","description":"Official @nubenetes Spanish architectural Short: Cómo ArgoCD orquesta dependencias complejas.","thumbnailUrl":["https://i.ytimg.com/vi/vOAP50bVGRk/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/vOAP50bVGRk","contentUrl":"https://www.youtube.com/shorts/vOAP50bVGRk","uploadDate":"2026-09-28T12:51:11Z","duration":"PT1M20S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":261}}},{"@type":"ListItem","position":16,"item":{"@type":"VideoObject","name":"Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies","description":"Official @nubenetes Spanish architectural Short: Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies.","thumbnailUrl":["https://i.ytimg.com/vi/ZnUcxt7ADN8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/ZnUcxt7ADN8","contentUrl":"https://www.youtube.com/shorts/ZnUcxt7ADN8","uploadDate":"2026-10-01T16:52:30Z","duration":"PT1M5S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":254}}},{"@type":"ListItem","position":17,"item":{"@type":"VideoObject","name":"Cómo Archivar Facturas Seis Años en Azure sin Arruinarte","description":"Official @nubenetes Spanish architectural Short: Cómo Archivar Facturas Seis Años en Azure sin Arruinarte.","thumbnailUrl":["https://i.ytimg.com/vi/7ZerGBHznr8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/7ZerGBHznr8","contentUrl":"https://www.youtube.com/shorts/7ZerGBHznr8","uploadDate":"2026-10-14T16:25:43Z","duration":"PT1M8S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":390}}},{"@type":"ListItem","position":18,"item":{"@type":"VideoObject","name":"Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas","description":"This architectural breakdown analyzes the 48-concept, 8-region AI-Agnostic Atlas for production enterprise AI, contrasting naive context window stuffing with advanced Context Engineering, Hybrid BM25/Vector/Reranker RAG, and GraphRAG.","thumbnailUrl":["https://i.ytimg.com/vi/9O1hM2fqfvI/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/9O1hM2fqfvI","contentUrl":"https://www.youtube.com/watch?v=9O1hM2fqfvI","uploadDate":"2026-12-07T14:19:41Z","duration":"PT26M4S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":9}}},{"@type":"ListItem","position":19,"item":{"@type":"VideoObject","name":"Azure SRE Agent: Executive ROI, Micro-VM Security, MCP & FinOps (€)","description":"Executive and Staff-level architectural podcast dissecting Microsoft Azure SRE Agent: Review vs.","thumbnailUrl":["https://i.ytimg.com/vi/p9GtEUdZAh8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/p9GtEUdZAh8","contentUrl":"https://www.youtube.com/watch?v=p9GtEUdZAh8","duration":"PT23M21S"}},{"@type":"ListItem","position":20,"item":{"@type":"VideoObject","name":"Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia","description":"Official @nubenetes Spanish architectural deep dive: Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia.","thumbnailUrl":["https://i.ytimg.com/vi/_1Uq6GKiD7g/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/_1Uq6GKiD7g","contentUrl":"https://www.youtube.com/watch?v=_1Uq6GKiD7g","uploadDate":"2026-12-08T16:41:30Z","duration":"PT16M4S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1}}},{"@type":"ListItem","position":21,"item":{"@type":"VideoObject","name":"La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast","description":"Official @nubenetes Spanish architectural deep dive: La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast.","thumbnailUrl":["https://i.ytimg.com/vi/cby_y52Z_1I/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/cby_y52Z_1I","contentUrl":"https://www.youtube.com/watch?v=cby_y52Z_1I","uploadDate":"2026-12-09T18:38:17Z","duration":"PT26M50S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":21}}},{"@type":"ListItem","position":22,"item":{"@type":"VideoObject","name":"(01/05) Why Cross-Tenant Secrets Fail & How Entra Federation Fixes Them","description":"This architectural overview analyzes the operational risks of static client secrets and PFX certificates in enterprise cross-tenant Azure architectures, including blast radius leakage, manual rotation toil, and unexpected expiry outages.","thumbnailUrl":["https://i.ytimg.com/vi/oUViU5SdeTU/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/oUViU5SdeTU","contentUrl":"https://www.youtube.com/watch?v=oUViU5SdeTU","uploadDate":"2026-12-29T09:51:20Z","duration":"PT7M7S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":6}}},{"@type":"ListItem","position":23,"item":{"@type":"VideoObject","name":"Identidad en OpenShift con Keycloak","description":"Official @nubenetes Spanish architectural deep dive: Identidad en OpenShift con Keycloak.","thumbnailUrl":["https://i.ytimg.com/vi/iooz56xSOXA/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/iooz56xSOXA","contentUrl":"https://www.youtube.com/watch?v=iooz56xSOXA","uploadDate":"2026-09-11T10:11:54Z","duration":"PT7M5S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":55}}},{"@type":"ListItem","position":24,"item":{"@type":"VideoObject","name":"Secretless Cross-Tenant Azure Auth: Managed Identity & WIF","description":"This architectural deep-dive explores secretless cross-tenant authentication on Microsoft Azure using Managed Identities and Workload Identity Federation (WIF).","thumbnailUrl":["https://i.ytimg.com/vi/mAe2wUp4dUE/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/mAe2wUp4dUE","contentUrl":"https://www.youtube.com/watch?v=mAe2wUp4dUE","uploadDate":"2026-12-29T09:51:29Z","duration":"PT21M23S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":4}}},{"@type":"ListItem","position":25,"item":{"@type":"VideoObject","name":"Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints","description":"Official @nubenetes Spanish architectural deep dive: Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints.","thumbnailUrl":["https://i.ytimg.com/vi/j9HNF-73zDQ/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/j9HNF-73zDQ","contentUrl":"https://www.youtube.com/watch?v=j9HNF-73zDQ","uploadDate":"2026-10-15T16:22:37Z","duration":"PT7M14S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":10}}}]}</script>
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
@@ -1477,28 +1477,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="video-spotlight-section video-spotlight-section--radar">
 <div class="video-radar-header">
 <span class="video-radar-header__title">📡 Monthly Auto-Refresh Radar · Kubernetes, Agentic AI Platforms (Cloud/On-Prem), IaC, Observability &amp; SRE</span>
-<span class="video-radar-header__meta">Cycle Dec 2026 · Updated 2026-12-23 · Auto-rotates 2027-01-22 · 9 EN Official + 9 ES</span>
+<span class="video-radar-header__meta">Cycle Jan 2027 · Updated 2027-01-01 · Auto-rotates 2027-01-31 · 9 EN Official + 6 ES</span>
 </div>
 <div class="video-radar-group video-radar-group--en">
 <div class="video-radar-subhead">🌐 English Official Channels · 9 Picks (US / Global Verified)</div>
 <input type="checkbox" id="official-radar-en-expand-more" class="video-spotlight-toggle">
 <div class="video-spotlight-grid">
-<div class="video-spotlight-card">
-<a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo">
-  <img src="https://i.ytimg.com/vi/nrBZwPj3Rr0/hqdefault.jpg" alt="OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">CNCF ✓</span>
-  <span class="video-spotlight-card__duration">7:55</span>
-  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">CNCF · 2026-12-16 · 2.4k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer">OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo</a></div>
-  <p class="video-spotlight-card__summary">OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…</p>
-  <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
-  </div>
-</div>
-</div>
 <div class="video-spotlight-card">
 <a href="https://www.youtube.com/watch?v=-Qmmi5t2E0A" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Mastering AI Inference: Beyond vLLM serve">
   <img src="https://i.ytimg.com/vi/-Qmmi5t2E0A/hqdefault.jpg" alt="Mastering AI Inference: Beyond vLLM serve" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
@@ -1507,7 +1491,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Red Hat · 2026-12-16 · 1.8k views</div>
+  <div class="video-spotlight-card__meta">Red Hat · 2026-12-16 · 1.9k views</div>
   <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=-Qmmi5t2E0A" target="_blank" rel="noopener noreferrer">Mastering AI Inference: Beyond vLLM serve</a></div>
   <p class="video-spotlight-card__summary">Quantization and speculative decoding are the two fastest wins you can get when deploying an large language models (LLMs), and in this session, Red Hat…</p>
   <div class="video-spotlight-card__actions">
@@ -1516,34 +1500,34 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card">
-<a href="https://www.youtube.com/watch?v=jlYxLhb-mAA" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Spectro Cloud Builds a Trusted Foundation for its Critical AI Infrastructure Platform">
-  <img src="https://i.ytimg.com/vi/jlYxLhb-mAA/hqdefault.jpg" alt="Spectro Cloud Builds a Trusted Foundation for its Critical AI Infrastructure Platform" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">DOCKER ✓</span>
-  <span class="video-spotlight-card__duration">2:40</span>
+<a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo">
+  <img src="https://i.ytimg.com/vi/nrBZwPj3Rr0/hqdefault.jpg" alt="OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">CNCF ✓</span>
+  <span class="video-spotlight-card__duration">7:55</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Docker · 2026-12-04 · 789 views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=jlYxLhb-mAA" target="_blank" rel="noopener noreferrer">Spectro Cloud Builds a Trusted Foundation for its Critical AI Infrastructure Platform</a></div>
-  <p class="video-spotlight-card__summary">Docker Hardened Images give Spectro Cloud a trusted, long-term supported base for secure Kubernetes in healthcare, telecom, finance, and defense.</p>
+  <div class="video-spotlight-card__meta">CNCF · 2026-12-16 · 2.7k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer">OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo</a></div>
+  <p class="video-spotlight-card__summary">OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…</p>
   <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=jlYxLhb-mAA" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+    <a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
-<div class="video-spotlight-card video-spotlight-card--extra">
-<a href="https://www.youtube.com/watch?v=DOfqYSqABMs" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Foundry Agent Service: Build, Deploy, and Operate Enterprise Agents">
-  <img src="https://i.ytimg.com/vi/DOfqYSqABMs/hqdefault.jpg" alt="Foundry Agent Service: Build, Deploy, and Operate Enterprise Agents" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">AZURE ✓</span>
-  <span class="video-spotlight-card__duration">1:05</span>
+<div class="video-spotlight-card">
+<a href="https://www.youtube.com/watch?v=Kn3ngqw96ZM" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Beyond Agentic Reasoning with Calibrated Decisions | GenerAIly Speaking">
+  <img src="https://i.ytimg.com/vi/Kn3ngqw96ZM/hqdefault.jpg" alt="Beyond Agentic Reasoning with Calibrated Decisions | GenerAIly Speaking" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">AWS ✓</span>
+  <span class="video-spotlight-card__duration">9:58</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Microsoft Azure · 2026-12-18 · 2.4k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=DOfqYSqABMs" target="_blank" rel="noopener noreferrer">Foundry Agent Service: Build, Deploy, and Operate Enterprise Agents</a></div>
-  <p class="video-spotlight-card__summary">Keep pace with AI without rebuilding. Foundry Agent Service is where enterprise agents reach production and reach people.</p>
+  <div class="video-spotlight-card__meta">Amazon Web Services · 2027-01-01 · 20.4k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=Kn3ngqw96ZM" target="_blank" rel="noopener noreferrer">Beyond Agentic Reasoning with Calibrated Decisions | GenerAIly Speaking</a></div>
+  <p class="video-spotlight-card__summary">Decisions, decisions, decisions. In this clip from GenerAIly Speaking, Jay and Bharathi are joined by Michael Reinhold as he explains what Decision…</p>
   <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=DOfqYSqABMs" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+    <a href="https://www.youtube.com/watch?v=Kn3ngqw96ZM" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
@@ -1555,7 +1539,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">NVIDIA Developer · 2026-12-16 · 3.2k views</div>
+  <div class="video-spotlight-card__meta">NVIDIA Developer · 2026-12-16 · 3.3k views</div>
   <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=jiMTU8y0sJ8" target="_blank" rel="noopener noreferrer">Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron</a></div>
   <p class="video-spotlight-card__summary">Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for…</p>
   <div class="video-spotlight-card__actions">
@@ -1564,18 +1548,18 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="https://www.youtube.com/watch?v=B6IEKSHP0BU" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Leading teams in an agentic world">
-  <img src="https://i.ytimg.com/vi/B6IEKSHP0BU/hqdefault.jpg" alt="Leading teams in an agentic world" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">AWS EVENTS ✓</span>
-  <span class="video-spotlight-card__duration">39:57</span>
+<a href="https://www.youtube.com/watch?v=q5T_ED1zvIQ" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="AWS re:Invent, Bits, Datadog Apps, OpenTelemetry, and more | This Month in Datadog">
+  <img src="https://i.ytimg.com/vi/q5T_ED1zvIQ/hqdefault.jpg" alt="AWS re:Invent, Bits, Datadog Apps, OpenTelemetry, and more | This Month in Datadog" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">DATADOG ✓</span>
+  <span class="video-spotlight-card__duration">6:22</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">AWS Events · 2026-12-16 · 2.2k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=B6IEKSHP0BU" target="_blank" rel="noopener noreferrer">Leading teams in an agentic world</a></div>
-  <p class="video-spotlight-card__summary">Every organization deploying AI discovers the same thing: the technology changes faster than the teams using it.</p>
+  <div class="video-spotlight-card__meta">Datadog · 2026-12-21 · 508 views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=q5T_ED1zvIQ" target="_blank" rel="noopener noreferrer">AWS re:Invent, Bits, Datadog Apps, OpenTelemetry, and more | This Month in Datadog</a></div>
+  <p class="video-spotlight-card__summary">In the final This Month in Datadog episode of 2026, we take a closer look at Datadog announcements from AWS re:Invent.</p>
   <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=B6IEKSHP0BU" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+    <a href="https://www.youtube.com/watch?v=q5T_ED1zvIQ" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
@@ -1587,7 +1571,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Google Cloud · 2026-12-16 · 1.6k views</div>
+  <div class="video-spotlight-card__meta">Google Cloud · 2026-12-16 · 1.7k views</div>
   <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=CkHcZ-rwULw" target="_blank" rel="noopener noreferrer">Inside the AI agents speeding up specialty insurance at Hiscox — and the A2A protocol behind them</a></div>
   <p class="video-spotlight-card__summary">*Challenge:* Historically, London insurance brokers and carriers relied on fragmented, manual workflows to evaluate high-value specialty risks and…</p>
   <div class="video-spotlight-card__actions">
@@ -1596,18 +1580,18 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="https://www.youtube.com/watch?v=EUmRf34VCEc" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="AI Guard, Scout, network dependencies, AI-native SAST, and more | This Month in Datadog">
-  <img src="https://i.ytimg.com/vi/EUmRf34VCEc/hqdefault.jpg" alt="AI Guard, Scout, network dependencies, AI-native SAST, and more | This Month in Datadog" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">DATADOG ✓</span>
-  <span class="video-spotlight-card__duration">7:03</span>
+<a href="https://www.youtube.com/watch?v=9KntbclXQDs" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="AI Robotics and Edge AI | How Azure and Intel Xeon Power Physical AI">
+  <img src="https://i.ytimg.com/vi/9KntbclXQDs/hqdefault.jpg" alt="AI Robotics and Edge AI | How Azure and Intel Xeon Power Physical AI" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">AZURE ✓</span>
+  <span class="video-spotlight-card__duration">10:16</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Datadog · 2026-11-25 · 824 views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=EUmRf34VCEc" target="_blank" rel="noopener noreferrer">AI Guard, Scout, network dependencies, AI-native SAST, and more | This Month in Datadog</a></div>
-  <p class="video-spotlight-card__summary">In November’s This Month in Datadog, get an introduction to Scout 1.0, Datadog’s new SRE model powering Bits AI with frontier performance, and see how AI…</p>
+  <div class="video-spotlight-card__meta">Microsoft Azure · 2026-12-10 · 1.1k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=9KntbclXQDs" target="_blank" rel="noopener noreferrer">AI Robotics and Edge AI | How Azure and Intel Xeon Power Physical AI</a></div>
+  <p class="video-spotlight-card__summary">Discover how Microsoft Azure and Intel Xeon processors can run the AI behind a robot arm that follows plain-language commands.</p>
   <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=EUmRf34VCEc" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+    <a href="https://www.youtube.com/watch?v=9KntbclXQDs" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
@@ -1619,11 +1603,27 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Grafana Labs · 2026-12-09 · 794 views</div>
+  <div class="video-spotlight-card__meta">Grafana Labs · 2026-12-09 · 817 views</div>
   <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=TYL6oKhUDLY" target="_blank" rel="noopener noreferrer">Human Review for AI Agents: Catch What LLM Judges Miss with Agent Observability</a></div>
   <p class="video-spotlight-card__summary">Learn how the human review feature in Agent Observability in Grafana Cloud lets domain experts check real agent conversations next to LLM judge scores…</p>
   <div class="video-spotlight-card__actions">
     <a href="https://www.youtube.com/watch?v=TYL6oKhUDLY" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+  </div>
+</div>
+</div>
+<div class="video-spotlight-card video-spotlight-card--extra">
+<a href="https://www.youtube.com/watch?v=88iUjrr3LQo" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Agentic work is moving to the cloud | GitHub Copilot Day">
+  <img src="https://i.ytimg.com/vi/88iUjrr3LQo/hqdefault.jpg" alt="Agentic work is moving to the cloud | GitHub Copilot Day" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">GITHUB ✓</span>
+  <span class="video-spotlight-card__duration">10:28</span>
+  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-spotlight-card__body">
+  <div class="video-spotlight-card__meta">GitHub · 2026-12-27 · 7.0k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=88iUjrr3LQo" target="_blank" rel="noopener noreferrer">Agentic work is moving to the cloud | GitHub Copilot Day</a></div>
+  <p class="video-spotlight-card__summary">Keep building while GitHub Copilot handles development tasks outside your local environment.</p>
+  <div class="video-spotlight-card__actions">
+    <a href="https://www.youtube.com/watch?v=88iUjrr3LQo" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
@@ -1634,40 +1634,23 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </label>
 </div>
 <div class="video-radar-group video-radar-group--es">
-<div class="video-radar-subhead">🇪🇸 Spanish Ecosystem Picks · 9 Picks (DevOps, K8s &amp; Agentic AI)</div>
+<div class="video-radar-subhead">🇪🇸 Spanish Ecosystem Picks · 6 Picks (DevOps, K8s &amp; Agentic AI)</div>
 <input type="checkbox" id="official-radar-es-expand-more" class="video-spotlight-toggle">
 <div class="video-spotlight-grid">
 <div class="video-spotlight-card">
-<a href="https://www.youtube.com/watch?v=j7Pm51TWzt4" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Hosting, Postgres y login gratis en AWS Amplify (lo probé con una app)">
-  <img src="https://i.ytimg.com/vi/j7Pm51TWzt4/hqdefault.jpg" alt="Hosting, Postgres y login gratis en AWS Amplify (lo probé con una app)" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<a href="https://www.youtube.com/watch?v=jutth8sGD-I" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="MCP, CLI, llms.txt y más: 7 conceptos que casi nadie está usando">
+  <img src="https://i.ytimg.com/vi/jutth8sGD-I/hqdefault.jpg" alt="MCP, CLI, llms.txt y más: 7 conceptos que casi nadie está usando" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
   <span class="video-spotlight-card__badge">ES · FAZT CODE</span>
   <span class="video-spotlight-card__lang">ES</span>
-  <span class="video-spotlight-card__duration">14:21</span>
+  <span class="video-spotlight-card__duration">17:46</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Fazt Code · 2026-12-21 · 30.7k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=j7Pm51TWzt4" target="_blank" rel="noopener noreferrer">Hosting, Postgres y login gratis en AWS Amplify (lo probé con una app)</a></div>
-  <p class="video-spotlight-card__summary">AWS relanzó Amplify y ahora tiene un plan gratis con hosting, base de datos PostgreSQL, login y una API de datos en un solo servicio.</p>
+  <div class="video-spotlight-card__meta">Fazt Code · 2026-12-30 · 22.1k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=jutth8sGD-I" target="_blank" rel="noopener noreferrer">MCP, CLI, llms.txt y más: 7 conceptos que casi nadie está usando</a></div>
+  <p class="video-spotlight-card__summary">Si estás creando aplicaciones, ya no basta con el login, el panel y la base de datos: eso hoy lo hace cualquiera con una IA.</p>
   <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=j7Pm51TWzt4" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
-  </div>
-</div>
-</div>
-<div class="video-spotlight-card">
-<a href="https://www.youtube.com/watch?v=NwxJMG6nn8I" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="El peligro real del Prompt Injection en Agentes de IA">
-  <img src="https://i.ytimg.com/vi/NwxJMG6nn8I/hqdefault.jpg" alt="El peligro real del Prompt Injection en Agentes de IA" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">ES · MIDUDEV</span>
-  <span class="video-spotlight-card__lang">ES</span>
-  <span class="video-spotlight-card__duration">11:38</span>
-  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">midudev · 2026-12-18 · 95.1k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=NwxJMG6nn8I" target="_blank" rel="noopener noreferrer">El peligro real del Prompt Injection en Agentes de IA</a></div>
-  <p class="video-spotlight-card__summary">Internet ya no lo leen solo las personas: ahora también lo leen los agentes de IA, y eso ha abierto una nueva forma de atacarte.</p>
-  <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=NwxJMG6nn8I" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+    <a href="https://www.youtube.com/watch?v=jutth8sGD-I" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
@@ -1680,7 +1663,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Gentleman Programming · 2026-12-19 · 13.9k views</div>
+  <div class="video-spotlight-card__meta">Gentleman Programming · 2026-12-19 · 14.7k views</div>
   <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=dQZQOSHqdCc" target="_blank" rel="noopener noreferrer">Qué es el context rot y la ingeniería de contexto en agentes</a></div>
   <p class="video-spotlight-card__summary">Qué es el context rot, cómo funciona la ingeniería de contexto en agentes y por qué delegar en subagentes aunque tu agente tenga un millón de tokens de…</p>
   <div class="video-spotlight-card__actions">
@@ -1688,54 +1671,20 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 </div>
-<div class="video-spotlight-card video-spotlight-card--extra">
-<a href="https://www.youtube.com/watch?v=ca8Y1ur7C4c" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Nos tenía que tocar a los de Kubernetes">
-  <img src="https://i.ytimg.com/vi/ca8Y1ur7C4c/hqdefault.jpg" alt="Nos tenía que tocar a los de Kubernetes" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">ES · PELADO NERD</span>
+<div class="video-spotlight-card">
+<a href="https://www.youtube.com/watch?v=sQRZcQ493Dc" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Estas son las mejores skills y MCP que existen ahora">
+  <img src="https://i.ytimg.com/vi/sQRZcQ493Dc/hqdefault.jpg" alt="Estas son las mejores skills y MCP que existen ahora" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">ES · HOLAMUNDO</span>
   <span class="video-spotlight-card__lang">ES</span>
-  <span class="video-spotlight-card__duration">8:08</span>
+  <span class="video-spotlight-card__duration">14:32</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Pelado Nerd · 2026-12-10 · 22.8k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=ca8Y1ur7C4c" target="_blank" rel="noopener noreferrer">Nos tenía que tocar a los de Kubernetes</a></div>
-  <p class="video-spotlight-card__summary">Recent technical session from Pelado Nerd.</p>
+  <div class="video-spotlight-card__meta">HolaMundo · 2026-12-31 · 21.6k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=sQRZcQ493Dc" target="_blank" rel="noopener noreferrer">Estas son las mejores skills y MCP que existen ahora</a></div>
+  <p class="video-spotlight-card__summary">Skills y servidores MCP que SÍ vale la pena instalar (y por qué menos es más) Seguro ya instalaste un montón de skills y servidores MCP, y aun así tu…</p>
   <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=ca8Y1ur7C4c" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
-  </div>
-</div>
-</div>
-<div class="video-spotlight-card video-spotlight-card--extra">
-<a href="https://www.youtube.com/watch?v=gEB7Tn5Rjvw" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Aprende DevOps desplegando un juego: Linux, Nginx, Bash e ingeniería del caos">
-  <img src="https://i.ytimg.com/vi/gEB7Tn5Rjvw/hqdefault.jpg" alt="Aprende DevOps desplegando un juego: Linux, Nginx, Bash e ingeniería del caos" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">ES · 295DEVOPS</span>
-  <span class="video-spotlight-card__lang">ES</span>
-  <span class="video-spotlight-card__duration">1:17</span>
-  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">295DevOps · 2026-11-23 · 455 views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=gEB7Tn5Rjvw" target="_blank" rel="noopener noreferrer">Aprende DevOps desplegando un juego: Linux, Nginx, Bash e ingeniería del caos</a></div>
-  <p class="video-spotlight-card__summary">¿Ves este juego funcionando? 🎮 No apareció online por arte de magia.</p>
-  <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=gEB7Tn5Rjvw" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
-  </div>
-</div>
-</div>
-<div class="video-spotlight-card video-spotlight-card--extra">
-<a href="https://www.youtube.com/watch?v=0hsbPBLgMKQ" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex">
-  <img src="https://i.ytimg.com/vi/0hsbPBLgMKQ/hqdefault.jpg" alt="Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">ES · MOUREDEV</span>
-  <span class="video-spotlight-card__lang">ES</span>
-  <span class="video-spotlight-card__duration">1:58:53</span>
-  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">MoureDev · 2026-12-10 · 222k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=0hsbPBLgMKQ" target="_blank" rel="noopener noreferrer">Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex</a></div>
-  <p class="video-spotlight-card__summary">Construye tu equipo de Agentes de IA desde cero. Aprende a crear agentes personalizados, subagentes y un orquestador que reparte el trabajo en Claude…</p>
-  <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=0hsbPBLgMKQ" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+    <a href="https://www.youtube.com/watch?v=sQRZcQ493Dc" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
@@ -1748,7 +1697,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Programador X · 2026-12-06 · 116k views</div>
+  <div class="video-spotlight-card__meta">Programador X · 2026-12-06 · 145k views</div>
   <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=TnEy2v-HanE" target="_blank" rel="noopener noreferrer">n8n Cloud te limita. Tu propio servidor NO 🚀</a></div>
   <p class="video-spotlight-card__summary">En este video aprenderás ✔ Administrar tu instancia de n8n desde el servidor ✔ Conectar tu propio dominio y gestionar el DNS ✔ Configurar HTTPS para tu…</p>
   <div class="video-spotlight-card__actions">
@@ -1774,25 +1723,25 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="https://www.youtube.com/watch?v=3UPv1g7jLNk" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Agent Harness en 15 minutos">
-  <img src="https://i.ytimg.com/vi/3UPv1g7jLNk/hqdefault.jpg" alt="Agent Harness en 15 minutos" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<a href="https://www.youtube.com/watch?v=Z3QJjVkY13s" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Cómo crear un producto usando una Software Factory: Yarrtube #laFunción 11x03">
+  <img src="https://i.ytimg.com/vi/Z3QJjVkY13s/hqdefault.jpg" alt="Cómo crear un producto usando una Software Factory: Yarrtube #laFunción 11x03" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
   <span class="video-spotlight-card__badge">ES · CODELYTV</span>
   <span class="video-spotlight-card__lang">ES</span>
-  <span class="video-spotlight-card__duration">16:09</span>
+  <span class="video-spotlight-card__duration">1:05:33</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">CodelyTV · 2026-11-24 · 24.6k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=3UPv1g7jLNk" target="_blank" rel="noopener noreferrer">Agent Harness en 15 minutos</a></div>
-  <p class="video-spotlight-card__summary">El Agent Harness es una de las piezas más importantes de nuestros agentes.</p>
+  <div class="video-spotlight-card__meta">CodelyTV · 2026-12-16 · 14.3k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=Z3QJjVkY13s" target="_blank" rel="noopener noreferrer">Cómo crear un producto usando una Software Factory: Yarrtube #laFunción 11x03</a></div>
+  <p class="video-spotlight-card__summary">Estamos con Sergi en directo analizando cómo usa su Software Factory para crear Yarrtube.</p>
   <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=3UPv1g7jLNk" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+    <a href="https://www.youtube.com/watch?v=Z3QJjVkY13s" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
 </div>
 <label for="official-radar-es-expand-more" class="video-shorts-showmore video-spotlight-showmore">
-  <span class="video-shorts-showmore__more">▼ Show 6 more Spanish Picks (9 total)</span>
+  <span class="video-shorts-showmore__more">▼ Show 3 more Spanish Picks (6 total)</span>
   <span class="video-shorts-showmore__less">▲ Collapse Spanish Picks</span>
 </label>
 </div>
@@ -1802,7 +1751,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <span class="video-spotlight-note">🔄 Auto-refreshes monthly (30-day rolling window) from <code>data/official_radar_channels.yaml</code> · Strictly excludes <code>@nubenetes</code> · 0 iframes</span>
 </div>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Nubenetes Official Ecosystem Video Radar","numberOfItems":18,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VideoObject","name":"OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo","description":"OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…","thumbnailUrl":["https://i.ytimg.com/vi/nrBZwPj3Rr0/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/nrBZwPj3Rr0","contentUrl":"https://www.youtube.com/watch?v=nrBZwPj3Rr0","uploadDate":"2026-12-16T00:00:00Z","duration":"PT7M55S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":2373}}},{"@type":"ListItem","position":2,"item":{"@type":"VideoObject","name":"Mastering AI Inference: Beyond vLLM serve","description":"Quantization and speculative decoding are the two fastest wins you can get when deploying an large language models (LLMs), and in this session, Red Hat…","thumbnailUrl":["https://i.ytimg.com/vi/-Qmmi5t2E0A/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/-Qmmi5t2E0A","contentUrl":"https://www.youtube.com/watch?v=-Qmmi5t2E0A","uploadDate":"2026-12-16T00:00:00Z","duration":"PT37M41S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1790}}},{"@type":"ListItem","position":3,"item":{"@type":"VideoObject","name":"Spectro Cloud Builds a Trusted Foundation for its Critical AI Infrastructure Platform","description":"Docker Hardened Images give Spectro Cloud a trusted, long-term supported base for secure Kubernetes in healthcare, telecom, finance, and defense.","thumbnailUrl":["https://i.ytimg.com/vi/jlYxLhb-mAA/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/jlYxLhb-mAA","contentUrl":"https://www.youtube.com/watch?v=jlYxLhb-mAA","uploadDate":"2026-12-04T00:00:00Z","duration":"PT2M40S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":789}}},{"@type":"ListItem","position":4,"item":{"@type":"VideoObject","name":"Foundry Agent Service: Build, Deploy, and Operate Enterprise Agents","description":"Keep pace with AI without rebuilding. Foundry Agent Service is where enterprise agents reach production and reach people.","thumbnailUrl":["https://i.ytimg.com/vi/DOfqYSqABMs/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/DOfqYSqABMs","contentUrl":"https://www.youtube.com/watch?v=DOfqYSqABMs","uploadDate":"2026-12-18T00:00:00Z","duration":"PT1M5S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":2354}}},{"@type":"ListItem","position":5,"item":{"@type":"VideoObject","name":"Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron","description":"Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for…","thumbnailUrl":["https://i.ytimg.com/vi/jiMTU8y0sJ8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/jiMTU8y0sJ8","contentUrl":"https://www.youtube.com/watch?v=jiMTU8y0sJ8","uploadDate":"2026-12-16T00:00:00Z","duration":"PT49M9S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":3165}}},{"@type":"ListItem","position":6,"item":{"@type":"VideoObject","name":"Leading teams in an agentic world","description":"Every organization deploying AI discovers the same thing: the technology changes faster than the teams using it.","thumbnailUrl":["https://i.ytimg.com/vi/B6IEKSHP0BU/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/B6IEKSHP0BU","contentUrl":"https://www.youtube.com/watch?v=B6IEKSHP0BU","uploadDate":"2026-12-16T00:00:00Z","duration":"PT39M57S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":2247}}},{"@type":"ListItem","position":7,"item":{"@type":"VideoObject","name":"Inside the AI agents speeding up specialty insurance at Hiscox — and the A2A protocol behind them","description":"*Challenge:* Historically, London insurance brokers and carriers relied on fragmented, manual workflows to evaluate high-value specialty risks and…","thumbnailUrl":["https://i.ytimg.com/vi/CkHcZ-rwULw/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/CkHcZ-rwULw","contentUrl":"https://www.youtube.com/watch?v=CkHcZ-rwULw","uploadDate":"2026-12-16T00:00:00Z","duration":"PT3M29S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1626}}},{"@type":"ListItem","position":8,"item":{"@type":"VideoObject","name":"AI Guard, Scout, network dependencies, AI-native SAST, and more | This Month in Datadog","description":"In November’s This Month in Datadog, get an introduction to Scout 1.0, Datadog’s new SRE model powering Bits AI with frontier performance, and see how AI…","thumbnailUrl":["https://i.ytimg.com/vi/EUmRf34VCEc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/EUmRf34VCEc","contentUrl":"https://www.youtube.com/watch?v=EUmRf34VCEc","uploadDate":"2026-11-25T00:00:00Z","duration":"PT7M3S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":824}}},{"@type":"ListItem","position":9,"item":{"@type":"VideoObject","name":"Human Review for AI Agents: Catch What LLM Judges Miss with Agent Observability","description":"Learn how the human review feature in Agent Observability in Grafana Cloud lets domain experts check real agent conversations next to LLM judge scores…","thumbnailUrl":["https://i.ytimg.com/vi/TYL6oKhUDLY/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/TYL6oKhUDLY","contentUrl":"https://www.youtube.com/watch?v=TYL6oKhUDLY","uploadDate":"2026-12-09T00:00:00Z","duration":"PT4M46S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":794}}},{"@type":"ListItem","position":10,"item":{"@type":"VideoObject","name":"Hosting, Postgres y login gratis en AWS Amplify (lo probé con una app)","description":"AWS relanzó Amplify y ahora tiene un plan gratis con hosting, base de datos PostgreSQL, login y una API de datos en un solo servicio.","thumbnailUrl":["https://i.ytimg.com/vi/j7Pm51TWzt4/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/j7Pm51TWzt4","contentUrl":"https://www.youtube.com/watch?v=j7Pm51TWzt4","uploadDate":"2026-12-21T00:00:00Z","duration":"PT14M21S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":30735}}},{"@type":"ListItem","position":11,"item":{"@type":"VideoObject","name":"El peligro real del Prompt Injection en Agentes de IA","description":"Internet ya no lo leen solo las personas: ahora también lo leen los agentes de IA, y eso ha abierto una nueva forma de atacarte.","thumbnailUrl":["https://i.ytimg.com/vi/NwxJMG6nn8I/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/NwxJMG6nn8I","contentUrl":"https://www.youtube.com/watch?v=NwxJMG6nn8I","uploadDate":"2026-12-18T00:00:00Z","duration":"PT11M38S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":95131}}},{"@type":"ListItem","position":12,"item":{"@type":"VideoObject","name":"Qué es el context rot y la ingeniería de contexto en agentes","description":"Qué es el context rot, cómo funciona la ingeniería de contexto en agentes y por qué delegar en subagentes aunque tu agente tenga un millón de tokens de…","thumbnailUrl":["https://i.ytimg.com/vi/dQZQOSHqdCc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/dQZQOSHqdCc","contentUrl":"https://www.youtube.com/watch?v=dQZQOSHqdCc","uploadDate":"2026-12-19T00:00:00Z","duration":"PT12M2S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":13906}}},{"@type":"ListItem","position":13,"item":{"@type":"VideoObject","name":"Nos tenía que tocar a los de Kubernetes","description":"Recent technical session from Pelado Nerd.","thumbnailUrl":["https://i.ytimg.com/vi/ca8Y1ur7C4c/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/ca8Y1ur7C4c","contentUrl":"https://www.youtube.com/watch?v=ca8Y1ur7C4c","uploadDate":"2026-12-10T00:00:00Z","duration":"PT8M8S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":22816}}},{"@type":"ListItem","position":14,"item":{"@type":"VideoObject","name":"Aprende DevOps desplegando un juego: Linux, Nginx, Bash e ingeniería del caos","description":"¿Ves este juego funcionando? 🎮 No apareció online por arte de magia.","thumbnailUrl":["https://i.ytimg.com/vi/gEB7Tn5Rjvw/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/gEB7Tn5Rjvw","contentUrl":"https://www.youtube.com/watch?v=gEB7Tn5Rjvw","uploadDate":"2026-11-23T00:00:00Z","duration":"PT1M17S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":455}}},{"@type":"ListItem","position":15,"item":{"@type":"VideoObject","name":"Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex","description":"Construye tu equipo de Agentes de IA desde cero. Aprende a crear agentes personalizados, subagentes y un orquestador que reparte el trabajo en Claude…","thumbnailUrl":["https://i.ytimg.com/vi/0hsbPBLgMKQ/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/0hsbPBLgMKQ","contentUrl":"https://www.youtube.com/watch?v=0hsbPBLgMKQ","uploadDate":"2026-12-10T00:00:00Z","duration":"PT1H58M53S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":222276}}},{"@type":"ListItem","position":16,"item":{"@type":"VideoObject","name":"n8n Cloud te limita. Tu propio servidor NO 🚀","description":"En este video aprenderás ✔ Administrar tu instancia de n8n desde el servidor ✔ Conectar tu propio dominio y gestionar el DNS ✔ Configurar HTTPS para tu…","thumbnailUrl":["https://i.ytimg.com/vi/TnEy2v-HanE/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/TnEy2v-HanE","contentUrl":"https://www.youtube.com/watch?v=TnEy2v-HanE","uploadDate":"2026-12-06T00:00:00Z","duration":"PT41M7S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":115681}}},{"@type":"ListItem","position":17,"item":{"@type":"VideoObject","name":"Nix y Flakes: entornos reproducibles sin contenedores","description":"¡Hola developer 👋🏻! En este vídeo te enseño Nix, un gestor de paquetes que funciona en Mac y Linux (gratis y open source), y sobre todo sus Flakes: un…","thumbnailUrl":["https://i.ytimg.com/vi/MYMNTd8mv90/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/MYMNTd8mv90","contentUrl":"https://www.youtube.com/watch?v=MYMNTd8mv90","uploadDate":"2026-12-02T00:00:00Z","duration":"PT15M39S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":3287}}},{"@type":"ListItem","position":18,"item":{"@type":"VideoObject","name":"Agent Harness en 15 minutos","description":"El Agent Harness es una de las piezas más importantes de nuestros agentes.","thumbnailUrl":["https://i.ytimg.com/vi/3UPv1g7jLNk/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/3UPv1g7jLNk","contentUrl":"https://www.youtube.com/watch?v=3UPv1g7jLNk","uploadDate":"2026-11-24T00:00:00Z","duration":"PT16M9S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":24605}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Nubenetes Official Ecosystem Video Radar","numberOfItems":15,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VideoObject","name":"Mastering AI Inference: Beyond vLLM serve","description":"Quantization and speculative decoding are the two fastest wins you can get when deploying an large language models (LLMs), and in this session, Red Hat…","thumbnailUrl":["https://i.ytimg.com/vi/-Qmmi5t2E0A/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/-Qmmi5t2E0A","contentUrl":"https://www.youtube.com/watch?v=-Qmmi5t2E0A","uploadDate":"2026-12-16T00:00:00Z","duration":"PT37M41S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1879}}},{"@type":"ListItem","position":2,"item":{"@type":"VideoObject","name":"OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo","description":"OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…","thumbnailUrl":["https://i.ytimg.com/vi/nrBZwPj3Rr0/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/nrBZwPj3Rr0","contentUrl":"https://www.youtube.com/watch?v=nrBZwPj3Rr0","uploadDate":"2026-12-16T00:00:00Z","duration":"PT7M55S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":2674}}},{"@type":"ListItem","position":3,"item":{"@type":"VideoObject","name":"Beyond Agentic Reasoning with Calibrated Decisions | GenerAIly Speaking","description":"Decisions, decisions, decisions. In this clip from GenerAIly Speaking, Jay and Bharathi are joined by Michael Reinhold as he explains what Decision…","thumbnailUrl":["https://i.ytimg.com/vi/Kn3ngqw96ZM/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Kn3ngqw96ZM","contentUrl":"https://www.youtube.com/watch?v=Kn3ngqw96ZM","uploadDate":"2027-01-01T00:00:00Z","duration":"PT9M58S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":20358}}},{"@type":"ListItem","position":4,"item":{"@type":"VideoObject","name":"Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron","description":"Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for…","thumbnailUrl":["https://i.ytimg.com/vi/jiMTU8y0sJ8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/jiMTU8y0sJ8","contentUrl":"https://www.youtube.com/watch?v=jiMTU8y0sJ8","uploadDate":"2026-12-16T00:00:00Z","duration":"PT49M9S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":3254}}},{"@type":"ListItem","position":5,"item":{"@type":"VideoObject","name":"AWS re:Invent, Bits, Datadog Apps, OpenTelemetry, and more | This Month in Datadog","description":"In the final This Month in Datadog episode of 2026, we take a closer look at Datadog announcements from AWS re:Invent.","thumbnailUrl":["https://i.ytimg.com/vi/q5T_ED1zvIQ/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/q5T_ED1zvIQ","contentUrl":"https://www.youtube.com/watch?v=q5T_ED1zvIQ","uploadDate":"2026-12-21T00:00:00Z","duration":"PT6M22S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":508}}},{"@type":"ListItem","position":6,"item":{"@type":"VideoObject","name":"Inside the AI agents speeding up specialty insurance at Hiscox — and the A2A protocol behind them","description":"*Challenge:* Historically, London insurance brokers and carriers relied on fragmented, manual workflows to evaluate high-value specialty risks and…","thumbnailUrl":["https://i.ytimg.com/vi/CkHcZ-rwULw/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/CkHcZ-rwULw","contentUrl":"https://www.youtube.com/watch?v=CkHcZ-rwULw","uploadDate":"2026-12-16T00:00:00Z","duration":"PT3M29S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1676}}},{"@type":"ListItem","position":7,"item":{"@type":"VideoObject","name":"AI Robotics and Edge AI | How Azure and Intel Xeon Power Physical AI","description":"Discover how Microsoft Azure and Intel Xeon processors can run the AI behind a robot arm that follows plain-language commands.","thumbnailUrl":["https://i.ytimg.com/vi/9KntbclXQDs/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/9KntbclXQDs","contentUrl":"https://www.youtube.com/watch?v=9KntbclXQDs","uploadDate":"2026-12-10T00:00:00Z","duration":"PT10M16S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1083}}},{"@type":"ListItem","position":8,"item":{"@type":"VideoObject","name":"Human Review for AI Agents: Catch What LLM Judges Miss with Agent Observability","description":"Learn how the human review feature in Agent Observability in Grafana Cloud lets domain experts check real agent conversations next to LLM judge scores…","thumbnailUrl":["https://i.ytimg.com/vi/TYL6oKhUDLY/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/TYL6oKhUDLY","contentUrl":"https://www.youtube.com/watch?v=TYL6oKhUDLY","uploadDate":"2026-12-09T00:00:00Z","duration":"PT4M46S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":817}}},{"@type":"ListItem","position":9,"item":{"@type":"VideoObject","name":"Agentic work is moving to the cloud | GitHub Copilot Day","description":"Keep building while GitHub Copilot handles development tasks outside your local environment.","thumbnailUrl":["https://i.ytimg.com/vi/88iUjrr3LQo/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/88iUjrr3LQo","contentUrl":"https://www.youtube.com/watch?v=88iUjrr3LQo","uploadDate":"2026-12-27T00:00:00Z","duration":"PT10M28S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":6986}}},{"@type":"ListItem","position":10,"item":{"@type":"VideoObject","name":"MCP, CLI, llms.txt y más: 7 conceptos que casi nadie está usando","description":"Si estás creando aplicaciones, ya no basta con el login, el panel y la base de datos: eso hoy lo hace cualquiera con una IA.","thumbnailUrl":["https://i.ytimg.com/vi/jutth8sGD-I/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/jutth8sGD-I","contentUrl":"https://www.youtube.com/watch?v=jutth8sGD-I","uploadDate":"2026-12-30T00:00:00Z","duration":"PT17M46S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":22130}}},{"@type":"ListItem","position":11,"item":{"@type":"VideoObject","name":"Qué es el context rot y la ingeniería de contexto en agentes","description":"Qué es el context rot, cómo funciona la ingeniería de contexto en agentes y por qué delegar en subagentes aunque tu agente tenga un millón de tokens de…","thumbnailUrl":["https://i.ytimg.com/vi/dQZQOSHqdCc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/dQZQOSHqdCc","contentUrl":"https://www.youtube.com/watch?v=dQZQOSHqdCc","uploadDate":"2026-12-19T00:00:00Z","duration":"PT12M2S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":14650}}},{"@type":"ListItem","position":12,"item":{"@type":"VideoObject","name":"Estas son las mejores skills y MCP que existen ahora","description":"Skills y servidores MCP que SÍ vale la pena instalar (y por qué menos es más) Seguro ya instalaste un montón de skills y servidores MCP, y aun así tu…","thumbnailUrl":["https://i.ytimg.com/vi/sQRZcQ493Dc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/sQRZcQ493Dc","contentUrl":"https://www.youtube.com/watch?v=sQRZcQ493Dc","uploadDate":"2026-12-31T00:00:00Z","duration":"PT14M32S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":21617}}},{"@type":"ListItem","position":13,"item":{"@type":"VideoObject","name":"n8n Cloud te limita. Tu propio servidor NO 🚀","description":"En este video aprenderás ✔ Administrar tu instancia de n8n desde el servidor ✔ Conectar tu propio dominio y gestionar el DNS ✔ Configurar HTTPS para tu…","thumbnailUrl":["https://i.ytimg.com/vi/TnEy2v-HanE/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/TnEy2v-HanE","contentUrl":"https://www.youtube.com/watch?v=TnEy2v-HanE","uploadDate":"2026-12-06T00:00:00Z","duration":"PT41M7S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":144849}}},{"@type":"ListItem","position":14,"item":{"@type":"VideoObject","name":"Nix y Flakes: entornos reproducibles sin contenedores","description":"¡Hola developer 👋🏻! En este vídeo te enseño Nix, un gestor de paquetes que funciona en Mac y Linux (gratis y open source), y sobre todo sus Flakes: un…","thumbnailUrl":["https://i.ytimg.com/vi/MYMNTd8mv90/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/MYMNTd8mv90","contentUrl":"https://www.youtube.com/watch?v=MYMNTd8mv90","uploadDate":"2026-12-02T00:00:00Z","duration":"PT15M39S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":3318}}},{"@type":"ListItem","position":15,"item":{"@type":"VideoObject","name":"Cómo crear un producto usando una Software Factory: Yarrtube #laFunción 11x03","description":"Estamos con Sergi en directo analizando cómo usa su Software Factory para crear Yarrtube.","thumbnailUrl":["https://i.ytimg.com/vi/Z3QJjVkY13s/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Z3QJjVkY13s","contentUrl":"https://www.youtube.com/watch?v=Z3QJjVkY13s","uploadDate":"2026-12-16T00:00:00Z","duration":"PT1H5M33S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":14266}}}]}</script>
 
 <!-- OFFICIAL_RADAR_END -->
 

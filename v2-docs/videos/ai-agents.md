@@ -3,21 +3,21 @@
 <div class="v2-cat-intel nb-viddim-intel" markdown="0">
   <nav class="nb-viddim-tabs" aria-label="Video Learning Dimensions">
     <a class="nb-viddim-tab" href="/videos/">🎥 Video Hub</a>
-    <a class="nb-viddim-tab nb-viddim-tab--active" href="/videos/ai-agents/" aria-current="page">🤖 AI Agents &amp; MCP <span class="nb-viddim-tab__n">179</span></a>
-    <a class="nb-viddim-tab" href="/videos/devops-iac/">🛠️ DevOps, IaC &amp; SRE <span class="nb-viddim-tab__n">143</span></a>
-    <a class="nb-viddim-tab" href="/videos/cloud-native/">☁️ Cloud Native Core <span class="nb-viddim-tab__n">142</span></a>
+    <a class="nb-viddim-tab nb-viddim-tab--active" href="/videos/ai-agents/" aria-current="page">🤖 AI Agents &amp; MCP <span class="nb-viddim-tab__n">198</span></a>
+    <a class="nb-viddim-tab" href="/videos/devops-iac/">🛠️ DevOps, IaC &amp; SRE <span class="nb-viddim-tab__n">164</span></a>
+    <a class="nb-viddim-tab" href="/videos/cloud-native/">☁️ Cloud Native Core <span class="nb-viddim-tab__n">159</span></a>
     <a class="nb-viddim-tab" href="/videos/fundamentals/">🏁 Fundamentals <span class="nb-viddim-tab__n">21</span></a>
   </nav>
   <div class="v2-cat-intel__stats">
-    <a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>179</strong> Total</a>
-    <a class="v2-intel-chip v2-intel-chip--dim" href="?f=NUBENETES#curated-resources" data-intel-filter="NUBENETES"><strong>154</strong> @nubenetes</a>
+    <a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>198</strong> Total</a>
+    <a class="v2-intel-chip v2-intel-chip--dim" href="?f=NUBENETES#curated-resources" data-intel-filter="NUBENETES"><strong>173</strong> @nubenetes</a>
     <a class="v2-intel-chip" href="?f=VENDOR#curated-resources" data-intel-filter="VENDOR"><strong>9</strong> Vendor</a>
-    <a class="v2-intel-chip v2-intel-chip--fresh" href="?f=PLAYLIST#curated-resources" data-intel-filter="PLAYLIST"><strong>33</strong> Playlists</a>
-    <a class="v2-intel-chip" href="?f=PODCAST#curated-resources" data-intel-filter="PODCAST"><strong>3</strong> Podcasts</a>
-    <a class="v2-intel-chip" href="?f=DEEP-DIVE#curated-resources" data-intel-filter="DEEP-DIVE"><strong>48</strong> Deep Dives</a>
-    <a class="v2-intel-chip" href="?f=SHORT#curated-resources" data-intel-filter="SHORT"><strong>95</strong> Shorts</a>
+    <a class="v2-intel-chip v2-intel-chip--fresh" href="?f=PLAYLIST#curated-resources" data-intel-filter="PLAYLIST"><strong>37</strong> Playlists</a>
+    <a class="v2-intel-chip" href="?f=PODCAST#curated-resources" data-intel-filter="PODCAST"><strong>4</strong> Podcasts</a>
+    <a class="v2-intel-chip" href="?f=DEEP-DIVE#curated-resources" data-intel-filter="DEEP-DIVE"><strong>50</strong> Deep Dives</a>
+    <a class="v2-intel-chip" href="?f=SHORT#curated-resources" data-intel-filter="SHORT"><strong>107</strong> Shorts</a>
     <a class="v2-intel-chip v2-intel-chip--cncf" href="?f=SPANISH#curated-resources" data-intel-filter="SPANISH"><strong>9</strong> Spanish</a>
-    <a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Search &amp; Filter 179 ↓</a>
+    <a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Search &amp; Filter 198 ↓</a>
     <a class="v2-intel-v1" href="/blueprints/">📐 Blueprints →</a>
   </div>
 </div>
@@ -69,54 +69,6 @@
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="EXTERNAL">[COMMUNITY]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="SPANISH">[SPANISH CONTENT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/AtB588q1j2g" data-yt-raw="https://www.youtube.com/watch?v=AtB588q1j2g" data-yt-title="Así monté una Software Factory con GitHub Copilot" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-AtB588q1j2g">🔗 Copy Link</button><a href="/project-management-methodology/" class="v2-video-hub-link">📂 Delivery Hub →</a><a href="https://www.youtube.com/watch?v=AtB588q1j2g" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
-<div id="playlist-PLYLndwQDYq9I" class="v2-video-anchor"></div>
-
-??? note "🎬 Nubenetes Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes & AI Agents"
-    !!! info "Architectural Summary"
-        32-part progressive masterclass (10 Long Deep Dives + 2 Deep Dive Podcasts EN/ES + 20 Technical Shorts) companion to Blueprint #82 — Forward Deployed Engineering (FDE): Palantir (~2009) origins to 2026 AI labs, 4-stage embedded-to-upstream loop, MCP + SKILL.md + Context Engineering + 12-Factor Agents, hyperscaler and Kubernetes deep dives across Azure/AKS, AWS/EKS, GCP/GKE, and Red Hat OpenShift 5.x, zero-trust identity, Promptfoo evals, Arize Phoenix, OpenTelemetry GenAI, GitOps IaC handover, and EUR FinOps.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLYLndwQDYq9I" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLYLndwQDYq9I" data-watch-url="https://www.youtube.com/playlist?list=PLYLndwQDYq9I" data-thumb="https://img.youtube.com/vi/elweRHyvWPc/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2026" data-tags="NUBENETES|PLAYLIST|AZURE|AWS|GCP|OPENSHIFT" data-hub-url="/forward-deployed-engineering/" data-hub-label="FDE Hub" data-takeaway="32-part progressive masterclass (10 Long Deep Dives + 2 Deep Dive Podcasts EN/ES + 20 Technical Shorts) companion to Blueprint #82 — Forward Deployed Engineering…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/elweRHyvWPc/hqdefault.jpg" alt="Nubenetes Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes &amp; AI Agents" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
-      <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
-        <div class="video-lazy-playlist-title">Nubenetes Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes &amp; AI Agents</div>
-        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
-      </div>
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLYLndwQDYq9I" data-yt-raw="https://www.youtube.com/playlist?list=PLYLndwQDYq9I" data-yt-title="Nubenetes Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes &amp; AI Agents" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLYLndwQDYq9I">🔗 Copy Link</button><a href="/forward-deployed-engineering/" class="v2-video-hub-link">📂 FDE Hub →</a><a href="https://www.youtube.com/playlist?list=PLYLndwQDYq9I" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
-
-<div id="playlist-PLdo13p7J73n4" class="v2-video-anchor"></div>
-
-??? note "🎬 Nubenetes AI Software Factories: GitHub, Azure DevOps, FinOps & Air-Gapped"
-    !!! info "Architectural Summary"
-        25-part architectural masterclass (8 deep dives + 1 Deep Dive Podcast + 16 Technical Shorts) covering the 5-level maturity ladder to Lights-Off Dark Factories, Post-Scrum SWE/DevOps/SRE/IaC loops, GitHub Actions and Copilot Coding Agent, Azure DevOps Pipelines + Microsoft Foundry/AKS, GitLab Duo, AWS AI-DLC, OpenGitOps/Argo CD, Promptfoo/Langfuse evals, gVisor/OIDC Zero-Trust security, air-gapped sovereign vLLM topologies, and Euro FinOps.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLdo13p7J73n4" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLdo13p7J73n4" data-watch-url="https://www.youtube.com/playlist?list=PLdo13p7J73n4" data-thumb="https://img.youtube.com/vi/lhuAUrig8jI/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2026" data-tags="NUBENETES|PLAYLIST|AZURE|AWS|KUBERNETES|AI-MCP" data-hub-url="/project-management-methodology/" data-hub-label="Delivery Hub" data-takeaway="25-part architectural masterclass (8 deep dives + 1 Deep Dive Podcast + 16 Technical Shorts) covering the 5-level maturity ladder to Lights-Off Dark Factories…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/lhuAUrig8jI/hqdefault.jpg" alt="Nubenetes AI Software Factories: GitHub, Azure DevOps, FinOps &amp; Air-Gapped" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
-      <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
-        <div class="video-lazy-playlist-title">Nubenetes AI Software Factories: GitHub, Azure DevOps, FinOps &amp; Air-Gapped</div>
-        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
-      </div>
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLdo13p7J73n4" data-yt-raw="https://www.youtube.com/playlist?list=PLdo13p7J73n4" data-yt-title="Nubenetes AI Software Factories: GitHub, Azure DevOps, FinOps &amp; Air-Gapped" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLdo13p7J73n4">🔗 Copy Link</button><a href="/project-management-methodology/" class="v2-video-hub-link">📂 Delivery Hub →</a><a href="https://www.youtube.com/playlist?list=PLdo13p7J73n4" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
-
 <div id="playlist-PLUtwsPnFtFfU" class="v2-video-anchor"></div>
 
 ??? note "🎬 🎓 Google Cloud Tech · AI Builder Essentials"
@@ -139,6 +91,78 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="VENDOR">[OFFICIAL VENDOR]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLUtwsPnFtFfU" data-yt-raw="https://www.youtube.com/playlist?list=PLUtwsPnFtFfU" data-yt-title="AI Builder Essentials" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLUtwsPnFtFfU">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/playlist?list=PLUtwsPnFtFfU" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="playlist-PLYLndwQDYq9I" class="v2-video-anchor"></div>
+
+??? note "🎬 Nubenetes Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes & AI Agents"
+    !!! info "Architectural Summary"
+        This 32-part masterclass explores the Forward Deployed Engineering (FDE) operational model—pioneered by Palantir and evolved for 2026—combining multi-cloud Kubernetes architectures across Azure AKS, AWS EKS, GKE, and OpenShift with advanced AI agents, Model Context Protocol (MCP), and automated feedback loops. It provides an enterprise-grade architectural framework for deploying embedded engineering teams that build, evaluate, and transition resilient cloud-native and AI-driven systems using GitOps and rigorous FinOps controls.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLYLndwQDYq9I" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLYLndwQDYq9I" data-watch-url="https://www.youtube.com/playlist?list=PLYLndwQDYq9I" data-thumb="https://img.youtube.com/vi/elweRHyvWPc/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2027" data-tags="NUBENETES|PLAYLIST|AZURE|AWS|GCP|OPENSHIFT" data-hub-url="/forward-deployed-engineering/" data-hub-label="FDE Hub" data-takeaway="This 32-part masterclass explores the Forward Deployed Engineering (FDE) operational model—pioneered by Palantir and evolved for 2026—combining multi-cloud…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/elweRHyvWPc/hqdefault.jpg" alt="Nubenetes Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes &amp; AI Agents" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes &amp; AI Agents</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLYLndwQDYq9I" data-yt-raw="https://www.youtube.com/playlist?list=PLYLndwQDYq9I" data-yt-title="Nubenetes Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes &amp; AI Agents" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLYLndwQDYq9I">🔗 Copy Link</button><a href="/forward-deployed-engineering/" class="v2-video-hub-link">📂 FDE Hub →</a><a href="https://www.youtube.com/playlist?list=PLYLndwQDYq9I" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="playlist-PLdo13p7J73n4" class="v2-video-anchor"></div>
+
+??? note "🎬 Nubenetes AI Software Factories: GitHub, Azure DevOps, FinOps & Air-Gapped"
+    !!! info "Architectural Summary"
+        This architectural masterclass outlines a 5-level maturity model for enterprise AI Software Factories, integrating GitHub Actions, Copilot Coding Agents, and Azure DevOps into automated cloud-native pipelines. It addresses advanced 2026 enterprise concerns including OpenGitOps continuous delivery, automated AI evaluation bottlenecks via Promptfoo and Langfuse, zero-trust security with gVisor and OIDC, and sovereign air-gapped vLLM topologies coupled with Euro-denominated FinOps.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLdo13p7J73n4" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLdo13p7J73n4" data-watch-url="https://www.youtube.com/playlist?list=PLdo13p7J73n4" data-thumb="https://img.youtube.com/vi/uW_1qkhghgc/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2027" data-tags="NUBENETES|PLAYLIST|AZURE|KUBERNETES|AI-MCP|GITOPS-CICD" data-hub-url="/project-management-methodology/" data-hub-label="Delivery Hub" data-takeaway="This architectural masterclass outlines a 5-level maturity model for enterprise AI Software Factories, integrating GitHub Actions, Copilot Coding Agents, and Azure…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/uW_1qkhghgc/hqdefault.jpg" alt="Nubenetes AI Software Factories: GitHub, Azure DevOps, FinOps &amp; Air-Gapped" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes AI Software Factories: GitHub, Azure DevOps, FinOps &amp; Air-Gapped</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLdo13p7J73n4" data-yt-raw="https://www.youtube.com/playlist?list=PLdo13p7J73n4" data-yt-title="Nubenetes AI Software Factories: GitHub, Azure DevOps, FinOps &amp; Air-Gapped" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLdo13p7J73n4">🔗 Copy Link</button><a href="/project-management-methodology/" class="v2-video-hub-link">📂 Delivery Hub →</a><a href="https://www.youtube.com/playlist?list=PLdo13p7J73n4" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="playlist-PLelL9hvj6Tfo" class="v2-video-anchor"></div>
+
+??? note "🎬 Nubenetes AI Engineering: History, SWE vs. AI Engineer, DevOps/SRE & Evals"
+    !!! info "Architectural Summary"
+        This masterclass provides a comprehensive architectural breakdown of production AI Engineering, contrasting traditional Software Engineering, DevOps/SRE (AgentOps), and AI roles within a 2026 Cloud Native context. It establishes rigorous evaluation patterns using golden datasets (Promptfoo/DeepEval) and enterprise guardrails (OWASP/NIST/NeMo) to productionize deterministic versus probabilistic agentic workflows.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLelL9hvj6Tfo" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLelL9hvj6Tfo" data-watch-url="https://www.youtube.com/playlist?list=PLelL9hvj6Tfo" data-thumb="https://img.youtube.com/vi/elweRHyvWPc/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2027" data-tags="NUBENETES|PLAYLIST|KUBERNETES|AI-MCP" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="This masterclass provides a comprehensive architectural breakdown of production AI Engineering, contrasting traditional Software Engineering, DevOps/SRE…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/elweRHyvWPc/hqdefault.jpg" alt="Nubenetes AI Engineering: History, SWE vs. AI Engineer, DevOps/SRE &amp; Evals" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes AI Engineering: History, SWE vs. AI Engineer, DevOps/SRE &amp; Evals</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLelL9hvj6Tfo" data-yt-raw="https://www.youtube.com/playlist?list=PLelL9hvj6Tfo" data-yt-title="Nubenetes AI Engineering: History, SWE vs. AI Engineer, DevOps/SRE &amp; Evals" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLelL9hvj6Tfo">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/playlist?list=PLelL9hvj6Tfo" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="playlist-PLaeTtfcGN1dw" class="v2-video-anchor"></div>
 
@@ -281,6 +305,25 @@
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLA6Ht2dJt3SId7vE9P5mppWdj65_l6hl7" data-yt-raw="https://www.youtube.com/playlist?list=PLA6Ht2dJt3SId7vE9P5mppWdj65_l6hl7" data-yt-title="Model Context Protocol (MCP) and AI Agents in DevOps" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLA6Ht2dJt3SId7vE9P5mppWdj65_l6hl7">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/playlist?list=PLA6Ht2dJt3SId7vE9P5mppWdj65_l6hl7" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
+<div id="video-xq0R3D11G4g" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · Snowflake AI Data Cloud: Iceberg, SPCS Kubernetes, IaC y Cortex AI (ES) | Podcast (32:48)"
+    !!! info "Architectural Summary"
+        This architectural deep dive explores the evolution of the Snowflake AI Data Cloud across multi-cloud environments, focusing on its 3-layer architecture, native Apache Iceberg integration with Apache Polaris, and Snowpark Container Services (SPCS) as a fully managed Kubernetes alternative. It also highlights modern developer workflows using Terraform without ACCOUNTADMIN privileges, snow CLI, dbt, Apache Airflow 3, and generative AI integrations via Cortex AI with Model Context Protocol (MCP) and FinOps credit management.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="xq0R3D11G4g" data-video-url="https://www.youtube-nocookie.com/embed/xq0R3D11G4g" data-watch-url="https://www.youtube.com/watch?v=xq0R3D11G4g" data-thumb="https://i.ytimg.com/vi/xq0R3D11G4g/mqdefault.jpg" data-channel="nubenetes" data-format="podcast" data-duration-sec="1968" data-year="2027" data-tags="NUBENETES|PODCAST|KUBERNETES|AI-MCP|TERRAFORM-IAC|FINOPS" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="This architectural deep dive explores the evolution of the Snowflake AI Data Cloud across multi-cloud environments, focusing on its 3-layer architecture, native…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/xq0R3D11G4g/hqdefault.jpg" alt="Snowflake AI Data Cloud: Iceberg, SPCS Kubernetes, IaC y Cortex AI (ES) | Podcast" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PODCAST">[PODCAST]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/xq0R3D11G4g" data-yt-raw="https://www.youtube.com/watch?v=xq0R3D11G4g" data-yt-title="Snowflake AI Data Cloud: Iceberg, SPCS Kubernetes, IaC y Cortex AI (ES) | Podcast" data-yt-short="0">🎙️ Play Podcast</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-xq0R3D11G4g">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/watch?v=xq0R3D11G4g" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
 <div id="video-HI6KleJAZPY" class="v2-video-anchor"></div>
 
 ??? note "🎬 I Stopped Staring at Dashboards. AI Reads My Grafana Metrics Now. (23:59)"
@@ -318,6 +361,82 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/DVWkJ-5Z_zY" data-yt-raw="https://www.youtube.com/watch?v=DVWkJ-5Z_zY" data-yt-title="NVIDIA SkillEvaluator: Three-Tier AI Agent Skills Evaluation &amp; Security Guide" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-DVWkJ-5Z_zY">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/watch?v=DVWkJ-5Z_zY" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-p5d0CDZxoKE" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S04/10] Unity Catalog vs. Legacy hive_metastore [Short] (1:41)"
+    !!! info "Architectural Summary"
+        This video details how retaining the legacy `hive_metastore` creates technical debt that fundamentally blocks advanced data governance capabilities, including fine-grained column lineage, attribute-based access control (ABAC), and delegated Model Context Protocol (MCP) security. Migrating to Databricks Unity Catalog is essential for modern cloud-native architectures to securely expose governed metadata and data streams to AI agents and automated pipelines.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="p5d0CDZxoKE" data-video-url="https://www.youtube-nocookie.com/embed/p5d0CDZxoKE" data-watch-url="https://www.youtube.com/shorts/p5d0CDZxoKE" data-thumb="https://i.ytimg.com/vi/p5d0CDZxoKE/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="101" data-year="2027" data-tags="NUBENETES|SHORT|AI-MCP" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="This video details how retaining the legacy `hive_metastore` creates technical debt that fundamentally blocks advanced data governance capabilities, including…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/p5d0CDZxoKE/hqdefault.jpg" alt="[S04/10] Unity Catalog vs. Legacy hive_metastore [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/p5d0CDZxoKE" data-yt-raw="https://www.youtube.com/shorts/p5d0CDZxoKE" data-yt-title="[S04/10] Unity Catalog vs. Legacy hive_metastore [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-p5d0CDZxoKE">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/shorts/p5d0CDZxoKE" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-dzp0uXQ0FSg" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S07/10] Mosaic AI Vector Search & Delegated MCP Identity [Short] (1:27)"
+    !!! info "Architectural Summary"
+        This architectural short highlights the security risks of utilizing superuser service principals behind Model Context Protocols (MCP) and demonstrates how to securely propagate delegated caller identity using Unity Catalog Access Control Lists (ACLs). In a 2026 enterprise cloud-native landscape, this practice ensures fine-grained authorization and strict zero-trust governance when autonomous AI agents query Mosaic AI Vector Search endpoints.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="dzp0uXQ0FSg" data-video-url="https://www.youtube-nocookie.com/embed/dzp0uXQ0FSg" data-watch-url="https://www.youtube.com/shorts/dzp0uXQ0FSg" data-thumb="https://i.ytimg.com/vi/dzp0uXQ0FSg/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="87" data-year="2027" data-tags="NUBENETES|SHORT|AI-MCP|SECURITY" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="This architectural short highlights the security risks of utilizing superuser service principals behind Model Context Protocols (MCP) and demonstrates how to…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/dzp0uXQ0FSg/hqdefault.jpg" alt="[S07/10] Mosaic AI Vector Search &amp; Delegated MCP Identity [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/dzp0uXQ0FSg" data-yt-raw="https://www.youtube.com/shorts/dzp0uXQ0FSg" data-yt-title="[S07/10] Mosaic AI Vector Search &amp; Delegated MCP Identity [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-dzp0uXQ0FSg">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/shorts/dzp0uXQ0FSg" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-yIbOvuOHHqw" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S16/20] Cloud-Agnostic vs. Managed Cloud FDE Trade-Off [Short] (1:16)"
+    !!! info "Architectural Summary"
+        This architectural breakdown analyzes the strategic trade-offs between managed hyperscaler control planes and DIY in-cluster stacks. It highlights when portable open standards like Kubernetes, Model Context Protocol (MCP), OpenTelemetry, and Istio/Envoy Gateway justify the added operational overhead within modern 2026 cloud-native architectures.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="yIbOvuOHHqw" data-video-url="https://www.youtube-nocookie.com/embed/yIbOvuOHHqw" data-watch-url="https://www.youtube.com/shorts/yIbOvuOHHqw" data-thumb="https://i.ytimg.com/vi/yIbOvuOHHqw/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="76" data-year="2027" data-tags="NUBENETES|SHORT|KUBERNETES|AI-MCP|EBPF-OTEL" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="This architectural breakdown analyzes the strategic trade-offs between managed hyperscaler control planes and DIY in-cluster stacks." style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yIbOvuOHHqw/hqdefault.jpg" alt="[S16/20] Cloud-Agnostic vs. Managed Cloud FDE Trade-Off [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="EBPF-OTEL">[EBPF &amp; OTEL]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/yIbOvuOHHqw" data-yt-raw="https://www.youtube.com/shorts/yIbOvuOHHqw" data-yt-title="[S16/20] Cloud-Agnostic vs. Managed Cloud FDE Trade-Off [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-yIbOvuOHHqw">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/shorts/yIbOvuOHHqw" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-iNfh2viSO80" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S07/10] Cortex Analyst Semantic YAML & Snowflake Labs MCP [Short] (1:05)"
+    !!! info "Architectural Summary"
+        This video explores how Snowflake Cortex Analyst uses verified semantic YAML models combined with the Model Context Protocol (MCP) to eliminate hallucinated Text-to-SQL conversions. By exposing secure, role-based access controlled (RBAC) data models directly to AI agents, organizations can achieve deterministic and reliable natural language querying for cloud-native data architectures.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="iNfh2viSO80" data-video-url="https://www.youtube-nocookie.com/embed/iNfh2viSO80" data-watch-url="https://www.youtube.com/shorts/iNfh2viSO80" data-thumb="https://i.ytimg.com/vi/iNfh2viSO80/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="65" data-year="2027" data-tags="NUBENETES|SHORT|AI-MCP" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="This video explores how Snowflake Cortex Analyst uses verified semantic YAML models combined with the Model Context Protocol (MCP) to eliminate hallucinated…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/iNfh2viSO80/hqdefault.jpg" alt="[S07/10] Cortex Analyst Semantic YAML &amp; Snowflake Labs MCP [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/iNfh2viSO80" data-yt-raw="https://www.youtube.com/shorts/iNfh2viSO80" data-yt-title="[S07/10] Cortex Analyst Semantic YAML &amp; Snowflake Labs MCP [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-iNfh2viSO80">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/shorts/iNfh2viSO80" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="video-S6B-JfKPzz8" class="v2-video-anchor"></div>
 
@@ -652,6 +771,25 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="VENDOR">[OFFICIAL VENDOR]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="EBPF-OTEL">[EBPF &amp; OTEL]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/MFai008Ze84" data-yt-raw="https://www.youtube.com/watch?v=MFai008Ze84" data-yt-title="AI Observability Deep Dive Demo | Grafana Cloud" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-MFai008Ze84">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/watch?v=MFai008Ze84" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-LVMr_gkQ3zc" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S11/20] Google Cloud GKE, ADK & Gemini Cloud Assist for FDE [Short] (1:11)"
+    !!! info "Architectural Summary"
+        Google Cloud Forward Deployed Engineering (FDE) teams utilize Google Kubernetes Engine (GKE), the Agent Development Kit (ADK), and Gemini Cloud Assist to seamlessly transition customer AI agents from prototype environments to secure, multi-tenant production systems. This workflow streamlines the operationalization of cloud-native AI workloads, ensuring scalability and enterprise-grade reliability in a modern 2026 production context.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="LVMr_gkQ3zc" data-video-url="https://www.youtube-nocookie.com/embed/LVMr_gkQ3zc" data-watch-url="https://www.youtube.com/shorts/LVMr_gkQ3zc" data-thumb="https://i.ytimg.com/vi/LVMr_gkQ3zc/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="71" data-year="2027" data-tags="NUBENETES|SHORT|GCP|KUBERNETES|AI-MCP" data-hub-url="/forward-deployed-engineering/" data-hub-label="FDE Hub" data-takeaway="Google Cloud Forward Deployed Engineering (FDE) teams utilize Google Kubernetes Engine (GKE), the Agent Development Kit (ADK), and Gemini Cloud Assist to…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/LVMr_gkQ3zc/hqdefault.jpg" alt="[S11/20] Google Cloud GKE, ADK &amp; Gemini Cloud Assist for FDE [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/LVMr_gkQ3zc" data-yt-raw="https://www.youtube.com/shorts/LVMr_gkQ3zc" data-yt-title="[S11/20] Google Cloud GKE, ADK &amp; Gemini Cloud Assist for FDE [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-LVMr_gkQ3zc">🔗 Copy Link</button><a href="/forward-deployed-engineering/" class="v2-video-hub-link">📂 FDE Hub →</a><a href="https://www.youtube.com/shorts/LVMr_gkQ3zc" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="video-JQhHBY2uglw" class="v2-video-anchor"></div>
 
@@ -1565,17 +1703,17 @@
 
 <div id="playlist-PLRghby2v9o6Q" class="v2-video-anchor"></div>
 
-??? note "🎬 ⭐ @nubenetes · Azure SRE Agent: Enterprise Operations, Security, MCP & FinOps (€) — 30-Part Masterclass"
+??? note "🎬 ⭐ Nubenetes Azure SRE Agent: Enterprise Operations, Security & FinOps"
     !!! info "Architectural Summary"
-        30-part architectural and business masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Azure SRE Agent: executive ROI, 3 operating patterns, Review vs. Autonomous modes, Retained Operational Memory, micro-VM sandbox & VNet security, 5 extensibility primitives (Plugins, Subagents, Python, MCP, Hooks), Bicep IaC, Teams @mentions, AWS/GCP multicloud, the FinOps Plugin (18-section Dashboard, Decision Briefing, 7 slash commands, ARM MCP, read-only guardrails), and EUR AAU FinOps.
+        This masterclass series details the architecture of the Azure SRE Agent for enterprise cloud operations, covering autonomous vs. review run modes, defense-in-depth security with micro-VM sandboxes, and Model Context Protocol (MCP) connectors. It explores extensibility primitives, multi-agent collaboration, and FinOps governance plugins featuring automated rightsizing and cost optimization across Azure scopes in Euros.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLRghby2v9o6Q" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLRghby2v9o6Q" data-watch-url="https://www.youtube.com/playlist?list=PLRghby2v9o6Q" data-thumb="https://img.youtube.com/vi/jeUSgFSKvmc/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2026" data-tags="NUBENETES|PLAYLIST|AZURE|AWS|GCP|AI-MCP" data-hub-url="/monitoring/" data-hub-label="Observability Hub" data-takeaway="30-part architectural and business masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Azure SRE Agent: executive ROI, 3…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jeUSgFSKvmc/hqdefault.jpg" alt="Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLRghby2v9o6Q" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLRghby2v9o6Q" data-watch-url="https://www.youtube.com/playlist?list=PLRghby2v9o6Q" data-thumb="https://img.youtube.com/vi/jeUSgFSKvmc/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2027" data-tags="NUBENETES|PLAYLIST|AZURE|AI-MCP|FINOPS" data-hub-url="/monitoring/" data-hub-label="Observability Hub" data-takeaway="This masterclass series details the architecture of the Azure SRE Agent for enterprise cloud operations, covering autonomous vs." style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jeUSgFSKvmc/hqdefault.jpg" alt="⭐ Nubenetes Azure SRE Agent: Enterprise Operations, Security &amp; FinOps" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
       <div class="video-lazy-playlist-poster">
         <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
-        <div class="video-lazy-playlist-title">Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass</div>
+        <div class="video-lazy-playlist-title">⭐ Nubenetes Azure SRE Agent: Enterprise Operations, Security &amp; FinOps</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
@@ -1585,21 +1723,21 @@
 
     </center>
 
-    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLRghby2v9o6Q" data-yt-raw="https://www.youtube.com/playlist?list=PLRghby2v9o6Q" data-yt-title="Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLRghby2v9o6Q">🔗 Copy Link</button><a href="/monitoring/" class="v2-video-hub-link">📂 Observability Hub →</a><a href="https://www.youtube.com/playlist?list=PLRghby2v9o6Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLRghby2v9o6Q" data-yt-raw="https://www.youtube.com/playlist?list=PLRghby2v9o6Q" data-yt-title="⭐ Nubenetes Azure SRE Agent: Enterprise Operations, Security &amp; FinOps" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLRghby2v9o6Q">🔗 Copy Link</button><a href="/monitoring/" class="v2-video-hub-link">📂 Observability Hub →</a><a href="https://www.youtube.com/playlist?list=PLRghby2v9o6Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="playlist-PLBr9Mb1r_dWM" class="v2-video-anchor"></div>
 
-??? note "🎬 ⭐ @nubenetes · AWS Ops Agent: Enterprise Operations, Security, MCP & FinOps (€) — 30-Part Masterclass"
+??? note "🎬 ⭐ Nubenetes AWS Ops Agent: Enterprise Operations, Security & FinOps"
     !!! info "Architectural Summary"
-        30-part architectural masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering AWS Ops Agent (formerly AWS DevOps Agent, re:Invent 2026): isolated Agent Spaces, Mitigation Plans with rollback, Critical Paths topology, GA Code Change Risk Analysis, Tag-Based IAM, AWS PrivateLink, CMK, Remote MCP/A2A, FinOps Specialist, Cloud Intelligence Dashboards, and €0.00 idle pay-as-you-go EUR pricing.
+        This architectural masterclass details the AWS Ops Agent (formerly AWS DevOps Agent), covering enterprise operations, security, and FinOps for 2026 cloud-native environments. It explores advanced topics such as Agent Spaces & Constellations, Critical Paths topology, mitigation plans with rollbacks, GA Code Change Risk Analysis, Prompt Injection Protection, Remote MCP and A2A servers, and multi-cloud connectors.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLBr9Mb1r_dWM" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLBr9Mb1r_dWM" data-watch-url="https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM" data-thumb="https://img.youtube.com/vi/GbLb1R9rtm0/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2026" data-tags="NUBENETES|PLAYLIST|AWS|AI-MCP|FINOPS" data-hub-url="/monitoring/" data-hub-label="Observability Hub" data-takeaway="30-part architectural masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering AWS Ops Agent (formerly AWS DevOps Agent, re:Invent…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/GbLb1R9rtm0/hqdefault.jpg" alt="AWS Ops Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLBr9Mb1r_dWM" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLBr9Mb1r_dWM" data-watch-url="https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM" data-thumb="https://img.youtube.com/vi/GbLb1R9rtm0/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2027" data-tags="NUBENETES|PLAYLIST|AWS|AI-MCP|FINOPS" data-hub-url="/monitoring/" data-hub-label="Observability Hub" data-takeaway="This architectural masterclass details the AWS Ops Agent (formerly AWS DevOps Agent), covering enterprise operations, security, and FinOps for 2026 cloud-native…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/GbLb1R9rtm0/hqdefault.jpg" alt="⭐ Nubenetes AWS Ops Agent: Enterprise Operations, Security &amp; FinOps" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
       <div class="video-lazy-playlist-poster">
         <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
-        <div class="video-lazy-playlist-title">AWS Ops Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass</div>
+        <div class="video-lazy-playlist-title">⭐ Nubenetes AWS Ops Agent: Enterprise Operations, Security &amp; FinOps</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
@@ -1609,21 +1747,21 @@
 
     </center>
 
-    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLBr9Mb1r_dWM" data-yt-raw="https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM" data-yt-title="AWS Ops Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLBr9Mb1r_dWM">🔗 Copy Link</button><a href="/monitoring/" class="v2-video-hub-link">📂 Observability Hub →</a><a href="https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLBr9Mb1r_dWM" data-yt-raw="https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM" data-yt-title="⭐ Nubenetes AWS Ops Agent: Enterprise Operations, Security &amp; FinOps" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLBr9Mb1r_dWM">🔗 Copy Link</button><a href="/monitoring/" class="v2-video-hub-link">📂 Observability Hub →</a><a href="https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="playlist-PLfkep3Pg5NfA" class="v2-video-anchor"></div>
 
-??? note "🎬 ⭐ @nubenetes · GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP & FinOps (€) — 30-Part Masterclass"
+??? note "🎬 ⭐ Nubenetes GCP Gemini Cloud Assist: Enterprise Operations, Security & FinOps"
     !!! info "Architectural Summary"
-        30-part architectural masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Google Cloud Gemini Cloud Assist: ranked source-linked Investigations with Support handoffs, Proactive Alert & Cost Optimization Agents, Two-Mode Identity (End-User IAM vs. Agent Identity SA), VPC Service Controls, Cloud Audit Logs, MCP Agents-as-Tools, Application Design Center (ADC → Terraform), Eventarc → Cloud Run FinOps, and EUR seat licensing.
+        This architectural masterclass provides an exhaustive deep dive into Google Cloud's Gemini Cloud Assist, detailing its multi-agent AI operations, SRE workflows, and security frameworks. It covers advanced integrations including Model Context Protocol (MCP) agents, VPC Service Controls, IAM identity modes, and intent-driven Terraform generation via the Application Design Center for enterprise-grade cloud environments.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLfkep3Pg5NfA" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLfkep3Pg5NfA" data-watch-url="https://www.youtube.com/playlist?list=PLfkep3Pg5NfA" data-thumb="https://img.youtube.com/vi/xmUdNdx7shk/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2026" data-tags="NUBENETES|PLAYLIST|GCP|AI-MCP|TERRAFORM-IAC|FINOPS" data-hub-url="/monitoring/" data-hub-label="Observability Hub" data-takeaway="30-part architectural masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Google Cloud Gemini Cloud Assist: ranked source-linked…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/xmUdNdx7shk/hqdefault.jpg" alt="GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLfkep3Pg5NfA" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLfkep3Pg5NfA" data-watch-url="https://www.youtube.com/playlist?list=PLfkep3Pg5NfA" data-thumb="https://img.youtube.com/vi/xmUdNdx7shk/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2027" data-tags="NUBENETES|PLAYLIST|GCP|AI-MCP|TERRAFORM-IAC|FINOPS" data-hub-url="/monitoring/" data-hub-label="Observability Hub" data-takeaway="This architectural masterclass provides an exhaustive deep dive into Google Cloud&#x27;s Gemini Cloud Assist, detailing its multi-agent AI operations, SRE workflows…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/xmUdNdx7shk/hqdefault.jpg" alt="⭐ Nubenetes GCP Gemini Cloud Assist: Enterprise Operations, Security &amp; FinOps" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
       <div class="video-lazy-playlist-poster">
         <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
-        <div class="video-lazy-playlist-title">GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP &amp; FinOps (€) — 30-Part Masterclass</div>
+        <div class="video-lazy-playlist-title">⭐ Nubenetes GCP Gemini Cloud Assist: Enterprise Operations, Security &amp; FinOps</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
@@ -1633,7 +1771,7 @@
 
     </center>
 
-    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLfkep3Pg5NfA" data-yt-raw="https://www.youtube.com/playlist?list=PLfkep3Pg5NfA" data-yt-title="GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLfkep3Pg5NfA">🔗 Copy Link</button><a href="/monitoring/" class="v2-video-hub-link">📂 Observability Hub →</a><a href="https://www.youtube.com/playlist?list=PLfkep3Pg5NfA" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLfkep3Pg5NfA" data-yt-raw="https://www.youtube.com/playlist?list=PLfkep3Pg5NfA" data-yt-title="⭐ Nubenetes GCP Gemini Cloud Assist: Enterprise Operations, Security &amp; FinOps" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLfkep3Pg5NfA">🔗 Copy Link</button><a href="/monitoring/" class="v2-video-hub-link">📂 Observability Hub →</a><a href="https://www.youtube.com/playlist?list=PLfkep3Pg5NfA" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="playlist-PLLvKIaVqVF78" class="v2-video-anchor"></div>
 
@@ -1925,6 +2063,25 @@
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/k8yBySfHSfE" data-yt-raw="https://www.youtube.com/shorts/k8yBySfHSfE" data-yt-title="How Decoupled Agentic AI Architecture Absorbs Traffic Spikes [Short] (1:11)" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-k8yBySfHSfE">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/shorts/k8yBySfHSfE" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
+<div id="video-7NpZ6SYuEmk" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S20/20] EUR (€) FinOps for FDE: Pilot Paradox, Caching & ROI [Short] (1:24)"
+    !!! info "Architectural Summary"
+        This architectural briefing addresses the pilot paradox in AI-driven Forward Deployed Engineering by enforcing strict EUR unit economics through live pricing APIs, prompt caching, batch processing, and intelligent model routing. It outlines strategies to optimize operational expenditure and maximize upstream reuse ROI for cloud-native AI deployments in 2026.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="7NpZ6SYuEmk" data-video-url="https://www.youtube-nocookie.com/embed/7NpZ6SYuEmk" data-watch-url="https://www.youtube.com/shorts/7NpZ6SYuEmk" data-thumb="https://i.ytimg.com/vi/7NpZ6SYuEmk/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="84" data-year="2027" data-tags="NUBENETES|SHORT|FINOPS" data-hub-url="/forward-deployed-engineering/" data-hub-label="FDE Hub" data-takeaway="This architectural briefing addresses the pilot paradox in AI-driven Forward Deployed Engineering by enforcing strict EUR unit economics through live pricing APIs…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7NpZ6SYuEmk/hqdefault.jpg" alt="[S20/20] EUR (€) FinOps for FDE: Pilot Paradox, Caching &amp; ROI [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/7NpZ6SYuEmk" data-yt-raw="https://www.youtube.com/shorts/7NpZ6SYuEmk" data-yt-title="[S20/20] EUR (€) FinOps for FDE: Pilot Paradox, Caching &amp; ROI [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-7NpZ6SYuEmk">🔗 Copy Link</button><a href="/forward-deployed-engineering/" class="v2-video-hub-link">📂 FDE Hub →</a><a href="https://www.youtube.com/shorts/7NpZ6SYuEmk" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
 <div id="video-VyLXyZRoQ6c" class="v2-video-anchor"></div>
 
 ??? note "🎬 ⭐ @nubenetes · Prompt Caching & Batch APIs: Cut LLM Inference Costs by 50–90% (1:20)"
@@ -2007,6 +2164,78 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLBZl7QsgYjrw" data-yt-raw="https://www.youtube.com/playlist?list=PLBZl7QsgYjrw" data-yt-title="Nubenetes Enterprise AI Platforms: Cloud AI Control Planes vs Kubernetes (Playlist)" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLBZl7QsgYjrw">🔗 Copy Link</button><a href="/enterprise-ai-platforms/" class="v2-video-hub-link">📂 Enterprise AI Hub →</a><a href="https://www.youtube.com/playlist?list=PLBZl7QsgYjrw" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="playlist-PLSiV_fcUcoHc" class="v2-video-anchor"></div>
+
+??? note "🎬 Nubenetes Databricks Architecture: Unity Catalog, Terraform, DABs, K8s & Mosaic AI"
+    !!! info "Architectural Summary"
+        This architectural masterclass details the implementation of Databricks across AWS, Azure, and GCP, emphasizing split control-versus-compute planes, Unity Catalog governance, and Kubernetes (AKS/EKS/GKE) integration. It provides a production-grade blueprint for managing enterprise data and Mosaic AI pipelines using multi-IaC (Terraform, OpenTofu, Pulumi) and Databricks Asset Bundles (DABs) within a 2026 Cloud Native framework.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLSiV_fcUcoHc" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLSiV_fcUcoHc" data-watch-url="https://www.youtube.com/playlist?list=PLSiV_fcUcoHc" data-thumb="https://img.youtube.com/vi/t1ANWLvtsi8/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2027" data-tags="NUBENETES|PLAYLIST|AZURE|AWS|GCP|KUBERNETES" data-hub-url="/azure/" data-hub-label="Azure Hub" data-takeaway="This architectural masterclass details the implementation of Databricks across AWS, Azure, and GCP, emphasizing split control-versus-compute planes, Unity Catalog…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/t1ANWLvtsi8/hqdefault.jpg" alt="Nubenetes Databricks Architecture: Unity Catalog, Terraform, DABs, K8s &amp; Mosaic AI" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Databricks Architecture: Unity Catalog, Terraform, DABs, K8s &amp; Mosaic AI</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLSiV_fcUcoHc" data-yt-raw="https://www.youtube.com/playlist?list=PLSiV_fcUcoHc" data-yt-title="Nubenetes Databricks Architecture: Unity Catalog, Terraform, DABs, K8s &amp; Mosaic AI" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLSiV_fcUcoHc">🔗 Copy Link</button><a href="/azure/" class="v2-video-hub-link">📂 Azure Hub →</a><a href="https://www.youtube.com/playlist?list=PLSiV_fcUcoHc" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="playlist-PLWWYjsdvUwVE" class="v2-video-anchor"></div>
+
+??? note "🎬 Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes, IaC & Cortex AI"
+    !!! info "Architectural Summary"
+        This masterclass explores the enterprise-grade convergence of Snowflake's 3-layer shared-data SaaS architecture with cloud-native primitives, focusing on Snowpark Container Services (SPCS) managed Kubernetes, native Apache Iceberg tables with Apache Polaris, and multi-IaC provisioning. It highlights advanced 2026 workflows including zero-copy clone PR pipelines, dynamic tables vs. Airflow orchestration, and integrating Cortex AI with Model Context Protocol (MCP) for modern data-driven architectures.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLWWYjsdvUwVE" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLWWYjsdvUwVE" data-watch-url="https://www.youtube.com/playlist?list=PLWWYjsdvUwVE" data-thumb="https://img.youtube.com/vi/elweRHyvWPc/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2027" data-tags="NUBENETES|PLAYLIST|KUBERNETES|AI-MCP|TERRAFORM-IAC" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="This masterclass explores the enterprise-grade convergence of Snowflake&#x27;s 3-layer shared-data SaaS architecture with cloud-native primitives, focusing on Snowpark…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/elweRHyvWPc/hqdefault.jpg" alt="Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes, IaC &amp; Cortex AI" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes, IaC &amp; Cortex AI</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLWWYjsdvUwVE" data-yt-raw="https://www.youtube.com/playlist?list=PLWWYjsdvUwVE" data-yt-title="Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes, IaC &amp; Cortex AI" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLWWYjsdvUwVE">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/playlist?list=PLWWYjsdvUwVE" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="playlist-PLXtR-bPJqsng" class="v2-video-anchor"></div>
+
+??? note "🎬 Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity & Workload Federation"
+    !!! info "Architectural Summary"
+        This masterclass provides an enterprise-grade architectural blueprint for achieving secretless, token-based cross-tenant authentication on Azure utilizing User-Assigned Managed Identities, Entra Workload Identity Federation, and Multitenant App Registrations. It details advanced IaC patterns (CLI and Terraform) alongside application-level token auto-refresh mechanisms for .NET and Python across Azure Container Apps, Functions, Automation Accounts, and AKS. By eliminating static credentials, the framework secures complex enterprise topologies—such as ISV SaaS integrations, M&A boundaries, and secure AI Agent communications—with optimal compliance and zero additional token-exchange costs.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLXtR-bPJqsng" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLXtR-bPJqsng" data-watch-url="https://www.youtube.com/playlist?list=PLXtR-bPJqsng" data-thumb="https://img.youtube.com/vi/cFwPqIiMjBA/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2027" data-tags="NUBENETES|PLAYLIST|AZURE|KUBERNETES|AI-MCP|TERRAFORM-IAC" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="This masterclass provides an enterprise-grade architectural blueprint for achieving secretless, token-based cross-tenant authentication on Azure utilizing…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cFwPqIiMjBA/hqdefault.jpg" alt="Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity &amp; Workload Federation" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity &amp; Workload Federation</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLXtR-bPJqsng" data-yt-raw="https://www.youtube.com/playlist?list=PLXtR-bPJqsng" data-yt-title="Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity &amp; Workload Federation" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLXtR-bPJqsng">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/playlist?list=PLXtR-bPJqsng" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="playlist-PLU_tovQ-veEc" class="v2-video-anchor"></div>
 
@@ -2227,6 +2456,44 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="VENDOR">[OFFICIAL VENDOR]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/Hc8emNr2igU" data-yt-raw="https://www.youtube.com/watch?v=Hc8emNr2igU" data-yt-title="Red Hat OpenShift AI overview" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-Hc8emNr2igU">🔗 Copy Link</button><a href="/ai-engineering/" class="v2-video-hub-link">📂 AI Engineering Hub →</a><a href="https://www.youtube.com/watch?v=Hc8emNr2igU" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-mAe2wUp4dUE" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · Secretless Cross-Tenant Azure Auth: Managed Identity & WIF (21:23)"
+    !!! info "Architectural Summary"
+        This architectural deep-dive explores secretless cross-tenant authentication on Microsoft Azure using Managed Identities and Workload Identity Federation (WIF). It details the 6-step Entra token exchange mechanism between different tenants to eliminate high-risk client secrets and PFX certificates, highlighting enterprise use cases such as multi-tenant SaaS, M&A integrations, and autonomous AI agents securely accessing cross-tenant resources.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="mAe2wUp4dUE" data-video-url="https://www.youtube-nocookie.com/embed/mAe2wUp4dUE" data-watch-url="https://www.youtube.com/watch?v=mAe2wUp4dUE" data-thumb="https://i.ytimg.com/vi/mAe2wUp4dUE/mqdefault.jpg" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="1283" data-year="2027" data-tags="NUBENETES|DEEP-DIVE|AZURE|AI-MCP" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="This architectural deep-dive explores secretless cross-tenant authentication on Microsoft Azure using Managed Identities and Workload Identity Federation (WIF)." style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/mAe2wUp4dUE/hqdefault.jpg" alt="Secretless Cross-Tenant Azure Auth: Managed Identity &amp; WIF" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/mAe2wUp4dUE" data-yt-raw="https://www.youtube.com/watch?v=mAe2wUp4dUE" data-yt-title="Secretless Cross-Tenant Azure Auth: Managed Identity &amp; WIF" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-mAe2wUp4dUE">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/watch?v=mAe2wUp4dUE" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-y4166k_XVGg" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [04/05] Top 5 Enterprise Scenarios: SaaS ISVs, M&A, SOC & AI Agents (9:46)"
+    !!! info "Architectural Summary"
+        Explores five high-value enterprise patterns for secretless cross-tenant authentication, focusing on SaaS control planes, M&A subsidiary integration, centralized telemetry collectors, serverless pipelines, and governed multi-tenant AI agents and MCP servers calling scoped subsidiary APIs with zero stored credentials in a cloud-native environment.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="y4166k_XVGg" data-video-url="https://www.youtube-nocookie.com/embed/y4166k_XVGg" data-watch-url="https://www.youtube.com/watch?v=y4166k_XVGg" data-thumb="https://i.ytimg.com/vi/y4166k_XVGg/mqdefault.jpg" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="586" data-year="2027" data-tags="NUBENETES|DEEP-DIVE|AI-MCP" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="Explores five high-value enterprise patterns for secretless cross-tenant authentication, focusing on SaaS control planes, M&amp;A subsidiary integration, centralized…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/y4166k_XVGg/hqdefault.jpg" alt="[04/05] Top 5 Enterprise Scenarios: SaaS ISVs, M&amp;A, SOC &amp; AI Agents" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/y4166k_XVGg" data-yt-raw="https://www.youtube.com/watch?v=y4166k_XVGg" data-yt-title="[04/05] Top 5 Enterprise Scenarios: SaaS ISVs, M&amp;A, SOC &amp; AI Agents" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-y4166k_XVGg">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/watch?v=y4166k_XVGg" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="video-UsaRlPU_Hg8" class="v2-video-anchor"></div>
 
@@ -2533,6 +2800,101 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="EXTERNAL">[COMMUNITY]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/ppMWxjsmk2k" data-yt-raw="https://www.youtube.com/watch?v=ppMWxjsmk2k" data-yt-title="ComfyUI + Google Models: A Creator-Friendly Agent Workflow" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-ppMWxjsmk2k">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/watch?v=ppMWxjsmk2k" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-oYktmUDf38U" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S03/10] Liquid Clustering + UniForm: Bye Hive Partitioning [Short] (1:26)"
+    !!! info "Architectural Summary"
+        This video explores the deprecation of manual Hive partitioning and Z-ORDER in favor of Delta Lake's Liquid Clustering combined with UniForm for zero-copy Apache Iceberg interoperability. In a 2026 data architecture context, this streamlines data layout management, eliminates partition tuning overhead, and enables seamless multi-engine table format support for modern lakehouse implementations.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="oYktmUDf38U" data-video-url="https://www.youtube-nocookie.com/embed/oYktmUDf38U" data-watch-url="https://www.youtube.com/shorts/oYktmUDf38U" data-thumb="https://i.ytimg.com/vi/oYktmUDf38U/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="86" data-year="2027" data-tags="NUBENETES|SHORT|AI-MCP" data-hub-url="/ai-engineering/" data-hub-label="AI Engineering Hub" data-takeaway="This video explores the deprecation of manual Hive partitioning and Z-ORDER in favor of Delta Lake&#x27;s Liquid Clustering combined with UniForm for zero-copy Apache…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/oYktmUDf38U/hqdefault.jpg" alt="[S03/10] Liquid Clustering + UniForm: Bye Hive Partitioning [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/oYktmUDf38U" data-yt-raw="https://www.youtube.com/shorts/oYktmUDf38U" data-yt-title="[S03/10] Liquid Clustering + UniForm: Bye Hive Partitioning [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-oYktmUDf38U">🔗 Copy Link</button><a href="/ai-engineering/" class="v2-video-hub-link">📂 AI Engineering Hub →</a><a href="https://www.youtube.com/shorts/oYktmUDf38U" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-gR8zCNAyB3A" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S13/20] Red Hat OpenShift 5.x: HyperShift, OVN-K8s & Lightspeed [Short] (1:23)"
+    !!! info "Architectural Summary"
+        Red Hat OpenShift 5.x leverages Hosted Control Planes (HyperShift), OVN-Kubernetes networking, and Red Hat Lightspeed to optimize hybrid and regulated enterprise environments for rapid, embedded Forward-Deployed Engineering (FDE) rollouts. This architecture drastically reduces cluster provisioning overhead and enhances cloud-native scalability for distributed, edge-native AI workloads.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="gR8zCNAyB3A" data-video-url="https://www.youtube-nocookie.com/embed/gR8zCNAyB3A" data-watch-url="https://www.youtube.com/shorts/gR8zCNAyB3A" data-thumb="https://i.ytimg.com/vi/gR8zCNAyB3A/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="83" data-year="2027" data-tags="NUBENETES|SHORT|OPENSHIFT|KUBERNETES|AI-MCP" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="Red Hat OpenShift 5.x leverages Hosted Control Planes (HyperShift), OVN-Kubernetes networking, and Red Hat Lightspeed to optimize hybrid and regulated enterprise…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gR8zCNAyB3A/hqdefault.jpg" alt="[S13/20] Red Hat OpenShift 5.x: HyperShift, OVN-K8s &amp; Lightspeed [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/gR8zCNAyB3A" data-yt-raw="https://www.youtube.com/shorts/gR8zCNAyB3A" data-yt-title="[S13/20] Red Hat OpenShift 5.x: HyperShift, OVN-K8s &amp; Lightspeed [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-gR8zCNAyB3A">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/shorts/gR8zCNAyB3A" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-_KcSOCtXQ5Y" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S18/20] OpenTelemetry GenAI & Arize Phoenix: Tracing Field Agents [Short] (1:20)"
+    !!! info "Architectural Summary"
+        This video demonstrates how to observe multi-step tool calls, retrieval drift, latency, and token consumption in embedded customer GenAI environments using OpenTelemetry GenAI semantic conventions and Arize Phoenix. It provides crucial architectural visibility for tracking complex, non-deterministic agentic workflows within production cloud-native infrastructures.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="_KcSOCtXQ5Y" data-video-url="https://www.youtube-nocookie.com/embed/_KcSOCtXQ5Y" data-watch-url="https://www.youtube.com/shorts/_KcSOCtXQ5Y" data-thumb="https://i.ytimg.com/vi/_KcSOCtXQ5Y/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="80" data-year="2027" data-tags="NUBENETES|SHORT|AI-MCP|EBPF-OTEL" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="This video demonstrates how to observe multi-step tool calls, retrieval drift, latency, and token consumption in embedded customer GenAI environments using…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/_KcSOCtXQ5Y/hqdefault.jpg" alt="[S18/20] OpenTelemetry GenAI &amp; Arize Phoenix: Tracing Field Agents [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="EBPF-OTEL">[EBPF &amp; OTEL]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/_KcSOCtXQ5Y" data-yt-raw="https://www.youtube.com/shorts/_KcSOCtXQ5Y" data-yt-title="[S18/20] OpenTelemetry GenAI &amp; Arize Phoenix: Tracing Field Agents [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-_KcSOCtXQ5Y">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/shorts/_KcSOCtXQ5Y" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-vanGRdmBPQk" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S17/20] Citation Is Not Correctness Proof: Promptfoo CI Gates [Short] (1:14)"
+    !!! info "Architectural Summary"
+        This video examines how Forward-Deployed Engineers (FDEs) enforce Promptfoo regression gates in CI/CD pipelines, highlighting that retrieved documentation citations only verify text existence rather than architectural correctness. In a 2026 Cloud Native context, implementing automated evaluation gates for LLM outputs prevents hallucinations and logic failures from breaking infrastructure configurations and agentic workflows.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="vanGRdmBPQk" data-video-url="https://www.youtube-nocookie.com/embed/vanGRdmBPQk" data-watch-url="https://www.youtube.com/shorts/vanGRdmBPQk" data-thumb="https://i.ytimg.com/vi/vanGRdmBPQk/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="74" data-year="2027" data-tags="NUBENETES|SHORT|AI-MCP|GITOPS-CICD" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="This video examines how Forward-Deployed Engineers (FDEs) enforce Promptfoo regression gates in CI/CD pipelines, highlighting that retrieved documentation…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/vanGRdmBPQk/hqdefault.jpg" alt="[S17/20] Citation Is Not Correctness Proof: Promptfoo CI Gates [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/vanGRdmBPQk" data-yt-raw="https://www.youtube.com/shorts/vanGRdmBPQk" data-yt-title="[S17/20] Citation Is Not Correctness Proof: Promptfoo CI Gates [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-vanGRdmBPQk">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/shorts/vanGRdmBPQk" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-J8O6dONgmfQ" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S12/20] GCP VPC Service Controls: Stopping Field Agent Leaks [Short] (1:12)"
+    !!! info "Architectural Summary"
+        This video details how to enforce perimeter-level data exfiltration protection around GCP-hosted AI agents and Retrieval-Augmented Generation (RAG) indices using VPC Service Controls (VPC-SC) in regulated enterprise accounts. In a 2026 cloud-native context, this architecture is critical for securing autonomous field agents and preventing unauthorized data leaks across cloud boundaries.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="J8O6dONgmfQ" data-video-url="https://www.youtube-nocookie.com/embed/J8O6dONgmfQ" data-watch-url="https://www.youtube.com/shorts/J8O6dONgmfQ" data-thumb="https://i.ytimg.com/vi/J8O6dONgmfQ/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="72" data-year="2027" data-tags="NUBENETES|SHORT|GCP|AI-MCP|RAG-OKF" data-hub-url="/ai-rag-okf/" data-hub-label="RAG &amp; OKF Hub" data-takeaway="This video details how to enforce perimeter-level data exfiltration protection around GCP-hosted AI agents and Retrieval-Augmented Generation (RAG) indices using…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/J8O6dONgmfQ/hqdefault.jpg" alt="[S12/20] GCP VPC Service Controls: Stopping Field Agent Leaks [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="RAG-OKF">[RAG &amp; OKF]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/J8O6dONgmfQ" data-yt-raw="https://www.youtube.com/shorts/J8O6dONgmfQ" data-yt-title="[S12/20] GCP VPC Service Controls: Stopping Field Agent Leaks [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-J8O6dONgmfQ">🔗 Copy Link</button><a href="/ai-rag-okf/" class="v2-video-hub-link">📂 RAG &amp; OKF Hub →</a><a href="https://www.youtube.com/shorts/J8O6dONgmfQ" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="video-o48DreBhnsc" class="v2-video-anchor"></div>
 
@@ -3416,6 +3778,25 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="EXTERNAL">[COMMUNITY]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/DjBBV7oZxm8" data-yt-raw="https://www.youtube.com/watch?v=DjBBV7oZxm8" data-yt-title="A Hacker&#x27;s Guide to Language Models" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-DjBBV7oZxm8">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/watch?v=DjBBV7oZxm8" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-k6QP_6EJ4mo" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S14/20] Air-Gapped & EU Sovereign FDE: vLLM & llm-d On-Prem [Short] (1:25)"
+    !!! info "Architectural Summary"
+        This architectural overview details the deployment of air-gapped, EU-sovereign Forward Deployed Engineering AI stacks leveraging OpenShift AI, vLLM, and llm-d on-premise. It enables secure, disconnected LLM serving within defense and high-compliance data centers completely isolated from external API calls.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="k6QP_6EJ4mo" data-video-url="https://www.youtube-nocookie.com/embed/k6QP_6EJ4mo" data-watch-url="https://www.youtube.com/shorts/k6QP_6EJ4mo" data-thumb="https://i.ytimg.com/vi/k6QP_6EJ4mo/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="85" data-year="2027" data-tags="NUBENETES|SHORT|OPENSHIFT|AI-MCP|SOVEREIGN-EU" data-hub-url="/forward-deployed-engineering/" data-hub-label="FDE Hub" data-takeaway="This architectural overview details the deployment of air-gapped, EU-sovereign Forward Deployed Engineering AI stacks leveraging OpenShift AI, vLLM, and llm-d…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/k6QP_6EJ4mo/hqdefault.jpg" alt="[S14/20] Air-Gapped &amp; EU Sovereign FDE: vLLM &amp; llm-d On-Prem [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="SOVEREIGN-EU">[SOVEREIGN-EU]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/k6QP_6EJ4mo" data-yt-raw="https://www.youtube.com/shorts/k6QP_6EJ4mo" data-yt-title="[S14/20] Air-Gapped &amp; EU Sovereign FDE: vLLM &amp; llm-d On-Prem [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-k6QP_6EJ4mo">🔗 Copy Link</button><a href="/forward-deployed-engineering/" class="v2-video-hub-link">📂 FDE Hub →</a><a href="https://www.youtube.com/shorts/k6QP_6EJ4mo" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="video-7MVCUY9wda0" class="v2-video-anchor"></div>
 

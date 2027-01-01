@@ -3,21 +3,21 @@
 <div class="v2-cat-intel nb-viddim-intel" markdown="0">
   <nav class="nb-viddim-tabs" aria-label="Video Learning Dimensions">
     <a class="nb-viddim-tab" href="/videos/">🎥 Video Hub</a>
-    <a class="nb-viddim-tab" href="/videos/ai-agents/">🤖 AI Agents &amp; MCP <span class="nb-viddim-tab__n">179</span></a>
-    <a class="nb-viddim-tab nb-viddim-tab--active" href="/videos/devops-iac/" aria-current="page">🛠️ DevOps, IaC &amp; SRE <span class="nb-viddim-tab__n">143</span></a>
-    <a class="nb-viddim-tab" href="/videos/cloud-native/">☁️ Cloud Native Core <span class="nb-viddim-tab__n">142</span></a>
+    <a class="nb-viddim-tab" href="/videos/ai-agents/">🤖 AI Agents &amp; MCP <span class="nb-viddim-tab__n">198</span></a>
+    <a class="nb-viddim-tab nb-viddim-tab--active" href="/videos/devops-iac/" aria-current="page">🛠️ DevOps, IaC &amp; SRE <span class="nb-viddim-tab__n">164</span></a>
+    <a class="nb-viddim-tab" href="/videos/cloud-native/">☁️ Cloud Native Core <span class="nb-viddim-tab__n">159</span></a>
     <a class="nb-viddim-tab" href="/videos/fundamentals/">🏁 Fundamentals <span class="nb-viddim-tab__n">21</span></a>
   </nav>
   <div class="v2-cat-intel__stats">
-    <a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>143</strong> Total</a>
-    <a class="v2-intel-chip v2-intel-chip--dim" href="?f=NUBENETES#curated-resources" data-intel-filter="NUBENETES"><strong>134</strong> @nubenetes</a>
+    <a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>164</strong> Total</a>
+    <a class="v2-intel-chip v2-intel-chip--dim" href="?f=NUBENETES#curated-resources" data-intel-filter="NUBENETES"><strong>155</strong> @nubenetes</a>
     <a class="v2-intel-chip" href="?f=VENDOR#curated-resources" data-intel-filter="VENDOR"><strong>1</strong> Vendor</a>
     <a class="v2-intel-chip v2-intel-chip--fresh" href="?f=PLAYLIST#curated-resources" data-intel-filter="PLAYLIST"><strong>29</strong> Playlists</a>
-    <a class="v2-intel-chip" href="?f=PODCAST#curated-resources" data-intel-filter="PODCAST"><strong>25</strong> Podcasts</a>
-    <a class="v2-intel-chip" href="?f=DEEP-DIVE#curated-resources" data-intel-filter="DEEP-DIVE"><strong>37</strong> Deep Dives</a>
-    <a class="v2-intel-chip" href="?f=SHORT#curated-resources" data-intel-filter="SHORT"><strong>52</strong> Shorts</a>
-    <a class="v2-intel-chip v2-intel-chip--cncf" href="?f=SPANISH#curated-resources" data-intel-filter="SPANISH"><strong>45</strong> Spanish</a>
-    <a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Search &amp; Filter 143 ↓</a>
+    <a class="v2-intel-chip" href="?f=PODCAST#curated-resources" data-intel-filter="PODCAST"><strong>26</strong> Podcasts</a>
+    <a class="v2-intel-chip" href="?f=DEEP-DIVE#curated-resources" data-intel-filter="DEEP-DIVE"><strong>41</strong> Deep Dives</a>
+    <a class="v2-intel-chip" href="?f=SHORT#curated-resources" data-intel-filter="SHORT"><strong>68</strong> Shorts</a>
+    <a class="v2-intel-chip v2-intel-chip--cncf" href="?f=SPANISH#curated-resources" data-intel-filter="SPANISH"><strong>46</strong> Spanish</a>
+    <a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Search &amp; Filter 164 ↓</a>
     <a class="v2-intel-v1" href="/blueprints/">📐 Blueprints →</a>
   </div>
 </div>
@@ -150,6 +150,44 @@
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="VENDOR">[OFFICIAL VENDOR]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/PxyyY7TsCqs" data-yt-raw="https://www.youtube.com/watch?v=PxyyY7TsCqs" data-yt-title="Standardizing infrastructure automation with Terraform Enterprise" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-PxyyY7TsCqs">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/watch?v=PxyyY7TsCqs" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
+<div id="video-7w5fvLmEAfo" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · Hands-On Tutorial: Azure Container Apps, CLI & SDK Code (6:35)"
+    !!! info "Architectural Summary"
+        This architectural tutorial demonstrates how to implement secure, secretless cross-tenant authentication using Azure Container Apps, User-Assigned Managed Identities, multitenant Microsoft Entra App Registrations, and Federated Identity Credentials. It covers provisioning via Azure CLI/IaC, granting least-privilege RBAC to external service principals, and wiring auto-refreshing token acquisition in Python and .NET applications.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="7w5fvLmEAfo" data-video-url="https://www.youtube-nocookie.com/embed/7w5fvLmEAfo" data-watch-url="https://www.youtube.com/watch?v=7w5fvLmEAfo" data-thumb="https://i.ytimg.com/vi/7w5fvLmEAfo/mqdefault.jpg" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="395" data-year="2027" data-tags="NUBENETES|DEEP-DIVE|AZURE|TERRAFORM-IAC" data-hub-url="/terraform/" data-hub-label="Terraform Hub" data-takeaway="This architectural tutorial demonstrates how to implement secure, secretless cross-tenant authentication using Azure Container Apps, User-Assigned Managed…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7w5fvLmEAfo/hqdefault.jpg" alt="Hands-On Tutorial: Azure Container Apps, CLI &amp; SDK Code" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/7w5fvLmEAfo" data-yt-raw="https://www.youtube.com/watch?v=7w5fvLmEAfo" data-yt-title="Hands-On Tutorial: Azure Container Apps, CLI &amp; SDK Code" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-7w5fvLmEAfo">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/watch?v=7w5fvLmEAfo" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-6OhgK80eyOE" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · When to Use vs. Avoid: Lighthouse, B2B & AADSTS Fixes (6:08)"
+    !!! info "Architectural Summary"
+        This architectural guide evaluates cross-tenant federation patterns—comparing same-tenant Managed Identities, Azure Lighthouse with PIM, Entra B2B, external OIDC, and SPIFFE/SPIRE for air-gapped Kubernetes. It provides precise decision frameworks for production multi-tenancy and a rapid troubleshooting playbook for critical Azure AD token and authentication errors (AADSTS).
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="6OhgK80eyOE" data-video-url="https://www.youtube-nocookie.com/embed/6OhgK80eyOE" data-watch-url="https://www.youtube.com/watch?v=6OhgK80eyOE" data-thumb="https://i.ytimg.com/vi/6OhgK80eyOE/mqdefault.jpg" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="368" data-year="2027" data-tags="NUBENETES|DEEP-DIVE|AZURE|KUBERNETES|SECURITY|SOVEREIGN-EU" data-hub-url="/kubernetes-security/" data-hub-label="K8s Security Hub" data-takeaway="This architectural guide evaluates cross-tenant federation patterns—comparing same-tenant Managed Identities, Azure Lighthouse with PIM, Entra B2B, external OIDC…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/6OhgK80eyOE/hqdefault.jpg" alt="When to Use vs. Avoid: Lighthouse, B2B &amp; AADSTS Fixes" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span><span class="md-tag" data-vtag="SOVEREIGN-EU">[SOVEREIGN-EU]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/6OhgK80eyOE" data-yt-raw="https://www.youtube.com/watch?v=6OhgK80eyOE" data-yt-title="When to Use vs. Avoid: Lighthouse, B2B &amp; AADSTS Fixes" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-6OhgK80eyOE">🔗 Copy Link</button><a href="/kubernetes-security/" class="v2-video-hub-link">📂 K8s Security Hub →</a><a href="https://www.youtube.com/watch?v=6OhgK80eyOE" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
 <div id="video-YMkrUNCirwM" class="v2-video-anchor"></div>
 
 ??? note "🎬 ⭐ @nubenetes · ARO Hosted Control Planes: Security, Governance & Compliance (7:59)"
@@ -168,6 +206,120 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/YMkrUNCirwM" data-yt-raw="https://www.youtube.com/watch?v=YMkrUNCirwM" data-yt-title="ARO Hosted Control Planes: Security, Governance &amp; Compliance" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-YMkrUNCirwM">🔗 Copy Link</button><a href="/ocp5/" class="v2-video-hub-link">📂 OpenShift 5 Hub →</a><a href="https://www.youtube.com/watch?v=YMkrUNCirwM" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-zMZMVEgTs0k" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S10/10] Snowflake Native Git + snow CLI + TF/Pulumi Zero-Secret [Short] (1:27)"
+    !!! info "Architectural Summary"
+        This architectural overview demonstrates how to achieve zero-secret infrastructure deployments by combining Snowflake Native Git integration and the snow CLI with modern Infrastructure as Code tools like Terraform or Pulumi using keyless OIDC or secure RSA key-pair authentication. It streamlines secure, automated data pipeline deployments within cloud-native environments without exposing static credentials.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="zMZMVEgTs0k" data-video-url="https://www.youtube-nocookie.com/embed/zMZMVEgTs0k" data-watch-url="https://www.youtube.com/shorts/zMZMVEgTs0k" data-thumb="https://i.ytimg.com/vi/zMZMVEgTs0k/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="87" data-year="2027" data-tags="NUBENETES|SHORT|TERRAFORM-IAC|SECURITY" data-hub-url="/terraform/" data-hub-label="Terraform Hub" data-takeaway="This architectural overview demonstrates how to achieve zero-secret infrastructure deployments by combining Snowflake Native Git integration and the snow CLI with…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/zMZMVEgTs0k/hqdefault.jpg" alt="[S10/10] Snowflake Native Git + snow CLI + TF/Pulumi Zero-Secret [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/zMZMVEgTs0k" data-yt-raw="https://www.youtube.com/shorts/zMZMVEgTs0k" data-yt-title="[S10/10] Snowflake Native Git + snow CLI + TF/Pulumi Zero-Secret [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-zMZMVEgTs0k">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/shorts/zMZMVEgTs0k" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-5J9MGBlmRmk" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S01/06] Why System-Assigned Identity Breaks Cross-Tenant WIF [Short] (1:22)"
+    !!! info "Architectural Summary"
+        Recreating an Azure Container App with a system-assigned managed identity rotates its Principal Object ID, silently breaking cross-tenant Federated Identity Credentials (WIF). Utilizing a User-Assigned Managed Identity (UAMI) successfully decouples the identity lifecycle from the underlying compute resource, ensuring stable, secretless cross-tenant authentication in modern cloud-native architectures.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="5J9MGBlmRmk" data-video-url="https://www.youtube-nocookie.com/embed/5J9MGBlmRmk" data-watch-url="https://www.youtube.com/shorts/5J9MGBlmRmk" data-thumb="https://i.ytimg.com/vi/5J9MGBlmRmk/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="82" data-year="2027" data-tags="NUBENETES|SHORT|AZURE" data-hub-url="/azure/" data-hub-label="Azure Hub" data-takeaway="Recreating an Azure Container App with a system-assigned managed identity rotates its Principal Object ID, silently breaking cross-tenant Federated Identity…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/5J9MGBlmRmk/hqdefault.jpg" alt="[S01/06] Why System-Assigned Identity Breaks Cross-Tenant WIF [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/5J9MGBlmRmk" data-yt-raw="https://www.youtube.com/shorts/5J9MGBlmRmk" data-yt-title="[S01/06] Why System-Assigned Identity Breaks Cross-Tenant WIF [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-5J9MGBlmRmk">🔗 Copy Link</button><a href="/azure/" class="v2-video-hub-link">📂 Azure Hub →</a><a href="https://www.youtube.com/shorts/5J9MGBlmRmk" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-JEvKrn3FhD4" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S05/06] Python & .NET ClientAssertionCredential on Container Apps [Short] (1:15)"
+    !!! info "Architectural Summary"
+        This architectural breakdown demonstrates how to wire ManagedIdentityCredential into ClientAssertionCredential using a callback function within Azure Container Apps. This pattern enables Python and .NET applications to automatically refresh both the assertion JWT and cross-tenant access tokens securely with zero manual caching logic required, fulfilling modern zero-trust cross-tenant authentication strategies.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="JEvKrn3FhD4" data-video-url="https://www.youtube-nocookie.com/embed/JEvKrn3FhD4" data-watch-url="https://www.youtube.com/shorts/JEvKrn3FhD4" data-thumb="https://i.ytimg.com/vi/JEvKrn3FhD4/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="75" data-year="2027" data-tags="NUBENETES|SHORT|AZURE|SECURITY" data-hub-url="/securityascode/" data-hub-label="Security as Code Hub" data-takeaway="This architectural breakdown demonstrates how to wire ManagedIdentityCredential into ClientAssertionCredential using a callback function within Azure Container Apps." style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JEvKrn3FhD4/hqdefault.jpg" alt="[S05/06] Python &amp; .NET ClientAssertionCredential on Container Apps [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/JEvKrn3FhD4" data-yt-raw="https://www.youtube.com/shorts/JEvKrn3FhD4" data-yt-title="[S05/06] Python &amp; .NET ClientAssertionCredential on Container Apps [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-JEvKrn3FhD4">🔗 Copy Link</button><a href="/securityascode/" class="v2-video-hub-link">📂 Security as Code Hub →</a><a href="https://www.youtube.com/shorts/JEvKrn3FhD4" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-9EArOwlLI8I" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S03/06] How api://AzureADTokenExchange Replaces Secrets & Certs [Short] (1:09)"
+    !!! info "Architectural Summary"
+        This architectural short demonstrates how to implement secretless, cross-tenant authentication in Azure using Workload Identity Federation. By leveraging a short-lived Managed Identity JWT scoped to api://AzureADTokenExchange/.default as a cryptographic client assertion, workloads can securely exchange tokens across tenants without managing long-lived secrets or PFX certificates.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="9EArOwlLI8I" data-video-url="https://www.youtube-nocookie.com/embed/9EArOwlLI8I" data-watch-url="https://www.youtube.com/shorts/9EArOwlLI8I" data-thumb="https://i.ytimg.com/vi/9EArOwlLI8I/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="69" data-year="2027" data-tags="NUBENETES|SHORT|AZURE" data-hub-url="/azure/" data-hub-label="Azure Hub" data-takeaway="This architectural short demonstrates how to implement secretless, cross-tenant authentication in Azure using Workload Identity Federation." style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/9EArOwlLI8I/hqdefault.jpg" alt="[S03/06] How api://AzureADTokenExchange Replaces Secrets &amp; Certs [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/9EArOwlLI8I" data-yt-raw="https://www.youtube.com/shorts/9EArOwlLI8I" data-yt-title="[S03/06] How api://AzureADTokenExchange Replaces Secrets &amp; Certs [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-9EArOwlLI8I">🔗 Copy Link</button><a href="/azure/" class="v2-video-hub-link">📂 Azure Hub →</a><a href="https://www.youtube.com/shorts/9EArOwlLI8I" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-zW5X9GALUU0" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S05/10] 2-Stage Terraform State: Avoid Chicken-and-Egg Errors [Short] (1:09)"
+    !!! info "Architectural Summary"
+        This video outlines a robust 2-stage Terraform state architecture designed to prevent chicken-and-egg deployment errors when managing cloud workspaces and Unity Catalog permissions. By separating base workspace infrastructure from data governance grants and leveraging short-lived OIDC authentication, cloud engineers ensure secure, decoupled, and repeatable IaC pipelines for modern data platforms.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="zW5X9GALUU0" data-video-url="https://www.youtube-nocookie.com/embed/zW5X9GALUU0" data-watch-url="https://www.youtube.com/shorts/zW5X9GALUU0" data-thumb="https://i.ytimg.com/vi/zW5X9GALUU0/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="69" data-year="2027" data-tags="NUBENETES|SHORT|TERRAFORM-IAC|SECURITY" data-hub-url="/terraform/" data-hub-label="Terraform Hub" data-takeaway="This video outlines a robust 2-stage Terraform state architecture designed to prevent chicken-and-egg deployment errors when managing cloud workspaces and Unity…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/zW5X9GALUU0/hqdefault.jpg" alt="[S05/10] 2-Stage Terraform State: Avoid Chicken-and-Egg Errors [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/zW5X9GALUU0" data-yt-raw="https://www.youtube.com/shorts/zW5X9GALUU0" data-yt-title="[S05/10] 2-Stage Terraform State: Avoid Chicken-and-Egg Errors [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-zW5X9GALUU0">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/shorts/zW5X9GALUU0" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-uNG9UgJpbe4" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S10/10] Stage-1 Bicep/AVM + Stage-2 TF/Pulumi + DABs Pattern (1:07)"
+    !!! info "Architectural Summary"
+        This architectural pattern decouples Azure workspace infrastructure provisioning using Bicep and Azure Verified Modules (AVM) from governance components like Unity Catalog grants managed via Terraform or Pulumi, and workload orchestration handled through Databricks Asset Bundles (DABs). This multi-stage separation of concerns enhances modularity, security boundaries, and enterprise GitOps pipelines for cloud-native data platforms.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="uNG9UgJpbe4" data-video-url="https://www.youtube-nocookie.com/embed/uNG9UgJpbe4" data-watch-url="https://www.youtube.com/shorts/uNG9UgJpbe4" data-thumb="https://i.ytimg.com/vi/uNG9UgJpbe4/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="67" data-year="2027" data-tags="NUBENETES|SHORT|AZURE|TERRAFORM-IAC|GITOPS-CICD" data-hub-url="/terraform/" data-hub-label="Terraform Hub" data-takeaway="This architectural pattern decouples Azure workspace infrastructure provisioning using Bicep and Azure Verified Modules (AVM) from governance components like Unity…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/uNG9UgJpbe4/hqdefault.jpg" alt="[S10/10] Stage-1 Bicep/AVM + Stage-2 TF/Pulumi + DABs Pattern" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/uNG9UgJpbe4" data-yt-raw="https://www.youtube.com/shorts/uNG9UgJpbe4" data-yt-title="[S10/10] Stage-1 Bicep/AVM + Stage-2 TF/Pulumi + DABs Pattern" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-uNG9UgJpbe4">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/shorts/uNG9UgJpbe4" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="video-y-AilodlV0U" class="v2-video-anchor"></div>
 
@@ -1921,6 +2073,63 @@
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="EXTERNAL">[COMMUNITY]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/8g4qLzkpjeE" data-yt-raw="https://www.youtube.com/watch?v=8g4qLzkpjeE" data-yt-title="Panel: Azure DevOps vs. GitHub Actions" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-8g4qLzkpjeE">🔗 Copy Link</button><a href="/gitops/" class="v2-video-hub-link">📂 GitOps Hub →</a><a href="https://www.youtube.com/watch?v=8g4qLzkpjeE" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
+<div id="video-N4vb-Ukmcp4" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S19/20] FDE Handover Checklist: GitOps, IaC & Runbooks [Short] (1:28)"
+    !!! info "Architectural Summary"
+        This architectural brief outlines the practical exit checklist for a Forward Deployed Engineer (FDE) to cleanly conclude a client engagement. It emphasizes declarative Infrastructure as Code (IaC), robust GitOps pipelines, least-privilege workload identity, golden evaluations, and rigorously tested operational runbooks aligned with modern DORA standards.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="N4vb-Ukmcp4" data-video-url="https://www.youtube-nocookie.com/embed/N4vb-Ukmcp4" data-watch-url="https://www.youtube.com/shorts/N4vb-Ukmcp4" data-thumb="https://i.ytimg.com/vi/N4vb-Ukmcp4/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="88" data-year="2027" data-tags="NUBENETES|SHORT|KUBERNETES|TERRAFORM-IAC|GITOPS-CICD" data-hub-url="/forward-deployed-engineering/" data-hub-label="FDE Hub" data-takeaway="This architectural brief outlines the practical exit checklist for a Forward Deployed Engineer (FDE) to cleanly conclude a client engagement." style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/N4vb-Ukmcp4/hqdefault.jpg" alt="[S19/20] FDE Handover Checklist: GitOps, IaC &amp; Runbooks [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/N4vb-Ukmcp4" data-yt-raw="https://www.youtube.com/shorts/N4vb-Ukmcp4" data-yt-title="[S19/20] FDE Handover Checklist: GitOps, IaC &amp; Runbooks [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-N4vb-Ukmcp4">🔗 Copy Link</button><a href="/forward-deployed-engineering/" class="v2-video-hub-link">📂 FDE Hub →</a><a href="https://www.youtube.com/shorts/N4vb-Ukmcp4" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-pv_HrMzzi3E" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S12/12] OpenTofu, Pulumi, Bicep, Crossplane & Atlantis GitOps [Short] (1:26)"
+    !!! info "Architectural Summary"
+        This architectural brief evaluates decision frameworks for modern Infrastructure as Code (IaC) and GitOps tooling—comparing OpenTofu/HCL, Azure Bicep, code-first Pulumi, Kubernetes-native Crossplane, and Atlantis/ArgoCD—specifically tailored for provisioning and managing enterprise-grade data platforms in 2026 cloud-native environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="pv_HrMzzi3E" data-video-url="https://www.youtube-nocookie.com/embed/pv_HrMzzi3E" data-watch-url="https://www.youtube.com/shorts/pv_HrMzzi3E" data-thumb="https://i.ytimg.com/vi/pv_HrMzzi3E/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="86" data-year="2027" data-tags="NUBENETES|SHORT|AZURE|KUBERNETES|TERRAFORM-IAC|GITOPS-CICD" data-hub-url="/terraform/" data-hub-label="Terraform Hub" data-takeaway="This architectural brief evaluates decision frameworks for modern Infrastructure as Code (IaC) and GitOps tooling—comparing OpenTofu/HCL, Azure Bicep, code-first…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/pv_HrMzzi3E/hqdefault.jpg" alt="[S12/12] OpenTofu, Pulumi, Bicep, Crossplane &amp; Atlantis GitOps [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/pv_HrMzzi3E" data-yt-raw="https://www.youtube.com/shorts/pv_HrMzzi3E" data-yt-title="[S12/12] OpenTofu, Pulumi, Bicep, Crossplane &amp; Atlantis GitOps [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-pv_HrMzzi3E">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/shorts/pv_HrMzzi3E" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-6n2CrdHiw4E" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S06/12] ClickHouse, Trino & Spark Operator on OpenShift 5 [Short] (1:13)"
+    !!! info "Architectural Summary"
+        This video explores running distributed OLAP databases and federated SQL engines declaratively using Helm and Argo CD on OpenShift, enabling scalable enterprise data lakehouse architectures. It demonstrates how to automate the deployment of ClickHouse, Trino, and the Spark Operator for modern cloud-native analytics workloads.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="6n2CrdHiw4E" data-video-url="https://www.youtube-nocookie.com/embed/6n2CrdHiw4E" data-watch-url="https://www.youtube.com/shorts/6n2CrdHiw4E" data-thumb="https://i.ytimg.com/vi/6n2CrdHiw4E/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="73" data-year="2027" data-tags="NUBENETES|SHORT|OPENSHIFT|KUBERNETES|GITOPS-CICD" data-hub-url="/gitops/" data-hub-label="GitOps Hub" data-takeaway="This video explores running distributed OLAP databases and federated SQL engines declaratively using Helm and Argo CD on OpenShift, enabling scalable enterprise…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/6n2CrdHiw4E/hqdefault.jpg" alt="[S06/12] ClickHouse, Trino &amp; Spark Operator on OpenShift 5 [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/6n2CrdHiw4E" data-yt-raw="https://www.youtube.com/shorts/6n2CrdHiw4E" data-yt-title="[S06/12] ClickHouse, Trino &amp; Spark Operator on OpenShift 5 [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-6n2CrdHiw4E">🔗 Copy Link</button><a href="/gitops/" class="v2-video-hub-link">📂 GitOps Hub →</a><a href="https://www.youtube.com/shorts/6n2CrdHiw4E" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
 <div id="video-AOa4Os_NSFU" class="v2-video-anchor"></div>
 
 ??? note "🎬 ⭐ @nubenetes · Why Per-Repo Bitbucket SSH Pipelines Break at Scale (& How GitOps Fixes It) (1:24)"
@@ -2038,6 +2247,25 @@
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLcCUAwooFb6s" data-yt-raw="https://www.youtube.com/playlist?list=PLcCUAwooFb6s" data-yt-title="Nubenetes OAuth2, OIDC and Entra ID Identity on Azure (Playlist)" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLcCUAwooFb6s">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/playlist?list=PLcCUAwooFb6s" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
+<div id="video-cFwPqIiMjBA" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · Autenticación Cross-Tenant Sin Secretos en Azure | Podcast (22:37) [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Explores a secure, secretless cross-tenant authentication pattern in Azure leveraging User-Assigned Managed Identities (UAMI), Workload Identity Federation, and multi-tenant app registrations. It details the 6-step token exchange mechanism, configuration using Azure Container Apps and SDK credentials, and critical enterprise use cases such as multi-tenant SaaS architectures and cross-tenant AI agent integrations without managing expiring secrets or certificates.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="cFwPqIiMjBA" data-video-url="https://www.youtube-nocookie.com/embed/cFwPqIiMjBA" data-watch-url="https://www.youtube.com/watch?v=cFwPqIiMjBA" data-thumb="https://i.ytimg.com/vi/cFwPqIiMjBA/mqdefault.jpg" data-channel="nubenetes" data-format="podcast" data-duration-sec="1357" data-year="2027" data-tags="NUBENETES|PODCAST|AZURE|AI-MCP|SECURITY|SPANISH" data-hub-url="/ai-agents-mcp/" data-hub-label="AI Agents &amp; MCP Hub" data-takeaway="Explores a secure, secretless cross-tenant authentication pattern in Azure leveraging User-Assigned Managed Identities (UAMI), Workload Identity Federation, and…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cFwPqIiMjBA/hqdefault.jpg" alt="Autenticación Cross-Tenant Sin Secretos en Azure | Podcast" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PODCAST">[PODCAST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span><span class="md-tag" data-vtag="SPANISH">[SPANISH CONTENT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/cFwPqIiMjBA" data-yt-raw="https://www.youtube.com/watch?v=cFwPqIiMjBA" data-yt-title="Autenticación Cross-Tenant Sin Secretos en Azure | Podcast" data-yt-short="0">🎙️ Play Podcast</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-cFwPqIiMjBA">🔗 Copy Link</button><a href="/ai-agents-mcp/" class="v2-video-hub-link">📂 AI Agents &amp; MCP Hub →</a><a href="https://www.youtube.com/watch?v=cFwPqIiMjBA" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
 <div id="video-qHasaUQdnto" class="v2-video-anchor"></div>
 
 ??? note "🎬 ⭐ @nubenetes · Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas (30:58) [SPANISH CONTENT]"
@@ -2075,6 +2303,44 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/IcH7LalL5cc" data-yt-raw="https://www.youtube.com/watch?v=IcH7LalL5cc" data-yt-title="Day 0 to Day 2: Zero-Secret CI/CD Pipelines with GitHub Actions and OIDC" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-IcH7LalL5cc">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/watch?v=IcH7LalL5cc" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-zzMvG_9qWH8" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · Inside the 6-Step Token Exchange: UAMI, Multitenant App & FIC (7:16)"
+    !!! info "Architectural Summary"
+        This architectural breakdown details the secure, secretless cryptographic 6-step token exchange between Microsoft Entra tenants using User-Assigned Managed Identities (UAMI), multitenant app registrations, and Federated Identity Credentials (FIC). It provides cloud architects with a definitive pattern for cross-tenant workload identity federation, enforcing least-privilege short-lived access tokens and robust enterprise audit trails essential for modern multi-tenant cloud-native architectures.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="zzMvG_9qWH8" data-video-url="https://www.youtube-nocookie.com/embed/zzMvG_9qWH8" data-watch-url="https://www.youtube.com/watch?v=zzMvG_9qWH8" data-thumb="https://i.ytimg.com/vi/zzMvG_9qWH8/mqdefault.jpg" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="436" data-year="2027" data-tags="NUBENETES|DEEP-DIVE|AZURE|SECURITY" data-hub-url="/securityascode/" data-hub-label="Security as Code Hub" data-takeaway="This architectural breakdown details the secure, secretless cryptographic 6-step token exchange between Microsoft Entra tenants using User-Assigned Managed…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/zzMvG_9qWH8/hqdefault.jpg" alt="Inside the 6-Step Token Exchange: UAMI, Multitenant App &amp; FIC" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/zzMvG_9qWH8" data-yt-raw="https://www.youtube.com/watch?v=zzMvG_9qWH8" data-yt-title="Inside the 6-Step Token Exchange: UAMI, Multitenant App &amp; FIC" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-zzMvG_9qWH8">🔗 Copy Link</button><a href="/securityascode/" class="v2-video-hub-link">📂 Security as Code Hub →</a><a href="https://www.youtube.com/watch?v=zzMvG_9qWH8" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-oUViU5SdeTU" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [01/05] Why Cross-Tenant Secrets Fail & How Entra Federation Fixes Them (7:07)"
+    !!! info "Architectural Summary"
+        This architectural overview analyzes the operational risks of static client secrets and PFX certificates in enterprise cross-tenant Azure architectures, including blast radius leakage, manual rotation toil, and unexpected expiry outages. It demonstrates how Microsoft Entra Workload Identity Federation replaces static credentials by cryptographically bridging a User-Assigned Managed Identity in Tenant A to a multitenant App Registration in Tenant B at zero additional token-exchange cost.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="oUViU5SdeTU" data-video-url="https://www.youtube-nocookie.com/embed/oUViU5SdeTU" data-watch-url="https://www.youtube.com/watch?v=oUViU5SdeTU" data-thumb="https://i.ytimg.com/vi/oUViU5SdeTU/mqdefault.jpg" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="427" data-year="2027" data-tags="NUBENETES|DEEP-DIVE|AZURE|SECURITY" data-hub-url="/securityascode/" data-hub-label="Security as Code Hub" data-takeaway="This architectural overview analyzes the operational risks of static client secrets and PFX certificates in enterprise cross-tenant Azure architectures, including…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/oUViU5SdeTU/hqdefault.jpg" alt="[01/05] Why Cross-Tenant Secrets Fail &amp; How Entra Federation Fixes Them" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/oUViU5SdeTU" data-yt-raw="https://www.youtube.com/watch?v=oUViU5SdeTU" data-yt-title="[01/05] Why Cross-Tenant Secrets Fail &amp; How Entra Federation Fixes Them" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-oUViU5SdeTU">🔗 Copy Link</button><a href="/securityascode/" class="v2-video-hub-link">📂 Security as Code Hub →</a><a href="https://www.youtube.com/watch?v=oUViU5SdeTU" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="video-qj9KBFSyJRk" class="v2-video-anchor"></div>
 
@@ -2246,6 +2512,120 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span><span class="md-tag" data-vtag="SPANISH">[SPANISH CONTENT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/sgjOcxaWlOI" data-yt-raw="https://www.youtube.com/watch?v=sgjOcxaWlOI" data-yt-title="Arquitectura Zero-Trust en Azure: Identidad como Perímetro con OAuth2 y OIDC" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-sgjOcxaWlOI">🔗 Copy Link</button><a href="/securityascode/" class="v2-video-hub-link">📂 Security as Code Hub →</a><a href="https://www.youtube.com/watch?v=sgjOcxaWlOI" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-wPT0aIpAtmg" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S09/10] Databricks CI/CD: GH Actions, ADO, GitLab & Jenkins OIDC [Short] (1:26)"
+    !!! info "Architectural Summary"
+        This architectural overview demonstrates secure, token-less promotion of Databricks Asset Bundles using OpenID Connect (OIDC) federation across GitHub Actions, Azure DevOps, GitLab, and Jenkins. By eliminating static Personal Access Tokens (PATs), cloud architects can enforce modern, identity-driven MLOps and DataOps pipelines compliant with 2026 enterprise zero-trust security standards.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="wPT0aIpAtmg" data-video-url="https://www.youtube-nocookie.com/embed/wPT0aIpAtmg" data-watch-url="https://www.youtube.com/shorts/wPT0aIpAtmg" data-thumb="https://i.ytimg.com/vi/wPT0aIpAtmg/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="86" data-year="2027" data-tags="NUBENETES|SHORT|AZURE|AI-MCP|GITOPS-CICD|SECURITY" data-hub-url="/ai-engineering/" data-hub-label="AI Engineering Hub" data-takeaway="This architectural overview demonstrates secure, token-less promotion of Databricks Asset Bundles using OpenID Connect (OIDC) federation across GitHub Actions…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/wPT0aIpAtmg/hqdefault.jpg" alt="[S09/10] Databricks CI/CD: GH Actions, ADO, GitLab &amp; Jenkins OIDC [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/wPT0aIpAtmg" data-yt-raw="https://www.youtube.com/shorts/wPT0aIpAtmg" data-yt-title="[S09/10] Databricks CI/CD: GH Actions, ADO, GitLab &amp; Jenkins OIDC [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-wPT0aIpAtmg">🔗 Copy Link</button><a href="/ai-engineering/" class="v2-video-hub-link">📂 AI Engineering Hub →</a><a href="https://www.youtube.com/shorts/wPT0aIpAtmg" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-VfLekV7TQSw" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S02/06] Principal ID vs. Client ID: Fix AADSTS700213 Mismatches [Short] (1:17)"
+    !!! info "Architectural Summary"
+        This architectural brief addresses the number-one cross-tenant federation error (AADSTS700213) by clarifying the distinct roles of User-Assigned Managed Identity (UAMI) identifiers within Azure Workload Identity Federation. It establishes that the UAMI Principal (Object) ID must be mapped to the Federated Identity Credential (FIC) subject field, while the Client ID is strictly reserved for the ManagedIdentityCredential runtime implementation in code. This distinction is critical for maintaining secure, secretless cross-tenant authentication patterns in enterprise cloud-native environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="VfLekV7TQSw" data-video-url="https://www.youtube-nocookie.com/embed/VfLekV7TQSw" data-watch-url="https://www.youtube.com/shorts/VfLekV7TQSw" data-thumb="https://i.ytimg.com/vi/VfLekV7TQSw/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="77" data-year="2027" data-tags="NUBENETES|SHORT|AZURE|SECURITY" data-hub-url="/securityascode/" data-hub-label="Security as Code Hub" data-takeaway="This architectural brief addresses the number-one cross-tenant federation error (AADSTS700213) by clarifying the distinct roles of User-Assigned Managed Identity…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/VfLekV7TQSw/hqdefault.jpg" alt="[S02/06] Principal ID vs. Client ID: Fix AADSTS700213 Mismatches [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/VfLekV7TQSw" data-yt-raw="https://www.youtube.com/shorts/VfLekV7TQSw" data-yt-title="[S02/06] Principal ID vs. Client ID: Fix AADSTS700213 Mismatches [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-VfLekV7TQSw">🔗 Copy Link</button><a href="/securityascode/" class="v2-video-hub-link">📂 Security as Code Hub →</a><a href="https://www.youtube.com/shorts/VfLekV7TQSw" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-aEbG0a-bil8" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S06/06] Cross-Tenant WIF vs. Azure Lighthouse vs. Entra B2B [Short] (1:15)"
+    !!! info "Architectural Summary"
+        This architectural decision guide compares cross-tenant authentication patterns in Azure, establishing that workload-to-resource API calls should utilize Managed Identities with Workload Identity Federation, whole-subscription MSP management requires Azure Lighthouse with PIM, and interactive human access depends on Entra B2B. These modern secretless patterns streamline least-privilege cloud-native operations and multi-tenant governance.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="aEbG0a-bil8" data-video-url="https://www.youtube-nocookie.com/embed/aEbG0a-bil8" data-watch-url="https://www.youtube.com/shorts/aEbG0a-bil8" data-thumb="https://i.ytimg.com/vi/aEbG0a-bil8/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="75" data-year="2027" data-tags="NUBENETES|SHORT|AZURE" data-hub-url="/azure/" data-hub-label="Azure Hub" data-takeaway="This architectural decision guide compares cross-tenant authentication patterns in Azure, establishing that workload-to-resource API calls should utilize Managed…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/aEbG0a-bil8/hqdefault.jpg" alt="[S06/06] Cross-Tenant WIF vs. Azure Lighthouse vs. Entra B2B [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/aEbG0a-bil8" data-yt-raw="https://www.youtube.com/shorts/aEbG0a-bil8" data-yt-title="[S06/06] Cross-Tenant WIF vs. Azure Lighthouse vs. Entra B2B [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-aEbG0a-bil8">🔗 Copy Link</button><a href="/azure/" class="v2-video-hub-link">📂 Azure Hub →</a><a href="https://www.youtube.com/shorts/aEbG0a-bil8" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-0PpAToSuID8" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S06/10] Databricks Asset Bundles (DABs) & Airflow 3 OIDC [Short] (1:14)"
+    !!! info "Architectural Summary"
+        This architectural overview demonstrates how to promote Databricks Jobs and Delta Live Tables (DLT) using Databricks Asset Bundles (DABs) via `databricks.yml`. It highlights secure, keyless orchestration by triggering cross-system data pipelines with modern Apache Airflow 3 utilizing OpenID Connect (OIDC) authentication in a cloud-native workflow.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="0PpAToSuID8" data-video-url="https://www.youtube-nocookie.com/embed/0PpAToSuID8" data-watch-url="https://www.youtube.com/shorts/0PpAToSuID8" data-thumb="https://i.ytimg.com/vi/0PpAToSuID8/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="74" data-year="2027" data-tags="NUBENETES|SHORT|TERRAFORM-IAC|SECURITY" data-hub-url="/terraform/" data-hub-label="Terraform Hub" data-takeaway="This architectural overview demonstrates how to promote Databricks Jobs and Delta Live Tables (DLT) using Databricks Asset Bundles (DABs) via `databricks.yml`." style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/0PpAToSuID8/hqdefault.jpg" alt="[S06/10] Databricks Asset Bundles (DABs) &amp; Airflow 3 OIDC [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/0PpAToSuID8" data-yt-raw="https://www.youtube.com/shorts/0PpAToSuID8" data-yt-title="[S06/10] Databricks Asset Bundles (DABs) &amp; Airflow 3 OIDC [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-0PpAToSuID8">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/shorts/0PpAToSuID8" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-Z2EcXySHurA" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · Ban Daily ACCOUNTADMIN: OIDC, RSA & RBAC Roles (1:08)"
+    !!! info "Architectural Summary"
+        This architectural brief outlines secure access patterns for cloud data platforms by replacing overprivileged daily ACCOUNTADMIN usage with segregated SYSADMIN and SECURITYADMIN roles, alongside token-based authentication via OIDC and RSA key pairs for automated CI/CD pipelines. For 2026 cloud-native environments, this enforces strict Zero Trust principles and least-privilege access control across programmatic workloads and identity providers.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Z2EcXySHurA" data-video-url="https://www.youtube-nocookie.com/embed/Z2EcXySHurA" data-watch-url="https://www.youtube.com/shorts/Z2EcXySHurA" data-thumb="https://i.ytimg.com/vi/Z2EcXySHurA/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="68" data-year="2027" data-tags="NUBENETES|SHORT|TERRAFORM-IAC|GITOPS-CICD|SECURITY" data-hub-url="/terraform/" data-hub-label="Terraform Hub" data-takeaway="This architectural brief outlines secure access patterns for cloud data platforms by replacing overprivileged daily ACCOUNTADMIN usage with segregated SYSADMIN and…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Z2EcXySHurA/hqdefault.jpg" alt="Ban Daily ACCOUNTADMIN: OIDC, RSA &amp; RBAC Roles" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/Z2EcXySHurA" data-yt-raw="https://www.youtube.com/shorts/Z2EcXySHurA" data-yt-title="Ban Daily ACCOUNTADMIN: OIDC, RSA &amp; RBAC Roles" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-Z2EcXySHurA">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/shorts/Z2EcXySHurA" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="video-SFTm1fO7Mn8" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [S04/06] Tenant B Onboarding: Admin Consent & Enterprise App RBAC [Short] (0:58)"
+    !!! info "Architectural Summary"
+        This architectural short demonstrates secure cross-tenant workload onboarding by avoiding direct cross-tenant Managed Identity assignments. Instead, it leverages Admin Consent to provision a local Enterprise Application Service Principal in Tenant B, followed by applying least-privilege Azure RBAC directly to that Object ID to ensure strict security boundaries.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="SFTm1fO7Mn8" data-video-url="https://www.youtube-nocookie.com/embed/SFTm1fO7Mn8" data-watch-url="https://www.youtube.com/shorts/SFTm1fO7Mn8" data-thumb="https://i.ytimg.com/vi/SFTm1fO7Mn8/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="58" data-year="2027" data-tags="NUBENETES|SHORT|AZURE|SECURITY" data-hub-url="/securityascode/" data-hub-label="Security as Code Hub" data-takeaway="This architectural short demonstrates secure cross-tenant workload onboarding by avoiding direct cross-tenant Managed Identity assignments." style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/SFTm1fO7Mn8/hqdefault.jpg" alt="[S04/06] Tenant B Onboarding: Admin Consent &amp; Enterprise App RBAC [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/SFTm1fO7Mn8" data-yt-raw="https://www.youtube.com/shorts/SFTm1fO7Mn8" data-yt-title="[S04/06] Tenant B Onboarding: Admin Consent &amp; Enterprise App RBAC [Short]" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-SFTm1fO7Mn8">🔗 Copy Link</button><a href="/securityascode/" class="v2-video-hub-link">📂 Security as Code Hub →</a><a href="https://www.youtube.com/shorts/SFTm1fO7Mn8" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="video-yvX1LUrc0yk" class="v2-video-anchor"></div>
 
@@ -2798,6 +3178,25 @@
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="DEEP-DIVE">[DEEP DIVE]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="GITOPS-CICD">[GITOPS &amp; CI/CD]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span><span class="md-tag" data-vtag="SPANISH">[SPANISH CONTENT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/YghuUEBbD-o" data-yt-raw="https://www.youtube.com/watch?v=YghuUEBbD-o" data-yt-title="ArgoCD demo con herramientas ALM" data-yt-short="0">▶ Watch in Theatre</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-YghuUEBbD-o">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/watch?v=YghuUEBbD-o" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
+<div id="video-FXCFPPLFTko" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · Why Data Platforms Are Often #1 on Your Cloud Bill (1:26)"
+    !!! info "Architectural Summary"
+        This architectural summary examines why modern lakehouse data platforms dominate enterprise cloud expenditure by 2026, driven by heavy infrastructure requirements such as Lakehouse Terraform deployments, secure PrivateLink networking, customer-managed keys (CMK), SCIM identity provisioning, and complex FinOps governance. As DevOps and SRE teams take charge of these data-heavy workloads, optimizing cloud cost governance alongside enterprise security controls becomes a top priority.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="FXCFPPLFTko" data-video-url="https://www.youtube-nocookie.com/embed/FXCFPPLFTko" data-watch-url="https://www.youtube.com/shorts/FXCFPPLFTko" data-thumb="https://i.ytimg.com/vi/FXCFPPLFTko/mqdefault.jpg" data-channel="nubenetes" data-format="short" data-duration-sec="86" data-year="2027" data-tags="NUBENETES|SHORT|TERRAFORM-IAC|FINOPS" data-hub-url="/terraform/" data-hub-label="Terraform Hub" data-takeaway="This architectural summary examines why modern lakehouse data platforms dominate enterprise cloud expenditure by 2026, driven by heavy infrastructure requirements…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/FXCFPPLFTko/hqdefault.jpg" alt="Why Data Platforms Are Often #1 on Your Cloud Bill" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="SHORT">[SHORT]</span><span class="md-tag" data-vtag="TERRAFORM-IAC">[TERRAFORM &amp; IAC]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/FXCFPPLFTko" data-yt-raw="https://www.youtube.com/shorts/FXCFPPLFTko" data-yt-title="Why Data Platforms Are Often #1 on Your Cloud Bill" data-yt-short="1">▶ Watch Short</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#video-FXCFPPLFTko">🔗 Copy Link</button><a href="/terraform/" class="v2-video-hub-link">📂 Terraform Hub →</a><a href="https://www.youtube.com/shorts/FXCFPPLFTko" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
 <div id="video-vOAP50bVGRk" class="v2-video-anchor"></div>
 
 ??? note "🎬 ⭐ @nubenetes · Cómo ArgoCD orquesta dependencias complejas (1:20) [SPANISH CONTENT]"
@@ -2882,13 +3281,13 @@
 
 <div id="video-uwMZIxgAEZI" class="v2-video-anchor"></div>
 
-??? note "🎬 ⭐ @nubenetes · Kafka SRE Ops Manual: JMX P1 Alerts, KIP-1291/714 & Strimzi Mitigation (7:38)"
+??? note "🎬 ⭐ @nubenetes · Kafka SRE Ops Manual: JMX P1 Alerts, KIP-1291/714 & Strimzi Mitigation (7:39)"
     !!! info "Architectural Summary"
         This operational guide details production SRE practices for running Apache Kafka clusters on Kubernetes with the Strimzi operator, establishing critical P1 JMX alerting thresholds across KRaft quorums, min.insync.replicas, GC pauses, and PVC storage limits. It outlines modern telemetry pipelines leveraging KIP-1291 for host I/O contention metrics and KIP-714 for client observability, paired with Strimzi Drain Cleaner and Cruise Control safeguards to prevent rolling restart failures and multi-broker outages.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="uwMZIxgAEZI" data-video-url="https://www.youtube-nocookie.com/embed/uwMZIxgAEZI" data-watch-url="https://www.youtube.com/watch?v=uwMZIxgAEZI" data-thumb="https://i.ytimg.com/vi/uwMZIxgAEZI/mqdefault.jpg" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="458" data-year="2026" data-tags="NUBENETES|DEEP-DIVE|KUBERNETES|EBPF-OTEL|KAFKA-DATA" data-hub-url="/monitoring/" data-hub-label="Observability Hub" data-takeaway="This operational guide details production SRE practices for running Apache Kafka clusters on Kubernetes with the Strimzi operator, establishing critical P1 JMX…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="uwMZIxgAEZI" data-video-url="https://www.youtube-nocookie.com/embed/uwMZIxgAEZI" data-watch-url="https://www.youtube.com/watch?v=uwMZIxgAEZI" data-thumb="https://i.ytimg.com/vi/uwMZIxgAEZI/mqdefault.jpg" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="459" data-year="2026" data-tags="NUBENETES|DEEP-DIVE|KUBERNETES|EBPF-OTEL|KAFKA-DATA" data-hub-url="/monitoring/" data-hub-label="Observability Hub" data-takeaway="This operational guide details production SRE practices for running Apache Kafka clusters on Kubernetes with the Strimzi operator, establishing critical P1 JMX…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/uwMZIxgAEZI/hqdefault.jpg" alt="Kafka SRE Ops Manual: JMX P1 Alerts, KIP-1291/714 &amp; Strimzi Mitigation" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
