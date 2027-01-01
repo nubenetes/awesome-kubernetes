@@ -151,19 +151,6 @@
       "summary": "Official reference detailing how App Settings and Connection Strings map directly to environment variables at container execution time. It covers critical security aspects, including referencing Key Vault secrets natively to prevent plaintext credential leaks in code. This configuration framework forms the architectural baseline for deploying portable, 12-factor cloud-native applications."
     },
     {
-      "title": "Maester — Microsoft Entra ID and M365 Security Test Automation Framework",
-      "url": "https://github.com/maester365/maester",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Open-source MIT PowerShell Pester test automation framework focused on Microsoft Entra ID and Microsoft 365 security posture (Conditional Access, EIDSCA, CISA SCuBA, and custom tenant assertions). Complements Prowler by layering deep Microsoft identity checks on top of cross-cloud CSPM reporting."
-    },
-    {
       "title": "Microsoft Azure AI Foundry Portal",
       "url": "https://ai.azure.com",
       "year": "2026",
@@ -391,7 +378,7 @@
       "summary": "This reference documents the automated provisioning and configuration of Azure DevOps projects, service connections, and pipelines using HashiCorp Terraform. It establishes an Infrastructure-as-Code pipeline pattern for continuous delivery toolchains, eliminating manual configuration drift in project onboarding. The trade-off involves managing Terraform state files securely within CI/CD storage backends. It integrates seamlessly into enterprise platform engineering strategies aiming for self-service developer portals."
     },
     {
-      "title": "AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)",
+      "title": "AKS for IT Admins",
       "url": "https://www.youtube.com/playlist?list=PLfdgU1_-HAx8",
       "year": "N/A",
       "stars": 5,
@@ -406,7 +393,7 @@
         "[KUBERNETES]",
         "[LEGACY]"
       ],
-      "summary": "This official 36-episode Microsoft Learn video course serves as an architectural bridge for traditional IT/Ops and VM administrators transitioning to container orchestration on Azure Kubernetes Service (AKS). It systematically maps legacy infrastructure primitives—such as virtual machines, networking, storage, and identity—to cloud-native Kubernetes constructs, while introducing modern operational tooling including AKS Automatic, Azure Copilot, and Azure SRE Agent. As a vendor-specific managed service curriculum, it trades multi-cloud portability for deep Azure ecosystem integration, making it an ideal onboarding resource for enterprise teams standardizing on CNCF-conformant AKS."
+      "summary": "This video series bridges the knowledge gap for traditional IT and infrastructure administrators transitioning to cloud-native platforms, mapping familiar virtualization, networking, storage, and identity concepts directly to Azure Kubernetes Service (AKS). It empowers operations teams to leverage their existing IT expertise to manage, secure, and monitor enterprise container deployments in a modern cloud environment."
     },
     {
       "title": "github.com/prowler-cloud/prowler 🌟🌟",
@@ -703,6 +690,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Consolidated script library for administrative management of Azure infrastructures. Includes configuration patterns for hybrid Active Directory networks, cloud storage profiles, and identity lifecycle events."
+    },
+    {
+      "title": "mattfeltonma/azure-networking-patterns",
+      "url": "https://github.com/mattfeltonma/azure-networking-patterns",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 166,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A curated library containing declarative architectural examples of Azure networking infrastructure. Simplifies deployment patterns such as hub-and-spoke virtual networks and private endpoints."
     }
   ]
 }

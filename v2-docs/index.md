@@ -196,11 +196,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 22,424 total resources indexed since 2018.
-    - **V2 Elite Selection**: 18,230 curated references (81.3% density ratio).
-    - **Verified Online Links**: 13,725 / 18,230 (75.3%)
+    - **V1 Base Archive**: 22,490 total resources indexed since 2018.
+    - **V2 Elite Selection**: 18,296 curated references (81.4% density ratio).
+    - **Verified Online Links**: 13,791 / 18,296 (75.4%)
     - **Fresh Ecosystem Signal (2025–2026)**: 5,319 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,957 / 18,230 (71.1%) *(+5,273 baseline-mapped entries queued for progressive refresh)*
+    - **Deep AI Architectural Summaries**: 13,023 / 18,296 (71.2%) *(+5,273 baseline-mapped entries queued for progressive refresh)*
     - **GitHub Metadata & SPDX Licenses**: 2,236 / 2,474 (90.4%) repositories tracked (1,745 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
@@ -3002,7 +3002,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#data-platform" title="5 resources">Data-Platform<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#databricks" title="3 resources">Databricks<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1366 resources">De Facto Standard<span class="v2-heat-n">1366</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1365 resources">De Facto Standard<span class="v2-heat-n">1365</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#devsecops" title="4 resources">Devsecops<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
@@ -3013,7 +3013,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1123 resources">Emerging<span class="v2-heat-n">1123</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1124 resources">Emerging<span class="v2-heat-n">1124</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1391 resources">Enterprise-Stable<span class="v2-heat-n">1391</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>

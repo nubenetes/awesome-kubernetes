@@ -58,7 +58,7 @@
       "summary": "Provides enterprise reference architecture and deployment guidance for setting up secure, scalable AKS landing zones in alignment with the Microsoft Cloud Adoption Framework. It covers identity management, network topology, governance, and business continuity. This blueprint establishes a standardized enterprise foundation for production workloads."
     },
     {
-      "title": "AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)",
+      "title": "AKS for IT Admins",
       "url": "https://www.youtube.com/playlist?list=PLfdgU1_-HAx8",
       "year": "N/A",
       "stars": 5,
@@ -73,7 +73,7 @@
         "[KUBERNETES]",
         "[LEGACY]"
       ],
-      "summary": "This official 36-episode Microsoft Learn video course serves as an architectural bridge for traditional IT/Ops and VM administrators transitioning to container orchestration on Azure Kubernetes Service (AKS). It systematically maps legacy infrastructure primitives—such as virtual machines, networking, storage, and identity—to cloud-native Kubernetes constructs, while introducing modern operational tooling including AKS Automatic, Azure Copilot, and Azure SRE Agent. As a vendor-specific managed service curriculum, it trades multi-cloud portability for deep Azure ecosystem integration, making it an ideal onboarding resource for enterprise teams standardizing on CNCF-conformant AKS."
+      "summary": "This video series bridges the knowledge gap for traditional IT and infrastructure administrators transitioning to cloud-native platforms, mapping familiar virtualization, networking, storage, and identity concepts directly to Azure Kubernetes Service (AKS). It empowers operations teams to leverage their existing IT expertise to manage, secure, and monitor enterprise container deployments in a modern cloud environment."
     },
     {
       "title": "faun.pub: How to access AWS services from EKS",
