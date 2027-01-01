@@ -651,12 +651,21 @@ vm.runInContext(src, ctx);
             "workers/advisor-proxy/src/index.mjs",
             "workers/advisor-proxy/src/mcp_server.mjs",
             "workers/advisor-proxy/src/finops_guard.mjs",
+            "workers/mcp/wrangler.toml",
+            "workers/mcp/README.md",
+            "workers/mcp/src/index.mjs",
         ):
             txt = (ROOT / rel).read_text(encoding="utf-8")
             self.assertIsNone(secret_re.search(txt), f"Possible hardcoded secret in {rel}")
             self.assertIsNone(email_re.search(txt), f"Personal email address found in {rel}")
             self.assertIsNone(cf_id_re.search(txt), f"Possible hardcoded Cloudflare Account ID in {rel}")
             self.assertNotIn("/home/", txt, f"Local developer home path found in {rel}")
+
+        # Dedicated MCP Worker must stay 100% isolated (zero Durable Objects, zero Gemini references)
+        mcp_toml = (ROOT / "workers/mcp/wrangler.toml").read_text(encoding="utf-8")
+        self.assertNotIn("[[durable_objects", mcp_toml)
+        mcp_idx = (ROOT / "workers/mcp/src/index.mjs").read_text(encoding="utf-8")
+        self.assertNotIn("GEMINI", mcp_idx)
 
         deploy_txt = (ROOT / "workers/advisor-proxy/deploy_case_b.sh").read_text(encoding="utf-8")
         self.assertIn("umask 077", deploy_txt)

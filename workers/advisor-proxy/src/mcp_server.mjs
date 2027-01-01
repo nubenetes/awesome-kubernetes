@@ -10,7 +10,7 @@ const EXPLORE_URL = `${API_BASE}/explore-index.json`;
 const INDEX_URL = `${API_BASE}/index.json`;
 const BLUEPRINTS_URL = `${API_BASE}/blueprints.json`;
 const LLMS_TXT_URL = `${SITE_BASE}/llms.txt`;
-const DEFAULT_MCP_PUBLIC_URL = "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp";
+const DEFAULT_MCP_PUBLIC_URL = "https://mcp.nubenetes.workers.dev/mcp";
 
 const SUPPORTED_PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"];
 const DEFAULT_PROTOCOL = "2025-03-26";

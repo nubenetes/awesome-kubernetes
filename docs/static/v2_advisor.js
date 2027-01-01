@@ -19,6 +19,7 @@
     var NON_CATEGORY_SLUGS = {
         "": true,
         "index": true,
+        "explore": true,
         "blueprints": true,
         "topic-map": true,
         "tags": true,

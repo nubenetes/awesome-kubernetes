@@ -441,6 +441,46 @@ console.log("WORKER_MCP_OK");
         self.assertEqual(proc.returncode, 0, proc.stderr + proc.stdout)
         self.assertIn("WORKER_MCP_OK", proc.stdout)
 
+    def test_dedicated_mcp_worker_entrypoint(self):
+        script = r"""
+import assert from "node:assert/strict";
+import worker from "./workers/mcp/src/index.mjs";
+
+const rootGet = await worker.fetch(new Request("https://mcp.nubenetes.workers.dev/", { method: "GET" }));
+assert.equal(rootGet.status, 200);
+const rootJson = await rootGet.json();
+assert.equal(rootJson.url, "https://mcp.nubenetes.workers.dev/mcp");
+
+const rootInit = await worker.fetch(new Request("https://mcp.nubenetes.workers.dev/", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18" } }),
+}));
+assert.equal(rootInit.status, 200);
+assert.equal((await rootInit.json()).result.serverInfo.name, "nubenetes-mcp");
+
+const mcpInit = await worker.fetch(new Request("https://mcp.nubenetes.workers.dev/mcp", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ jsonrpc: "2.0", id: 2, method: "ping" }),
+}));
+assert.equal(mcpInit.status, 200);
+assert.equal(mcpInit.headers.get("X-Content-Type-Options"), "nosniff");
+
+const unk = await worker.fetch(new Request("https://mcp.nubenetes.workers.dev/unknown", { method: "GET" }));
+assert.equal(unk.status, 404);
+console.log("DEDICATED_MCP_WORKER_OK");
+"""
+        proc = subprocess.run(
+            ["node", "--input-type=module", "-e", script],
+            cwd=str(ROOT),
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr + proc.stdout)
+        self.assertIn("DEDICATED_MCP_WORKER_OK", proc.stdout)
+
     def test_explore_js_smart_lenses_year_range_dsl_and_export(self):
         script = r"""
 const fs = require("fs");
@@ -497,7 +537,7 @@ byId["nb-exp-dim"].value = "all";
 byId["nb-exp-cat"].value = "all";
 
 const root = new MockEl("div", "nb-explore-app");
-const mcpDialog = new MockEl("dialog", "nb-mcp-dialog", { "data-mcp-url": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp", closedby: "any" });
+const mcpDialog = new MockEl("dialog", "nb-mcp-dialog", { "data-mcp-url": "https://mcp.nubenetes.workers.dev/mcp", closedby: "any" });
 mcpDialog.open = false;
 mcpDialog.showModal = function () { this.open = true; this.setAttribute("open", ""); };
 mcpDialog.close = function () { this.open = false; };
