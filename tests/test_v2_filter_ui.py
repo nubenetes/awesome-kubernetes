@@ -506,7 +506,7 @@ if (result && typeof result.then === "function") {
 
     def test_resource_page_faceted_filter_search_sort_flatten_and_keyboard(self):
         year = datetime.datetime.now().year
-        fresh_label = f"Fresh ({year - 1}–{year})"
+        fresh_label = f"Fresh ({year - 2}–{year})"
         html = f"""
         <h1>Kubernetes</h1>
         <h2>Section Alpha</h2>
@@ -2773,6 +2773,282 @@ console.log(JSON.stringify({ k8s: runV1("/v1/kubernetes/"), chef: runV1("/v1/che
         self.assertTrue(res["escEmptyHidden"])
         self.assertEqual(res["azureVisible"], 1)
         self.assertEqual(res["resetVisible"], 3)
+
+    def test_query_dsl_meta_push_freshness_and_multi_era_facets(self):
+        year = datetime.datetime.now().year
+        html = f"""
+        <h1>Kubernetes</h1>
+        <h2>Core</h2>
+        <ul>
+          <li><strong>({year - 7})</strong> <a href="https://github.com/org/k8s-core">Cilium Core</a> <span class="md-tag md-tag--success" title="Last GitHub push: {year - 1}-12-01">🟢 {year - 1}-12</span> <span class="md-tag">⭐ 22k</span> <span class="md-tag">⚖️ Apache-2.0</span> <span class="md-tag">[CNCF GRADUATED]</span> 🌟🌟🌟🌟🌟<span class="v2-item-meta" hidden data-year="{year - 7}" data-pushed="{year - 1}-12" data-added="{year - 1}-10-01" data-stars="22000" data-impact="5" data-lic="Apache-2.0" data-lic-kind="permissive" data-cncf="graduated" data-archived="0" data-level="architect" data-type="tool"></span></li>
+          <li><strong>({year - 4})</strong> <a href="https://github.com/org/mid-era">Mid Era Vault Clone</a> <span class="md-tag">⭐ 12.5k</span> <span class="md-tag">⚖️ BSL-1.1</span> <span class="md-tag">[ENTERPRISE-STABLE]</span> 🌟🌟🌟🌟<span class="v2-item-meta" hidden data-year="{year - 4}" data-pushed="" data-added="2023-06" data-stars="12500" data-impact="4" data-lic="BSL-1.1" data-lic-kind="restrictive" data-cncf="" data-archived="0" data-level="intermediate" data-type="tool"></span></li>
+          <li><strong>({year - 8})</strong> <a href="https://example.com/classic-doc">Classic Paper</a> <span class="md-tag">[GUIDE]</span> 🌟🌟🌟<span class="v2-item-meta" hidden data-year="{year - 8}" data-pushed="" data-added="2020-01" data-stars="" data-impact="3" data-lic="" data-lic-kind="" data-cncf="" data-archived="0" data-level="intermediate" data-type="guide"></span></li>
+          <li><strong>({year - 7})</strong> <a href="https://github.com/org/old-arch">Archived Demo</a> <span class="md-tag">📦 ARCHIVED</span> <span class="md-tag">[ARCHIVED]</span><span class="v2-item-meta" hidden data-year="{year - 7}" data-pushed="" data-added="2020-01" data-stars="10" data-impact="2" data-lic="MIT" data-lic-kind="permissive" data-cncf="" data-archived="1" data-level="beginner" data-type="tool"></span></li>
+        </ul>
+        """
+        res = self._run_node_harness(
+            """
+            const { doc, content } = createEnv(
+              "https://nubenetes.com/kubernetes/",
+              """ + json.dumps(html) + """
+            );
+            const visTitles = () => content.querySelectorAll("ul > li")
+              .filter(li => !li.classList.contains("v2-filtered-hidden"))
+              .map(li => li.querySelector("a").textContent);
+
+            const hasSelect = Boolean(content.querySelector(".v2-filter-container select"));
+            const hasDslBtn = Boolean(content.querySelector(".v2-dsl-help-btn"));
+
+            // 1. Fresh matches Cilium Core via active GitHub push even though published 7y ago!
+            content.querySelector('.v2-pill[data-filter="FRESH"]').click();
+            const freshVis = visTitles();
+
+            // 2. Active Code matches Cilium Core
+            content.querySelector(".v2-reset-btn").click();
+            content.querySelector('.v2-pill[data-filter="ACTIVE-CODE"]').click();
+            const activeVis = visTitles();
+
+            // 3. Multi-era OR: ERA-MID + ERA-CLASSIC
+            content.querySelector(".v2-reset-btn").click();
+            content.querySelector('.v2-pill[data-filter="ERA-MID"]').click();
+            content.querySelector('.v2-pill[data-filter="ERA-CLASSIC"]').click();
+            const multiEraVis = visTitles();
+
+            // 4. Restrictive license facet
+            content.querySelector(".v2-reset-btn").click();
+            content.querySelector('.v2-pill[data-filter="RESTRICTIVE-LIC"]').click();
+            const restVis = visTitles();
+
+            // 5. Query DSL: stars:>=10k license:permissive -archived
+            content.querySelector(".v2-reset-btn").click();
+            const search = content.querySelector("#v2-search-input");
+            search.value = "stars:>=10k license:permissive -archived";
+            search.dispatchEvent({ type: "input", target: search });
+            const dslVis = visTitles();
+
+            // 6. Query DSL: arbitrary year range
+            search.value = "year:""" + str(year - 5) + ".." + str(year - 3) + """";
+            search.dispatchEvent({ type: "input", target: search });
+            const rangeVis = visTitles();
+
+            // 7. DSL helper chip appends token
+            search.value = "";
+            search.dispatchEvent({ type: "input", target: search });
+            const chip = content.querySelector('.v2-dsl-chip[data-dsl-insert="cncf:graduated"]');
+            if (chip) chip.click();
+            const chipVis = visTitles();
+
+            return { hasSelect, hasDslBtn, freshVis, activeVis, multiEraVis, restVis, dslVis, rangeVis, chipVis };
+            """
+        )
+        self.assertFalse(res["hasSelect"])
+        self.assertTrue(res["hasDslBtn"])
+        self.assertEqual(res["freshVis"], ["Cilium Core"])
+        self.assertEqual(res["activeVis"], ["Cilium Core"])
+        self.assertEqual(res["multiEraVis"], ["Mid Era Vault Clone", "Classic Paper", "Archived Demo"])
+        self.assertEqual(res["restVis"], ["Mid Era Vault Clone"])
+        self.assertEqual(res["dslVis"], ["Cilium Core"])
+        self.assertEqual(res["rangeVis"], ["Mid Era Vault Clone"])
+        self.assertEqual(res["chipVis"], ["Cilium Core"])
+
+    def test_topic_map_heatmap_metric_lenses_and_blueprint_sort(self):
+        tm_html = """
+        <h1>Topic Map</h1>
+        <div class="nb-tm-controls">
+          <div class="nb-hub-controls__top">
+            <input id="nb-tm-search" class="v2-search-input" />
+            <button id="nb-tm-clear" hidden></button>
+            <strong id="nb-tm-visible">2</strong>
+            <strong id="nb-tm-total">2</strong>
+            <button id="nb-tm-reset" hidden></button>
+          </div>
+          <div class="nb-tm-metric-bar" role="toolbar">
+            <button type="button" class="v2-seg-btn" data-tm-metric="volume" aria-pressed="true">Total Resources</button>
+            <button type="button" class="v2-seg-btn" data-tm-metric="fresh" aria-pressed="false">Freshness %</button>
+            <button type="button" class="v2-seg-btn" data-tm-metric="cncf" aria-pressed="false">CNCF Density</button>
+            <button type="button" class="v2-seg-btn" data-tm-metric="blueprints" aria-pressed="false">Blueprints</button>
+          </div>
+          <div class="nb-tm-pills">
+            <button data-tm-dim="all" class="v2-pill active" aria-pressed="true">All <span class="v2-pill-count">2</span></button>
+          </div>
+        </div>
+        <div class="topic-heatmap">
+          <div class="topic-heatmap__legend"><span id="nb-tm-legend-lo">Fewer</span><span id="nb-tm-legend-hi">More</span></div>
+          <div class="topic-heatmap__row" data-dim="AI">
+            <a class="topic-heatcell th-6" href="/ai-agents-mcp/" data-dim="AI" data-count="500" data-fresh="400" data-fresh-pct="80" data-cncf="2" data-bps="13"><span class="topic-heatcell__n">500</span></a>
+            <a class="topic-heatcell th-2" href="/legacy-cat/" data-dim="AI" data-count="10" data-fresh="0" data-fresh-pct="0" data-cncf="0" data-bps="0"><span class="topic-heatcell__n">10</span></a>
+          </div>
+        </div>
+        """
+        res = self._run_node_harness(
+            """
+            const { doc, history, content } = createEnv("https://nubenetes.com/topic-map/", """ + json.dumps(tm_html) + """);
+            const nums = () => content.querySelectorAll(".topic-heatcell__n").map(el => el.textContent);
+            const volNums = nums();
+            content.querySelector('[data-tm-metric="fresh"]').click();
+            const freshNums = nums();
+            const freshUrl = history.lastUrl;
+            content.querySelector('[data-tm-metric="cncf"]').click();
+            const cncfNums = nums();
+            content.querySelector('[data-tm-metric="blueprints"]').click();
+            const bpNums = nums();
+            return { volNums, freshNums, freshUrl, cncfNums, bpNums };
+            """
+        )
+        self.assertEqual(res["volNums"], ["500", "10"])
+        self.assertEqual(res["freshNums"], ["80%", "0%"])
+        self.assertIn("metric=fresh", res["freshUrl"])
+        self.assertEqual(res["cncfNums"], ["2 CNCF", "0"])
+        self.assertEqual(res["bpNums"], ["13 BP", "0"])
+
+        bp_html = """
+        <h1>Visual Architecture Blueprints Gallery</h1>
+        <div class="nb-bp-gallery">
+          <select id="nb-bp-track"><option value="all" selected>All</option></select>
+          <select id="nb-bp-category"><option value="all" selected>All</option></select>
+          <select id="nb-bp-sort"><option value="track" selected>Track</option><option value="newest">Newest</option><option value="az">AZ</option></select>
+          <button id="nb-bp-reset" hidden></button>
+          <div id="nb-bp-empty" hidden></div>
+          <strong id="nb-bp-visible">2</strong>
+          <section class="nb-bp-track-section" data-track-section="1">
+            <span class="nb-bp-track-count">2</span>
+            <div class="nb-bp-grid">
+              <article class="nb-bp-card" data-track="1" data-cat="k8s" data-bp-order="1" data-bp-title="Zebra Arch" data-tags="" data-search="zebra"></article>
+              <article class="nb-bp-card" data-track="1" data-cat="k8s" data-bp-order="2" data-bp-title="Alpha Arch" data-tags="" data-search="alpha"></article>
+            </div>
+          </section>
+        </div>
+        """
+        bp_res = self._run_node_harness(
+            """
+            const { content, history } = createEnv("https://nubenetes.com/blueprints/", """ + json.dumps(bp_html) + """);
+            const sortSel = content.querySelector("#nb-bp-sort");
+            const orderTitles = () => content.querySelectorAll(".nb-bp-card").map(c => c.getAttribute("data-bp-title"));
+            const initial = orderTitles();
+            sortSel.value = "newest";
+            sortSel.dispatchEvent({ type: "change" });
+            const newest = orderTitles();
+            const newestUrl = history.lastUrl;
+            sortSel.value = "az";
+            sortSel.dispatchEvent({ type: "change" });
+            const az = orderTitles();
+            return { initial, newest, newestUrl, az };
+            """
+        )
+        self.assertEqual(bp_res["initial"], ["Zebra Arch", "Alpha Arch"])
+        self.assertEqual(bp_res["newest"], ["Alpha Arch", "Zebra Arch"])
+        self.assertIn("sort=newest", bp_res["newestUrl"])
+        self.assertEqual(bp_res["az"], ["Alpha Arch", "Zebra Arch"])
+
+    def test_universal_years_popover_horizons_ranges_basis_and_dsl(self):
+        year = datetime.datetime.now().year
+        html = f"""
+        <h1>Kubernetes</h1>
+        <h2>Timeline</h2>
+        <ul>
+          <li><strong>({year})</strong> <a href="https://example.com/y0">Current Tool</a> <span class="v2-item-meta" hidden data-year="{year}" data-pushed="{year}-01" data-stars="" data-impact="5" data-lic="" data-lic-kind="" data-cncf="" data-archived="0"></span></li>
+          <li><strong>({year - 6})</strong> <a href="https://github.com/org/y-push">Active Old Repo</a> <span class="md-tag md-tag--success" title="Last GitHub push: {year - 1}-11-01">🟢 {year - 1}-11</span> <span class="v2-item-meta" hidden data-year="{year - 6}" data-pushed="{year - 1}-11" data-stars="5000" data-impact="5" data-lic="Apache-2.0" data-lic-kind="permissive" data-cncf="" data-archived="0"></span></li>
+          <li><strong>({year - 3})</strong> <a href="https://example.com/y3">Three Year Tool</a> <span class="v2-item-meta" hidden data-year="{year - 3}" data-pushed="" data-stars="" data-impact="4" data-lic="" data-lic-kind="" data-cncf="" data-archived="0"></span></li>
+          <li><strong>({year - 4})</strong> <a href="https://example.com/y4">Four Year Tool</a> <span class="v2-item-meta" hidden data-year="{year - 4}" data-pushed="" data-stars="" data-impact="4" data-lic="" data-lic-kind="" data-cncf="" data-archived="0"></span></li>
+          <li><strong>({year - 5})</strong> <a href="https://example.com/y5">Five Year Tool</a> <span class="v2-item-meta" hidden data-year="{year - 5}" data-pushed="" data-stars="" data-impact="3" data-lic="" data-lic-kind="" data-cncf="" data-archived="0"></span></li>
+          <li><a href="https://example.com/undated">Undated Tool</a> <span class="v2-item-meta" hidden data-year="" data-pushed="" data-stars="" data-impact="3" data-lic="" data-lic-kind="" data-cncf="" data-archived="0"></span></li>
+        </ul>
+        """
+        res = self._run_node_harness(
+            """
+            const { history, content } = createEnv(
+              "https://nubenetes.com/kubernetes/",
+              """ + json.dumps(html) + """
+            );
+            const vis = () => content.querySelectorAll("ul > li")
+              .filter(li => !li.classList.contains("v2-filtered-hidden"))
+              .map(li => li.querySelector("a").textContent);
+
+            const hasSelect = Boolean(content.querySelector(".v2-filter-container select"));
+            const btnLabel = () => content.querySelector(".v2-years-btn__label").textContent;
+
+            // Preset: Last 1y (effective year includes Active Old Repo via push!)
+            content.querySelector('[data-yr-preset="1y"]').click();
+            const last1yEff = vis();
+            const lbl1y = btnLabel();
+
+            // Switch Date Basis -> Published Only: Active Old Repo drops out!
+            content.querySelector('[data-yr-mode="pub"]').click();
+            const last1yPub = vis();
+            const url1yPub = history.lastUrl;
+
+            // Preset: Last 3y (Published Only)
+            content.querySelector('[data-yr-preset="3y"]').click();
+            const last3yPub = vis();
+
+            // Preset: Last 4y (Published Only)
+            content.querySelector('[data-yr-preset="4y"]').click();
+            const last4yPub = vis();
+
+            // Custom Range [year-5 .. year-3] (Effective)
+            content.querySelector('[data-yr-mode="eff"]').click();
+            const yMin = content.querySelector("#v2-year-min");
+            const yMax = content.querySelector("#v2-year-max");
+            yMin.value = String(""" + str(year - 5) + """);
+            yMin.dispatchEvent({ type: "input", target: yMin });
+            yMax.value = String(""" + str(year - 3) + """);
+            yMax.dispatchEvent({ type: "input", target: yMax });
+            const customRange = vis();
+            const lblRange = btnLabel();
+
+            // Include Undated toggle adds Undated Tool
+            content.querySelector("#v2-year-inc-undated").click();
+            const customWithUndated = vis();
+
+            // Reset & test Query DSL last:3y and hyphen range year:Y-Y and pub:Y-Y
+            content.querySelector(".v2-reset-btn").click();
+            const search = content.querySelector("#v2-search-input");
+            search.value = "last:3y";
+            search.dispatchEvent({ type: "input", target: search });
+            const dslLast3y = vis();
+
+            search.value = "year:""" + str(year - 5) + "-" + str(year - 4) + """";
+            search.dispatchEvent({ type: "input", target: search });
+            const dslHyphen = vis();
+
+            search.value = "pub:""" + str(year - 6) + "-" + str(year - 5) + """";
+            search.dispatchEvent({ type: "input", target: search });
+            const dslPubHyphen = vis();
+
+            return {
+              hasSelect, last1yEff, lbl1y, last1yPub, url1yPub,
+              last3yPub, last4yPub, customRange, lblRange, customWithUndated,
+              dslLast3y, dslHyphen, dslPubHyphen
+            };
+            """
+        )
+        self.assertFalse(res["hasSelect"])
+        self.assertEqual(res["last1yEff"], ["Current Tool", "Active Old Repo"])
+        self.assertIn("Last 1y", res["lbl1y"])
+        self.assertEqual(res["last1yPub"], ["Current Tool"])
+        self.assertIn("ymode=pub", res["url1yPub"])
+        self.assertEqual(res["last3yPub"], ["Current Tool", "Three Year Tool"])
+        self.assertEqual(res["last4yPub"], ["Current Tool", "Three Year Tool", "Four Year Tool"])
+        self.assertEqual(res["customRange"], ["Three Year Tool", "Four Year Tool", "Five Year Tool"])
+        self.assertIn(f"{year - 5}–{year - 3}", res["lblRange"])
+        self.assertIn("Undated Tool", res["customWithUndated"])
+        self.assertEqual(res["dslLast3y"], ["Current Tool", "Active Old Repo", "Three Year Tool"])
+        self.assertEqual(res["dslHyphen"], ["Four Year Tool", "Five Year Tool"])
+        self.assertEqual(res["dslPubHyphen"], ["Active Old Repo", "Five Year Tool"])
+
+        # URL hydration: ?last=3y directly initializes the range
+        hyd = self._run_node_harness(
+            """
+            const { content } = createEnv(
+              "https://nubenetes.com/kubernetes/?last=3y",
+              """ + json.dumps(html) + """
+            );
+            return content.querySelectorAll("ul > li")
+              .filter(li => !li.classList.contains("v2-filtered-hidden"))
+              .map(li => li.querySelector("a").textContent);
+            """
+        )
+        self.assertEqual(hyd, ["Current Tool", "Active Old Repo", "Three Year Tool"])
 
 
 if __name__ == "__main__":

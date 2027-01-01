@@ -608,12 +608,45 @@
     }
 
     function isFreshResource(item) {
+        var minYr = new Date().getFullYear() - 2;
         var yr = parseInt(String((item && item.year) || ""), 10);
-        return Number.isFinite(yr) && yr >= 2025;
+        var pushYr = parseInt(String((item && item.pushed_at) || "").slice(0, 4), 10);
+        return (Number.isFinite(yr) && yr >= minYr) || (Number.isFinite(pushYr) && pushYr >= minYr);
+    }
+
+    function extractQueryYearBounds(rawQuery) {
+        var norm = stripDiacritics(rawQuery || "");
+        var curY = new Date().getFullYear();
+        if (!norm) return null;
+        var mRange = norm.match(/\b(?:entre|between|from|de)\s+(20\d{2})\s+(?:y|and|to|a)\s+(20\d{2})\b/);
+        if (!mRange) mRange = norm.match(/\b(20\d{2})\s*(?:\.\.|–|—|-)\s*(20\d{2})\b/);
+        if (mRange) {
+            var a = parseInt(mRange[1], 10);
+            var b = parseInt(mRange[2], 10);
+            return { min: Math.min(a, b), max: Math.max(a, b) };
+        }
+        var mN = norm.match(/\b(?:ultimos|last|past)\s+(\d{1,2})\s+(?:anos|years?)\b/);
+        if (mN) {
+            var n = parseInt(mN[1], 10);
+            if (n >= 0 && n <= 20) return { min: curY - n, max: curY };
+        }
+        if (/\b(?:ultimo ano|last year|past year|last 1 year)\b/.test(norm)) {
+            return { min: curY - 1, max: curY };
+        }
+        return null;
+    }
+
+    function matchesYearBounds(item, bounds) {
+        if (!bounds) return true;
+        var yr = parseInt(String((item && item.year) || ""), 10);
+        var pushYr = parseInt(String((item && item.pushed_at) || "").slice(0, 4), 10);
+        var eff = Math.max(Number.isFinite(yr) ? yr : 0, Number.isFinite(pushYr) ? pushYr : 0);
+        if (!eff) return false;
+        return eff >= bounds.min && eff <= bounds.max;
     }
 
     function applyGuardrailFilters(item, filters) {
-        if (filters.prodOnly && !isProductionReady(item)) return false;
+        if (filters.prodOnly && (item.gh_archived || !isProductionReady(item))) return false;
         if (filters.fossOnly && !isPermissiveLicense(item)) return false;
         if (filters.cncfOnly && !item.cncf_status) return false;
         if (filters.freshOnly && !isFreshResource(item)) return false;
@@ -827,6 +860,7 @@
         // Natural language filter hints without overriding explicit toggles
         var hintFoss = new RegExp("\\b(apache-2\\.0|apache 2|mit license|permissive|foss|open source|open-source)\\b").test(normQuery);
         var hintCncf = new RegExp("\\b(cncf|graduated|incubating)\\b").test(normQuery);
+        var nlYearBounds = extractQueryYearBounds(rawQuery);
 
         var videos = [];
         var seenVid = {};
@@ -890,6 +924,7 @@
 
                 if (hintFoss && isPermissiveLicense(item)) rScore += 2.5;
                 if (isFreshResource(item)) rScore += 1.5;
+                if (nlYearBounds && matchesYearBounds(item, nlYearBounds)) rScore += 5.0;
 
                 seenUrl[normUrl] = true;
                 candidates.push({
@@ -945,6 +980,10 @@
                 });
             });
 
+            if (nlYearBounds) {
+                var bounded = candidates.filter(function (c) { return matchesYearBounds(c, nlYearBounds); });
+                if (bounded.length > 0) candidates = bounded;
+            }
             candidates.sort(function (a, b) { return b._score - a._score; });
             var topCandidates = candidates.slice(0, 12).map(function (c) {
                 var copy = Object.assign({}, c);
@@ -2166,12 +2205,13 @@
         toolbar.className = "nb-advisor-filters";
         toolbar.setAttribute("role", "toolbar");
         toolbar.setAttribute("aria-label", "Architect recommendation filters");
+        var _advCurY = new Date().getFullYear();
         var filterDefs = [
             { key: "boostPage", label: "📍 Current Page" },
             { key: "prodOnly", label: "🏆 Production-Ready" },
             { key: "fossOnly", label: "⚖️ Permissive FOSS" },
             { key: "cncfOnly", label: "☸️ CNCF Only" },
-            { key: "freshOnly", label: "🆕 2025-2026 Fresh" }
+            { key: "freshOnly", label: "🆕 " + (_advCurY - 2) + "–" + _advCurY + " Fresh" }
         ];
         var filterBtns = {};
         filterDefs.forEach(function (fd) {
@@ -2408,6 +2448,7 @@
         _detectLanguageForTest: detectQueryLanguage,
         _renderSafeMarkdownForTest: renderSafeMarkdownInto,
         _applyGuardrailFiltersForTest: applyGuardrailFilters,
-        _extractFollowupsForTest: extractDynamicFollowups
+        _extractFollowupsForTest: extractDynamicFollowups,
+        _extractQueryYearBoundsForTest: extractQueryYearBounds
     };
 })();

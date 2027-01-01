@@ -128,6 +128,7 @@ extra:
     provider: mike # Ready for version switching
   advisor:
     endpoint: "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/api/advisor/chat"
+    mcp_endpoint: "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp"
     max_monthly_eur: "3.00"
 
 extra_css:
@@ -138,6 +139,7 @@ extra_css:
 
 extra_javascript:
   - static/v2_filter.js
+  - static/v2_explore.js
 
 markdown_extensions:
   - admonition
@@ -174,10 +176,12 @@ markdown_extensions:
 
 nav:
   - "🔙 Back to V1 (Exhaustive)": https://nubenetes.com/v1/
-  - "The 2026 Vision": index.md
+  - "The 2027 Vision": index.md
   - "⭐ Awesome Lists": other-awesome-lists.md
   - "📐 Architecture Blueprints": blueprints.md
+  - "🔎 Explore All Resources": explore.md
   - "Portal Guide":
+    - "Global Resource Explorer": explore.md
     - "Architecture Blueprints": blueprints.md
     - "Topic Map": topic-map.md
     - "Awesome Lists": other-awesome-lists.md

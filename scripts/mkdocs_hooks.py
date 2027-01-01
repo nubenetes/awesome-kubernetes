@@ -14,6 +14,7 @@ the asset URLs are left untouched so the build never fails.
 import hashlib
 import logging
 import os
+import shutil
 import subprocess
 try:
     from mkdocs.plugins import event_priority
@@ -26,7 +27,7 @@ except ImportError:
 log = logging.getLogger("mkdocs.hooks")
 
 # Static assets whose URL should carry the release version as a cache-buster.
-_VERSIONED_ASSETS = ("extra.css", "v2_elite.css", "v2_filter.js", "ai_atlas.js", "v2_advisor.js", "extra.js")
+_VERSIONED_ASSETS = ("extra.css", "v2_elite.css", "v2_filter.js", "v2_explore.js", "ai_atlas.js", "v2_advisor.js", "extra.js")
 
 
 def _resolve_version():
@@ -112,7 +113,7 @@ def on_env(env, *, config, files, **kwargs):
 
 
 def on_post_build(config, **kwargs):
-    """Minify versioned CSS/JS assets in-place after build without renaming.
+    """Copy dot-directories (e.g. .well-known) and minify versioned CSS/JS in-place.
 
     ``mkdocs-minify-plugin`` renames outputs to ``.min.css`` / ``.min.js`` and
     fails to match our ``?v=<version>-<sha256[:8]>`` URLs emitted by
@@ -123,8 +124,17 @@ def on_post_build(config, **kwargs):
     if not site_dir or not os.path.isdir(site_dir):
         return
 
+    docs_dir = config.get("docs_dir") if config else None
+    if docs_dir:
+        src_wk = os.path.join(docs_dir, ".well-known")
+        if os.path.isdir(src_wk):
+            try:
+                shutil.copytree(src_wk, os.path.join(site_dir, ".well-known"), dirs_exist_ok=True)
+            except Exception as exc:
+                log.warning("Failed to copy .well-known directory: %s", exc)
+
     css_targets = ("static/extra.css", "static/v2_elite.css")
-    js_targets = ("static/v2_filter.js", "static/ai_atlas.js", "static/v2_advisor.js", "javascript/extra.js")
+    js_targets = ("static/v2_filter.js", "static/v2_explore.js", "static/ai_atlas.js", "static/v2_advisor.js", "javascript/extra.js")
 
     try:
         import csscompressor

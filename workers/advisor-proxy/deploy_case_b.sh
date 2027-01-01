@@ -204,6 +204,7 @@ if [[ -z "${WORKER_BASE}" ]]; then
 fi
 
 CHAT_ENDPOINT="${WORKER_BASE}/api/advisor/chat"
+MCP_ENDPOINT="${WORKER_BASE}/mcp"
 STATUS_URL="${WORKER_BASE}/api/advisor/status"
 
 echo ""
@@ -226,9 +227,9 @@ else
 fi
 
 if [[ -f "${V2_MKDOCS}" ]]; then
-  python3 - "${V2_MKDOCS}" "${CHAT_ENDPOINT}" <<'PY'
+  python3 - "${V2_MKDOCS}" "${CHAT_ENDPOINT}" "${MCP_ENDPOINT}" <<'PY'
 import re, sys
-path, ep = sys.argv[1], sys.argv[2]
+path, ep, mcp_ep = sys.argv[1], sys.argv[2], sys.argv[3]
 txt = open(path, "r", encoding="utf-8").read()
 new_txt, n = re.subn(
     r'(advisor:\s*\n\s*endpoint:\s*)"[^"]*"',
@@ -239,9 +240,16 @@ new_txt, n = re.subn(
 if n != 1:
     print(f"Warning: could not auto-update advisor.endpoint in {path}; set it manually to {ep}", file=sys.stderr)
     sys.exit(0)
+if "mcp_endpoint:" in new_txt:
+    new_txt = re.sub(
+        r'(mcp_endpoint:\s*)"[^"]*"',
+        rf'\1"{mcp_ep}"',
+        new_txt,
+        count=1,
+    )
 with open(path, "w", encoding="utf-8") as fh:
     fh.write(new_txt)
-print(f"Updated {path} -> extra.advisor.endpoint = {ep}")
+print(f"Updated {path} -> extra.advisor.endpoint = {ep}, mcp_endpoint = {mcp_ep}")
 PY
 fi
 
@@ -258,4 +266,5 @@ echo "Case B deployment complete!"
 echo "Next steps:"
 echo "  - Preview locally: mkdocs serve -f v2-mkdocs.yml"
 echo "  - Commit & push v2-mkdocs.yml (and your advisor changes) to publish live on nubenetes.com"
+echo "  - Public Remote MCP Server (€0.00): ${MCP_ENDPOINT}"
 echo "  - Monitor monthly spend anytime: curl -s ${STATUS_URL}"

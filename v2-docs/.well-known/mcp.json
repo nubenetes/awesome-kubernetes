@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "name": "nubenetes-mcp",
+  "version": "2.0.0",
+  "description": "Public, zero-auth, read-only Nubenetes V2 Streamable HTTP MCP server (€0.00 runtime cost) for Cloud Native, Kubernetes, AI/MCP, Sovereign Cloud, SPDX license auditing, and original SVG Architecture Blueprints.",
+  "homepage": "https://nubenetes.com/explore/#connect-mcp",
+  "documentation": "https://nubenetes.com/llms.txt",
+  "transport": "streamable-http",
+  "url": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp",
+  "auth": {
+    "type": "none"
+  },
+  "cost": "free",
+  "protocol_versions": [
+    "2025-06-18",
+    "2025-03-26",
+    "2024-11-05"
+  ],
+  "stats": {
+    "resource_count": 12161,
+    "blueprint_count": 133,
+    "category_count": 171
+  },
+  "capabilities": {
+    "tools": [
+      "search_resources",
+      "search_blueprints",
+      "get_category_hub",
+      "audit_stack_governance",
+      "list_categories"
+    ],
+    "resources": [
+      "nubenetes://portal/overview",
+      "nubenetes://portal/blueprints",
+      "nubenetes://portal/llms.txt"
+    ],
+    "prompts": [
+      "recommend-cloud-native-stack",
+      "audit-bill-of-materials"
+    ]
+  },
+  "endpoints": {
+    "mcp": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp",
+    "legacy_alias": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/api/advisor/mcp",
+    "explore_index": "https://nubenetes.com/api/explore-index.json",
+    "api_index": "https://nubenetes.com/api/index.json",
+    "blueprints": "https://nubenetes.com/api/blueprints.json",
+    "llms_txt": "https://nubenetes.com/llms.txt"
+  }
+}

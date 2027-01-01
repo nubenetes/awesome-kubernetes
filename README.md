@@ -105,7 +105,8 @@ Nubenetes is organized into a dual-edition knowledge engine (V1 Exhaustive Archi
 awesome-kubernetes/
 ├── 📁 v2-docs/                          # ⭐️ V2 AGENTIC ELITE PORTAL: High-impact, AI-curated reference guides (182 pages)
 │   ├── 📄 index.md                      # V2 Home Portal with search, category cards, and learning pathways
-│   ├── 📄 blueprints.md                 # Visual Architecture Blueprints gallery (76 dark-slate SVG diagrams)
+│   ├── 📄 explore.md                    # Cross-portal multi-dimensional explorer (query DSL, Smart Lenses, CSV/JSON/MD export)
+│   ├── 📄 blueprints.md                 # Visual Architecture Blueprints gallery (133 dark-slate SVG diagrams)
 │   ├── 📄 topic-map.md                  # Full category directory heatmap with per-category resource counts
 │   ├── 📁 videos/                       # Curated Cloud Native video hub (64 playlists at nubenetes.com/videos/)
 │   └── 📄 *.md                          # Specialized V2 technical guides (Kubernetes, SRE, GitOps, AI/LLMs, Sovereign Cloud)
@@ -1077,6 +1078,7 @@ Following a December 2026 cost-spike incident, Nubenetes underwent a full FinOps
 The Nubenetes V2 portal ships a **Progressive Hybrid AI Architect Advisor** (`docs/static/v2_advisor.js` lazy-loaded on demand via `Cmd/Ctrl+J`, sticky header `Ask AI`, Portal Guide menu leaf, Hero Omnisearch, and zero-match Search Rescue):
 - **Layer 1 (€0.00 Static Retrieval + Option C Handoff)**: Deterministic client-side hybrid retrieval over `v2-docs/api/advisor-index.json` and partitioned `/api/categories/{slug}.json` files, with Architect Guardrail filters (`Production-Ready`, `Permissive FOSS`, `CNCF Only`, `2025-2026 Fresh`), English-default multilingual detection, consultative synthesis, optional BYOK / Chrome Prompt API support, and 1-click grounded prompt handoff.
 - **Layer 2 (Optional Cloudflare Worker + Atomic Durable Object — `workers/advisor-proxy/`)**: Free-First cascade using an isolated unbilled Google AI Studio project (`GEMINI_FREE_API_KEY`, `€0.00/month` real spend) falling back only if configured to `GEMINI_API_KEY` guarded by a serialized SQLite-backed `FinOpsBudgetLedger` Durable Object enforcing integer micro-euro accounting (`ABSOLUTE_MAX_MONTHLY_MICROS = 3_000_000`, hard-clamped `<= €3.00/month`), two-phase worst-case pre-call reservations, crash-fail-closed settlement (`> 90s` or missing `usageMetadata` bills 100% of `worstCaseMicros`), daily smooth-pacing sub-cap (`€0.15/day`), dynamic `/v1beta/models` Lite/Flash auto-discovery (`MODEL_FORBIDDEN` on all Pro/Frontier models, `0` grounding tools), 24h Edge Cache, zero-secret / zero-identity guided deploy script (`workers/advisor-proxy/deploy_case_b.sh`), and graceful degradation back to Layer 1 (`€0.00`) whenever capped or offline.
+- **Layer 3 (€0.00 Public Remote Streamable HTTP MCP Server & Local CLI)**: Zero-auth, open-CORS read-only MCP endpoint at `https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp` (alias `/api/advisor/mcp`, discovery manifest at `/.well-known/mcp.json` and `/api/mcp.json`, 1-click config snippets at `/explore/#connect-mcp`), paired with the pure-stdlib local server/CLI (`python3 -m src.nubenetes_mcp --mcp`). Exposes 5 read-only tools (`search_resources`, `search_blueprints`, `get_category_hub`, `audit_stack_governance`, `list_categories`), 3 resources, and 2 prompts at zero LLM token cost.
 
 ---
 

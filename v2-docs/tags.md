@@ -65,7 +65,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#ci-cd" data-tag-kind="domain" data-tag-slug="ci-cd" title="11 resources">Ci-Cd<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#cloud-ai" data-tag-kind="domain" data-tag-slug="cloud-ai" title="89 resources">CLOUD-AI<span class="v2-heat-n">89</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#code-generation" data-tag-kind="domain" data-tag-slug="code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-6" href="#community-tool" data-tag-kind="maturity" data-tag-slug="community-tool" title="7935 resources">Community-Tool<span class="v2-heat-n">7935</span></a>
+<a class="v2-heat-tag v2-heat-6" href="#community-tool" data-tag-kind="maturity" data-tag-slug="community-tool" title="7911 resources">Community-Tool<span class="v2-heat-n">7911</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#compliance" data-tag-kind="domain" data-tag-slug="compliance" title="12 resources">Compliance<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#computer-use" data-tag-kind="domain" data-tag-slug="computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#computer-vision" data-tag-kind="domain" data-tag-slug="computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
@@ -86,7 +86,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#edge-ai" data-tag-kind="domain" data-tag-slug="edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#edge-computing" data-tag-kind="domain" data-tag-slug="edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#embeddings" data-tag-kind="domain" data-tag-slug="embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#emerging" data-tag-kind="maturity" data-tag-slug="emerging" title="1124 resources">Emerging<span class="v2-heat-n">1124</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#emerging" data-tag-kind="maturity" data-tag-slug="emerging" title="1148 resources">Emerging<span class="v2-heat-n">1148</span></a>
 <a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" data-tag-kind="maturity" data-tag-slug="enterprise-stable" title="1391 resources">Enterprise-Stable<span class="v2-heat-n">1391</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#etcd" data-tag-kind="domain" data-tag-slug="etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#evaluation" data-tag-kind="domain" data-tag-slug="evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
@@ -344,7 +344,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 ## Emerging {#emerging}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1124 resources under Emerging</summary>
+<summary>Click to view top 60 of 1148 resources under Emerging</summary>
 
   - **(2026)** [Perses v0.55.1 Release](https://github.com/perses/perses/releases/tag/v0.55.1) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./aws.md)*
   - **(2026)** [TinyFish Cookbook](https://github.com/tinyfish-io/tinyfish-cookbook) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[TOOLS]</span> — *Go to [Section](./agentic-ai-stack.md)*
@@ -366,20 +366,38 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
   - **(2026)** [GitHub: neo4j/neo4j-graphrag-python](https://github.com/neo4j/neo4j-graphrag-python) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GRAPHRAG]</span> — *Go to [Section](./ai-rag-okf.md)*
   - **(2026)** [Kubernetes LeaderWorkerSet & DisaggregatedSet v1.1.0](https://github.com/kubernetes-sigs/lws/releases/tag/v1.1.0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-operators-controllers.md)*
   - **(2025)** [github.com/KusionStack/kusion](https://github.com/KusionStack/kusion) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devops.md)*
+  - **(2023)** [tensorchord/envd: Reproducible development environment for AI/ML 🌟](https://github.com/tensorchord/envd) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./mlops.md)*
+  - **(2024)** [github.com/idoavrah/terraform-tui: TFTUI - The Terraform textual UI](https://github.com/idoavrah/terraform-tui) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./terraform.md)*
   - **(2026)** [OpenShift MicroShift 4.21.44-202612010846.p0](https://github.com/openshift/microshift/releases/tag/4.21.44-202612010846.p0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ocp4.md)*
   - **(2026)** [Gateway API Inference Extension (Kubernetes SIG Network)](https://github.com/kubernetes-sigs/gateway-api-inference-extension) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — *Go to [Section](./neoclouds-iac-finops-sla.md)*
   - **(2026)** [Hetzner Cloud Official Terraform Provider](https://github.com/hetznercloud/terraform-provider-hcloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-iac-maturity.md)*
   - **(2025)** [Speculator: Redis Operator](https://github.com/OT-CONTAINER-KIT/redis-operator) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-operators-controllers.md)*
+  - **(2024)** [kubernetes-reflector](https://github.com/emberstack/kubernetes-reflector) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-tools.md)*
   - **(2025)** [iximiuz/cdebug](https://github.com/iximiuz/cdebug) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-troubleshooting.md)*
   - **(2026)** [GitHub: hhhuang/CAG (Cache-Augmented Generation)](https://github.com/hhhuang/CAG) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[RAG]</span> — *Go to [Section](./ai-rag-okf.md)*
+  - **(2024)** [cycloidio/inframap: Inframap 🌟](https://github.com/cycloidio/inframap) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./terraform.md)*
   - **(2025)** [github.com/squat/kilo](https://github.com/squat/kilo) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-tools.md)*
+  - **(2024)** [kubernetes-sigs: Trimaran: Load-aware scheduling plugins 🌟](https://github.com/kubernetes-sigs/scheduler-plugins/tree/master/pkg/trimaran) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-tools.md)*
+  - **(2024)** [github.com/cloudposse/atmos](https://github.com/cloudposse/atmos) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./terraform.md)*
+  - **(2023)** [aws/eks-distro](https://github.com/aws/eks-distro) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./managed-kubernetes-in-public-cloud.md)*
   - **(2026)** [DigitalOcean Official Terraform Provider (`digitalocean/digitalocean`)](https://github.com/digitalocean/terraform-provider-digitalocean) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./neoclouds-iac-finops-sla.md)*
+  - **(2024)** [kubevious 🌟🌟](https://github.com/kubevious/kubevious) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-based-devel.md)*
+  - **(2021)** [arttor/helmify](https://github.com/arttor/helmify) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-tools.md)*
   - **(2025)** [Kube-capacity](https://github.com/robscott/kube-capacity/releases) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-tools.md)*
+  - **(2024)** [KubeView 🌟](https://github.com/benc-uk/kubeview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-tools.md)*
+  - **(2023)** [kubectl-cost](https://github.com/kubecost/kubectl-cost) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes.md)*
   - **(2026)** [Cluster API Provider Proxmox (CAPMOX by IONOS)](https://github.com/ionos-cloud/cluster-api-provider-proxmox) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-iac-maturity.md)*
+  - **(2023)** [salesforce/Sloop - Kubernetes History Visualization 🌟](https://github.com/salesforce/sloop) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-tools.md)*
+  - **(2023)** [github.com/datreeio/CRDs-catalog: CRDs Catalog](https://github.com/datreeio/CRDs-catalog) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes.md)*
+  - **(2023)** [github.com/learning-cloud-native-go/myapp: Learning Cloud Native Go -' myapp 🌟](https://github.com/learning-cloud-native-go/myapp) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./demos.md)*
   - **(2026)** [OpenStack Standard Terraform Provider](https://github.com/terraform-provider-openstack/terraform-provider-openstack) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-iac-maturity.md)*
+  - **(2024)** [omrikiei/ktunnel ⭐](https://github.com/omrikiei/ktunnel) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-tools.md)*
+  - **(2024)** [Metacontroller](https://github.com/metacontroller/metacontroller) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-tools.md)*
+  - **(2024)** [github.com/unxsist/jet-pilot](https://github.com/unxsist/jet-pilot) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-based-devel.md)*
   - **(2020)** [kube-burner 🌟](https://github.com/kube-burner/kube-burner) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-tools.md)*
   - **(2024)** [shipwright-io/build: shipwright](https://github.com/shipwright-io/build) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-tools.md)*
   - **(2026)** [GitHub: open-knowledge-format/open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[OKF]</span> — *Go to [Section](./ai-rag-okf.md)*
+  - **(2023)** [flux2-kustomize-helm-example 🌟](https://github.com/fluxcd/flux2-kustomize-helm-example) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./demos.md)*
   - **(2026)** [github.com/k8spacket/k8spacket](https://github.com/k8spacket/k8spacket) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-tools.md)*
   - **(2026)** [Run:ai / DSX Model Streamer](https://github.com/dsx-ai-factory/model-streamer) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./neoclouds-architecture-stack.md)*
   - **(2026)** [Firefox DevTools](https://source.firefox.dev/docs/devtools-user/tools_toolbox/index.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ChromeDevTools.md)*
@@ -388,26 +406,8 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
   - **(2026)** [searchitoperations.techtarget.com: Terraform cheat sheet: Notable commands, HCL and more](https://www.techtarget.com/news/Terraform-cheat-sheet-Notable-commands-HCL-and-more/862361) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./cheatsheets.md)*
   - **(2026)** [iximiuz.com: Prometheus Cheat Sheet - How to Join Multiple Metrics (Vector Matching) 🌟](https://labs.iximiuz.com/blog/prometheus-vector-matching) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./cheatsheets.md)*
   - **(2026)** [iximiuz.com: Prometheus Cheat Sheet - Moving Average, Max, Min, etc (Aggregation Over Time)](https://labs.iximiuz.com/blog/prometheus-functions-agg-over-time) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./cheatsheets.md)*
-  - **(2026)** [Top 15 DevOps blogs to read and follow](https://www.techtarget.com/news/Top-15-DevOps-blogs-to-read-and-follow/863574) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devops.md)*
-  - **(2026)** [itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps](https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devops.md)*
-  - **(2026)** [bmc.com: DevOps Metrics for Optimizing CI/CD Pipelines](https://www.bmc.com/resources/topics/devops-ci-cd-metrics.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devops.md)*
-  - **(2026)** [github.blog: 5 DevOps tips to speed up your developer workflow 🌟](https://blog.github.com/developer-skills/5-devops-tips-to-speed-up-your-developer-workflow) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devops.md)*
-  - **(2026)** [github.blog: What is DevOps? A guide to common methods and misconceptions 🌟](https://blog.github.com/enterprise-software/devops/devops-definition) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devops.md)*
-  - **(2026)** [valuecoders.com: Why Should You Adopt DevOps To Deliver Business Value Rapidly?](https://www.valuecoders.com/blog/devops-for-enterprise-growth) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devops.md)*
-  - **(2026)** [searchitoperations.techtarget.com: Tips and tools to achieve a serverless DevOps workflow](https://www.techtarget.com/news/Tips-and-tools-to-achieve-a-serverless-DevOps-workflow/865418) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devops.md)*
-  - **(2026)** [Don't stop early: Case-folding source code at memory speed](https://blog.github.com/engineering/architecture-optimization/dont-stop-early-case-folding-source-code-at-memory-speed) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devops.md)*
-  - **(2026)** [From pledge to practice: Building a more inclusive open source ecosystem](https://blog.github.com/open-source/from-pledge-to-practice-building-a-more-inclusive-open-source-ecosystem) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devops.md)*
-  - **(2026)** [VScode run from WSL in Linux: Cannot activate the 'Atlassian for VSCode (Official)' extension because 'git' extension is not loaded](https://github.com/atlassian/atlascode/pull/112) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
-  - **(2026)** [Turbo Console Log](https://marketplace.visualstudio.com/items?itemName=ChakrounAnas.turbo-console-log) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
-  - **(2026)** [blog.logrocket.com: Top 10 VS Code extensions for 2021](https://blog.logrocket.com/top-10-vs-code-extensions-2021) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
-  - **(2026)** [dev.to: VS Code extensions to increase your Productivity](https://dev.to/harishash/vs-code-extensions-to-increase-your-productivity-eeb) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
-  - **(2026)** [freecodecamp.org: Increase Your VS Code Productivity](https://www.freecodecamp.org/news/increase-your-vs-code-productivity) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
-  - **(2026)** [1984 Theme](https://marketplace.visualstudio.com/items?itemName=juanmnl.vscode-theme-1984) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
-  - **(2026)** [Codey Midnight Theme](https://marketplace.visualstudio.com/items?itemName=salesforce.codey-midnight) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
-  - **(2026)** [c-sharpcorner.com: The Best VS Code Extensions To Supercharge Git](https://www.c-sharpcorner.com/article/the-best-vs-code-extensions-to-supercharge-git) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
-  - **(2026)** [dev.to/gitlive: GitLive now works with any Git repository in VS Code!](https://dev.to/gitlive/gitlive-now-works-with-any-git-repository-in-vs-code-304o) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
 
-*... and 1064 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1088 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -563,26 +563,8 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 ## Community-Tool {#community-tool}
 
 <details markdown="1">
-<summary>Click to view top 60 of 7935 resources under Community-Tool</summary>
+<summary>Click to view top 60 of 7911 resources under Community-Tool</summary>
 
-  - **(2023)** [tensorchord/envd: Reproducible development environment for AI/ML 🌟](https://github.com/tensorchord/envd) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./mlops.md)*
-  - **(2024)** [github.com/idoavrah/terraform-tui: TFTUI - The Terraform textual UI](https://github.com/idoavrah/terraform-tui) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
-  - **(2024)** [kubernetes-reflector](https://github.com/emberstack/kubernetes-reflector) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-tools.md)*
-  - **(2024)** [cycloidio/inframap: Inframap 🌟](https://github.com/cycloidio/inframap) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
-  - **(2024)** [kubernetes-sigs: Trimaran: Load-aware scheduling plugins 🌟](https://github.com/kubernetes-sigs/scheduler-plugins/tree/master/pkg/trimaran) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-tools.md)*
-  - **(2024)** [github.com/cloudposse/atmos](https://github.com/cloudposse/atmos) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
-  - **(2023)** [aws/eks-distro](https://github.com/aws/eks-distro) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./managed-kubernetes-in-public-cloud.md)*
-  - **(2024)** [kubevious 🌟🌟](https://github.com/kubevious/kubevious) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-based-devel.md)*
-  - **(2021)** [arttor/helmify](https://github.com/arttor/helmify) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-tools.md)*
-  - **(2024)** [KubeView 🌟](https://github.com/benc-uk/kubeview) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-tools.md)*
-  - **(2023)** [kubectl-cost](https://github.com/kubecost/kubectl-cost) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes.md)*
-  - **(2023)** [salesforce/Sloop - Kubernetes History Visualization 🌟](https://github.com/salesforce/sloop) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-tools.md)*
-  - **(2023)** [github.com/datreeio/CRDs-catalog: CRDs Catalog](https://github.com/datreeio/CRDs-catalog) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes.md)*
-  - **(2023)** [github.com/learning-cloud-native-go/myapp: Learning Cloud Native Go -' myapp 🌟](https://github.com/learning-cloud-native-go/myapp) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./demos.md)*
-  - **(2024)** [omrikiei/ktunnel ⭐](https://github.com/omrikiei/ktunnel) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-tools.md)*
-  - **(2024)** [Metacontroller](https://github.com/metacontroller/metacontroller) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-tools.md)*
-  - **(2024)** [github.com/unxsist/jet-pilot](https://github.com/unxsist/jet-pilot) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-based-devel.md)*
-  - **(2023)** [flux2-kustomize-helm-example 🌟](https://github.com/fluxcd/flux2-kustomize-helm-example) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./demos.md)*
   - **(2018)** [kubernetes-sigs/node-feature-discovery: Node feature discovery for Kubernetes](https://github.com/kubernetes-sigs/node-feature-discovery) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./kubernetes-tools.md)*
   - **(2023)** [aws-samples/hardeneks](https://github.com/aws-samples/hardeneks) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./managed-kubernetes-in-public-cloud.md)*
   - **(2024)** [github.com/PyratLabs/ansible-role-k3s 🌟](https://github.com/PyratLabs/ansible-role-k3s) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./ansible.md)*
@@ -625,8 +607,26 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
   - **(2024)** [azure.github.io/AppService: General availability of Diagnostics tools for App Service on Linux Node.js apps](https://azure.github.io/AppService/2024/01/05/Diagnose-Tools-for-NodeJs-Linux-apps.html) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./azure.md)*
   - **(2024)** [techcommunity.microsoft.com: Azure Pricing: How to navigate Azure pricing options and resources 🌟](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/azure-pricing-how-to-navigate-azure-pricing-options-and-resources/4166276) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./finops.md)*
   - **(2024)** [techcommunity.microsoft.com: Azure Pricing: How to estimate Azure project costs 🌟](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/azure-pricing-how-to-estimate-azure-project-costs/4166297) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./finops.md)*
+  - **(2024)** [registry.terraform.io: Data Source: azurerm_ip_groups (new)](https://registry.terraform.io/providers/hashicorp/Azurerm/latest/docs/data-sources/ip_groups) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
+  - **(2024)** [dreampuf.github.io/GraphvizOnline](https://dreampuf.github.io/GraphvizOnline) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
+  - **(2024)** [edotor.net](https://edotor.net) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
+  - **(2024)** [graphviz.online](https://graphviz.online) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
+  - **(2024)** [Terraspace.cloud](https://terraspace.cloud) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
+  - **(2024)** [techcommunity.microsoft.com: How to deploy a production-ready AKS cluster with Terraform verified module](https://techcommunity.microsoft.com/discussions/azurepartners/how-to-deploy-a-production-ready-aks-cluster-with-terraform-verified-module/4122013) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
+  - **(2024)** [github.com/mercedes-benz](https://github.com/mercedes-benz) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./customer.md)*
+  - **(2024)** [cronicaglobal.elespanol.com: Roberto Ardon (Incepto): "A la IA no se le pueden pedir imposibles"](https://cronicaglobal.elespanol.com/vida/20240604/roberto-ardon-incepto-ia-pueden-pedir-imposibles/860164103_0.html) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./customer.md)*
+  - **(2024)** [geeksforgeeks.org: Basics of SOAP – Simple Object Access Protocol](https://www.geeksforgeeks.org/computer-networks/basics-of-soap-simple-object-access-protocol) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./api.md)*
+  - **(2024)** [Kodiak](https://kodiakhq.com) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./git.md)*
+  - **(2024)** [hipertextual.com: Así es Devin, la inteligencia artificial que programa software de principio a fin](https://hipertextual.com/tecnologia/devin-inteligencia-artificial-programa-software) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./devel-sites.md)*
+  - **(2024)** [k8studio.io/blogs: K8studio vs. Lens vs. K9s 🌟](https://k8studio.io/blogs/k8studio-vs-lens-kubernetes-ide) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-based-devel.md)*
+  - **(2024)** [loft.sh: Kubernetes Dashboards: Headlamp](https://www.vcluster.com/blog/kubernetes-dashboards-headlamp) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-based-devel.md)*
+  - **(2024)** [getseabird.github.io 🌟](https://getseabird.github.io) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-based-devel.md)*
+  - **(2024)** [k8z.dev: A lightweight, modern mobile and desktop application for manage kubernetes. Easily for use fast, secure](https://k8z.dev) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-based-devel.md)*
+  - **(2024)** [loft.sh: Kubernetes Monitoring Dashboards - 5 Best Open-Source Tools](https://www.vcluster.com/blog/kubernetes-monitoring-dashboards-5-best-open-source-tools) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-based-devel.md)*
+  - **(2024)** [github.com/marketplace: Automating your Kubernetes dev environments with' the open source oktetohq Cloud got easier with GitHub Actions](https://github.com/marketplace?query=publisher%3Aokteto&type=actions) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./kubernetes-based-devel.md)*
+  - **(2024)** [k3s_hetzner](https://gitlab.com/k3s_hetzner/k3s_hetzner) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./rancher.md)*
 
-*... and 7875 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 7851 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>

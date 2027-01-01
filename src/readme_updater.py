@@ -364,6 +364,16 @@ def get_stats():
     efficiency_chart += "```"
 
     # 8. Heart Stats Table
+    bp_count = 0
+    bp_json_path = os.path.join(V2_DIR, "api", "blueprints.json")
+    if os.path.isfile(bp_json_path):
+        try:
+            import json
+            with open(bp_json_path, "r", encoding="utf-8") as bf:
+                bp_count = int((json.load(bf) or {}).get("count") or 0)
+        except Exception as exc:
+            log_event(f"[WARN] readme_updater could not read blueprints.json: {str(exc)[:100]}")
+
     heart_stats = [
         "| Metric | Value |",
         "| :--- | :--- |",
@@ -383,6 +393,7 @@ def get_stats():
         "annual_chart": annual_chart,
         "monthly_surge": "\n".join(monthly_rows),
         "efficiency_chart": efficiency_chart,
+        "bp_count": bp_count,
         "last_update": datetime.now(MADRID_TZ).strftime("%Y-%m-%d")
     }
 
@@ -418,6 +429,12 @@ def update_readme(stats):
         f"Stats as of {stats['last_update']})",
         content
     )
+    if stats.get("bp_count", 0) > 0:
+        content = re.sub(
+            r"\(\d+ dark-slate SVG diagrams\)",
+            f"({stats['bp_count']} dark-slate SVG diagrams)",
+            content,
+        )
 
     with open("README.md", "w") as f:
         f.write(content)

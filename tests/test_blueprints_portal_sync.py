@@ -459,15 +459,25 @@ class TestBlueprintsPortalSync(unittest.TestCase):
         violations: list[str] = []
 
         # Scan blueprint source modules and rendered portal outputs
+        with open(os.path.join(REPO_ROOT, "src/cloud_landing_zone_blueprints.py"), encoding="utf-8") as fh:
+            facade_txt = fh.read()
         targets: list[tuple[str, str]] = [
-            ("src/cloud_landing_zone_blueprints.py", open(os.path.join(REPO_ROOT, "src/cloud_landing_zone_blueprints.py"), encoding="utf-8").read()),
+            ("src/cloud_landing_zone_blueprints.py", facade_txt),
             ("v2-docs/blueprints.md", self.blueprints_md),
             ("v2-docs/index.md", self.index_md),
             ("v2-docs/api/blueprints.json", json.dumps(self.blueprints_json)),
             ("v2-docs/llms.txt", self.llms_txt),
             ("v2-docs/llms-full.txt", self.llms_full_txt),
         ]
-        v2_opt_txt = open(os.path.join(REPO_ROOT, "src/v2_optimizer.py"), encoding="utf-8").read()
+        bp_data_dir = os.path.join(REPO_ROOT, "src", "blueprints_data")
+        if os.path.isdir(bp_data_dir):
+            for fname in sorted(os.listdir(bp_data_dir)):
+                if fname.endswith(".py"):
+                    rel_mod = f"src/blueprints_data/{fname}"
+                    with open(os.path.join(bp_data_dir, fname), encoding="utf-8") as fh:
+                        targets.append((rel_mod, fh.read()))
+        with open(os.path.join(REPO_ROOT, "src/v2_optimizer.py"), encoding="utf-8") as fh:
+            v2_opt_txt = fh.read()
         if "## Visual Architecture Blueprints: Start Here and Track Guide" in v2_opt_txt and "## The Cloud Native Universe We Track" in v2_opt_txt:
             bp_band = v2_opt_txt.split("## Visual Architecture Blueprints: Start Here and Track Guide", 1)[1].split(
                 "## The Cloud Native Universe We Track", 1
