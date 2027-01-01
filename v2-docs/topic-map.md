@@ -107,7 +107,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__dim">Hardened Infrastructure</div>
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-6" href="/terraform/" data-dim="Hardened Infrastructure" title="Terraform — 433 resources"><span class="topic-heatcell__name">Terraform</span><span class="topic-heatcell__n">433</span></a>
-<a class="topic-heatcell th-5" href="/devsecops/" data-dim="Hardened Infrastructure" title="DevSecOps — 354 resources"><span class="topic-heatcell__name">DevSecOps</span><span class="topic-heatcell__n">354</span></a>
+<a class="topic-heatcell th-5" href="/devsecops/" data-dim="Hardened Infrastructure" title="DevSecOps — 355 resources"><span class="topic-heatcell__name">DevSecOps</span><span class="topic-heatcell__n">355</span></a>
 <a class="topic-heatcell th-5" href="/kubernetes-security/" data-dim="Hardened Infrastructure" title="Kubernetes Security — 206 resources"><span class="topic-heatcell__name">Kubernetes Security</span><span class="topic-heatcell__n">206</span></a>
 <a class="topic-heatcell th-5" href="/ansible/" data-dim="Hardened Infrastructure" title="Ansible — 193 resources"><span class="topic-heatcell__name">Ansible</span><span class="topic-heatcell__n">193</span></a>
 <a class="topic-heatcell th-4" href="/iac/" data-dim="Hardened Infrastructure" title="IaC — 80 resources"><span class="topic-heatcell__name">IaC</span><span class="topic-heatcell__n">80</span></a>
@@ -368,7 +368,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 
 - **[Ansible](./ansible.md)** <span class="topic-count">193</span>
 - **[Crossplane](./crossplane.md)** <span class="topic-count">11</span>
-- **[DevSecOps](./devsecops.md)** <span class="topic-count">354</span>
+- **[DevSecOps](./devsecops.md)** <span class="topic-count">355</span>
 - **[IaC](./iac.md)** <span class="topic-count">80</span>
 - **[Kubernetes Security](./kubernetes-security.md)** <span class="topic-count">206</span>
 - **[Kustomize](./kustomize.md)** <span class="topic-count">22</span>

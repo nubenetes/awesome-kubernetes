@@ -86,7 +86,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#edge-ai" data-tag-kind="domain" data-tag-slug="edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#edge-computing" data-tag-kind="domain" data-tag-slug="edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#embeddings" data-tag-kind="domain" data-tag-slug="embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#emerging" data-tag-kind="maturity" data-tag-slug="emerging" title="1133 resources">Emerging<span class="v2-heat-n">1133</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#emerging" data-tag-kind="maturity" data-tag-slug="emerging" title="1134 resources">Emerging<span class="v2-heat-n">1134</span></a>
 <a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" data-tag-kind="maturity" data-tag-slug="enterprise-stable" title="1391 resources">Enterprise-Stable<span class="v2-heat-n">1391</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#etcd" data-tag-kind="domain" data-tag-slug="etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#evaluation" data-tag-kind="domain" data-tag-slug="evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
@@ -199,7 +199,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 1. [De Facto Standard](#de-facto-standard) (1365 resources)
 1. [Enterprise-Stable](#enterprise-stable) (1391 resources)
-1. [Emerging](#emerging) (1133 resources)
+1. [Emerging](#emerging) (1134 resources)
 1. [Guide](#guide) (1223 resources)
 1. [Case Study](#case-study) (178 resources)
 1. [Community-Tool](#community-tool) (7936 resources)
@@ -367,7 +367,7 @@ Resources indexed by their primary source language or document format.
 ## Emerging {#emerging}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1133 resources under Emerging</summary>
+<summary>Click to view top 60 of 1134 resources under Emerging</summary>
 
   - **(2026)** [Perses v0.55.1 Release](https://github.com/perses/perses/releases/tag/v0.55.1) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./aws.md)*
   - **(2026)** [TinyFish Cookbook](https://github.com/tinyfish-io/tinyfish-cookbook) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[TOOLS]</span> — *Go to [Section](./agentic-ai-stack.md)*
@@ -430,7 +430,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [Codey Midnight Theme](https://marketplace.visualstudio.com/items?itemName=salesforce.codey-midnight) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
   - **(2026)** [c-sharpcorner.com: The Best VS Code Extensions To Supercharge Git](https://www.c-sharpcorner.com/article/the-best-vs-code-extensions-to-supercharge-git) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
 
-*... and 1073 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1074 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>

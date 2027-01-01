@@ -818038,9 +818038,48 @@ https://jarbaslabs.dev/cron/kubernetes-cronjob:
   description: 'Browser-only checker for a CronJob spec.schedule: lets you pick an
     IANA spec.timeZone, lists the next 10 runs, flags CRON_TZ/TZ prefixes in the schedule
     (not supported) and outputs the CronJob YAML.'
+  year: '2026'
+  stars: 3
   ai_summary: 'Browser-only checker for a CronJob spec.schedule: lets you pick an
     IANA spec.timeZone, lists the next 10 runs, flags CRON_TZ/TZ prefixes in the schedule
     (not supported) and outputs the CronJob YAML.'
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2027-01-01T08:24:02.292856+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy:
+  - Architectural Foundations
+  - Kubernetes
+  - Kubernetes Jobs and Cron Jobs
+  tags:
+  - '[EMERGING]'
+  v1_locations:
+  - docs/kubernetes.md
+  v2_locations:
+  - kubernetes.md
+  youtube_mosaic: {}
+https://pavoracloud.com/blog/post-quantum-cryptography-aws:
+  title: 'Post-Quantum Cryptography on AWS: A Services and SDK Checklist'
+  description: '- Checklist for hybrid ML-KEM TLS (`X25519MLKEM768`) on AWS, organised
+    by the two layers that decide whether a connection is protected. Covers the endpoints
+    that need an opt-in TLS policy (ALB/NLB, API Gateway, Transfer Family, Site-to-Site
+    VPN), the minimum SDK, runtime and OpenSSL versions per language, and how to detect
+    silent fallback to classic key exchange through CloudTrail `tlsDetails.keyExchange`.'
+  ai_summary: Checklist for hybrid ML-KEM TLS (`X25519MLKEM768`) on AWS, organised
+    by the two layers that decide whether a connection is protected. Covers the endpoints
+    that need an opt-in TLS policy (ALB/NLB, API Gateway, Transfer Family, Site-to-Site
+    VPN), the minimum SDK, runtime and OpenSSL versions per language, and how to detect
+    silent fallback to classic key exchange through CloudTrail `tlsDetails.keyExchange`.
   year: '2026'
   stars: 3
   status: online
@@ -818048,14 +818087,14 @@ https://jarbaslabs.dev/cron/kubernetes-cronjob:
   resource_type: Reference
   complexity: Intermediate
   hierarchy:
-  - Architectural Foundations
-  - Kubernetes
-  - Kubernetes Jobs and Cron Jobs
+  - Hardened Infrastructure
+  - DevSecOps
+  - Post-Quantum Cryptography
   v1_locations:
-  - docs/kubernetes.md
+  - docs/devsecops.md
   v2_locations:
-  - kubernetes.md
+  - devsecops.md
   addition_method: manual
-  discovered_at: '2027-01-01T08:24:02.292856+01:00'
+  discovered_at: '2027-01-01T11:33:21.171757+01:00'
   tags:
   - '[EMERGING]'
