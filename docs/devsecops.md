@@ -775,6 +775,14 @@ to restrict any unwanted, malicious behavior of cloud-native workloads at runtim
 
 ## More Security Tools
 
+> **Visual Architecture Blueprint (Open-Source Multi-Cloud CSPM With Prowler + Maester Pairing):** Audit **Azure (`191` checks / `25` frameworks)**, **Microsoft 365 (`144` checks / `10` frameworks)**, **Sovereign &amp; Custom Clouds (`Bleu`, `GCC High`, `China`, `AzureCustom`, `M365Custom`)**, AWS, GCP, and Kubernetes in one unified OCSF/SARIF risk register with **[Prowler (`prowler-cloud/prowler`)](https://github.com/prowler-cloud/prowler)** — and layer **[Maester](https://github.com/maester365/maester)** for deep Entra ID Pester tests. Explore the **[V2 Prowler Multi-Cloud CSPM Deep Dive](/devsecops/#architectural-blueprint-open-source-multi-cloud-security-posture-with-prowler-azure-microsoft-365-sovereign-clouds-kubernetes-and-maester-pairing)** and **[Prowler Hub](https://hub.prowler.com/)**.
+
+<center markdown="1">
+
+[![Unified Multi-Cloud Security and Compliance With Prowler — Azure, Microsoft 365, Sovereign Clouds, Kubernetes and Maester Pairing by Nubenetes](/images/nubenetes_prowler_multicloud_azure_m365_cspm_architecture.svg)](/images/nubenetes_prowler_multicloud_azure_m365_cspm_architecture.svg)
+
+</center>
+
 - [zdnet.com: Google releases new open-source security software program: Scorecards](https://www.zdnet.com/article/google-releases-new-open-source-security-software-program-scorecards) How safe is that open-source software in the Git library, the one with the questionable history? Scorecard 2.0 can quickly tell you just how secure, or not, it really is.
 - [sysadminxpert.com: How to do Security Auditing of CentOS System Using Lynis Tool](https://sysadminxpert.com/how-to-do-security-auditing-of-centos-system-using-lynis-tool)
 - [tryhackme.com: Metasploit: Introduction](https://tryhackme.com/room/metasploitintro) An introduction to the main components of the Metasploit Framework. Metasploit is a powerful tool that can support all phases of a penetration testing engagement

@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Unified Multi-Cloud Security and Compliance With Prowler — Azure, Microsoft 365, Sovereign Clouds, Kubernetes and Maester Pairing</title>
+  <desc id="desc">Dark-slate Nubenetes architecture diagram for Prowler v5.55+ (Apache-2.0, 15.5k+ stars): 191 Azure checks across 25 frameworks, 144 Microsoft 365 checks across 10 frameworks, Sovereign and Custom Clouds (Bleu, GCC High, China, AzureCustom, M365Custom), AWS/GCP/Kubernetes/GitHub coverage, 4 deployment modes producing a unified OCSF/SARIF risk register, and complementary pairing with Maester for Entra ID and M365 Pester tests.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0C1426"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="footerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#111C33"/>
+      <stop offset="50%" stop-color="#13223D"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <style>
+    text { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .pill { font-size: 11px; font-weight: 700; letter-spacing: 1.4px; }
+    .h1 { font-size: 29px; font-weight: 800; fill: #F8FAFC; }
+    .sub { font-size: 12.6px; font-weight: 500; fill: #94A3B8; }
+    .bandTitle { font-size: 12.5px; font-weight: 800; letter-spacing: 0.7px; }
+    .miniLabel { font-size: 10px; font-weight: 700; letter-spacing: 0.6px; }
+    .colTitle { font-size: 13.5px; font-weight: 800; }
+    .statBig { font-size: 11px; font-weight: 800; letter-spacing: 0.4px; }
+    .itemTxt { font-size: 11.4px; font-weight: 450; fill: #CBD5E1; }
+    .itemSub { font-size: 10.4px; fill: #94A3B8; }
+    .boxTitle { font-size: 12.8px; font-weight: 700; fill: #F8FAFC; }
+    .boxDesc { font-size: 10.8px; fill: #94A3B8; }
+    .tag { font-size: 9.4px; font-weight: 700; letter-spacing: 0.4px; }
+    .footLabel { font-size: 11.5px; font-weight: 800; letter-spacing: 0.8px; fill: #38BDF8; }
+    .footText { font-size: 12px; font-weight: 500; fill: #E2E8F0; }
+  </style>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#grid)"/>
+
+  <!-- Header (y=24..96) -->
+  <rect x="460" y="24" width="680" height="23" rx="11.5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="800" y="39.5" text-anchor="middle" class="pill" fill="#38BDF8">OPEN-SOURCE MULTI-CLOUD CSPM · APACHE-2.0 · PROWLER v5.55+ (15.5k+ STARS)</text>
+  <text x="800" y="75" text-anchor="middle" class="h1">Unified Multi-Cloud Security &amp; Compliance With Prowler</text>
+  <text x="800" y="96" text-anchor="middle" class="sub">191 Azure Checks (25 Frameworks) &amp; 144 Microsoft 365 Checks (10 Frameworks) + Sovereign Clouds, AWS, GCP &amp; Kubernetes in One Risk Register</text>
+
+  <!-- ==================== BAND 1: TARGET CLOUD & IDENTITY COVERAGE (y=110..428) ==================== -->
+  <rect x="32" y="110" width="1536" height="318" rx="12" fill="#0C1322" stroke="#334155" stroke-width="1.3"/>
+  <text x="50" y="135" class="bandTitle" fill="#CBD5E1">BAND 1 · TARGET CLOUD, IDENTITY &amp; SOVEREIGN COVERAGE</text>
+  <text x="1550" y="135" text-anchor="end" class="miniLabel" fill="#64748B">5 RELEASES (NOV 16 – DEC 4, 2026) · ACTIVE MAINTENANCE</text>
+
+  <!-- Col 1: Azure (x=48..410, w=362) -->
+  <rect x="48" y="152" width="362" height="258" rx="10" fill="#0F1B30" stroke="#38BDF8" stroke-width="1.4"/>
+  <path d="M 58 152 H 400 A 10 10 0 0 1 410 162 V 188 H 48 V 162 A 10 10 0 0 1 58 152 Z" fill="#0C2A45"/>
+  <text x="64" y="175" class="colTitle" fill="#7DD3FC">Microsoft Azure</text>
+  <rect x="256" y="160" width="140" height="20" rx="10" fill="#0B3554" stroke="#38BDF8" stroke-width="0.7"/>
+  <text x="326" y="173.5" text-anchor="middle" class="statBig" fill="#7DD3FC">191 CHECKS · 25 FW</text>
+  <text x="64" y="216" class="itemTxt">• AKS NetworkPolicy fix (5.54):</text>
+  <text x="74" y="233" class="itemSub">clusters with policy &quot;none&quot; now FAIL</text>
+  <text x="64" y="261" class="itemTxt">• App Service &amp; Functions (5.54):</text>
+  <text x="74" y="278" class="itemSub">flags enabled remote debugging ports</text>
+  <text x="64" y="306" class="itemTxt">• PostgreSQL Flexible Server (5.54):</text>
+  <text x="74" y="323" class="itemSub">flags public network access exposure</text>
+  <text x="64" y="351" class="itemTxt">• BSI C5 criteria catalogue (5.54)</text>
+  <text x="64" y="376" class="itemTxt">• CIS, ISO 27001, ENS, NIS2, SOC2</text>
+  <text x="64" y="396" font-size="9.8" font-weight="700" fill="#38BDF8">prowler azure --sp-env-auth</text>
+
+  <!-- Col 2: Microsoft 365 (x=428..790, w=362) -->
+  <rect x="428" y="152" width="362" height="258" rx="10" fill="#161830" stroke="#A78BFA" stroke-width="1.4"/>
+  <path d="M 438 152 H 780 A 10 10 0 0 1 790 162 V 188 H 428 V 162 A 10 10 0 0 1 438 152 Z" fill="#231942"/>
+  <text x="444" y="175" class="colTitle" fill="#C4B5FD">Microsoft 365</text>
+  <rect x="636" y="160" width="140" height="20" rx="10" fill="#2D1E57" stroke="#A78BFA" stroke-width="0.7"/>
+  <text x="706" y="173.5" text-anchor="middle" class="statBig" fill="#C4B5FD">144 CHECKS · 10 FW</text>
+  <text x="444" y="216" class="itemTxt">• Entra ID &amp; identity posture checks</text>
+  <text x="444" y="244" class="itemTxt">• Exchange Online, SharePoint &amp; Teams</text>
+  <text x="444" y="272" class="itemTxt">• Microsoft Defender security policies</text>
+  <text x="444" y="300" class="itemTxt">• CIS M365 &amp; CISA SCuBA alignments</text>
+  <text x="444" y="328" class="itemTxt">• Dedicated sovereign cloud auth flows</text>
+  <text x="444" y="356" class="itemSub">Single run beside Azure &amp; K8s into</text>
+  <text x="444" y="372" class="itemSub">the same normalized report schema.</text>
+  <text x="444" y="396" font-size="9.8" font-weight="700" fill="#A78BFA">prowler m365 --sp-env-auth</text>
+
+  <!-- Col 3: Sovereign & Custom Clouds (x=808..1170, w=362) -->
+  <rect x="808" y="152" width="362" height="258" rx="10" fill="#1E1B12" stroke="#FBBF24" stroke-width="1.4"/>
+  <path d="M 818 152 H 1160 A 10 10 0 0 1 1170 162 V 188 H 808 V 162 A 10 10 0 0 1 818 152 Z" fill="#35280D"/>
+  <text x="824" y="175" class="colTitle" fill="#FDE68A">Sovereign &amp; Custom</text>
+  <rect x="1032" y="160" width="124" height="20" rx="10" fill="#42320F" stroke="#FBBF24" stroke-width="0.7"/>
+  <text x="1094" y="173.5" text-anchor="middle" class="statBig" fill="#FDE68A">v5.52 – v5.54</text>
+  <text x="824" y="216" class="itemTxt">• Bleu Cloud (France sovereign Azure)</text>
+  <text x="824" y="244" class="itemTxt">• M365 GCC High (native cloud sign-in)</text>
+  <text x="824" y="272" class="itemTxt">• M365 China (native cloud sign-in)</text>
+  <text x="824" y="300" class="itemTxt">• AzureCustom region support</text>
+  <text x="824" y="328" class="itemTxt">• M365Custom region support</text>
+  <text x="824" y="356" class="itemSub">Always target explicit sovereign auth</text>
+  <text x="824" y="372" class="itemSub">endpoints instead of public defaults.</text>
+  <text x="824" y="396" font-size="9.8" font-weight="700" fill="#FBBF24">EU · US GOV · CHINA · CUSTOM</text>
+
+  <!-- Col 4: Multi-Cloud & K8s (x=1188..1550, w=362) -->
+  <rect x="1188" y="152" width="362" height="258" rx="10" fill="#0B1E20" stroke="#34D399" stroke-width="1.4"/>
+  <path d="M 1198 152 H 1540 A 10 10 0 0 1 1550 162 V 188 H 1188 V 162 A 10 10 0 0 1 1198 152 Z" fill="#0B332C"/>
+  <text x="1204" y="175" class="colTitle" fill="#6EE7B7">Multi-Cloud &amp; K8s</text>
+  <rect x="1414" y="160" width="122" height="20" rx="10" fill="#0B3E35" stroke="#34D399" stroke-width="0.7"/>
+  <text x="1475" y="173.5" text-anchor="middle" class="statBig" fill="#6EE7B7">ONE SCHEMA</text>
+  <text x="1204" y="216" class="itemTxt">• AWS (IAM, S3, EKS, VPC, KMS)</text>
+  <text x="1204" y="244" class="itemTxt">• Google Cloud (IAM, GKE, GCS)</text>
+  <text x="1204" y="272" class="itemTxt">• Kubernetes (API, RBAC, Pods, PSS)</text>
+  <text x="1204" y="300" class="itemTxt">• GitHub &amp; Oracle Cloud Infrastructure</text>
+  <text x="1204" y="328" class="itemTxt">• Unified multi-cloud finding severity</text>
+  <text x="1204" y="356" class="itemSub">Eliminates stitching disparate exports</text>
+  <text x="1204" y="372" class="itemSub">into one enterprise risk register.</text>
+  <text x="1204" y="396" font-size="9.8" font-weight="700" fill="#34D399">prowler aws / gcp / kubernetes</text>
+
+  <!-- ==================== BAND 2: EXECUTION MODES & UNIFIED RISK REGISTER (y=444..756) ==================== -->
+  <rect x="32" y="444" width="1536" height="312" rx="12" fill="#0C1322" stroke="#334155" stroke-width="1.3"/>
+  <text x="50" y="469" class="bandTitle" fill="#CBD5E1">BAND 2 · EXECUTION MODES, COMPLIANCE ENGINE &amp; UNIFIED RISK REGISTER PIPELINE</text>
+  <text x="1550" y="469" text-anchor="end" class="miniLabel" fill="#64748B">LEAST-PRIVILEGE READ-ONLY · OIDC FEDERATION</text>
+
+  <!-- Stage 1: 4 Deployment Modes (x=48..480, w=432) -->
+  <rect x="48" y="486" width="432" height="252" rx="10" fill="#0F1B30" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="66" y="513" class="colTitle" fill="#7DD3FC">4 Deployment Modes</text>
+  <rect x="64" y="528" width="400" height="44" rx="7" fill="#132238" stroke="#1E3A5F" stroke-width="0.9"/>
+  <text x="78" y="547" class="boxTitle">1. CLI (Local / Jumpbox)</text>
+  <text x="78" y="563" class="boxDesc">Fast ad-hoc audits: prowler azure / m365 / kubernetes</text>
+  <rect x="64" y="580" width="400" height="44" rx="7" fill="#132238" stroke="#1E3A5F" stroke-width="0.9"/>
+  <text x="78" y="599" class="boxTitle">2. Local Dashboard</text>
+  <text x="78" y="615" class="boxDesc">Interactive browser exploration for findings &amp; compliance</text>
+  <rect x="64" y="632" width="400" height="44" rx="7" fill="#132238" stroke="#1E3A5F" stroke-width="0.9"/>
+  <text x="78" y="651" class="boxTitle">3. Self-Hosted Web App &amp; API</text>
+  <text x="78" y="667" class="boxDesc">Scheduled scans, multi-tenant tracking &amp; remediation UI</text>
+  <rect x="64" y="684" width="400" height="44" rx="7" fill="#132238" stroke="#1E3A5F" stroke-width="0.9"/>
+  <text x="78" y="703" class="boxTitle">4. GitHub Actions CI/CD</text>
+  <text x="78" y="719" class="boxDesc">OIDC Workload ID, SARIF upload &amp; scheduled drift gates</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="480" y1="612" x2="516" y2="612" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arrSky)"/>
+
+  <!-- Stage 2: Prowler Engine (x=518..1082, w=564) -->
+  <rect x="518" y="486" width="564" height="252" rx="10" fill="#141932" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="538" y="513" class="colTitle" fill="#C4B5FD">Prowler Engine (v5.55.0 · Apache-2.0)</text>
+  <rect x="536" y="530" width="528" height="58" rx="8" fill="#1D1F3B" stroke="#3B2F63" stroke-width="0.9"/>
+  <text x="552" y="553" class="boxTitle">1. Read-Only Federated Authentication</text>
+  <text x="552" y="573" class="boxDesc">Azure Reader + Security Reader · M365 Graph Read · K8s View RBAC · Zero Owner creds</text>
+  <rect x="536" y="598" width="528" height="58" rx="8" fill="#1D1F3B" stroke="#3B2F63" stroke-width="0.9"/>
+  <text x="552" y="621" class="boxTitle">2. Multi-Framework Compliance Mapping</text>
+  <text x="552" y="641" class="boxDesc">BSI C5 (Azure) · CIS · Spain ENS · NIS2 · ISO 27001 · SOC2 · GDPR · NIST CSF · PCI-DSS</text>
+  <rect x="536" y="666" width="528" height="58" rx="8" fill="#251D44" stroke="#A78BFA" stroke-width="0.9"/>
+  <text x="552" y="689" class="boxTitle" fill="#C4B5FD">3. Normalized Output Formats</text>
+  <text x="552" y="709" class="boxDesc">OCSF JSON · SARIF · HTML · CSV · ASFF — identical finding taxonomy across clouds</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="1082" y1="612" x2="1118" y2="612" stroke="#34D399" stroke-width="2.5" marker-end="url(#arrEm)"/>
+
+  <!-- Stage 3: Unified Outputs (x=1120..1552, w=432) -->
+  <rect x="1120" y="486" width="432" height="252" rx="10" fill="#0B1E20" stroke="#34D399" stroke-width="1.3"/>
+  <text x="1138" y="513" class="colTitle" fill="#6EE7B7">Unified Risk Register Outputs</text>
+  <rect x="1136" y="528" width="400" height="44" rx="7" fill="#0F262A" stroke="#1B4D45" stroke-width="0.9"/>
+  <text x="1150" y="547" class="boxTitle">Microsoft Sentinel / SIEM</text>
+  <text x="1150" y="563" class="boxDesc">Correlate posture drift alongside runtime alerts</text>
+  <rect x="1136" y="580" width="400" height="44" rx="7" fill="#0F262A" stroke="#1B4D45" stroke-width="0.9"/>
+  <text x="1150" y="599" class="boxTitle">GitHub Security / SARIF</text>
+  <text x="1150" y="615" class="boxDesc">Track misconfigurations inside PR &amp; Code Scanning</text>
+  <rect x="1136" y="632" width="400" height="44" rx="7" fill="#0F262A" stroke="#1B4D45" stroke-width="0.9"/>
+  <text x="1150" y="651" class="boxTitle">Jira / GRC Risk Register</text>
+  <text x="1150" y="667" class="boxDesc">Single SLA workflow across Azure, M365, AWS, GCP &amp; K8s</text>
+  <rect x="1136" y="684" width="400" height="44" rx="7" fill="#0F262A" stroke="#1B4D45" stroke-width="0.9"/>
+  <text x="1150" y="703" class="boxTitle">Prowler Hub (hub.prowler.com)</text>
+  <text x="1150" y="719" class="boxDesc">Public catalog of checks, severities &amp; remediation docs</text>
+
+  <!-- ==================== BAND 3: PROWLER VS MAESTER (y=772..1024) ==================== -->
+  <rect x="32" y="772" width="1536" height="252" rx="12" fill="#0C1322" stroke="#334155" stroke-width="1.3"/>
+  <text x="50" y="797" class="bandTitle" fill="#CBD5E1">BAND 3 · PROWLER VS. MAESTER — COMPLEMENTARY LAYERS (WHY ENTERPRISE TEAMS OFTEN RUN BOTH)</text>
+  <text x="1550" y="797" text-anchor="end" class="miniLabel" fill="#FDE68A">MULTI-CLOUD CSPM + DEEP ENTRA TESTING</text>
+
+  <!-- Prowler Card -->
+  <rect x="48" y="812" width="742" height="194" rx="10" fill="#0F1B30" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="68" y="841" class="colTitle" fill="#7DD3FC">Prowler  ·  Apache-2.0  ·  15.5k+ ★</text>
+  <rect x="614" y="823" width="158" height="21" rx="10.5" fill="#0B3554" stroke="#38BDF8" stroke-width="0.7"/>
+  <text x="693" y="837" text-anchor="middle" class="tag" fill="#7DD3FC">MULTI-CLOUD CSPM</text>
+  <line x1="68" y1="853" x2="770" y2="853" stroke="#38BDF8" stroke-width="0.8" stroke-opacity="0.4"/>
+  <text x="68" y="879" class="itemTxt">• One risk register across Azure, M365, Sovereign Clouds, AWS, GCP &amp; Kubernetes</text>
+  <text x="68" y="904" class="itemTxt">• Python engine with CLI, local dashboard, self-hosted web app &amp; GitHub Action</text>
+  <text x="68" y="929" class="itemTxt">• Native OCSF / SARIF / HTML / CSV outputs mapped to 25+ compliance frameworks</text>
+  <text x="68" y="954" class="itemTxt">• Rapid sovereign &amp; cloud-native updates (Bleu, GCC High, China, BSI C5, AKS)</text>
+  <text x="68" y="985" font-size="10.6" font-weight="700" fill="#38BDF8">BEST FOR: Cross-cloud security governance &amp; unified compliance reporting</text>
+
+  <!-- Maester Card -->
+  <rect x="810" y="812" width="742" height="194" rx="10" fill="#0B1E20" stroke="#34D399" stroke-width="1.3"/>
+  <text x="830" y="841" class="colTitle" fill="#6EE7B7">Maester  ·  MIT  ·  1.2k+ ★  ·  maester.dev</text>
+  <rect x="1376" y="823" width="158" height="21" rx="10.5" fill="#0B3E35" stroke="#34D399" stroke-width="0.7"/>
+  <text x="1455" y="837" text-anchor="middle" class="tag" fill="#6EE7B7">ENTRA &amp; M365 DEEP</text>
+  <line x1="830" y1="853" x2="1532" y2="853" stroke="#34D399" stroke-width="0.8" stroke-opacity="0.4"/>
+  <text x="830" y="879" class="itemTxt">• Specialized Microsoft Entra ID &amp; M365 test automation powered by PowerShell Pester</text>
+  <text x="830" y="904" class="itemTxt">• Deep Conditional Access, EIDSCA, CISA SCuBA &amp; Microsoft security baselines</text>
+  <text x="830" y="929" class="itemTxt">• Easy custom tenant-specific Pester assertions for enterprise IAM engineers</text>
+  <text x="830" y="954" class="itemTxt">• Rich HTML test-suite reports ideal for Entra/M365 config-drift checks in CI</text>
+  <text x="830" y="985" font-size="10.6" font-weight="700" fill="#34D399">BEST FOR: Deep Microsoft identity assertions layered alongside Prowler CSPM</text>
+
+  <!-- Bottom Takeaway Banner (y=1036..1096) -->
+  <rect x="32" y="1036" width="1536" height="60" rx="10" fill="url(#footerGrad)" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.7"/>
+  <rect x="48" y="1051" width="166" height="30" rx="6" fill="#0B3554" stroke="#38BDF8" stroke-width="0.9"/>
+  <text x="131" y="1070" text-anchor="middle" class="footLabel">NUBENETES TAKEAWAY</text>
+  <text x="232" y="1071" class="footText">No scanner replaces knowing your tenant — but Prowler across Azure, M365, Sovereign Clouds &amp; K8s (paired with Maester for deep Entra tests) unifies multi-cloud risk in one format.</text>
+  <text x="1552" y="1071" text-anchor="end" font-size="11" font-weight="700" fill="#64748B">nubenetes.com</text>
+</svg>

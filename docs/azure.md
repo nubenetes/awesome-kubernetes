@@ -852,6 +852,8 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 - [learn.microsoft.com: Azure network security overview](https://learn.microsoft.com/en-us/azure/security/fundamentals/network-overview)
 - [learn.microsoft.com: Conditional Access templates](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-policy-common)
 - [learn.microsoft.com: Conditional Access architecture and personas](https://learn.microsoft.com/en-us/entra/identity/conditional-access/plan-conditional-access)
+- **(2026)** [Prowler — Open-Source Multi-Cloud Security Platform (Azure, Microsoft 365, Sovereign Clouds and Kubernetes)](https://github.com/prowler-cloud/prowler) 🌟 - Apache-2.0 CSPM scanner (`15.5k+` stars, `v5.55+`) delivering `191` Azure checks (`25` frameworks including BSI C5, CIS, ENS) and `144` Microsoft 365 checks (`10` frameworks), sovereign/custom cloud support (`Bleu`, `GCC High`, `China`, `AzureCustom`, `M365Custom`), App Service/Functions remote debugging, PostgreSQL public-access and AKS NetworkPolicy checks via CLI, dashboard, self-hosted app, or GitHub Actions.
+- **(2026)** [Maester — Microsoft Entra ID and M365 Security Test Automation Framework](https://github.com/maester365/maester) 🌟 - MIT-licensed PowerShell Pester testing framework (`maester.dev`) providing deep Conditional Access, EIDSCA, CISA SCuBA, and custom tenant security assertions that pair cleanly with Prowler's cross-cloud CSPM risk register.
 
 ### Azure Microsoft Defender for Cloud
 

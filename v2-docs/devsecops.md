@@ -15,7 +15,7 @@ search:
 # DevSecOps and Security. Container
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Hardened%20Infrastructure" title="Explore all Hardened Infrastructure categories">Hardened Infrastructure</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>355</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>115</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>2</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-cloud-native-software-supply-chain-security-slsa-l3-syft-trivy-cosign-and-kyverno">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 355 Links ↓</a><a class="v2-intel-v1" href="/v1/devsecops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Hardened%20Infrastructure" title="Explore all Hardened Infrastructure categories">Hardened Infrastructure</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>355</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>115</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>2</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-open-source-multi-cloud-security-posture-with-prowler-azure-microsoft-365-sovereign-clouds-kubernetes-and-maester-pairing">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 355 Links ↓</a><a class="v2-intel-v1" href="/v1/devsecops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLc06IRjYpC80">NVIDIA NVKR: SBOM &amp; Cosign Factory</a> · <a href="https://www.youtube.com/playlist?list=PLa99gsQrC--U">MCP SRE Agents &amp; Security</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -76,6 +76,86 @@ spec:
 
 *Cross-Linked Hubs: [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Policy-as-Code &amp; Admission Control](kubernetes-security.md#architectural-blueprint-kubernetes-policy-as-code-and-admission-control-native-cel-vs-kyverno-vs-opa-gatekeeper) · [GitOps Engines](gitops.md).*
 
+## Architectural Blueprint: Open-Source Multi-Cloud Security Posture With Prowler (Azure, Microsoft 365, Sovereign Clouds, Kubernetes and Maester Pairing)
+
+!!! info "191 Azure Checks and 144 Microsoft 365 Checks in One Apache-2.0 Scanner — Unified Multi-Cloud Risk Register"
+    **[Prowler (`prowler-cloud/prowler`)](https://github.com/prowler-cloud/prowler)** (`Apache-2.0`, `15.5k+` stars, `v5.55+`) automates security posture and compliance audits across **Azure (`191` checks / `25` frameworks)**, **Microsoft 365 (`144` checks / `10` frameworks)**, **Sovereign &amp; Custom Clouds (`Bleu`, `GCC High`, `China`, `AzureCustom`, `M365Custom`)**, AWS, GCP, and Kubernetes in **one normalized report format** (`OCSF` / `SARIF` / `HTML` / `CSV`). Five releases between November 16 and December 4, 2026 underscore active enterprise maintenance — and layering **[Maester (`maester365/maester`)](https://github.com/maester365/maester)** adds deep PowerShell Pester testing for Microsoft Entra ID and M365.
+
+<center markdown="1">
+
+[![Unified Multi-Cloud Security and Compliance With Prowler — Azure, Microsoft 365, Sovereign Clouds, Kubernetes and Maester Pairing by Nubenetes](/images/nubenetes_prowler_multicloud_azure_m365_cspm_architecture.svg){: width="1600" height="1120" }](/images/nubenetes_prowler_multicloud_azure_m365_cspm_architecture.svg)
+
+</center>
+
+### 1. Microsoft and Multi-Cloud Coverage Matrix (`Prowler v5.52–v5.55`)
+
+| Scope / Pillar | Scale and Key Checks | Recent Release Highlights (`v5.52–v5.55`) | Official Docs |
+| :--- | :--- | :--- | :--- |
+| **Microsoft Azure** | **`191` checks · `25` frameworks** (`BSI C5`, `CIS`, `ENS`, `ISO 27001`, `NIST`, `SOC2`, `GDPR`) | Remote debugging checks on **App Service &amp; Function Apps** (`5.54`), **PostgreSQL Flexible Server** public access (`5.54`), **AKS `networkPolicy: none` fail fix** (`5.54`), **BSI C5** criteria catalogue (`5.54`) | [Azure Guide](https://docs.prowler.com/user-guide/providers/azure/getting-started-azure) |
+| **Microsoft 365** | **`144` checks · `10` frameworks** (`CIS M365`, `CISA`, Entra ID, Exchange, SharePoint, Teams) | Native cloud sign-in flows for sovereign **GCC High** and **China** M365 tenants (`5.52–5.54`) | [M365 Guide](https://docs.prowler.com/user-guide/providers/microsoft365/getting-started-m365) |
+| **Sovereign and Custom Clouds** | France, US Gov, China &amp; isolated enterprise clouds | **`Bleu` Cloud** support for Azure, plus **`AzureCustom`** &amp; **`M365Custom`** region targets (`5.52–5.54`) | [Prowler Hub](https://hub.prowler.com/) |
+| **AWS, GCP and Kubernetes** | Unified multi-cloud IAM, networking, storage, API server, RBAC &amp; Pod Security checks | Identical output schema (`OCSF`/`SARIF`/`HTML`/`CSV`) across hyperscalers and clusters | [Kubernetes Guide](https://docs.prowler.com/user-guide/providers/kubernetes/getting-started-k8s) |
+| **4 Deployment Modes** | CLI, local dashboard, self-hosted web app/API &amp; GitHub Actions | Run interactively, continuously on schedule, or as OIDC-authenticated CI/CD gates | [Prowler Docs](https://docs.prowler.com/introduction) |
+
+### 2. Prowler vs. Maester — Why Enterprise Teams Often Run Both
+
+| Dimension | **[Prowler (`prowler-cloud/prowler`)](https://github.com/prowler-cloud/prowler)** | **[Maester (`maester365/maester`)](https://github.com/maester365/maester)** |
+| :--- | :--- | :--- |
+| **License and Engine** | `Apache-2.0` (`Python`, `15.5k+` ★) | `MIT` (`PowerShell` + `Pester`, `1.2k+` ★) |
+| **Primary Strength** | **Multi-cloud CSPM** (`Azure`, `M365`, `AWS`, `GCP`, `K8s`, `GitHub`, `OCI`) in **one risk register** | **Deep Microsoft Entra ID &amp; M365** test automation (`Conditional Access`, `EIDSCA`, `CISA SCuBA`) |
+| **Sovereign Clouds** | `Bleu` (FR), `GCC High`, `China`, `AzureCustom`, `M365Custom` | Commercial, GCC, GCC High &amp; DoD Microsoft Graph endpoints |
+| **Custom Assertions** | Python check modules + custom compliance JSON | Concise tenant-specific PowerShell Pester `.Tests.ps1` assertions |
+| **Output Formats** | `OCSF JSON`, `SARIF`, `HTML`, `CSV`, `ASFF` (Sentinel / GitHub Security / Jira) | Rich HTML test report, JSON, NUnit XML, GitHub/ADO PR comments |
+| **Recommended Pattern** | **Cross-cloud compliance backbone** unifying Azure, M365, K8s &amp; hyperscalers | **Layer on top** for deep Entra ID Conditional Access &amp; IAM drift verification |
+
+### 3. Placeholder-Only CLI and GitHub Actions OIDC Snippet
+
+```bash
+# Least-privilege read-only multi-cloud scans (Azure, M365, Kubernetes)
+prowler azure --sp-env-auth --compliance bsi_c5_azure --output-formats json-ocsf html
+prowler m365  --sp-env-auth --output-formats json-ocsf html
+prowler kubernetes --kubeconfig ~/.kube/config --output-formats json-ocsf html
+```
+
+```yaml
+# Scheduled GitHub Actions CSPM scan using OIDC Federation (zero static secrets)
+name: prowler-azure-cspm
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+permissions:
+  id-token: write
+  security-events: write
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - run: prowler azure --az-cli-auth --output-formats json-ocsf sarif
+```
+
+*What to Notice (5 Production Pitfalls):*
+
+1. **No Scanner Replaces Knowing Your Tenant:** Automated checks uncover misconfigurations rapidly, yet compensating controls, private network context, and business risk exceptions still require architect judgment.
+2. **Granting Over-Privileged Scan Identities:** Always run Prowler with least-privilege read-only roles (**`Reader` + `Security Reader`** in Azure, scoped Graph Read in M365) via **OIDC Workload Identity Federation** — never `Owner` or long-lived client secrets.
+3. **Forgetting Sovereign and Custom Cloud Endpoints:** Auditing **Bleu (France)**, **GCC High**, **China**, or custom clouds requires explicitly targeting their native auth endpoints (`v5.52–v5.54`) rather than public commercial defaults.
+4. **Alert Fatigue Without Compliance Scoping:** Running every check unfiltered creates backlog noise. Prioritize high-impact drift (`AKS NetworkPolicy`, `PostgreSQL public access`, `App Service remote debugging`) and bind reports to active frameworks (`BSI C5`, `CIS`, `ENS`).
+5. **Treating Prowler vs. Maester as Either/Or:** Use **Prowler** when multi-cloud estates must feed one risk register and SARIF/OCSF pipeline; pair with **Maester** when IAM teams want deep Pester-based Entra Conditional Access and CISA SCuBA assertions.
+
+### Official Documentation and References
+
+- **[Prowler Repository (`prowler-cloud/prowler`, Apache-2.0)](https://github.com/prowler-cloud/prowler)** *(Primary Reference)* — Source code, releases (`v5.55+`), check inventory, and multi-cloud compliance frameworks.
+- **[Prowler Official Documentation](https://docs.prowler.com/introduction)** · **[Prowler Hub](https://hub.prowler.com/)** — Setup guides and searchable check/framework catalog.
+- **[Azure Provider Guide](https://docs.prowler.com/user-guide/providers/azure/getting-started-azure)** · **[Microsoft 365 Provider Guide](https://docs.prowler.com/user-guide/providers/microsoft365/getting-started-m365)** · **[Kubernetes Provider Guide](https://docs.prowler.com/user-guide/providers/kubernetes/getting-started-k8s)** — Least-privilege RBAC and execution modes.
+- **[Maester Repository (`maester365/maester`, MIT)](https://github.com/maester365/maester)** · **[Maester Docs (`maester.dev`)](https://maester.dev/)** — Complementary Microsoft Entra ID &amp; M365 Pester security test automation framework.
+
+*Cross-Linked Hubs: [Cloud Native Software Supply Chain Security](#architectural-blueprint-cloud-native-software-supply-chain-security-slsa-l3-syft-trivy-cosign-and-kyverno) · [Azure Landing Zone and Hub-and-Spoke Network Design](azure.md#architectural-blueprint-azure-landing-zone-architecture-and-hub-and-spoke-network-design) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [European Sovereign Cloud](eu-sovereign-cloud.md).*
+
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">
@@ -118,7 +198,7 @@ spec:
     | [hashicorp/vault](https://github.com/hashicorp/vault) | De Facto Standard | 36k | 2026-11 | N/A | The premier multi-cloud secret manager, data protection engine, and dynamic credential... |
     | [github.com/goauthentik/authentik](https://github.com/goauthentik/authentik) | De Facto Standard | 26k | 2026-10 | N/A | authentik is an open-source identity infrastructure built to provide modern Single Sign-On... |
     | [sops: Simple and flexible tool for managing secrets 🌟](https://github.com/getsops/sops) | CNCF Sandbox | 24k | 2026-10 | MPL-2.0 | An essential open-source tool for file-level encryption inside configuration management... |
-    | [github.com/prowler-cloud/prowler 🌟🌟](https://github.com/prowler-cloud/prowler) | De Facto Standard | 15k | 2026-10 | Apache-2.0 | An industry-standard tool for Cloud Security Posture Management (CSPM). It systematically... |
+    | [github.com/prowler-cloud/prowler 🌟🌟](https://github.com/prowler-cloud/prowler) | De Facto Standard | 15k | 2026-10 | Apache-2.0 | Open-source Apache-2.0 multi-cloud CSPM platform (v5.55+, 15.5k+ stars) delivering 191... |
     | [oauth2-proxy/oauth2-proxy: OAuth2 Proxy 🌟](https://github.com/oauth2-proxy/oauth2-proxy) | CNCF Sandbox | 15k | 2026-06 | MIT | A highly resilient reverse-proxy written in Go that validates user identities using OAuth2,... |
     | [Clair](https://github.com/quay/clair) | De Facto Standard | 11k | 2026-10 | Apache-2.0 | A highly scalable, API-driven container vulnerability static analysis engine. Clair... |
     | [Git Credential Manager Core](https://github.com/git-ecosystem/git-credential-manager) | De Facto Standard | 9.4k | 2026-10 | N/A | Git Credential Manager is a secure, cross-platform helper that simplifies multi-factor... |
@@ -310,7 +390,7 @@ spec:
   - **(2026)** [**Democratic governance of frontier AI, part II: Empowering cyber defenders**](https://openai.com/index/empowering-cyber-defenders) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[AI-GOVERNANCE]</span> <span class='md-tag v2-tag-hidden' hidden>[CYBERSECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[DEFENSE]</span> <span class='md-tag v2-tag-hidden' hidden>[POLICY]</span> — Addressing the dual-use nature of frontier AI in cybersecurity, OpenAI published a strategic blueprint focused on empowering cyber defenders. The framework outlines actionable pillars, including democratizing access to defensive AI tools, coordinating resilience across government and industry, and strengthening security around powerful frontier models. Recognizing that adversaries leverage AI to scale attacks, the initiative advocates for proactive public-private partnerships to distribute agentic defense capabilities globally.
 ### Cloud Posture
 
-  - **(2026)** [==github.com/prowler-cloud/prowler 🌟🌟==](https://github.com/prowler-cloud/prowler) <span class='md-tag md-tag--info'>⭐ 15k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-25'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An industry-standard tool for Cloud Security Posture Management (CSPM). It systematically audits multi-cloud infrastructures against CIS benchmarks, GDPR, and PCI-DSS rules, outputting detailed security posture reviews and compliance logs.
+  - **(2026)** [==github.com/prowler-cloud/prowler 🌟🌟==](https://github.com/prowler-cloud/prowler) <span class='md-tag md-tag--info'>⭐ 15k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-25'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Open-source Apache-2.0 multi-cloud CSPM platform (v5.55+, 15.5k+ stars) delivering 191 Azure checks (25 frameworks including BSI C5, CIS, and ENS) and 144 Microsoft 365 checks (10 frameworks) alongside AWS, GCP, Kubernetes, and sovereign/custom clouds (Bleu, GCC High, China, AzureCustom, M365Custom) with OCSF/SARIF reporting across CLI, local dashboard, self-hosted web app, and GitHub Actions.
 ### Developer Tooling
 
 #### Git Secrets Security
