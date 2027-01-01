@@ -74,7 +74,7 @@ description: "Top Performance Testing (Jenkins & JMeter) resources for 2026, AI-
 ### Testing
 
   - **(2021)** [blog.cloud-mercato.com: New HTTP benchmark tool **pycurlb**](https://blog.cloud-mercato.com/new-http-benchmark-tool-pycurlb)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Introduces pycurlb, a Python-based wrapper and benchmarking utility utilizing libcurl for low-overhead HTTP performance testing. Explores its use cases in testing microservice latency and raw throughput. Curator Insight: Quick functional introduction of a new pycurl tool. Live Grounding: Provides an alternative for developers seeking a highly customizable, scriptable curl execution engine for API baselining.
-## Testing (1)
+## Testing
 
 ### Performance Testing
 
@@ -138,7 +138,7 @@ description: "Top Performance Testing (Jenkins & JMeter) resources for 2026, AI-
 ### Github Actions
 
   - **(2022)** [thenewstack.io: Simple Load Testing with GitHub Actions](https://thenewstack.io/simple-load-testing-with-github-actions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Practical engineering guide detailing how to build an automated, zero-infrastructure load testing flow using GitHub Actions. It highlights how integrating lightweight load generators (like k6 or Vegeta) into standard YAML workflows establishes early performance baselines and guards against performance regressions.
-## Jenkins And Jmeter (1)
+## Jenkins And Jmeter
 
   - **(2026)** [baeldung.com: Configure Jenkins to Run and Show JMeter Tests](https://www.baeldung.com/ops/jenkins-and-jmeter) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — baeldung.com: Configure Jenkins to Run and Show JMeter Tests: Curated technical resource in Performance Testing (Jenkins & JMeter).
   - **(2026)** [Guru99.com: Jmeter and BlazeMeter Integration with Jenkins](https://www.guru99.com/jmeter-tutorials.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Guru99.com: Jmeter and BlazeMeter Integration with Jenkins: Curated technical resource in Performance Testing (Jenkins & JMeter).
@@ -161,7 +161,7 @@ description: "Top Performance Testing (Jenkins & JMeter) resources for 2026, AI-
 ### Compute
 
   - **(2023)** [The Hidden CPU Throttling Crisis in Kubernetes Clusters](https://www.kubenatives.com/p/the-hidden-cpu-throttling-crisis) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Investigates latency spikes caused by the Linux CFS (Completely Fair Scheduler) quota enforcement mechanism in Kubernetes. Highlights how kernel bugs throttle containerized workloads even when usage is far below limits, providing remediation strategies such as adjusting quotas or using CPU pins.
-### Testing (2)
+### Testing
 
   - **(2021)** [Distributed Load Testing on AWS 🌟](https://docs.aws.amazon.com/solutions/distributed-load-testing-on-aws) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An AWS Solution blueprint outlining distributed cloud load testing utilizing containerized runners inside AWS Fargate. Simulates high-velocity traffic spikes to assess API gateway throughput bottlenecks and database elasticity limits.
 ## Architectural Foundations

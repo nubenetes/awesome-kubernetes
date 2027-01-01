@@ -149,7 +149,7 @@ search:
 
 ### Kubernetes
 
-#### VS Code Tooling (1)
+#### VS Code Tooling
 
   - **(2026)** [==Kubernetes (by Microsoft)==](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The absolute standard extension for interacting with remote and local Kubernetes clusters, displaying live resources, forwarding ports, and streaming microservice logs.
   - **(2026)** [==Working with Kubernetes in VS Code==](https://code.visualstudio.com/docs/azure/kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The definitive architectural guide by Microsoft detailing Kubernetes cluster integration inside the IDE. It covers manifest management, log streaming, and remote debugging techniques essential for orchestrating distributed microservices.
@@ -167,13 +167,13 @@ search:
 
 ### Remote Development
 
-#### VS Code Tooling (2)
+#### VS Code Tooling
 
   - **(2026)** [==marketplace.visualstudio.com: GitHub Repositories 🌟==](https://marketplace.visualstudio.com/items?itemName=GitHub.remotehub) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Allows developers to browse, search, and edit GitHub repositories directly inside VS Code without local cloning. Crucial for navigating monorepos, performing rapid hotfixes, and reviewing multi-repository structures.
   - **(2026)** [==Remote Repositories 🌟==](https://code.visualstudio.com/blogs/2021/06/10/remote-repositories) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official VS Code documentation introducing virtual file systems and remote repository integrations. It explains how developers can navigate, edit, and search remote codebases instantly without clone overhead.
-### Version Control (1)
+### Version Control
 
-#### VS Code Tooling (3)
+#### VS Code Tooling
 
   - **(2026)** [==GitHub Pull Requests and Issues 🌟==](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Enables developers to review pull requests, address comments, and track issues directly within the editor. This minimizes context-switching, streamlining code reviews and collaboration within distributed DevOps teams.
   - **(2026)** [c-sharpcorner.com: The Best VS Code Extensions To Supercharge Git](https://www.c-sharpcorner.com/article/the-best-vs-code-extensions-to-supercharge-git) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Evaluates major Git extensions that optimize repository navigation, branch visualisations, and commit tracking within large enterprise repositories.
@@ -186,10 +186,10 @@ search:
 ### Continuous Integration
 
   - **(2026)** [**Azure DevOps 🌟**](https://marketplace.visualstudio.com/azuredevops) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Extends the VS Code platform with deep Azure DevOps integration, providing real-time pipeline status checks, work item tracking, and Git repository links.
-### Documentation (1)
+### Documentation
 
   - **(2026)** [marketplace.visualstudio.com: CodeSnap](https://marketplace.visualstudio.com/items?itemName=adpyke.codesnap) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Creates highly customizable and beautiful screenshots of code blocks for architectural reviews, presentations, and tutorials. It is a utility for developer advocacy and engineering onboarding workflows.
-### IDE Customization (1)
+### IDE Customization
 
   - **(2026)** [Discord Presence Theme](https://marketplace.visualstudio.com/items?itemName=icrawl.discord-vscode) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Integrates active VS Code workspace and language context directly with Discord's active presence, ideal for developer networking and student teamwork.
 ## Development Tools
@@ -208,7 +208,7 @@ search:
 
   - **(2026)** [VSCode Updates](https://code.visualstudio.com/updates/v1_120) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official release notes detailing the latest features, UX enhancements, and API updates of the monthly VS Code release cycle, highlighting ongoing integrations with AI agents and modern platform tooling.
   - **(2024)** [New VS Code Release Highlights v1.86](https://www.youtube.com/shorts/bVlIo4H0IDU) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/bVlIo4H0IDU' data-yt-raw='https://www.youtube.com/shorts/bVlIo4H0IDU' data-yt-short='1' data-yt-title='New VS Code Release Highlights v1.86'>▶ Short</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — High-speed video digest covering release highlights of VS Code v1.86, pointing out user interface improvements, native Git revisions, and terminal auto-completions.
-#### Productivity (1)
+#### Productivity
 
   - **(2024)** [How to be a professional (un)wrapper #vscode #programmingtools #coding](https://www.youtube.com/shorts/yuzKp_KsGIk?si=ooaqRJzW2cmf6Z2M) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/yuzKp_KsGIk' data-yt-raw='https://www.youtube.com/shorts/yuzKp_KsGIk?si=ooaqRJzW2cmf6Z2M' data-yt-short='1' data-yt-title='How to be a professional (un)wrapper #vscode #programmingtools #coding'>▶ Short</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores shortcut combinations in VS Code to efficiently wrap and unwrap block tags and brackets, improving the speed of drafting and editing structured YAML or JSON templates.
   - **(2020)** [dev.to/this-is-learning: Visual Studio Code - Tips & Tricks - Snippets](https://dev.to/playfulprogramming/visual-studio-code-tips-tricks-snippets-5041)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Teaches developers how to write and configure custom user snippets in VS Code, allowing rapid injection of frequently used code patterns and structural templates into diverse codebases.
@@ -254,7 +254,7 @@ search:
   - **(2021)** [Kite 🌟](https://kite.com) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight reviews Kite as a local-AI completion helper. Live Grounding confirms the project is fully retired and non-operational, with software development workflows now dominated by sophisticated cloud and local models like GitHub Copilot, Cursor, and modern LSP tooling.
 ## Cloud-native Development
 
-### Kubernetes (1)
+### Kubernetes
 
 #### Local Development
 
@@ -287,7 +287,7 @@ search:
 
 ### IDE Tooling
 
-#### Visual Studio Code (1)
+#### Visual Studio Code
 
   - **(2024)** [==Python Visual Studio Code==](https://github.com/microsoft/vscode-python) <span class='md-tag md-tag--info'>⭐ 4.6k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-05'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official VS Code Python extension repository. Serves as a primary integration layer for code-formatting, Jupyter Notebook systems, pytest architectures, and type checker implementations.
   - **(2023)** [AmazonWebServices](https://marketplace.visualstudio.com/publishers/AmazonWebServices)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Amazon Web Services' publisher portal hosting development kits, AWS Toolkit, and Cloud9 connectors. Enables deployment, serverless testing, and IAM integration directly from the IDE interface.
@@ -375,14 +375,14 @@ search:
   - **(2023)** [Write slides in VS Code](https://www.youtube.com/shorts/cLokEWqTuds) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/cLokEWqTuds' data-yt-raw='https://www.youtube.com/shorts/cLokEWqTuds' data-yt-short='1' data-yt-title='Write slides in VS Code'>▶ Short</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Shows how to leverage extension frameworks (e.g., Marp) to compile markdown documents into enterprise-grade HTML or PDF slide decks natively.
 ### Editor Tools
 
-#### VS Code (1)
+#### VS Code
 
   - **(2023)** [New VS Code features](https://www.youtube.com/shorts/8iVaeLjzY6s) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/8iVaeLjzY6s' data-yt-raw='https://www.youtube.com/shorts/8iVaeLjzY6s' data-yt-short='1' data-yt-title='New VS Code features'>▶ Short</button> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines recent visual and functional updates inside Visual Studio Code. Highlights incremental layout improvements, productivity-focused shortcuts, and key performance tunings designed to optimize workspace velocity.
   - **(2022)** [Screencast mode](https://www.youtube.com/shorts/KZHI5RMmFk0) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/KZHI5RMmFk0' data-yt-raw='https://www.youtube.com/shorts/KZHI5RMmFk0' data-yt-short='1' data-yt-title='Screencast mode'>▶ Short</button> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Highlights the utility of VS Code's Screencast Mode, which visualizes keybindings and mouse clicks directly on-screen. Essential setting for preparing technical demonstrations and team onboarding videos.
   - **(2022)** [Time Travel!](https://www.youtube.com/shorts/0h1xNFsEZBU) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/0h1xNFsEZBU' data-yt-raw='https://www.youtube.com/shorts/0h1xNFsEZBU' data-yt-short='1' data-yt-title='Time Travel!'>▶ Short</button> 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Introduces VS Code's Local History timeline, which acts as a localized rollback mechanism independent of Git commits. Highly effective for safe experimentation and recovering legacy structures in active code sessions.
   - **(2022)** [Vertical rulers](https://www.youtube.com/shorts/cTE0ec3IurE) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/cTE0ec3IurE' data-yt-raw='https://www.youtube.com/shorts/cTE0ec3IurE' data-yt-short='1' data-yt-title='Vertical rulers'>▶ Short</button> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Demonstrates the configuration of vertical rulers in VS Code to assist developers in maintaining line-width constraints directly within their workspaces. This setting is crucial for styling compliance across multi-developer setups.
   - **(2022)** [Master Git with Git Graph](https://www.youtube.com/shorts/OfsixF-splk) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/OfsixF-splk' data-yt-raw='https://www.youtube.com/shorts/OfsixF-splk' data-yt-short='1' data-yt-title='Master Git with Git Graph'>▶ Short</button> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Walks through the visual layout capabilities of the Git Graph extension for VS Code. Explains how to interactively perform Git tasks and inspect branching and merging histories directly in the IDE workspace.
-### Version Control (2)
+### Version Control
 
   - **(2022)** [Hacking GitHub?](https://www.youtube.com/shorts/nMJBbH7g1M4) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/nMJBbH7g1M4' data-yt-raw='https://www.youtube.com/shorts/nMJBbH7g1M4' data-yt-short='1' data-yt-title='Hacking GitHub?'>▶ Short</button> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Covers high-impact shortcuts on the GitHub interface, focusing on the browser-based VS Code environment launcher. Streamlines remote file traversal and light code reviews without requiring a local clone.
   - **(2026)** [==Draw.io Integration==](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Embeds a Draw.io editor directly inside VS Code, allowing users to store diagrams as XML, SVG, or PNG inside project repositories. It supports a 'Diagrams as Code' methodology, aligning software design documents directly with git commit histories.
@@ -391,7 +391,7 @@ search:
 ### IDE
 
   - **(2026)** [==Awesome Visual Studio Code==](https://github.com/viatsko/awesome-vscode) <span class='md-tag md-tag--info'>⭐ 29k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-21'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A massive directory of extensions, themes, and configuration recipes designed to turn VS Code into a productivity powerhouse. Highly relevant for cloud-native developers seeking extensions for Kubernetes, Terraform, Docker, and remote workspace development. Serves as a daily driver resource for developer enablement teams.
-### IDE Extensions (1)
+### IDE Extensions
 
   - **(2024)** [marketplace.visualstudio.com: Learn Cloud 🌟](https://marketplace.visualstudio.com/items?itemName=azurepaas-tools.vscode-learncloud)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Visual Studio Code extension designed to accelerate cloud onboarding directly within the developer workspace. It streamlines access to Azure training modules and sandboxed labs, reducing cognitive context switching during technical training.
 ## Frontend Development
@@ -402,7 +402,7 @@ search:
 ### React Utility
 
   - **(2026)** [React Pure To Class](https://marketplace.visualstudio.com/items?itemName=angryobject.react-pure-to-class-vscode) 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Converts pure functional React components to class-based components. With the widespread adoption of Hooks and functional architectures in modern UI development, this tool has become a legacy helper primarily used for maintaining older web codebases.
-## Documentation (2)
+## Documentation
 
 ### Developer Tooling
 
@@ -417,7 +417,7 @@ search:
   - [blog.stackademic.com: Debugging Microservices Locally with mirrord](https://blog.stackademic.com/mastering-local-microservices-debugging-with-mirrord-0a99443c1544) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.stackademic.com: Debugging Microservices Locally with mirrord covering Debugging in VScode in Visual Studio (blog.stackademic.com).
   - [levelup.gitconnected.com: 12 Visual Studio Code Shortcuts That Every Developer Must Know](https://levelup.gitconnected.com/12-visual-studio-code-shortcuts-that-every-developer-must-know-8d6ce5fc3631) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: 12 Visual Studio Code Shortcuts That Every Developer Must Know covering VSCode in Visual Studio (levelup.gitconnected.com).
   - [docker.com: How to Develop Inside a Container Using Visual Studio Code Remote' Containers 🌟](https://www.docker.com/blog/how-to-develop-inside-a-container-using-visual-studio-code-remote-containers)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docker.com: How to Develop Inside a Container Using Visual Studio Code Remote' Containers 🌟 covering VSCode in Visual Studio (docker.com).
-## CICD (1)
+## CICD
 
 ### Jenkins Tools
 

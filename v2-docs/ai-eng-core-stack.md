@@ -144,7 +144,7 @@ While 80%+ of AI applications start with prompting and [RAG](/ai-rag-okf/), **[P
 ## Career and Industry
 
   - **(2026)** [==Hugging Face LLM Course==](https://huggingface.co/learn/llm-course/chapter1/1) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Free ($0 / €0.00). Comprehensive open-source LLM engineering course covering Hugging Face Transformers, tokenizers, datasets, PEFT/LoRA fine-tuning, and Hub evaluation.
-## Production Python For AI Systems (1)
+## Production Python For AI Systems
 
   - **(2026)** [FastAPI 0.165.2](https://github.com/fastapi/fastapi/releases/tag/0.165.2) <span class='md-tag md-tag--info'>⭐ 105k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-11'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type.
 ## GPU Programming And CUDA Kernels

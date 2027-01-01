@@ -54,7 +54,7 @@ description: "Top Public Cloud Solutions resources for 2026, AI-ranked: AWS Kube
 ### Workload Portability
 
   - **(2026)** [thenewstack.io: Is a Multicloud Strategy Right for Your Organization?](https://thenewstack.io/is-a-multicloud-strategy-right-for-your-organization)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> — A strategic decision matrix designed to help enterprise leaders assess whether a multi-cloud configuration is justified given its steep integration costs. It analyses networking overhead and failover constraints. Live grounding verifies that its cautionary metrics are highly applicable to modern microservice designs.
-## Kubernetes Management (1)
+## Kubernetes Management
 
 ### Managed Kubernetes
 
@@ -70,7 +70,7 @@ description: "Top Public Cloud Solutions resources for 2026, AI-ranked: AWS Kube
 ### Pricing Analysis
 
   - **(2026)** [cloud-mercato.com: Public Cloud Reference 🌟](https://pcr.cloud-mercato.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An analytical comparative service assessing the VM performance, network throughput, and real-time operational costs of global hyperscalers. It helps platform architects make data-driven infrastructure decisions. Live grounding confirms its status as a vital neutral reference for multi-cloud benchmark analysis.
-### Service Mapping (1)
+### Service Mapping
 
   - **(2026)** [comparecloud.in: Public Cloud Services Comparison 🌟](https://comparecloud.in)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive side-by-side taxonomy mapping tool designed to translate service names across multiple major cloud providers. Extremely useful for engineering teams designing multi-cloud system architectures. Live grounding establishes its role as a quick-reference schema mapping tool.
 ### Storage Analysis

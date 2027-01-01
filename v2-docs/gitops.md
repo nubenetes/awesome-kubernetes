@@ -227,7 +227,7 @@ spec:
 
 *What to Notice:* Keeping `secrets` out of the diagnostic `ClusterRole`, disabling AI push permissions on GitOps repositories, and pairing `--dry-run` validation with **`200+` versioned Git lessons** captures AI speed without risking autonomous production outages or secret exfiltration.
 
-### Official Documentation and References (1)
+### Official Documentation and References
 
 - **[OpenGitOps Principles (`open-gitops/documents`)](https://github.com/open-gitops/documents)** · **[Argo CD Documentation](https://argo-cd.readthedocs.io/en/stable/)** · **[Agent Skills Specification](https://agentskills.io/)** — Declarative pull-based reconciliation and structured `SKILL.md` operational patterns.
 - **[RKE2 Enterprise Kubernetes](https://github.com/rancher/rke2)** · **[Claude Code Overview](https://docs.anthropic.com/en/docs/claude-code/overview)** · **[Helm](https://helm.sh/docs/)** · **[GitHub Actions](https://docs.github.com/en/actions)** &amp; **[GHCR](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry)** — On-premises Kubernetes, CI build pipelines, and multi-agent coding runtime.
@@ -321,7 +321,7 @@ spec:
 4. **Leaving runtime debug logging enabled:** Runtime-switchable debug flags in **Argo CD Agent** speed up live incident triage without pod restarts, but leaving verbose debug logs on permanently inflates SIEM/log ingestion bills and risks leaking sensitive metadata.
 5. **Treating AI diagnosis as automated remediation:** **OpenShift Lightspeed** accelerates triage by correlating events, pod status, and container logs into ranked options, but production state changes must still pass through Git pull requests, policy checks, and Argo CD reconciliation.
 
-### Official Documentation and References (2)
+### Official Documentation and References
 
 - **[What's New in OpenShift GitOps 1.23 (Red Hat Developer)](https://developers.redhat.com/blog/2026/12/17/whats-new-openshift-gitops-123)** — Primary release overview covering GA EKS/AKS/GKE OCI Helm support, Argo CD 3.6, Argo CD Agent enhancements, and OpenShift Lightspeed diagnosis.
 - **[Red Hat Developer GitOps Operator (`github.com/redhat-developer/gitops-operator`)](https://github.com/redhat-developer/gitops-operator)** — Upstream operator repository behind OpenShift GitOps.
@@ -383,7 +383,7 @@ spec:
 
 ## Continuous Delivery
 
-### Gitops (1)
+### Gitops
 
 #### Standards
 
@@ -450,11 +450,11 @@ spec:
   - **(2021)** [redhat.com: Red Hat Makes DevOps a Reality with OpenShift GitOps and OpenShift Pipelines 🌟](https://www.redhat.com/en/about/press-releases/red-hat-makes-devops-reality-openshift-gitops-and-openshift-pipelines)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official announcement details covering OpenShift GitOps and OpenShift Pipelines. Red Hat details organizational value paradigms, security baselines, and cross-team development velocity optimizations built on top of native cloud automation.
   - **(2021)** [thenewstack.io: Red Hat Delivers Full GitOps CI/CD Built on Tekton and Argo](https://thenewstack.io/red-hat-delivers-full-gitops-ci-cd-built-on-tekton-and-argo)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A product release report exploring Red Hat's operationalization of Tekton and ArgoCD, demonstrating enterprise-level support pathways and consolidated operator integrations inside standard OpenShift environments.
   - **(2023)** [==openshift-applier==](https://github.com/redhat-cop/openshift-applier) <span class='md-tag md-tag--info'>⭐ 96</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-01-16'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An Ansible-based configuration framework from the Red Hat Community of Practice (CoP). It simplifies OpenShift resource definition by translating complex templates into structured variables, allowing legacy automation tools to interface with Kubernetes.
-### Gitops (1) (1)
+### Gitops
 
   - **(2023)** [dailymotion-oss.github.io/octopilot: Octopilot](https://dailymotion-oss.github.io/octopilot)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Octopilot is an automated multi-repository management CLI built to ease continuous maintenance across GitOps patterns. It facilitates mass pull-request generation, manifest updates, and version bump automation in targeted configurations.
   - **(2023)** [youtube.com: GitOps Guide to the Galaxy 🌟🌟🌟](https://www.youtube.com/playlist?list=PLbMP1JcGBmSGKO8UreWpOBOhCqilejhtd) 📚 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/videoseries?list=PLbMP1JcGBmSGKO8UreWpOBOhCqilejhtd' data-yt-raw='https://www.youtube.com/playlist?list=PLbMP1JcGBmSGKO8UreWpOBOhCqilejhtd' data-yt-short='0' data-yt-title='youtube.com: GitOps Guide to the Galaxy 🌟🌟🌟'>▶ Playlist</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A structured educational series focusing on GitOps theory, hands-on architectural patterns, and practical tooling walkthroughs (ArgoCD, Tekton, and Helm). Highly recommended for establishing developer and platform team alignment.
-### Progressive Delivery (1)
+### Progressive Delivery
 
 #### Flagger
 
@@ -485,9 +485,9 @@ spec:
 ### Ingress and Gateway
 
   - **(2021)** [github.com/stakater/Xposer](https://github.com/stakater/Xposer) <span class='md-tag md-tag--info'>⭐ 32</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-12-16'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A lightweight automation operator designed to monitor services and dynamically generate DNS-mapped Ingress resources to reduce manual administrative overhead.
-## CICD (1)
+## CICD
 
-### Gitops (2)
+### Gitops
 
   - **(2025)** [Flux. The GitOps operator for Kubernetes](https://nubenetes.com/flux) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The main technical documentation and resources for Flux, the CNCF-graduated continuous delivery tool for Kubernetes. Analyzes multi-tenancy configurations, automated image update policies, and source controller optimizations that make Flux a core component of modern GitOps workflows.
   - **(2025)** [Kustomize - Template-Free Kubernetes Configuration Customization](https://nubenetes.com/kustomize)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical reference for Kustomize, the template-free engine used to manage Kubernetes configurations. Details declarative base and overlay architectures, allowing developers to manage configurations for different environments (dev, staging, prod) without using complex Helm template structures.
@@ -503,7 +503,7 @@ spec:
   - [FossFLOW](https://github.com/victortassinari/FossFLOW) <span class='md-tag md-tag--info'>⭐ 407</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-08-21'>🟢 2025-08</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for FossFLOW covering Tools in CI/CD (github.com).
 ## Cluster Management
 
-### Gitops (3)
+### Gitops
 
 #### Legacy Tools
 
@@ -511,16 +511,16 @@ spec:
   - **(2021)** [thenewstack.io: Weave GitOps Core Integrates Git with Kubernetes](https://thenewstack.io/weave-gitops-core-integrates-git-with-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Historical technical overview detailing Weave GitOps Core's launch and design paradigm. It explains how the core controller establishes declarative reconciliation to manage standard deployments using Flux engines under the hood.
   - **(2025)** [Anthos Config Management](https://docs.cloud.google.com/kubernetes-engine/docs) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The primary management platform docs covering Anthos Config Management. This framework bundles Config Sync, policy-as-code enforcement (Gatekeeper), and tenant isolation to maintain compliant configuration postures across hybrid cloud environments.
   - **(2025)** [Config Sync](https://docs.cloud.google.com/kubernetes-engine/config-sync/docs/overview) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Config Sync is Google Cloud's GitOps-native configuration engine optimized for Anthos and GKE clusters. It securely syncs cluster state configurations and namespace boundaries directly from trusted Git, OCI, or Helm registries with continuous validation.
-### Openshift (1)
+### Openshift
 
   - **(2022)** [piotrminkowski.com: GitOps with Advanced Cluster Management for Kubernetes 🌟](https://piotrminkowski.com/2022/10/24/gitops-with-advanced-cluster-management-for-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An in-depth technical walkthrough focusing on multi-cluster GitOps orchestration patterns. It maps out deployment structures managed via Red Hat Advanced Cluster Management (RHACM) working alongside central ArgoCD configurations.
   - **(2022)** [portworx.com: Automating Kubernetes Data Management with GitOps & AutoPilot](https://portworx.com/blog/automating-kubernetes-data-management-with-gitops-autopilot) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explores Portworx Autopilot functionality in orchestrating automated volume capacity expansion and lifecycle data management using declarative GitOps models. Details how platform operators can automate storage provisioning dynamically based on real-time traffic demand, avoiding manual resizing overheads.
   - **(2022)** [thenewstack.io: Can You GitOps Your APIs?](https://thenewstack.io/can-you-gitops-your-apis)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines extending declarative GitOps paradigms to microservice API configurations and gateway endpoints. Demonstrates the technical practicality of driving schema changes, routing configurations, and security policies dynamically via version-controlled API blueprints rather than using manual management consoles.
-## Application Delivery (1)
+## Application Delivery
 
 ### Continuous Deployment
 
-#### Gitops (4)
+#### Gitops
 
   - **(2026)** [github.com/topics/gitops 🌟](https://github.com/topics/gitops)  <span class='md-tag md-tag--warning'>[EMERGING]</span> — A dynamically aggregated index of GitOps-related source code repositories and tooling hosted on GitHub. It connects engineers to reconciliation agents, helper plugins, and template engines. It serves as a great source for discovering emerging, community-driven deployment automation utilities.
   - **(2021)** [atlassian.com: Is GitOps the next big thing in DevOps?](https://www.atlassian.com/git/tutorials/gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines GitOps from a broader DevOps perspective, showing how Git-based review approvals improve developer velocity and security auditing. It illustrates how using pull requests for infrastructure configuration builds collaboration between engineering teams. This cultural alignment is key to successful modern cloud adoptions.
@@ -552,7 +552,7 @@ spec:
   - [Dzone: 3 Steps to Developing a Successful GitOps Model](https://dzone.com/articles/3-steps-to-developing-a-successful-gitops-model)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: 3 Steps to Developing a Successful GitOps Model covering Introduction in Gitops (dzone.com).
 ## Cloud Infrastructure
 
-### Infrastructure As Code (1)
+### Infrastructure As Code
 
   - **(2026)** [Terraform Best Practices](https://github.com/antonbabenko/terraform-best-practices) <span class='md-tag md-tag--info'>⭐ 2.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-03-20'>🟢 2026-03</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A definitive guide detailing patterns and antipatterns for structural Terraform designs. Features industry-accepted guidelines on monorepo layout, variable validation, dynamic module injection, and drift remediation within production enterprise clouds.
 ### Kubernetes and Operators
@@ -608,7 +608,7 @@ spec:
 
   - **(2021)** [developer.ibm.com: GitOps: Best practices for the real world](https://developer.ibm.com/blogs/gitops-best-practices-for-the-real-world)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — IBM-curated best practices compiling concrete strategies for secure secrets integration, dynamic configuration templating (using Kustomize), rollbacks, and managing complex hybrid cloud-native infrastructure pipelines.
   - **(2021)** [opensource.com: How to get the most out of GitOps right now](https://opensource.com/article/21/8/gitops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Practical guidelines on bootstrap strategies, pipeline configurations, and access controls for maximizing GitOps efficiency. Suggests starting with read-only sync states and gradually scaling to auto-remediating loops.
-## Infrastructure As Code (2)
+## Infrastructure As Code
 
 ### Kubernetes Provisioning
 

@@ -85,7 +85,7 @@ description: "Top Golang resources for 2026, AI-ranked: Awesome Go, Dapr and mor
   - [jcchavezs/porto](https://github.com/jcchavezs/porto) <span class='md-tag md-tag--info'>⭐ 43</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-10-02'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Curator Insight describes Porto as an automated tool that injects vanity import paths into Go packages. Live Grounding shows it acts as a code cleanliness utility for large monorepos with multiple Go sub-modules to maintain clean package reference paths.
 ## Cloud Native Languages
 
-### Go (1)
+### Go
 
 #### Core Reference
 
@@ -179,7 +179,7 @@ description: "Top Golang resources for 2026, AI-ranked: Awesome Go, Dapr and mor
   - **(2024)** [==NodeJS Best Practices (Spanish Translation)==](https://github.com/goldbergyoni/nodebestpractices/blob/spanish-translation/README.spanish.md) <span class='md-tag md-tag--info'>⭐ 106k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-15'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC-BY-SA-4.0</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Spanish localization of the leading Node.js architecture and security handbook. It offers comprehensive design blueprints covering error handling, clean architecture, security, production readiness, and testing guidelines for scalable enterprise systems.
 ### Languages
 
-#### Go (2)
+#### Go
 
   - **(2025)** [github.com: golang-cheat-sheet](https://github.com/a8m/golang-cheat-sheet) <span class='md-tag md-tag--info'>⭐ 8.8k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-11-08'>🕒 2023</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A high-density Go reference database. It details Go core syntaxes, standard library definitions, channels, interface rules, and concurrency patterns to accelerate systems-level software development.
   - **(2025)** [devhints.io/go: Go cheatsheet](https://devhints.io/go)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A high-density Go interface dashboard providing rapid syntactical access. Highlights slice memory operations, struct compositions, dynamic channels, and concurrency waitgroups to speed up systems programming.

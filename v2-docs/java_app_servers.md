@@ -40,7 +40,7 @@ description: "Top Java App Servers resources for 2026, AI-ranked: Payara Micro, 
 
   - [Payara](https://www.azul.com/products/payara-server/) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Payara covering Payara in Java_App_Servers (azul.com).
   - [Dzone: Getting Started With Java EE 8, Payara 5 and Eclipse Oxygen](https://dzone.com/articles/getting-started-with-java-ee-8-payara-5-and-eclips)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: Getting Started With Java EE 8, Payara 5 and Eclipse Oxygen covering Payara in Java_App_Servers (dzone.com).
-## Wildfly (1)
+## Wildfly
 
   - [Dzone: Jakarta EE & Wildfly Running on Kubernetes](https://dzone.com/articles/jakarta-ee-amp-wildfly-running-on-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: Jakarta EE & Wildfly Running on Kubernetes covering WildFly in Java_App_Servers (dzone.com).
 

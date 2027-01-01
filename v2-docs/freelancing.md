@@ -44,7 +44,7 @@ description: "Top Freelancing resources for 2026, AI-ranked: adeva, arc - former
   - **(2026)** [hellobonsai](https://www.hellobonsai.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An all-in-one suite of business tools designed to manage freelance operations including invoicing, contracting, proposals, and accounting. It drastically reduces administrative overhead for independent consultants. Live grounding emphasizes its status as an essential utility for modern solopreneurs.
 ## Careers
 
-### Freelancing (1)
+### Freelancing
 
 #### Talent Marketplaces
 

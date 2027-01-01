@@ -109,7 +109,7 @@ description: "Top Maven & Gradle resources for 2026, AI-ranked: Gradle Cheat She
 ### Package Management
 
   - **(2026)** [==jitpack.io 🌟==](https://jitpack.io) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — JitPack is a package repository service that builds Git repositories on demand and distributes the resulting artifacts directly. Live Grounding confirms JitPack is heavily utilized for rapid prototyping and publishing developer-forked versions of libraries, completely bypassing traditional Maven Central release overheads.
-### Build Tools (1)
+### Build Tools
 
 #### Eclipse Jkube
 
@@ -156,7 +156,7 @@ description: "Top Maven & Gradle resources for 2026, AI-ranked: Gradle Cheat She
 ## Dependency Resolution In Maven
 
   - [Dzone.com: Solving Dependency conflicts in maven](https://dzone.com/articles/solving-dependency-conflicts-in-maven)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone.com: Solving Dependency conflicts in maven covering Dependency Resolution in Maven in Maven Gradle (dzone.com).
-## Gradle (1)
+## Gradle
 
   - [Dzone: build a java app with gradle](https://dzone.com/articles/build-a-java-app-with-gradle)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: build a java app with gradle covering Gradle in Maven Gradle (dzone.com).
 ## Intellij IDEA

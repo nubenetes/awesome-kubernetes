@@ -238,7 +238,7 @@ search:
   - **(2022)** [github.com/OvidiuBorlean/kubectl-sockperf](https://github.com/OvidiuBorlean/kubectl-sockperf) <span class='md-tag md-tag--info'>⭐ 22</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A specialized plugin designed to run sockperf-based latency and throughput tests between Kubernetes pods. Although a valuable benchmarking tool for network CNI evaluations, it is currently inactive, with administrators migrating to generalized benchmarking tools.
 ### Command Line Interfaces
 
-#### Cluster Management (1)
+#### Cluster Management
 
   - **(2026)** [==K9s - Kubernetes CLI To Manage Your Clusters In Style!==](https://github.com/derailed/k9s) <span class='md-tag md-tag--info'>⭐ 35k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-31'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — K9s is a widely adopted terminal UI that provides live metrics, log streams, and interactive Shell access inside Kubernetes workloads. It transforms long debugging processes into rapid, keyboard-driven navigation, significantly reducing operational toil. Its integrated resource tracking, RBAC validation screens, and metric charts make it a vital tool for site reliability engineers.
   - **(2026)** [k9scli.io](https://k9scli.io) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The K9scli portal is the home of K9s, the terminal-based user interface designed to streamline real-time Kubernetes interaction. By abstracting kubectl command sequences into fast, keyboard-driven hotkeys, it has earned standard status in modern DevOps environments. This site serves as the starting point for setting up K9s skins, plugins, and custom cluster views.
@@ -308,7 +308,7 @@ search:
 
   - **(2025)** [toboshii/hajimari](https://github.com/toboshii/hajimari) <span class='md-tag md-tag--info'>⭐ 822</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Hajimari is an elegant, highly customizable homepage and service directory engineered for self-hosted Kubernetes environments. By automatically parsing active Ingress annotations, it creates a unified portal interface for internal services and dev environments.
   - **(2025)** [stakater/Forecastle](https://github.com/stakater/Forecastle) <span class='md-tag md-tag--info'>⭐ 815</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Forecastle is a web-based portal dashboard that dynamically aggregates Ingress resources across a cluster to display a directory of running services. Utilizing annotations to identify and group target URLs, it provides platform teams with an elegant internal developer portal (IDP) entrance.
-### Automation (1)
+### Automation
 
   - **(2025)** [github.com/jwcesign/kubespider](https://github.com/jwcesign/kubespider) <span class='md-tag md-tag--info'>⭐ 22</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-06-07'>🕒 2023</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Kubespider is an orchestration system designed to automate home lab media processing and down-load pipelines inside Kubernetes. It structures triggers and hooks that link download managers, indexes, and media players together in a unified cluster infrastructure.
   - **(2023)** [github.com/oslabs-beta/Ekkremis](https://github.com/oslabs-beta/Ekkremis) <span class='md-tag md-tag--info'>⭐ 129</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Ekkremis is a Kubernetes orchestration helper developed to manage deferred cron tasks and temporary execution pods. It provides a visual interface for tracking scheduled events, proving beneficial for managing ephemeral QA and administrative maintenance workloads.
@@ -318,13 +318,13 @@ search:
 ### Context Management
 
   - **(2026)** [github.com/SimonTheLeg/konf-go](https://github.com/SimonTheLeg/konf-go) <span class='md-tag md-tag--info'>⭐ 180</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-03-15'>🟢 2025-03</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Konf-go is a high-performance, lightweight kubeconfig manager written in Go, built to handle split config setups across hundreds of remote environments. It allows platform engineers to switch context, set default namespaces, and isolate config files without encountering slow latency. Its minimalist design is ideal for developers running terminal-based workspaces.
-### Debugging (1)
+### Debugging
 
   - **(2025)** [openobserve/debug-container](https://github.com/openobserve/debug-container) <span class='md-tag md-tag--info'>⭐ 51</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly functional debugging utility designed to inject ephemeral debug containers into running, distroless application pods. Pre-loaded with essential diagnostics tools, it allows platform engineers to perform networking and process audits without modifying the original container image.
 ### Installation
 
   - **(2025)** [downloadkubernetes.com: Download Kubernetes 🌟](https://www.downloadkubernetes.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A simplified utility portal facilitating direct, version-specific binary downloads for various Kubernetes core components, including kubectl, kubeadm, and kubelet across multiple architectures. Streamlines manual bootstrapping and quick-start testing procedures.
-### Platform Engineering (1)
+### Platform Engineering
 
   - **(2024)** [github.com/JovianX/Service-Hub](https://github.com/JovianX/Service-Hub) <span class='md-tag md-tag--info'>⭐ 119</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-08-22'>🟢 2026-08</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Service-Hub is a self-service platform dashboard designed to turn Helm charts, operators, and cloud infrastructure scripts into unified service catalog items. By presenting clean configuration inputs, it abstracts away cluster YAML complexity from downstream developers.
 ### Troubleshooting Platforms
@@ -336,10 +336,10 @@ search:
 ### Monitoring
 
   - **(2023)** [oslabs-beta/Palaemon](https://github.com/oslabs-beta/Palaemon) <span class='md-tag md-tag--info'>⭐ 134</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Palaemon is a diagnostic dashboard tool that focuses on monitoring container state changes and automatically notifying teams of pod crashes and restarts. It provides lightweight health-check alerts, filling the monitoring gap for simple development and staging clusters.
-### Node Management (1)
+### Node Management
 
   - **(2018)** [Kubernetes DaemonSet that enables a direct shell on each Node using SSH to localhost](https://gist.github.com/xandout/8d24558c75c53f3cb8bf0a97ec25fcfc) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Presents a functional DaemonSet template allowing administrators direct node shell access over SSH to localhost. Helpful for troubleshooting bare-metal or legacy infrastructure layers without traditional jump hosts.
-### Scheduling (1)
+### Scheduling
 
   - **(2021)** [maorfr/kube-tasks: Kube tasks](https://github.com/maorfr/kube-tasks) <span class='md-tag md-tag--info'>⭐ 24</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A lightweight CLI tool designed to run one-off tasks in a Kubernetes cluster without creating persistent deployments or CronJobs. It allows developers to quickly spin up debugging or configuration pods that auto-terminate. In 2026, it is a convenient tool for quick tasks, though similar functionality exists natively via kubectl run.
 ### Security
@@ -347,7 +347,7 @@ search:
   - **(2021)** [caldito/soup](https://github.com/caldito/soup) <span class='md-tag md-tag--info'>⭐ 40</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Soup is a small open-source CLI tool designed to extract, analyze, and report on the container image tags actively running across a Kubernetes cluster. It aids operations teams in identifying legacy or unpinned image tags, although modern comprehensive policy engines like Kyverno have largely subsumed its utility.
   - **(2025)** [github.com/DataCater/datacater (real-time, cloud-native data pipeline platform)](https://github.com/DataCater/datacater) <span class='md-tag md-tag--info'>⭐ 82</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-08-11'>🕒 2023</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — DataCater is a cloud-native platform designed to build real-time Change Data Capture (CDC) and data streaming pipelines. It helps transfer events cleanly across heterogeneous databases using declarative Kubernetes-native custom resources and lightweight containerized processors.
   - **(2020)** [github.com/OvidiuBorlean/kubectl-windumps](https://github.com/OvidiuBorlean/kubectl-windumps) <span class='md-tag md-tag--info'>⭐ 7</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A legacy kubectl command-line utility facilitating TCP packet captures directly on Windows Server nodes within AKS clusters. Live grounding shows the project has been inactive for several years, yet it serves as a valuable conceptual reference for troubleshooting deep network issues.
-## Platform Engineering (2)
+## Platform Engineering
 
 ### Control Plane Design
 
@@ -408,7 +408,7 @@ search:
 ### Boilerplates
 
   - **(2022)** [==kubernetes-common-services==](https://github.com/ManagedKube/kubernetes-common-services) <span class='md-tag md-tag--info'>⭐ 128</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A curated repository hosting template manifests and configuration blueprints for common supporting platform infrastructure. Includes readily deployable definitions for monitoring stacks, ingress controllers, certificate issuers, and log forwarders.
-### Installation (1)
+### Installation
 
   - **(2023)** [==Agorakube==](https://github.com/ilkilab/agorakube) <span class='md-tag md-tag--info'>⭐ 98</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-05-06'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An open-source Kubernetes engine dedicated to automating production-ready installations over bare metal setups. Streamlines storage provisioning, load balancing integrations, and upgrades across dedicated offline data center runtimes.
 ### UI and Dashboards
@@ -428,7 +428,7 @@ search:
   - **(2025)** [**How Kruize Optimizes OpenShift Workloads**](https://developers.redhat.com/articles/2025/06/25/how-kruize-optimizes-openshift-workloads) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Technical review explaining how the Kruize Autotune project leverages prometheus metrics to autonomously profile and adjust microservices allocations on enterprise OpenShift clusters.
   - [FossFLOW](https://github.com/victortassinari/FossFLOW) <span class='md-tag md-tag--info'>⭐ 407</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-08-21'>🟢 2025-08</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for FossFLOW covering Tools in CI/CD (github.com).
   - **(2026)** [Warp: The Agentic Development Environment](https://www.warp.dev)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — A modern, Rust-based terminal emulator incorporating AI agent assistance directly into the command-line interface. Reimagines input fields like text editors, supports real-time workspace collaboration, and native context-sharing for accelerated platform ops troubleshooting.
-## Security (1)
+## Security
 
 ### Identity and Access
 
@@ -456,7 +456,7 @@ search:
     - **(2021)** [==DAST operator==](https://github.com/banzaicloud/dast-operator) <span class='md-tag md-tag--info'>⭐ 194</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-04-05'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An operator designed to run automated Dynamic Application Security Testing (DAST) scans against active services directly in the cluster environment. Integrates security assertions early inside staging deployment cycles. Note: Banzai Cloud projects are largely archived or integrated.
     - **(2026)** [aquasecurity/starboard](https://github.com/aquasecurity/starboard) <span class='md-tag md-tag--info'>⭐ 1.4k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-10'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Starboard targets the unification of security scanners into a single, cohesive Kubernetes-native CRD interface. Live grounding in 2026 confirms that Starboard has been fully deprecated and integrated directly into the Trivy Operator framework. Platform teams should seek Trivy Operator for active development, utilizing Starboard's original specification strictly as a reference architecture.
 
-### Access Control (1)
+### Access Control
 
   - **(2025)** [==Permission Manager 🌟==](https://github.com/sighupio/permission-manager) <span class='md-tag md-tag--info'>⭐ 1.4k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-05-12'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ BSD-3-Clause</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An intuitive web application designed to govern Kubernetes Role-Based Access Control (RBAC). It enables cluster administrators to seamlessly provision users, generate Kubeconfigs, and bind specific permissions without manually editing complex YAML manifest specifications.
   - **(2025)** [**github.com/ContainerSSH/ContainerSSH**](https://github.com/ContainerSSH/ContainerSSH) <span class='md-tag md-tag--info'>⭐ 3.1k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-29'>🟢 2026-10</span> <span class='md-tag md-tag--info'>[CNCF SANDBOX]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — ContainerSSH is a high-security proxy server that dynamically spins up an isolated, single-use container in Kubernetes whenever a user initializes an SSH connection. It ensures strict credential verification and guarantees absolute environment isolation, preventing host namespace contamination.
@@ -487,7 +487,7 @@ search:
 ### Policy and Admission Control
 
   - **(2018)** [==box/kube-exec-controller==](https://github.com/box/kube-exec-controller) <span class='md-tag md-tag--info'>⭐ 126</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Curator Insight: Controller to restrict and audit shell execution inside Kubernetes pods. Live Grounding: Inactive for over five years. Superseded by newer ephemeral container mechanics, admission controllers (OPA/Kyverno), and modern service mesh execution boundaries.
-### Authentication (1)
+### Authentication
 
   - **(2024)** [**kubelogin 🌟**](https://github.com/int128/kubelogin) <span class='md-tag md-tag--info'>⭐ 2.4k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-01'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A kubectl plugin for OpenID Connect (OIDC) authentication, enabling integration with external identity providers like Okta, Keycloak, and Google. It runs locally to retrieve token credentials and automatically configures Kubeconfig for secure cluster access. In 2026, it is recognized as the de facto standard CLI tool for OIDC login flows within enterprise environments.
   - **(2023)** [kube-oidc-proxy](https://github.com/jetstack/kube-oidc-proxy) <span class='md-tag md-tag--info'>⭐ 474</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-08-10'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A reverse proxy that adds OIDC authentication to managed Kubernetes clusters (e.g., EKS, GKE, AKS) where modifying API server flags directly is restricted. It intercepts incoming API server requests, validates the OIDC token, and impersonates the user utilizing Kubernetes user impersonation headers. Active through 2026, it serves as a critical bridge for enterprise security compliance on managed platforms.
@@ -502,7 +502,7 @@ search:
 
   - **(2026)** [PaloAltoNetworks/rbac-police](https://github.com/PaloAltoNetworks/rbac-police) <span class='md-tag md-tag--info'>⭐ 353</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-03-21'>🟢 2025-03</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — RBAC Police is a specialized scanning tool built to discover and report privileged escalations and structural anomalies in Kubernetes cluster RBAC mappings. By analyzing cluster roles and bindings, it uncovers paths that malicious actors could use to gain administrative control. It remains an active security tool for hardening cluster control planes against lateral privilege escalation.
   - **(2022)** [rback: RBAC in Kubernetes visualizer 🌟🌟](https://github.com/team-soteria/rback) <span class='md-tag md-tag--info'>⭐ 400</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A security tool designed to query and visualize Kubernetes Role-Based Access Control (RBAC) configurations, outputting clean, interactive graph representations of bindings and roles. By mapping relationships between Users, Groups, ServiceAccounts, Roles, and ClusterRoles, it assists security auditors in identifying privilege escalation paths. In 2026, it is highly valued for rapid security auditing.
-### Admission Control (1)
+### Admission Control
 
   - **(2024)** [connaisseur](https://github.com/sse-secure-systems/connaisseur) <span class='md-tag md-tag--info'>⭐ 485</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-26'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An admission controller that integrates image signature verification (using Cosign, Notary, or other signatures) directly into Kubernetes' admission flow. It ensures only trusted, cryptographically signed container images can be deployed in the cluster. Highly secure and widely adopted in 2026 within supply-chain security pipelines.
 ### Audit and Compliance
@@ -526,7 +526,7 @@ search:
 ### Manifest Validation
 
   - **(2026)** [github.com/komodorio/validkube](https://github.com/komodorio/validkube) <span class='md-tag md-tag--info'>⭐ 836</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-01-29'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Validkube is a unified web-based scanning utility that combines Polaris, Trivy, and Kube-linter to analyze and secure Kubernetes manifest configurations. By consolidating multiple linters, it allows platform engineers to quickly identify security flaws, deprecations, and configuration drift in raw YAML files. The tool is highly suited for quick manual checks and rapid validation workflows.
-### Multi-tenancy (1)
+### Multi-tenancy
 
   - **(2026)** [thenewstack.io: Locking Down Kubernetes Containers with vcluster](https://thenewstack.io/locking-down-kubernetes-containers-with-vcluster) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This reference analysis explores locking down container isolation through virtual clusters, leveraging vcluster to enforce strict namespace boundaries. By limiting developer interaction to isolated guest control planes, enterprises eliminate risks associated with standard Kubernetes RBAC. The publication details design strategies for container lockdown, credential isolation, and audit compliance.
 ### Network Observability
@@ -551,7 +551,7 @@ search:
 
   - **(2021)** [chen-keinan/mesh-kridik](https://github.com/chen-keinan/mesh-kridik) <span class='md-tag md-tag--info'>⭐ 27</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-12-09'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A security auditing and compliance verification tool for cloud-native Service Meshes, validating configurations against strict benchmark rulesets. It supports meshes like Istio, Linkerd, and Consul.
   - **(2021)** [==Guard==](https://github.com/kubeguard/guard) <span class='md-tag md-tag--info'>⭐ 619</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Guard (by Appscode) is an advanced authentication and authorization engine built for Kubernetes, allowing secure webhook integrations with identity providers. Useful for scaling zero-trust validation within multi-tenant clusters.
-## Observability (1)
+## Observability
 
 ### Alerting and Notifications
 
@@ -587,13 +587,13 @@ search:
 ### Performance and Kernel
 
   - **(2022)** [==kube-ebpf-exporter 🌟==](https://github.com/ahas-sigs/kube-ebpf-exporter) <span class='md-tag md-tag--info'>⭐ 55</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — A Prometheus-compatible exporter that translates system events captured via custom eBPF programs into actionable metrics. This allows platform engineers to trace low-level syscalls, file system latency, and network performance with minimal overhead. The project represents a growing shift toward kernel-level observability.
-### Debugging (2)
+### Debugging
 
   - **(2025)** [**inspektor-gadget/inspektor-gadget**](https://github.com/inspektor-gadget/inspektor-gadget) <span class='md-tag md-tag--info'>⭐ 3k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-30'>🟢 2026-10</span> <span class='md-tag md-tag--info'>[CNCF SANDBOX]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — An advanced eBPF-based debugging and observability framework for Kubernetes clusters. It instruments system calls, network flows, and filesystem activities directly at the kernel level without injecting sidecars, delivering low-overhead runtime inspection and security auditing.
   - **(2025)** [github.com/replicatedhq/troubleshoot](https://github.com/replicatedhq/troubleshoot) <span class='md-tag md-tag--info'>⭐ 588</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-23'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A framework providing preflight checks and support-bundle collection capabilities for Kubernetes applications. Crucial for enterprise environments deploying applications onto heterogeneous on-premises or customer-managed clusters.
   - **(2021)** [github.com/JamesTGrant/kubectl-debug](https://github.com/JamesTGrant/kubectl-debug) <span class='md-tag md-tag--info'>⭐ 376</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-05-06'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A kubectl plugin designed to launch temporary debugging containers within a target pod namespace. Streamlines manual container introspection prior to the widespread adoption of native ephemeral containers.
   - **(2023)** [A Complete Guide to Kubectl exec](https://refine.dev/blog/kubectl-exec-command)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Comprehensive guide explaining the inner workings of the 'kubectl exec' command. Breaks down how connection handshakes occur between the API server, Kubelet, and container runtimes (CRI).
-### Networking (1)
+### Networking
 
   - **(2026)** [**kubeshark/kubeshark**](https://github.com/kubeshark/kubeshark) <span class='md-tag md-tag--info'>⭐ 12k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-01'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — An open-source, eBPF-driven network monitoring and L7 protocol debugging engine offering Wireshark-like inspection for Kubernetes. Captures, decodes, and records TCP/UDP traffic at the kernel level across dynamic microservices.
 ### Chatops
@@ -618,11 +618,11 @@ search:
 ### Audit Logging
 
   - **(2022)** [home.robusta.dev: Why everyone should track Kubernetes changes and top four' ways to do so](https://home.robusta.dev/blog/why-everyone-should-track-and-audit-kubernetes-changes-and-top-ways) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An analytical guide exploring the operational necessity of tracking live cluster configuration modifications. The post contrasts change-tracking methods, including Kubernetes API auditing, GitOps synchronization differentials, and real-time alerting engines like Robusta and Kubeshark.
-### Network Observability (1)
+### Network Observability
 
   - **(2022)** [dev.to: Pixie: an X-ray Machine for Kubernetes Traffic](https://dev.to/otomato_io/pixie-an-x-ray-machine-for-kubernetes-traffic-23pd)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — A comprehensive technical overview of Pixie, a CNCF-hosted, eBPF-powered observability framework. The guide details how Pixie leverages eBPF kernel probes to dynamically capture SQL commands, HTTP traffic, and performance metrics without code changes or sidecar injection overhead.
   - **(2021)** [Analyze Kubernetes Audit logs using Falco 🌟](https://github.com/developer-guy/falco-analyze-audit-log-from-k3s-cluster) <span class='md-tag md-tag--info'>⭐ 63</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — Demonstrates how to pipe Lightweight Kubernetes (K3s) API server audit logs directly into CNCF Falco. Perfect for resource-constrained edges and automated home lab deployments.
-## Application Delivery (1)
+## Application Delivery
 
 ### Gitops
 
@@ -642,7 +642,7 @@ search:
   - **(2024)** [==KubePlus - Kubernetes Operator to deliver Helm charts as-a-service 🌟==](https://github.com/cloud-ark/kubeplus) <span class='md-tag md-tag--info'>⭐ 735</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-03'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Delivers Helm charts as managed services by generating dynamic APIs. It secures multi-tenant pipelines, enforces platform utilization policies, and integrates Helm deployments with custom billing engines.
   - **(2021)** [==sheaf==](https://github.com/bryanl/sheaf) <span class='md-tag md-tag--info'>⭐ 30</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A packaging utility designed to compile Kubernetes application manifests and associated container image layers into standalone relocatable archives. Crucial for provisioning air-gapped systems or on-prem environments. The project is archived, with users directed to standard solutions like Carvel or Helm.
   - **(2022)** [acorn-io/acorn](https://github.com/obot-platform/obot) <span class='md-tag md-tag--info'>⭐ 829</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-12'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Acorn, which evolved towards the Obot platform under its maintainers, is a container-native application deployment framework. It simplifies standard Kubernetes complexity, packaging microservices, networks, and storage into clean, self-contained runtimes.
-### Admission Control (2)
+### Admission Control
 
   - **(2024)** [==kubewebhook==](https://github.com/slok/kubewebhook) <span class='md-tag md-tag--info'>⭐ 630</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-04-16'>🟢 2025-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A powerful SDK designed to streamline the implementation of Mutating and Validating Admission Webhooks in Go. It handles the low-level JSON patching and routing boilerplate, allowing developers to focus solely on custom validation rules and business policies.
 ### Configuration Management
@@ -670,7 +670,7 @@ search:
 
   - **(2024)** [**openshift/source-to-image**](https://github.com/openshift/source-to-image) <span class='md-tag md-tag--info'>⭐ 2.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-04'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Source-to-Image (S2I) is an enterprise-hardened build tool that compiles source code directly into ready-to-run container images by injecting code into a builder image. Originally built as a core component of Red Hat OpenShift, it offers repeatable, secure, and Dockerfile-free image builds. S2I remains highly relevant for secure enterprise workflows avoiding privileged Docker socket access.
   - **(2024)** [shipwright-io/build: shipwright](https://github.com/shipwright-io/build) <span class='md-tag md-tag--info'>⭐ 828</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--info'>[CNCF SANDBOX]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Shipwright is an extensible, CNCF-backed framework for building container images directly within Kubernetes. By utilizing Tekton pipelines under the hood, Shipwright abstractly supports multiple build strategies, including Kaniko, Cloud Native Buildpacks, and Source-to-Image. It enables platform engineering teams to define a secure, centralized image-building service for developers.
-### CICD (1)
+### CICD
 
   - **(2026)** [**werf/werf**](https://github.com/werf/werf) <span class='md-tag md-tag--info'>⭐ 4.7k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> <span class='md-tag md-tag--info'>[CNCF SANDBOX]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Werf is a mature, GitOps-driven deployment tool that bridges the gap between raw application code and active Kubernetes clusters. By handling container builds, Helm chart execution, and multi-tier rollout monitoring under a single interface, it simplifies continuous integration pipelines. Live grounding shows robust enterprise adoption due to its deterministic rebuild prevention and active build caching.
 ### Frameworks
@@ -686,9 +686,9 @@ search:
   - **(2022)** [Minnaker](https://github.com/armory/minnaker) <span class='md-tag md-tag--info'>⭐ 156</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-05-20'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An installer package developed by Armory to spin up a single-node Spinnaker instance quickly inside a lightweight Kubernetes cluster (using K3s). It was designed to facilitate Spinnaker evaluations and local sandbox development. By 2026, as Spinnaker's market footprint contraction continued, the Minnaker repository is considered a legacy reference project.
 ## Developer Experience
 
-### CLI Utilities (1)
+### CLI Utilities
 
-#### Context Management (1)
+#### Context Management
 
   - **(2026)** [==kubectx + kubens: : Power tools for kubectl🌟🌟==](https://github.com/ahmetb/kubectx) <span class='md-tag md-tag--info'>⭐ 20k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-05-15'>🟢 2026-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Highly optimized command-line utilities for switching context configurations and namespaces inside kubectl. Indispensable for multi-cluster environments, they radically optimize developer productivity and prevent accidental target execution via clear interactive lists.
   - **(2026)** [==fubectl==](https://github.com/kubermatic/fubectl) <span class='md-tag md-tag--info'>⭐ 1k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-08-12'>🟢 2026-08</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A widely adopted wrapper layer of shell helper functions and interactive `fzf` auto-completers designed to supercharge kubectl navigation. Radically simplifies log inspections, shell attachment prompts, and port forwarding setups.
@@ -698,23 +698,23 @@ search:
   - **(2025)** [==kubectl-tree==](https://github.com/ahmetb/kubectl-tree) <span class='md-tag md-tag--info'>⭐ 3.4k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-05-18'>🟢 2026-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A crucial kubectl plugin that queries Kubernetes APIs to visually construct and present the ownership tree of API objects via ownerReferences. Crucial for tracing the lineage of ReplicaSets, Pods, Deployments, and Custom Resources (CRDs) in active namespaces.
   - **(2022)** [==kubectl-isolate==](https://github.com/yteraoka/kubectl-isolate) <span class='md-tag md-tag--info'>⭐ 10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A troubleshooting plugin that temporarily isolates running pods from Service network targets by modifying selector labels. Enables in-depth live diagnostics on broken pod targets without tearing down functional setups.
   - **(2022)** [kube-exec 🌟](https://engineerd.github.io/kube-exec/introduction)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A streamlined wrapper designed to optimize interactive container access via kubectl exec. Cuts through repetitive argument flags and targets pods using quick matches to establish terminal tunnels.
-### Networking (2)
+### Networking
 
-#### Port Forwarding (1)
+#### Port Forwarding
 
   - **(2025)** [==txn2/kubefwd==](https://github.com/txn2/kubefwd) <span class='md-tag md-tag--info'>⭐ 4.2k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-27'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Kubefwd is an advanced CLI tool that forwards bulk ports from multi-namespace Kubernetes services straight to a local workstation, mapping loopback IP addresses to local DNS names in /etc/hosts. This permits developers to run local integration workflows against actual remote cluster dependencies seamlessly, bypassing complex ingress or VPN settings.
   - **(2022)** [ruoshan/autoportforward](https://github.com/ruoshan/autoportforward) <span class='md-tag md-tag--info'>⭐ 295</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ BSD-3-Clause</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Autoportforward is a lightweight developer helper tool designed to automatically monitor running pods and initiate background Kubernetes port-forwarding tunnels. When pods restart or scale, it cleanly self-heals and reinstates the connection. While useful, it lacks the multi-service DNS injection power of kubefwd.
 ### Image Building
 
   - **(2018)** [==Ko: Easy Go Containers 🌟==](https://github.com/ko-build/ko) <span class='md-tag md-tag--info'>⭐ 8.6k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-03'>🟢 2026-11</span> <span class='md-tag md-tag--info'>[CNCF SANDBOX]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A fast, lightweight container image builder custom-tailored for Go applications. ko builds and publishes images without requiring a local Docker daemon, producing secure, minimal distroless-base images by default.
-### UI Dashboards (1)
+### UI Dashboards
 
-#### Local Development (1)
+#### Local Development
 
   - **(2021)** [==KuUI (Kubernetes UI)==](https://github.com/viveksinghggits/kuui) <span class='md-tag md-tag--info'>⭐ 18</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-02-06'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An experimental visual management utility designed to make resource visualization intuitive. Aims to help junior developers navigate local clusters by listing deployments, services, and running pod instances clearly.
   - **(2022)** [kubedev 🌟](https://relferreira.github.io/kubedev)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A local desktop application wrapper giving developers real-time graphical insights into running local clusters. Simplifies common developer workflows like tailing logs, inspecting port-forwards, and viewing state changes without context-switching.
   - **(2022)** [**K8bit** — the tiny Kubernetes dashboard 🌟](https://github.com/learnk8s/k8bit) <span class='md-tag md-tag--info'>⭐ 141</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An ultra-lightweight, visual Kubernetes dashboard optimized for quick local development cycles. It renders operational resource states dynamically without incurring the high host memory or CPU overhead of standard web-native platforms.
-### Configuration Management (1)
+### Configuration Management
 
 #### Visual Generators
 
@@ -736,7 +736,7 @@ search:
 ### Ai-assisted Coding
 
   - **(2025)** [Claude Code in Action](https://anthropic.skilljar.com/claude-code-in-action)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An official hands-on tutorial and demonstration course by Anthropic showing the real-world utility of Claude Code. It covers basic terminal setups, interactive file refactoring, automated git commit orchestration, and contextual testing loops. Highly valuable for teams integrating terminal-based AI agents directly into daily engineering pipelines.
-### Local Development (2)
+### Local Development
 
   - **(2022)** [github.com/jetpack-io/launchpad ⭐](https://github.com/jetify-com/launchpad) <span class='md-tag md-tag--info'>⭐ 415</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-06-12'>🟢 2025-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Launchpad is a CLI tool developed by Jetpack (now Jetify) that allows developers to run their code in Kubernetes with zero initial configuration. It builds, publishes, and deploys applications directly into target namespaces seamlessly.
 ### Graphical User Interfaces
@@ -777,16 +777,16 @@ search:
 ### Overlay Networking
 
   - **(2026)** [==Nebula==](https://github.com/slackhq/nebula) <span class='md-tag md-tag--info'>⭐ 18k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An ultra-secure, highly scalable overlay networking tool developed by Slack. It utilizes Noise-protocol encryption to link nodes spanning multi-cloud platforms, physical clusters, and home networks. It acts as an exceptionally reliable, high-performance network overlay standard.
-### Admission Control (3)
+### Admission Control
 
   - **(2021)** [==github.com: dnsconfig-injector - Mutating Admission Webhook for dnsconfig' pod injection==](https://github.com/karampok/dnsconfig-injector) <span class='md-tag md-tag--info'>⭐ 30</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-01-19'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A specialized Mutating Admission Webhook that injects customized `dnsConfig` schemas into target pods at runtime. This alleviates the need for manual configuration of resolving hosts inside microservices manifests. Live usage points to a stable but legacy posture, as native Kubernetes DNS config inheritance has matured.
-### Identity and Access (1)
+### Identity and Access
 
   - **(2024)** [==RBACSync 🌟==](https://github.com/cruise-automation/rbacsync) <span class='md-tag md-tag--info'>⭐ 242</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-12-18'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A synchronization tool that translates active identity directory groups (e.g., Okta, Azure AD) directly into local Kubernetes RBAC configurations. Eliminates configuration drifts and automates security lifecycles when onboarding engineers. High reliability for multi-tenant enterprise platforms.
 ### Service Access
 
   - **(2022)** [==port-map-operator==](https://github.com/MOZGIII/port-map-operator) <span class='md-tag md-tag--info'>⭐ 28</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-01-24'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An operator that automates mapping physical node ports or external router ports directly to target service resources inside the cluster. Excellent for homelabs or edge gateways that need dynamically updated router UPnP mapping profiles.
-### Vulnerability Scanning (1)
+### Vulnerability Scanning
 
   - **(2024)** [==kubestriker 🌟==](https://github.com/vchinnipilli/kubestriker) <span class='md-tag md-tag--info'>⭐ 1k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-04-06'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A dedicated pentesting tool designed to audit, explore, and report vulnerabilities inside Kubernetes environments. It probes misconfigured webhooks, open API endpoints, and insecure ports to locate potential compromise vectors. Essential for red-teaming exercises.
 ### Kubernetes Networking
@@ -796,7 +796,7 @@ search:
 
 ### Log Aggregation
 
-#### CLI Utilities (2)
+#### CLI Utilities
 
   - **(2015)** [==Stern 🌟==](https://github.com/stern/stern) <span class='md-tag md-tag--info'>⭐ 4.9k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-25'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Stern is a highly efficient Go-based CLI utility that tails logs from multiple pods and containers within a cluster, utilizing regular expressions for flexible Pod selection. It automatically handles the lifecycle of newly spawned pods, appending them to the output stream on the fly.
   - **(2010)** [==Kubetail 🌟==](https://github.com/johanhaleby/kubetail) <span class='md-tag md-tag--info'>⭐ 3.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-09-08'>🟢 2026-09</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Johanhaleby's Kubetail is a lightweight, widely adopted Bash script that aggregates logs from multiple Kubernetes Pods into a single streaming stdout stream. It utilizes wildcard and regex matching patterns to capture dynamic Pod names, color-coding outputs per container to streamline manual log inspections.
@@ -807,7 +807,7 @@ search:
 
   - **(2020)** [==github.com: Pixie - Instant Kubernetes-Native Application Observability==](https://github.com/pixie-io/pixie) <span class='md-tag md-tag--info'>⭐ 6.6k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-19'>🟢 2026-10</span> <span class='md-tag md-tag--info'>[CNCF SANDBOX]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — An entry detailing the Pixie platform's open-source repository, which provides automatic kernel-level telemetry extraction using advanced eBPF probes. This allows immediate system-wide analysis of microservice network communications without app modifications.
   - **(2020)** [==px.dev: Pixie==](https://px.dev) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — Pixie is a CNCF-sandbox eBPF-driven observability platform designed to monitor Kubernetes workloads with zero manual code instrumentation. It dynamically gathers telemetry data including network flow and CPU usage profiles by tapping directly into the Linux kernel.
-### Resource Cleanup (1)
+### Resource Cleanup
 
 #### Cluster Hygiene
 
@@ -816,12 +816,12 @@ search:
 ### Cluster Management Platforms
 
   - **(2017)** [==github.com/portainer/portainer==](https://github.com/portainer/portainer) <span class='md-tag md-tag--info'>⭐ 39k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-24'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Zlib</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Portainer is a container management application that simplifies configuration and monitoring of multi-engine container environments, including Kubernetes. Featuring an intuitive web interface, it lowers the operational barrier for developers and sysadmins, facilitating application delivery and role-based access control.
-### Developer Productivity (1)
+### Developer Productivity
 
   - **(2023)** [==github.com/hcavarsan/kftray ⭐==](https://github.com/hcavarsan/kftray) <span class='md-tag md-tag--info'>⭐ 1.6k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-01'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-3.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — KFTray is a desktop-native menubar utility designed to manage multiple simultaneous kubectl port forwarding connections. It simplifies complex local development loops by allowing engineers to save, group, and dynamically trigger port-forward rules across distinct clusters and namespaces.
-## Gitops and Delivery (1)
+## Gitops and Delivery
 
-### Configuration Management (2)
+### Configuration Management
 
   - **(2021)** [==github.com/Wilfred/difftastic==](https://github.com/Wilfred/difftastic) <span class='md-tag md-tag--info'>⭐ 25k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-12'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Difftastic is a structural diff tool that compares source files based on their abstract syntax trees (ASTs). For platform teams, it filters out noise like formatting shifts in Kubernetes manifests and highlights genuine semantic changes. It dramatically increases review speeds for complex changes.
   - **(2016)** [==github.com/kubernetes/git-sync ⭐==](https://github.com/kubernetes/git-sync) <span class='md-tag md-tag--info'>⭐ 2.7k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Git-sync is a robust, lightweight sidecar container designed to continuously synchronize a targeted Git repository into a locally mounted volume. It is widely leveraged inside Kubernetes Pods to deliver static assets, configuration scripts, and policies to main application processes without requiring image rebuilds.
@@ -834,10 +834,10 @@ search:
 ### Dependency Management
 
   - **(2021)** [==github.com/updatecli/updatecli==](https://github.com/updatecli/updatecli) <span class='md-tag md-tag--info'>⭐ 1k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Updatecli is a declarative dependency management engine designed to automate updates across infrastructure manifests and Dockerfiles. It uses configuration files to track external sources (like GitHub releases) and apply updates to Git targets. It reduces manual maintenance chores in GitOps repositories.
-### CICD (2)
+### CICD
 
   - **(2022)** [==github.com/lsdopen/ahoy==](https://github.com/lsdopen/ahoy) <span class='md-tag md-tag--info'>⭐ 77</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Ahoy streamlines deployment validation in delivery pipelines by managing Kubernetes manifest configurations. It works as an intermediary script engine to verify configuration structures prior to deployment execution. It helps teams ensure compliance inside automated pipelines.
-## Cluster Management (2)
+## Cluster Management
 
 ### Scheduling and Node Assignment
 
@@ -864,16 +864,16 @@ search:
 ### Provisioning
 
   - **(2024)** [**kubermatic/kubeone 🌟**](https://github.com/kubermatic/kubeone) <span class='md-tag md-tag--info'>⭐ 1.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-04'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — KubeOne is a highly opinionated, declarative Kubernetes cluster provisioning and lifecycle management tool. Utilizing the Cluster API under the hood, it automates the creation, upgrade, and maintenance of single control-plane or highly-available clusters across various cloud providers and bare-metal environments.
-### Autoscaling (1)
+### Autoscaling
 
   - **(2022)** [custom-pod-autoscaler](https://github.com/jthomperoo/custom-pod-autoscaler) <span class='md-tag md-tag--info'>⭐ 301</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-03-26'>🟢 2026-03</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A framework allowing developers to write custom pod autoscaling logic inside Kubernetes, bypassing rigid HPA limitations. By supporting custom metrics, user-defined shell scripts, or HTTP APIs, it enables fine-grained scaling patterns tailored to specialized processing workloads.
-### Bare Metal (1)
+### Bare Metal
 
   - **(2023)** [telekom/das-schiff](https://github.com/telekom/das-schiff) <span class='md-tag md-tag--info'>⭐ 365</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-09-04'>🟢 2025-09</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Das Schiff is Deutsche Telekom's production-grade engine for bootstrapping and operating bare-metal, highly resilient Kubernetes clusters designed for telecom and network functions virtualization (NFV). Utilizing declarative GitOps principles, it enables robust infrastructure management at scale, complying with extreme security and low-latency network constraints.
 ### Cloud Provisioning
 
   - **(2021)** [salesforce/Craft](https://github.com/salesforce/craft) <span class='md-tag md-tag--info'>⭐ 91</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-02'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ BSD-3-Clause</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Salesforce Craft was a specialized framework built for designing, orchestrating, and provisioning scalable multi-tenant infrastructure. It has since been archived, with its capabilities transitioned to Cloud Provider APIs and Cluster API.
-### Configuration Management (3)
+### Configuration Management
 
   - **(2021)** [Tagger](https://github.com/ricardomaraschini/tagger) <span class='md-tag md-tag--info'>⭐ 16</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-19'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A custom controller designed to monitor container image registries and automatically update reference tags on corresponding deployment resources upon registry changes, though now generally managed by GitOps controllers like Argo Image Updater.
 ### Hardware Discovery
@@ -882,7 +882,7 @@ search:
 ### Localization
 
   - **(2021)** [k8tz/k8tz: Kubernetes Timezone Controller](https://github.com/k8tz/k8tz) <span class='md-tag md-tag--info'>⭐ 529</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-31'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An admission controller that automates timezone configuration inside Kubernetes container workloads. It mounts host tzdata directories and sets dynamic environment options without manual pod manifest updates.
-### Multi-tenancy (2)
+### Multi-tenancy
 
   - **(2026)** [vcluster.com](https://www.vcluster.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — vcluster represents the industry-leading standard for running virtual Kubernetes clusters inside a single physical host namespace. It isolates the control plane, including API servers, storage, and controllers, reducing resource overhead compared to dedicated hardware nodes. This architecture significantly accelerates testing cadences and simplifies complex multi-tenant control paradigms.
 ### Performance Tuning
@@ -895,10 +895,10 @@ search:
 
   - **(2021)** [k8s-mirror: Creates a local mirror of a kubernetes cluster in a docker container' to support offline reviewing 🌟](https://github.com/darkbitio/k8s-mirror) <span class='md-tag md-tag--info'>⭐ 337</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — This utility clones dynamic Kubernetes cluster state representations directly into a local Docker container for offline querying. By replicating live configurations into a sandboxed environment, it enables safe security audits.
   - **(2020)** [Cluster Cloner 🌟](https://github.com/doitintl/clustercloner) <span class='md-tag md-tag--info'>⭐ 33</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-02-14'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — A command-line utility used to replicate or clone the configuration of a GKE cluster into another GKE cluster. While useful during early GCP iterations, it has been superseded by structured GitOps methodologies and multi-cluster tools like Velero.
-### Cost Optimization (1)
+### Cost Optimization
 
   - **(2019)** [kubeonoff](https://github.com/GambitResearch/kubeonoff) <span class='md-tag md-tag--info'>⭐ 24</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A simple web dashboard designed to allow non-technical team members to scale Kubernetes deployments and statefulsets down to zero or back up. Serves as an early operational utility for dev environment cost reduction.
-### Resource Cleanup (2)
+### Resource Cleanup
 
   - **(2022)** [NS Killer](https://github.com/germainlefebvre4/ns-killer) <span class='md-tag md-tag--info'>⭐ 18</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A utility created to clean up persistent namespaces stuck in the Terminating state, often caused by lingering finalizers on external resources. It safely identifies blockages, clears remaining finalizers, and forces deletion without compromising API health.
 ### Resource Optimization
@@ -910,33 +910,33 @@ search:
   - **(2020)** [bul: Interactive TUI for Exploring Kubernetes Container Logs](https://github.com/ynqa/bul) <span class='md-tag md-tag--info'>⭐ 17</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-05-23'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An interactive Terminal User Interface (TUI) written in Go designed to query and stream local Kubernetes container logs. Live Grounding Note: Because development has remained inactive for years, it is considered legacy; modern engineers typically use tools like K9s or Stern in active production.
 ## Kubernetes
 
-### Multi-tenancy (3)
+### Multi-tenancy
 
   - **(2020)** [==kubernetes-sigs/hierarchical-namespaces: The Hierarchical Namespace Controller (HNC)==](https://github.com/kubernetes-retired/hierarchical-namespaces) <span class='md-tag md-tag--info'>⭐ 664</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-04-07'>🟢 2025-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — The Hierarchical Namespace Controller (HNC) allowed users to establish parent-child relationships between namespaces to propagate policies, secrets, and roles. Although highly influential for multi-tenant self-service models, the repository has been officially retired as of recent CNCF updates, steering teams toward newer vcluster or namespace-controller patterns.
-### Node Management (2)
+### Node Management
 
   - **(2022)** [==github.com/Azure/eraser 🌟==](https://github.com/eraser-dev/eraser) <span class='md-tag md-tag--info'>⭐ 626</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-30'>🟢 2026-10</span> <span class='md-tag md-tag--info'>[CNCF SANDBOX]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Eraser is a Kubernetes native tool designed to clean up unused, dangling, and vulnerable images from cluster nodes. Operating as an automated daemonset controller, it significantly reduces host disk utilization and minimizes the attack surface across production fleets.
-### Developer Experience (1)
+### Developer Experience
 
   - **(2021)** [==vmware-tanzu/buildkit-cli-for-kubectl (kubectl plugin)==](https://github.com/vmware-archive/buildkit-cli-for-kubectl) <span class='md-tag md-tag--info'>⭐ 504</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-09-28'>🕒 2023</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A kubectl plugin designed to execute container builds directly on remote BuildKit instances inside clusters. Live grounding confirms the project has been archived under VMware, steering teams to direct BuildKit operators or Kaniko.
   - **(2023)** [Kubernetes: Un tour por los comandos básicos](https://www.youtube.com/shorts/VP4JoijL_TY?si=dBGfs6sn1ryzPcYT) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/VP4JoijL_TY' data-yt-raw='https://www.youtube.com/shorts/VP4JoijL_TY?si=dBGfs6sn1ryzPcYT' data-yt-short='1' data-yt-title='Kubernetes: Un tour por los comandos básicos'>▶ Short</button> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A rapid-format video tutorial introducing basic kubectl commands to junior administrators. It provides quick visual examples of resource inspection, namespace switching, and logs viewing.
   - **(2023)** [kubetools.io: Why K9s Should Be Your Go-To Tool for Kubernetes Management](https://kubetools.io/why-k9s-should-be-your-go-to-tool-for-kubernetes-management)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This guide details the operational efficiency gains of adopting K9s, a terminal-based UI for interacting with Kubernetes clusters. It contrasts standard kubectl workflows with K9s' real-time, keyboard-driven navigation, logs streaming, and resource monitoring.
-### Networking (3)
+### Networking
 
   - **(2021)** [==kubernetes-sigs/kpng==](https://github.com/kubernetes-retired/kpng) <span class='md-tag md-tag--info'>⭐ 240</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-07-09'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Originally conceived as the next-generation Kubernetes Proxy (KPNG) to split kube-proxy into a clean control plane and specialized data planes. Live grounding confirms the project has been officially retired by SIG Network, though its architectural lessons on decoupled state distribution continue to influence modern custom dataplane designs.
-### Observability (2)
+### Observability
 
   - **(2022)** [==github.com/oslabs-beta/oslabs==](https://github.com/oslabs-beta/KubernOcular) <span class='md-tag md-tag--info'>⭐ 65</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MPL-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — KubernOcular is an open-source visualizer and troubleshooting tool designed to map and monitor live Kubernetes topologies. It helps operators identify bottlenecks and configuration misalignments by representing workloads and networking rules in an intuitive graphical flow.
 ### Aiops
 
-#### Diagnostics (1)
+#### Diagnostics
 
   - **(2023)** [chat.openai.com: Kube Debugger: A Kubernetes error debugger offering diagnostic and resolution guidance.](https://chatgpt.com/g/g-TCE8R7bcL-kube-debugger)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A tailored GPT agent built to assist platform engineers in identifying root causes for common Kubernetes failures, such as CrashLoopBackOff and ImagePullBackOff. It combines community troubleshooting knowledge with interactive remediation scripts.
   - **(2023)** [kubetools.io: KoPylot: An AI-Powered Kubernetes Assistant for DevOps & Developers](https://kubetools.io/kopylot-an-ai-powered-kubernetes-assistant-for-devops-developers)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — KoPylot leverages Large Language Models (LLMs) to diagnose cluster issues, audit manifest files for security violations, and write YAML configurations. It streamlines daily DevOps troubleshooting loops by translating natural language requests into operational context.
-### Platform Engineering (3)
+### Platform Engineering
 
   - **(2022)** [salaboy.com: Building platforms on top of Kubernetes: VCluster and Crossplane](https://www.salaboy.com/2022/08/03/building-platforms-on-top-of-kubernetes-vcluster-and-crossplane)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural analysis exploring how to assemble developer platforms using Crossplane for cloud resource provisioning and vcluster for lightweight, isolated virtual control planes. It underscores the modern paradigm of 'Kubernetes as a control plane' rather than just a container orchestrator.
-## Networking (4)
+## Networking
 
 ### DNS and Ingress
 
@@ -989,7 +989,7 @@ search:
 
 ### Kubernetes Tooling
 
-#### Developer Experience (2)
+#### Developer Experience
 
   - **(2024)** [==Portfall: A desktop k8s port-forwarding portal for easy access to all your cluster UIs 🌟==](https://github.com/Rested/portfall) <span class='md-tag md-tag--info'>⭐ 127</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-03-06'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Portfall is a modern desktop application for managing Kubernetes port-forwarding configurations. Offers a convenient visual portal that eliminates repetitive manual CLI port-forward multiplexing during local service integrations.
   - **(2023)** [==Access Pod Online using Podtnl==](https://github.com/nnrthota/podtnl) <span class='md-tag md-tag--info'>⭐ 65</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Podtnl is a lightweight command-line utility designed to expose services running in remote Kubernetes pods over secure HTTP tunnels. Allows engineers to easily share, demo, and test internal endpoints without complex Ingress and DNS setups.
@@ -1003,20 +1003,20 @@ search:
   - **(2022)** [==kubech (kubectl change)==](https://github.com/DevOpsHiveHQ/kubech) <span class='md-tag md-tag--info'>⭐ 156</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-04-23'>🟢 2025-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — kubech (kubectl change) is a lightweight CLI utility that enables rapid, interactive switching of Kubernetes contexts and namespaces. Enhances workflow security by reducing terminal navigation steps.
 ## Container Orchestration
 
-### Kubernetes (1)
+### Kubernetes
 
   - **(2026)** [==realvz/awesome-eks: A curated list of awesome tools for Amazon EKS 🌟==](https://github.com/realvz/awesome-eks) <span class='md-tag md-tag--info'>⭐ 340</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-04-26'>🟢 2026-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A community-curated list of tools, security extensions, and configuration practices designed for Amazon EKS operators. It serves as a practical, hands-on repository for tuning ingress resources, Karpenter autoscaling, and CloudWatch agent integrations. Essential for SRE teams maintaining production-grade Kubernetes workloads on AWS.
 ### Image Engineering
 
   - **(2021)** [**technology.doximity.com: Buildpacks vs Dockerfiles 🌟**](https://technology.doximity.com/articles/buildpacks-vs-dockerfiles) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Contrasts declarative Cloud Native Buildpacks (CNB) with manual imperative Dockerfile structures. Analyzes the security, consistency, and build speed tradeoffs, arguing that CNBs represent a superior approach to packaging corporate applications at scale.
-### Kubernetes Networking (1)
+### Kubernetes Networking
 
   - **(2025)** [NFTables mode for kube-proxy in Kubernetes](https://kubernetes.io/blog/2025/02/28/nftables-kube-proxy) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines the transition of `kube-proxy` from traditional `iptables` and IPVS modes to the modern `nftables` backend in Kubernetes. Highlighting structural efficiency, the article explores how nftables reduces CPU-bound routing overhead and improves packet processing scalability in massive cluster environments.
   - **(2024)** [==Floci - An AWS Local Emulator Alternative==](https://github.com/floci-io/floci) <span class='md-tag md-tag--info'>⭐ 27k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-01'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An active and highly performant local alternative to localstack. Emulates AWS cloud service behavior locally using specialized lightweight container footprints.
   - **(2025)** [==Devtron==](https://github.com/devtron-labs/devtron) <span class='md-tag md-tag--info'>⭐ 5.6k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-30'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A comprehensive, open-source AppOps platform for Kubernetes designed to consolidate CI/CD pipelines, GitOps, observability, and cost optimization. Provides self-service deployment interfaces, security checks, and deep resource validation for multicluster operations.
   - **(2022)** [kuberlogic](https://github.com/kuberlogic/kuberlogic) <span class='md-tag md-tag--info'>⭐ 228</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Kuberlogic is an open-source operator-driven engine designed to turn standard open-source databases (PostgreSQL, MySQL, Redis) into a managed Database-as-a-Service (DBaaS) on Kubernetes. It automates backups, scaling, auto-healing, and monitoring, providing a self-hosted alternative to RDS. However, it remains a smaller community effort.
   - [Skopeo](https://github.com/podman-container-tools/skopeo) <span class='md-tag md-tag--info'>⭐ 11k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Technical documentation and implementation reference for Skopeo covering Skopeo in Container Managers (github.com).
-## Configuration Management (4)
+## Configuration Management
 
 ### Upgrade Governance
 
@@ -1031,7 +1031,7 @@ search:
 
   - **(2023)** [kustomizer](https://kustomizer.dev) 🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Kustomizer is an experimental command-line tool designed to inspect, diff, and apply Kubernetes configurations packaged as OCI artifacts. Built on top of Kustomize principles, it attempts to streamline the delivery of customized YAML configurations directly from OCI registries. While innovative for GitOps pipelines, it remains a niche option compared to Helm or standard Kustomize.
   - **(2020)** [**Kpt**: Packaging up your Kubernetes configuration with git and YAML since' 2014 **(Google)**](https://opensource.googleblog.com/2020/03/kpt-packaging-up-your-kubernetes.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A declarative configuration packaging and customization tool based on the 'WYSIWYG' model. Leveraging KRM (Kubernetes Resource Model), it enables users to package, fetch, customize, and validate raw YAML files using a structured pipeline approach instead of complex templating.
-### Gitops (1)
+### Gitops
 
   - **(2021)** [Jabos](https://github.com/srfrnk/jabos) <span class='md-tag md-tag--info'>⭐ 3</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-12-19'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Jabos (Just Another Bunch of Specs) is an experimental developer-centric GitOps workflow tool. It attempts to dramatically simplify Kubernetes configurations by utilizing abstract JSON/JS specifications instead of verbose YAML manifests, compiling down to standard Kubernetes APIs. While creative, it remains a low-adoption hobbyist project.
 ### IaC and Sdks
@@ -1048,13 +1048,13 @@ search:
   - **(2019)** [==inguardians/peirates==](https://github.com/inguardians/peirates) <span class='md-tag md-tag--info'>⭐ 1.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-29'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Peirates is a dedicated Kubernetes post-exploitation penetration testing tool designed to automate cluster privilege escalation and asset traversal. Once a container boundary is breached, Peirates scans for exposed credentials, ServiceAccounts, and API permissions.
   - **(2020)** [==github.com/cyberark/kubesploit 🌟==](https://github.com/cyberark/kubesploit) <span class='md-tag md-tag--info'>⭐ 1.2k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-02-03'>🟢 2025-02</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-3.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Kubesploit is a dedicated container penetration testing framework engineered for red-teaming containerized environments. Using an agent-based model, it simulates realistic attacks inside Kubernetes clusters, evaluating vulnerabilities such as pod escapes.
   - **(2021)** [==quarkslab/kdigger==](https://github.com/quarkslab/kdigger) <span class='md-tag md-tag--info'>⭐ 490</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-11-07'>🟢 2025-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Kdigger is a lightweight context-discovery tool designed to run inside Kubernetes pods to probe runtime isolation and discover container escape opportunities. Actively checking for capabilities, namespaces, and mount configurations, it generates detailed threat-assessment profiles.
-### Educational Material (1)
+### Educational Material
 
   - **(2021)** [intellipaat.com: What is Penetration Testing?](https://intellipaat.com/blog/what-is-penetration-testing)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This resource is an introductory educational article outlining the core principles, methodologies, and phases of penetration testing. It serves as a foundational guide for engineers transitioning into security-conscious infrastructure architectures.
-### Policy Enforcement (1)
+### Policy Enforcement
 
   - **(2021)** [dev.to: CI With Datree](https://dev.to/thenjdevopsguy/ci-with-datree-4h8d)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This tutorial provides a walkthrough for integrating Datree into active Continuous Integration (CI) workflows to enforce schema validation and policy enforcement. It details how to prevent misconfigured Kubernetes manifests from entering cluster state.
-## Storage (1)
+## Storage
 
 ### Kubernetes Storage
 
@@ -1081,7 +1081,7 @@ search:
 
   - **(2019)** [==kube-vip==](https://github.com/kube-vip/kube-vip) <span class='md-tag md-tag--info'>⭐ 3k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> <span class='md-tag md-tag--info'>[CNCF SANDBOX]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Kube-Vip is a lightweight virtual IP and load balancer engine designed for bare-metal Kubernetes environments, offering high availability for both control planes and LoadBalancer-type services. Operating as a DaemonSet, it negotiates IP addresses.
   - **(2018)** [==doitintl/kubeIP==](https://github.com/doitintl/kubeIP) <span class='md-tag md-tag--info'>⭐ 449</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-14'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — KubeIP is an automation daemon engineered specifically for Google Kubernetes Engine (GKE) clusters. By dynamically assigning reserved static external IPs to newly provisioned GKE cluster nodes, it simplifies firewall configurations for external enterprise integrations.
-### Multi-cluster Routing (1)
+### Multi-cluster Routing
 
   - **(2023)** [==github.com/Trolley-MGMT/trolleymgmt==](https://github.com/Trolley-MGMT/trolleymgmt) <span class='md-tag md-tag--info'>⭐ 113</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-09-20'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Trolley-MGMT is a control plane assistant designed to coordinate multi-cluster ingress routing and traffic mapping. It simplifies workload migrations and network path resolution across physical boundaries. It offers a lightweight model for traffic management without full mesh overhead.
 ## Testing
@@ -1097,7 +1097,7 @@ search:
   - **(2023)** [piotrminkowski.com: Testing Java Apps on Kubernetes with Testkube](https://piotrminkowski.com/2023/11/27/testing-java-apps-on-kubernetes-with-testkube) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive developer guide showing how to deploy, execute, and monitor Java microservice tests within a Kubernetes cluster using Testkube. It details configuring Maven and JUnit test executors within Testkube's native execution plane.
 ### Simulation and Emulation
 
-#### Cluster Management (3)
+#### Cluster Management
 
   - **(2025)** [**kubernetes-sigs/kwok**](https://github.com/kubernetes-sigs/kwok) <span class='md-tag md-tag--info'>⭐ 3.2k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-29'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — KWOK (Kubernetes WithOut Kubelet) is an official SIG-sponsored emulator that spins up thousands of virtual nodes in seconds. By executing without actual kubelet footprints, it enables developers to simulate massive scale clusters, scheduler constraints, and operator behaviors on a standard laptop.
   - **(2023)** [infoq.com: Kwok, a Tool to Spin up Kubernetes Nodes in a Second](https://www.infoq.com/news/2023/03/kwok-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An insightful InfoQ technical review detailing the architecture of KWOK (Kubernetes WithOut Kubelet). It highlights how virtualizing node control loops allows developers to simulate high-scale environments with extremely low compute footprint, facilitating fast controller tuning.
@@ -1113,7 +1113,7 @@ search:
 ### AWS Automation
 
   - **(2026)** [Enhanced Local IDE Experience for AWS Step Functions](https://aws.amazon.com/blogs/compute/introducing-an-enhanced-local-ide-experience-for-aws-step-functions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Details local IDE integration utilities for designing and tracing AWS Step Functions. Enhances developer inner-loops by rendering local visual workflow representations and offering live Amazon States Language schema validation directly in-editor.
-### Infrastructure As Code (1)
+### Infrastructure As Code
 
   - **(2026)** [TerraSchema: Generate JSON Schema from Terraform Configurations](https://github.com/HewlettPackard/terraschema) <span class='md-tag md-tag--info'>⭐ 75</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-12-08'>🟢 2025-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A specialized CLI tool that parses declared Terraform configurations to generate structural JSON Schemas. Useful for running runtime validation scripts on dynamic inputs or verifying API schemas during configuration processing.
 ### Kubernetes and Operators
@@ -1138,16 +1138,16 @@ search:
     - **(2021)** [collabnix.com: Top 10 Kubernetes Tools You Need for 2021 – Part 1](https://collabnix.com/top-10-kubernetes-tools-you-need-for-2021)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A curated industry roundup detailing popular and utility-driven Kubernetes management tools. Highlights solutions targeting troubleshooting, security analysis, and configuration auditing, providing engineers with a concise menu of modern infrastructure tooling.
     - **(2021)** [youtube: 10 Must-Have Kubernetes Tools | DevOps Toolkit](https://www.youtube.com/watch?v=CB79eTFbR0w&feature=youtu.be) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/CB79eTFbR0w' data-yt-raw='https://www.youtube.com/watch?v=CB79eTFbR0w&amp;feature=youtu.be' data-yt-short='0' data-yt-title='youtube: 10 Must-Have Kubernetes Tools | DevOps Toolkit'>▶ Watch</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Video review explaining 10 top-tier tooling integrations designed to optimize development and ops inside Kubernetes clusters. Covers developer environments, CLI replacements, policy engines, and local deployment options to elevate developer velocity.
 
-### Kubernetes (2)
+### Kubernetes
 
   - **(2025)** [==Cluster Monitoring stack for ARM / X86-64 platforms==](https://github.com/carlosedp/cluster-monitoring) <span class='md-tag md-tag--info'>⭐ 754</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-08-22'>🟢 2025-08</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A specialized telemetry suite crafted for physical, edge, and multi-architecture Kubernetes clusters running on ARM or x86 systems. Extends modern operators to resource-constrained environments.
-### Developer Experience (3)
+### Developer Experience
 
   - **(2022)** [opensource.com: 5 open source tools for developing on the cloud](https://opensource.com/article/22/4/open-source-tools-developing-cloud)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Reviews five open-source utilities designed to simplify the cloud development process. Explores patterns including container build optimization, local virtualization engines, and infrastructure code validations to help developers minimize localized feedback loops.
-### Kubernetes Security (1)
+### Kubernetes Security
 
   - **(2022)** [developers.redhat.com: 8 open source Kubernetes security tools](https://developers.redhat.com/articles/2022/06/20/8-open-source-kubernetes-security-tools)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Evaluates eight open-source security utilities critical for securing containerized environments. Highlights runtime threat detectors, IaC scanners, policy compliance checkers, and secrets managers, discussing deployment strategies for secure platform engineering.
-## Resource Management (1)
+## Resource Management
 
 ### Automation and Tools
 
@@ -1190,7 +1190,7 @@ search:
   - **(2021)** [seaworthy: A CLI to verify #Kubernetes resource health !! 🌟](https://github.com/cakehappens/seaworthy) <span class='md-tag md-tag--info'>⭐ 39</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A testing-focused CLI utility used to run health checks and smoke tests against newly deployed Kubernetes resources. It validates endpoints, ingress routing, and pod states match expected operating metrics before promoting releases.
   - **(2020)** [junit5-kubernetes](https://github.com/JeanBaptisteWATENBERG/junit5-kubernetes) <span class='md-tag md-tag--info'>⭐ 42</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A JUnit 5 extension that allows Java developers to integrate Kubernetes clusters dynamically into their automated testing suites, provisioning temporary namespaces and managing resources during test lifecycles.
   - **(2018)** [k8s-harness 🌟](https://github.com/carlosonunez/k8s-harness)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A legacy testing framework designed to rapidly provision and tear down ephemeral Kubernetes development harnesses. While useful in early CI, modern virtual cluster setups like vcluster or Kind provide much higher speed and fidelity.
-### Image Building (1)
+### Image Building
 
   - **(2021)** [kubectl build (formerly known as kubectl-kaniko)](https://github.com/kvaps/kubectl-build) <span class='md-tag md-tag--info'>⭐ 149</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A kubectl plugin that allows developers to build container images directly within a remote Kubernetes cluster utilizing the Google Kaniko engine. This eliminates the requirement of running docker-in-docker or local build daemons.
 ## Security and Compliance
@@ -1199,19 +1199,19 @@ search:
 
   - **(2021)** [==anchore/syft==](https://github.com/anchore/syft) <span class='md-tag md-tag--info'>⭐ 9.1k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-12'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An advanced security tool engineered to generate detailed Software Bill of Materials (SBOM) from container images, file systems, and archives. Syft identifies package structures to track vulnerable subcomponents in modern supply chain governance.
   - **(2021)** [openclarity/kubeclarity](https://github.com/openclarity/kubeclarity) <span class='md-tag md-tag--info'>⭐ 44</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-10-14'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A continuous security and compliance engine that analyzes SBOM schemas, catalogs project dependencies, and alerts operators to container vulnerabilities. It integrates with runtime monitors and CI/CD pipelines.
-### Identity and Access (2)
+### Identity and Access
 
   - **(2018)** [nabsul/k8s-ecr-login-renew: Renew Kubernetes Docker secrets for AWS ECR](https://github.com/nabsul/k8s-ecr-login-renew) <span class='md-tag md-tag--info'>⭐ 228</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-01-17'>🟢 2026-01</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A cron utility designed to update expiring AWS ECR registry tokens automatically within Kubernetes cluster namespaces. It maintains registry pull-secret health over long runtime durations.
   - **(2019)** [maruina/aws-auth-manager: K8s controller to manage the aws-auth configmap](https://github.com/maruina/aws-auth-manager) <span class='md-tag md-tag--info'>⭐ 41</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-24'>🟢 2026-10</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A specialized operator built to automate Amazon EKS auth mappings. It updates the native aws-auth ConfigMap dynamically based on AWS IAM events, preventing configuration drift.
   - **(2019)** [dignajar/another-ldap](https://github.com/dignajar/another-ldap) <span class='md-tag md-tag--info'>⭐ 51</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-10-01'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A lightweight, simplified LDAP service designed specifically for cluster validation and containerized testbeds. It bypasses the overhead of heavy enterprise identity systems to provision mock authentication structures in continuous delivery pipelines.
-### Secret Management (1)
+### Secret Management
 
   - **(2022)** [zakkg3/ClusterSecret: Kubernetes ClusterSecret operator](https://github.com/zakkg3/ClusterSecret) <span class='md-tag md-tag--info'>⭐ 513</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-04-01'>🟢 2026-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A specialized operator automating secret distribution and synchronization across target namespaces in a cluster. It updates, recreates, or deletes secrets in target namespaces from single configuration sources such as registry credentials.
   - **(2019)** [DaspawnW/vault-crd](https://github.com/DaspawnW/vault-crd) <span class='md-tag md-tag--info'>⭐ 175</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-02-03'>🟢 2026-02</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A Kubernetes operator designed to synchronize HashiCorp Vault values directly into native Kubernetes Secrets. It leverages Custom Resource Definitions (CRDs) to orchestrate and update secrets dynamically while maintaining external vault parity.
 ### Credential Retrieval
 
   - **(2019)** [4ARMED/kubeletmein](https://github.com/4ARMED/kubeletmein) <span class='md-tag md-tag--info'>⭐ 165</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-11-28'>🟢 2025-11</span> <span class='md-tag md-tag--critical' title='Restrictive or strong-copyleft license'>⚖️ AGPL-3.0</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A technical auditing utility engineered to locate and read API client certificates directly from Kubelet configurations. It helps security teams check local permission scopes and recover access inside administrative bounds.
-### Chaos Engineering (1)
+### Chaos Engineering
 
   - **(2020)** [witchery-project/witchery](https://github.com/witchery-project/witchery) <span class='md-tag md-tag--info'>⭐ 130</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A security chaos engineering framework designed to simulate security compromises and platform exploits inside clusters. It tests detection alerts, runtime defense mechanisms, and operational response procedures.
 ### Runtime Security
@@ -1221,7 +1221,7 @@ search:
 
 ### Kubernetes Tools
 
-#### CICD (3)
+#### CICD
 
   - **(2026)** [EnvMap](https://github.com/ammar-hassoun/envmap) <span class='md-tag md-tag--info'>⭐ 4</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-30'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Open-source (Apache-2.0) self-hosted DevOps control plane: multi-cluster Kubernetes web UI with pods, events, logs and a kubectl console, GitOps values edited and sealed through Git, certificate expiry tracking, and a PAM that records SSH, RDP and VNC sessions. Installs with Helm or Docker Compose.
   - [Compass 🌟](https://github.com/raystack/compass) <span class='md-tag md-tag--info'>⭐ 73</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-04-21'>🟢 2026-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Compass 🌟 covering CICD Tools in Kubernetes Tools (github.com).
@@ -1288,16 +1288,16 @@ search:
 
   - **(2018)** [==stakater/Reloader 🌟==](https://github.com/stakater/Reloader) <span class='md-tag md-tag--info'>⭐ 11k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-27'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An industry-standard controller that watches configuration changes within ConfigMaps and Secrets. It triggers rolling updates automatically for deployments, statefulsets, and daemonsets to apply dynamic configurations with zero human error.
   - **(2020)** [gopaddle-io/configurator](https://github.com/gopaddle-io/configurator) <span class='md-tag md-tag--info'>⭐ 115</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-01-29'>🕒 2024</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An automation controller watching ConfigMap and Secret events to automatically trigger rolling updates on corresponding workloads. It bridges configuration state changes with zero-downtime deployment workflows without manual redeploys.
-### Continuous Deployment (1)
+### Continuous Deployment
 
   - **(2016)** [utilitywarehouse/kube-applier](https://github.com/utilitywarehouse/kube-applier) <span class='md-tag md-tag--info'>⭐ 28</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-21'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A declarative GitOps loop utility that periodically reads configurations from a Git host and applies them directly. Kube-applier serves as a lightweight, historical predecessor to larger systems like ArgoCD.
 ### Helm Chart Generation
 
   - **(2021)** [arttor/helmify](https://github.com/arttor/helmify) <span class='md-tag md-tag--info'>⭐ 1.7k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-05-07'>🟢 2026-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An automation utility that converts standard declarative Kubernetes manifests directly into valid, paramaterized Helm charts. It simplifies migrations and accelerates the distribution setup of packaged deployments.
-### Infrastructure As Code (2)
+### Infrastructure As Code
 
   - **(2020)** [haxsaw/hikaru 🌟](https://github.com/haxsaw/hikaru) <span class='md-tag md-tag--info'>⭐ 210</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-03-22'>🟢 2025-03</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A Python package enabling developers to generate, inspect, and manipulate Kubernetes resources as native Python dataclasses. Hikaru validates and processes complex schemas inside orchestration and automation runtimes.
-### Secret Management (2)
+### Secret Management
 
   - **(2021)** [viaduct-ai/kustomize-sops](https://github.com/viaduct-ai/kustomize-sops) <span class='md-tag md-tag--info'>⭐ 853</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-07-10'>🟢 2026-07</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An open-source generator and transformer plugin that natively integrates Mozilla SOPS into Kustomize workflows. It resolves the problem of committing sensitive plaintext files by decrypting configuration values on-the-fly inside deployment cycles.
 ### Alternative Templating
@@ -1314,11 +1314,11 @@ search:
 
   - **(2025)** [vesion-checker](https://github.com/jetstack/version-checker) <span class='md-tag md-tag--info'>⭐ 777</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-01'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — A utility developed by Jetstack that checks running cluster image versions against public container registries to report outdated dependencies, exposing compatibility statuses as Prometheus metrics for proactive patching.
   - **(2020)** [sKan](https://github.com/alcideio/skan) <span class='md-tag md-tag--info'>⭐ 204</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-03-03'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — sKan (by Alcide) was an early static analysis tool for scanning configuration files and Helm charts to discover security vulnerabilities. It has since been archived, with modern platforms choosing robust, active alternatives such as Checkov.
-### Secrets Management (1)
+### Secrets Management
 
   - **(2021)** [contentful-labs/kube-secret-syncer 🌟](https://github.com/contentful-labs/kube-secret-syncer) <span class='md-tag md-tag--info'>⭐ 193</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-07-10'>🟢 2026-07</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A targeted operator designed to synchronize secrets securely from external services (specifically AWS Parameter Store) directly into native Kubernetes Secrets, ensuring cloud-hosted secrets stay continuously aligned with active workloads.
   - **(2018)** [Setec 🌟](https://github.com/anthonysterling/setec) <span class='md-tag md-tag--info'>⭐ 10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — An early experimental tool for managing and injecting secrets into Kubernetes clusters. It represents early attempts to bridge external secrets engines with native pods, now entirely replaced by External Secrets Operator and HashiCorp Vault.
-### Configuration Management (5)
+### Configuration Management
 
   - **(2022)** [Synator Kubernetes Secret and ConfigMap synchronizer 🌟](https://github.com/TheYkk/synator) <span class='md-tag md-tag--info'>⭐ 117</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-01-16'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An operator designed to automatically synchronize Secrets and ConfigMaps across multiple Kubernetes namespaces. It listens for resource updates tagged with specific annotations and pushes changes cluster-wide, eliminating operational overhead.
   - **(2020)** [Secret backup operator](https://github.com/geritol/secret-backup-operator) <span class='md-tag md-tag--info'>⭐ 13</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-05-31'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A specialized operator built to detect secrets across namespaces and back them up securely into encrypted target destinations. Serves as a useful narrow-scope disaster recovery mechanism, but has been replaced by global suites.
@@ -1332,7 +1332,7 @@ search:
   - **(2019)** [segmentio/kubectl-curl: Kubectl plugin to run curl commands against kubernetes' pods](https://github.com/segmentio/kubectl-curl) <span class='md-tag md-tag--info'>⭐ 188</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-25'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A convenient plugin allowing engineers to execute curl commands inside target pod namespaces. It simplifies localized API troubleshooting, service mesh network testing, and microservice validation.
   - **(2021)** [NimbleArchitect/kubectl-ice 🌟](https://github.com/NimbleArchitect/kubectl-ice) <span class='md-tag md-tag--info'>⭐ 255</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-06-22'>🟢 2025-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A CLI extension built to detail container resource metrics, environment properties, and pod parameters. It helps administrators locate memory leaks or CPU limits errors directly within running namespaces.
   - **(2019)** [corneliusweig/konfig](https://github.com/corneliusweig/konfig) <span class='md-tag md-tag--info'>⭐ 390</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A practical kubectl extension designed to safely split, filter, and combine credentials inside complex kubeconfig contexts. It isolates specific configuration sets to reduce administrative risk across disparate target hosts.
-### CLI Utilities (3)
+### CLI Utilities
 
   - **(2021)** [patrickdappollonio/tabloid: tabloid -- your tabulated data's best friend](https://github.com/patrickdappollonio/tabloid) <span class='md-tag md-tag--info'>⭐ 47</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-03-12'>🟢 2026-03</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — A neat terminal formatter utility built to clean up and tabulate raw CSV or complex JSON logs. It aids platform engineers during data extraction steps, structuring CLI outputs for debugging purposes.
 ### Cluster-in-cluster
@@ -1356,7 +1356,7 @@ search:
 
   - **(2023)** [learnk8s/xlskubectl](https://github.com/learnk8s/xlskubectl) <span class='md-tag md-tag--info'>⭐ 2k</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An open-source spreadsheet integration that translates raw kubectl command outputs into clean cost estimation worksheets. Helps engineers understand how container limits, requests, and node sizing translate into monthly cloud charges.
   - **(2025)** [==robusta-dev/krr==](https://github.com/robusta-dev/krr) <span class='md-tag md-tag--info'>⭐ 4.8k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-19'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Robusta KRR (Kubernetes Resource Recommender) is an open-source CLI tool that optimizes resource requests and limits. By collecting and analyzing historical usage metrics from Prometheus, KRR outputs actionable recommendations to prevent pod OOM-kills while cutting unnecessary CPU and memory over-allocations, making it a critical FinOps instrument.
-## Autoscaling (2)
+## Autoscaling
 
 ### Resource Provisioning
 
@@ -1375,7 +1375,7 @@ search:
   - **(2024)** [jthomperoo/k8shorizmetrics](https://github.com/jthomperoo/k8shorizmetrics) <span class='md-tag md-tag--info'>⭐ 41</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-04-21'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An extensible Go library designed to replicate the calculation logic of the standard Horizontal Pod Autoscaler (HPA). This enables custom controller authors or simulator developers to run local evaluations on raw telemetry data to validate scaling algorithms.
 ## Operations and UX
 
-### Manifest Generation (1)
+### Manifest Generation
 
 #### Resource Cleaning
 
@@ -1400,25 +1400,25 @@ search:
   - **(2020)** [mbuffett.com: Replacing ngrok with ktunnel](https://mbuffett.com/posts/ktunnel-ngrok-replace)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A technical blog post detailing how to configure and utilize ktunnel to replace commercial ngrok tunnels. It outlines reverse tunneling architectures from local laptops into remote clusters for low-latency testing.
 ## DevOps
 
-### Infrastructure As Code (3)
+### Infrastructure As Code
 
   - **(2026)** [==Pulumi: Infrastructure as Code in Any Programming Language==](https://github.com/pulumi/pulumi) <span class='md-tag md-tag--info'>⭐ 26k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-25'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — An open-source, multi-cloud infrastructure platform that enables architects to build, deploy, and manage resources using general-purpose programming languages. Supports TypeScript, Go, Python, C#, and Java, using real language constructs like loops, functions, and standard testing libraries.
   - **(2025)** [Ephemeral Values in Terraform](https://nedinthecloud.com/2025/07/01/ephemeral-values-in-terraform) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explains the design and execution mechanics of Ephemeral Values introduced in modern Terraform releases. Discusses preventing credential leakages by keeping sensitive short-lived resources completely out of persistent state logs.
 ### Static Analysis
 
   - **(2026)** [github.com/yannh/kubeconform 🌟](https://github.com/yannh/kubeconform) <span class='md-tag md-tag--info'>⭐ 3.2k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-13'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A ultra-fast, modern Kubernetes manifest validator written in Go, acting as a direct replacement for kubeval. Validates resources against official OpenAPI schemas, automatically caching custom resource definitions (CRDs) in offline environments. Recognized globally as a de facto tool for GitOps CI verification.
-## Infrastructure As Code (4)
+## Infrastructure As Code
 
 ### Terraform
 
   - **(2026)** [==bridgecrewio/checkov: Policy-as-Code Static Analysis for Terraform==](https://github.com/bridgecrewio/checkov) <span class='md-tag md-tag--info'>⭐ 9.1k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[TERRAFORM]</span> — Graph-based static code analysis tool for Infrastructure as Code with over 1,000 built-in CIS, NIST, and cloud security policies for Terraform, Terraform Plan JSON, Bicep, and Kubernetes.
-### CICD (4)
+### CICD
 
   - **(2025)** [Cloud Posse runs-on: GitHub Actions Self-Hosted Runners](https://docs.cloudposse.com/components/library/aws/runs-on) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A collection of Cloud Posse Terraform modules designed to automate secure, dynamically autoscaling self-hosted GitHub Actions runners inside AWS networks, optimization execution speed while keeping compute costs minimal.
 ### Kubernetes Provisioning
 
   - **(2026)** [pulumi/kube2pulumi](https://github.com/pulumi/kube2pulumi) <span class='md-tag md-tag--info'>⭐ 107</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-11-21'>🟢 2025-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Open-source command-line tool designed to convert static Kubernetes YAML templates or dynamically generated Helm outputs directly into isomorphic, compilable Pulumi configurations.
-## Kubernetes Tooling (1)
+## Kubernetes Tooling
 
 ### Visual Consoles
 
@@ -1437,7 +1437,7 @@ search:
   - **(2026)** [mlrun](https://github.com/mlrun/mlrun) <span class='md-tag md-tag--info'>⭐ 1.7k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-14'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — MLRun is an open-source MLOps orchestration platform designed to streamline the lifecycle of machine learning pipelines on Kubernetes. It automates model training, tracking, and serving by turning raw Python functions into elastic, high-performance containerized workloads. Data platform teams rely on MLRun to deploy real-time inference models and scale distributed data preprocessing pipelines.
 ## Tools
 
-### Resource Optimization (1)
+### Resource Optimization
 
   - **(2021)** [==blog.devops.dev: How to use the Kubernetes Resource Recommender tool in a GKE Cluster 🌟==](https://blog.devops.dev/how-to-use-the-kubernetes-resource-recommender-tool-in-a-gke-cluster-ef48a6dea85c) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explores utilization-based optimization tools like Robusta and Google Kubernetes Engine resource recommenders to right-size container requests and limits. These tools analyze historical metrics to suggest optimal resource allocations, reducing cluster waste. Continuous recommendation loops help prevent both out-of-memory (OOM) kills and idle resource over-provisioning.
 ### Package Management
@@ -1461,19 +1461,19 @@ search:
 ### Real-time Monitoring
 
   - **(2021)** [ReallyLiri/kubescout: Kube-Scout](https://github.com/ReallyLiri/kubescout) <span class='md-tag md-tag--info'>⭐ 126</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An event diagnostic utility that scans logs and cluster events to track down crashed pods and network failures. It features custom search syntax rules, allowing developers to filter alert noise.
-## Reliability (1)
+## Reliability
 
-### Testing (1)
+### Testing
 
   - **(2024)** [==cloud-bulldozer/benchmark-operator: The Chuck Norris of cloud benchmarks==](https://github.com/cloud-bulldozer/benchmark-operator) <span class='md-tag md-tag--info'>⭐ 305</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-05-28'>🟢 2025-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Automates heavy performance testing (e.g., FIO, uperf) within active clusters. It deploys targets, isolates benchmark metrics, and exports execution data to visualization layers.
 ### Architectural Patterns
 
   - **(2021)** [Kubernetes Active Passive Applications](https://github.com/amelbakry/kubernetes-active-passive) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A reference architecture guiding the implementation of Active-Passive configurations within multi-region Kubernetes topologies. Provides template setups for handling state synchronization and global traffic failovers.
-## Image Building (2)
+## Image Building
 
 ### In-cluster Builds
 
-#### Educational Material (2)
+#### Educational Material
 
   - **(2021)** [developers.redhat.com: Perform a kaniko build on a Red Hat OpenShift cluster' and push the image to a registry](https://developers.redhat.com/articles/2021/06/18/perform-kaniko-build-red-hat-openshift-cluster-and-push-image-registry)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A specialized technical guide illustrating how to execute secure, unprivileged container image builds using Kaniko within a Red Hat OpenShift cluster. It explains how to bypass Docker-daemon dependencies by using Kaniko's user-space execution model.
   - **(2021)** [learnsteps.com: Kaniko and how you can build images on Kubernetes using' kaniko?](https://www.learnsteps.com/kaniko-and-how-you-can-build-images-on-kubernetes-using-kaniko)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This technical guide explains the operational configuration of Kaniko for building container images on Kubernetes without root privileges. It details how Kaniko mounts workspace directories, evaluates Dockerfiles, and pushes compiled layers directly.
@@ -1484,16 +1484,16 @@ search:
 ### Service Management
 
   - **(2023)** [==KubeCarrier - Service Management at Scale==](https://github.com/kubermatic/kubecarrier) <span class='md-tag md-tag--info'>⭐ 290</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-07-05'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — KubeCarrier is an open-source system designed for managing services across multiple Kubernetes clusters using a Service App Store model based on CRDs. Curator insights framed it as an enterprise-ready hub for multi-tenant services; however, live grounding reveals the project has been archived by Kubermatic. It remains academically and architecturally notable for showing how to use Hub-and-Spoke cluster patterns to automate service provisioning.
-### Control Plane (1)
+### Control Plane
 
   - **(2024)** [KubeStellar Console 🌟](https://console.kubestellar.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A management dashboard interface tailored for KubeStellar. It simplifies the visualization of multi-cluster synchronization, workload distribution profiles, and edge deployment topologies, enabling unified control-plane governance across hybrid architectures.
   - **(2021)** [uw-labs.github.io: Kubernetes Semaphore: A modular and nonintrusive framework' for cross cluster communication](https://uw-labs.github.io/blog/kubernetes,/multicluster/2021/07/21/kube-semaphore-intro.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A modular, non-intrusive framework facilitating cross-cluster orchestration and synchronized tasks. It addresses inter-cluster resource coordination without requiring deep, heavy service meshes or persistent site-to-site VPN tunnels.
-## CICD (5)
+## CICD
 
 ### Github Actions
 
   - **(2021)** [Gama: Terminal UI for GitHub Actions](https://github.com/termkit/gama) <span class='md-tag md-tag--info'>⭐ 482</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-11-08'>🟢 2025-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-3.0</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Terminal UI built to monitor and coordinate GitHub Actions workloads from the CLI. Classified as legacy under MVQ parameters because the repository has been inactive since late 2021 and was superseded by official GitHub CLI `run` commands.
-### Supply Chain Security (1)
+### Supply Chain Security
 
   - **(2021)** [tektoncd/chains](https://github.com/tektoncd/chains) <span class='md-tag md-tag--info'>⭐ 280</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A custom controller from the Tekton project that handles supply chain security by signing tasks and pipeline run artifacts. Integrated with Sigstore, it generates cryptographic proof and provenance data to secure continuous delivery pipelines.
   - **(2026)** [github.com/krateoplatformops/krateo](https://github.com/krateo-platformops/krateo) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Krateo Platformops is an open-source tool that allows users to create any desired resource on various infrastructures. It acts as a centralized control plane, allowing users to monitor and control resources.
@@ -1502,11 +1502,11 @@ search:
   - **(2026)** [Terraform Module Releaser GitHub Action](https://github.com/techpivot/terraform-module-releaser) <span class='md-tag md-tag--info'>⭐ 234</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An automated GitHub Action that manages release tagging, semantic version tracking, and registration publication processes for Terraform modules. Mitigates distribution overhead by auto-generating changelogs and managing tags.
 ## Deployment and Delivery
 
-### CICD (6)
+### CICD
 
   - **(2025)** [**action-tmate: Debug GitHub Actions via SSH**](https://github.com/mxschmitt/action-tmate) <span class='md-tag md-tag--info'>⭐ 3.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-05-29'>🟢 2026-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An essential interactive troubleshooting tool that opens a secure tmate SSH session directly into active GitHub Actions runners, enabling real-time terminal diagnostics of failing pipeline runs.
   - **(2025)** [PMEase QuickBuild](https://www.pmease.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A powerful commercial build and configuration management tool geared towards large enterprises. Combines high-capacity agents, visual dependency chains, and precise audit trails for legacy and cloud-native workloads.
-### Platform Engineering (4)
+### Platform Engineering
 
 #### Kubernetes Management
 
@@ -1521,7 +1521,7 @@ search:
 ### Custom Resources
 
   - **(2025)** [github.com/Skarlso/crd-to-sample-yaml](https://github.com/Skarlso/crd-to-sample-yaml) <span class='md-tag md-tag--info'>⭐ 194</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-09'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A specialized CLI tool designed to parse complex Kubernetes Custom Resource Definitions (CRDs) and automatically generate fully structured sample YAML configurations. It is highly beneficial for platform developers wanting to generate quick, accurate documentation.
-### CICD (7)
+### CICD
 
   - **(2021)** [KnicKnic/temp-kubernetes-ci: Temp Kubernetes CI](https://github.com/KnicKnic/temp-kubernetes-ci) <span class='md-tag md-tag--info'>⭐ 15</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-01-05'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A CI framework designed to spin up ephemeral Kubernetes instances dynamically within workflow jobs for automated end-to-end testing, and immediately tear them down afterward. In 2026, it is largely archived, having been superseded by standard GitHub Actions runners with native Kind or k3s integrations.
 ### IDE Integration
@@ -1530,7 +1530,7 @@ search:
 ### Image Distribution
 
   - **(2021)** [ContainerSolutions/ImageWolf: ImageWolf - Fast Distribution of Docker Images' on Clusters](https://github.com/ContainerSolutions/ImageWolf) <span class='md-tag md-tag--info'>⭐ 142</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A tool designed to accelerate the distribution of Docker images across a Kubernetes cluster by using a BitTorrent-like peer-to-peer distribution protocol among nodes. By 2026, this experimental project is archived, as native container runtimes (such as containerd) integrated direct registry streaming and IPFS-based distribution.
-### Image Management (1)
+### Image Management
 
   - **(2021)** [kim - The Kubernetes Image Manager](https://github.com/rancher/kim) <span class='md-tag md-tag--info'>⭐ 318</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An experimental builder and manager designed by Rancher to compile, push, and run container images directly inside a Kubernetes cluster's container runtime, eliminating the need for Docker Desktop or daemon forwards. By 2026, the project has been archived in favor of tools like Finch and native BuildKit operators.
 ## Cloud Native
@@ -1560,7 +1560,7 @@ search:
 ### CNI and Overlay
 
   - **(2025)** [github.com/squat/kilo](https://github.com/squat/kilo) <span class='md-tag md-tag--info'>⭐ 2.3k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-09-13'>🟢 2026-09</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Kilo is a cloud-native network CNI overlay built on WireGuard, designed to seamlessly secure cross-cluster networking, hybrid cloud environments, and distributed edge nodes. It allows remote servers to safely communicate within a single unified Kubernetes networking fabric.
-### Port Forwarding (2)
+### Port Forwarding
 
   - **(2024)** [omrikiei/ktunnel ⭐](https://github.com/omrikiei/ktunnel) <span class='md-tag md-tag--info'>⭐ 1.1k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-02-20'>🟢 2026-02</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-3.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — KTunnel is a robust reverse-tunneling CLI utility that exposes local development environments to remote Kubernetes clusters. By establishing a secure gRPC-based reverse proxy, it enables remote pods to call APIs running locally on developer machines, facilitating fast integration tests without ingress hurdles.
 ### Proxy and Service Mesh
@@ -1580,15 +1580,15 @@ search:
   - **(2021)** [redhat.com: How to streamline application portfolio modernization with Tackle](https://www.redhat.com/en/blog/tackle-application-modernization) 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Red Hat's technical overview of Konveyor Tackle. It demonstrates how organizations evaluate huge legacy application portfolios, scoring them across technical complexity metrics to chart migrations to target Kubernetes clusters.
 ## Application Platforms
 
-### Deployment Frameworks (1)
+### Deployment Frameworks
 
   - **(2021)** [cuber-cloud/cuber-gem: CUBER](https://github.com/cuber-cloud/cuber-gem) <span class='md-tag md-tag--info'>⭐ 711</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-04-12'>🟢 2026-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Cuber is a deployment tool tailored specifically for Ruby environments. It packages Rails and Rack codebases and automates deployment execution onto Kubernetes backends with zero complex YAML writing.
 ### Paas Frameworks
 
   - **(2020)** [theketchio/ketch 🌟](https://github.com/theketchio/ketch) <span class='md-tag md-tag--info'>⭐ 661</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-04-09'>🟢 2025-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An application-focused interface that delivers PaaS-like abstractions directly on top of raw Kubernetes API layers. Ketch handles networking, domain configurations, and ingress controls through unified application interfaces.
-## Scheduling (2)
+## Scheduling
 
-### Multi-cluster (1)
+### Multi-cluster
 
   - **(2020)** [Armada](https://github.com/armadaproject/armada) <span class='md-tag md-tag--info'>⭐ 600</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-12'>🟢 2026-06</span> <span class='md-tag md-tag--info'>[CNCF SANDBOX]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — A high-throughput, multi-cluster batch queuing system built on top of Kubernetes. Armada manages tens of thousands of concurrent jobs across geographically distributed clusters, optimized for machine learning and quantitative analysis.
 ### Batch Workloads

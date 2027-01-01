@@ -195,7 +195,7 @@ description: "Top AWS Security resources for 2026, AI-ranked: AWS WAF sample rul
   - [How to Restrict Amazon S3 Bucket Access to a Specific IAM Role](https://aws.amazon.com/blogs/security/how-to-restrict-amazon-s3-bucket-access-to-a-specific-iam-role)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for How to Restrict Amazon S3 Bucket Access to a Specific IAM Role covering Introduction in AWS Security (aws.amazon.com).
   - [Tutorial: Configure Apache Web Server on Amazon Linux to use SSL/TLS](https://docs.aws.amazon.com/linux/al2/ug/SSL-on-amazon-linux-2.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Tutorial: Configure Apache Web Server on Amazon Linux to use SSL/TLS covering Introduction in AWS Security (docs.aws.amazon.com).
   - [Updated Whitepaper Available: AWS Best Practices for DDoS Resiliency](https://aws.amazon.com/blogs/security/updated-whitepaper-available-aws-best-practices-for-ddos-resiliency)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Updated Whitepaper Available: AWS Best Practices for DDoS Resiliency covering Introduction in AWS Security (aws.amazon.com).
-## AWS (1)
+## AWS
 
 ### Multi-account Setup
 

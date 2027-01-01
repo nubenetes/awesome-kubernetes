@@ -190,6 +190,556 @@
         if (src) countEl.textContent = String((src.textContent || "").trim());
     }
 
+    // --- Wave 3 helpers: Global Search Rescue, Share View, Primary Nav Sidebar ---
+
+    function openGlobalPortalSearch(rawQuery) {
+        const q = String(rawQuery || "").trim();
+        if (!q) return;
+        const toggle = document.getElementById("__search");
+        if (toggle) {
+            toggle.checked = true;
+            try {
+                if (typeof Event === "function" && typeof toggle.dispatchEvent === "function") {
+                    toggle.dispatchEvent(new Event("change", { bubbles: true }));
+                }
+            } catch (_) {}
+        }
+        const searchInput = document.querySelector(".md-search__input");
+        if (searchInput) {
+            searchInput.value = q;
+            if (typeof searchInput.focus === "function") searchInput.focus();
+            ["input", "keyup"].forEach(evName => {
+                try {
+                    if (typeof Event === "function" && typeof searchInput.dispatchEvent === "function") {
+                        searchInput.dispatchEvent(new Event(evName, { bubbles: true }));
+                    }
+                } catch (_) {}
+            });
+        }
+    }
+
+    function syncSearchRescue(containerEl, rawQuery, visibleCount, pageKind) {
+        if (!containerEl) return;
+        const q = String(rawQuery || "").trim();
+        let rescue = containerEl.querySelector(".nb-search-rescue");
+        if (visibleCount > 0 || !q) {
+            if (rescue) {
+                rescue.hidden = true;
+                rescue.setAttribute("hidden", "");
+            }
+            return;
+        }
+        if (!rescue) {
+            rescue = document.createElement("div");
+            rescue.className = "nb-search-rescue";
+            containerEl.appendChild(rescue);
+        }
+        rescue.hidden = false;
+        rescue.removeAttribute("hidden");
+        rescue.replaceChildren();
+
+        const label = document.createElement("span");
+        label.className = "nb-search-rescue__label";
+        label.textContent = `No local matches for \u201c${q}\u201d \u2014 search across Nubenetes:`;
+        rescue.appendChild(label);
+
+        const actions = document.createElement("div");
+        actions.className = "nb-search-rescue__actions";
+
+        const globalBtn = document.createElement("button");
+        globalBtn.type = "button";
+        globalBtn.className = "nb-search-rescue__btn nb-search-rescue__btn--primary";
+        globalBtn.setAttribute("data-nb-rescue-global", "1");
+        globalBtn.textContent = "\uD83D\uDD0D Search all 194 Hubs";
+        globalBtn.addEventListener("click", () => openGlobalPortalSearch(q));
+        actions.appendChild(globalBtn);
+
+        const encQ = encodeURIComponent(q);
+        if (pageKind !== "topic-map") {
+            const tmLink = document.createElement("a");
+            tmLink.className = "nb-search-rescue__btn";
+            tmLink.setAttribute("href", `/topic-map/?q=${encQ}`);
+            tmLink.textContent = "\uD83D\uDDFA\uFE0F Topic Map";
+            actions.appendChild(tmLink);
+        }
+        if (pageKind !== "blueprints") {
+            const bpLink = document.createElement("a");
+            bpLink.className = "nb-search-rescue__btn";
+            bpLink.setAttribute("href", `/blueprints/?q=${encQ}`);
+            bpLink.textContent = "\uD83D\uDCD0 Blueprints";
+            actions.appendChild(bpLink);
+        }
+        if (pageKind !== "videos") {
+            const vidLink = document.createElement("a");
+            vidLink.className = "nb-search-rescue__btn";
+            vidLink.setAttribute("href", `/videos/?q=${encQ}`);
+            vidLink.textContent = "\uD83C\uDFAC Video Hub";
+            actions.appendChild(vidLink);
+        }
+        rescue.appendChild(actions);
+    }
+
+    const __nbShareTimers = typeof WeakMap === "function" ? new WeakMap() : null;
+    let __nbShareLastMsg = "";
+    const __nbShareSyncers = [];
+
+    function legacyCopyText(text) {
+        if (typeof document.execCommand !== "function" || !document.body) return false;
+        const previousFocus = document.activeElement;
+        const field = document.createElement("textarea");
+        field.value = text;
+        field.setAttribute("readonly", "");
+        field.style.position = "fixed";
+        field.style.top = "0";
+        field.style.opacity = "0";
+        document.body.appendChild(field);
+        if (typeof field.select === "function") field.select();
+        try {
+            return Boolean(document.execCommand("copy"));
+        } catch (_) {
+            return false;
+        } finally {
+            field.remove();
+            if (previousFocus && typeof previousFocus.focus === "function") {
+                try { previousFocus.focus({ preventScroll: true }); } catch (_) {}
+            }
+        }
+    }
+
+    function reportShareResult(btn, tip, iconEl, ok) {
+        if (__nbShareTimers && __nbShareTimers.has(btn)) {
+            clearTimeout(__nbShareTimers.get(btn));
+        }
+        btn.removeAttribute("data-copied");
+        btn.removeAttribute("data-failed");
+        let message = ok ? "Link copied" : "Copy failed";
+        if (message === __nbShareLastMsg) message += "\u00A0";
+        __nbShareLastMsg = message;
+
+        tip.textContent = "";
+        btn.setAttribute(ok ? "data-copied" : "data-failed", "");
+        if (iconEl) iconEl.textContent = ok ? "\u2713" : "\u26A0";
+        const writeTip = () => { tip.textContent = message; };
+        if (typeof requestAnimationFrame === "function") requestAnimationFrame(writeTip);
+        else writeTip();
+
+        const tid = setTimeout(() => {
+            btn.removeAttribute("data-copied");
+            btn.removeAttribute("data-failed");
+            if (iconEl) iconEl.textContent = "\uD83D\uDD17";
+            tip.textContent = "";
+        }, 2000);
+        if (__nbShareTimers) __nbShareTimers.set(btn, tid);
+    }
+
+    function mountShareViewControl(resetBtn) {
+        if (!resetBtn || !resetBtn.parentNode) return { sync: () => {} };
+        const parent = resetBtn.parentNode;
+        const existingWrap = parent.querySelector(".v2-share-wrap");
+        if (existingWrap) {
+            return {
+                sync: (hasActive) => {
+                    const hasHash = Boolean(window.location && window.location.hash && window.location.hash.length > 1);
+                    const show = Boolean(hasActive) || hasHash;
+                    existingWrap.hidden = !show;
+                    if (show) existingWrap.removeAttribute("hidden");
+                    else existingWrap.setAttribute("hidden", "");
+                }
+            };
+        }
+
+        const wrap = document.createElement("span");
+        wrap.className = "v2-share-wrap";
+        wrap.hidden = true;
+        wrap.setAttribute("hidden", "");
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "v2-share-btn";
+
+        const iconEl = document.createElement("span");
+        iconEl.className = "v2-share-btn__icon";
+        iconEl.setAttribute("aria-hidden", "true");
+        iconEl.textContent = "\uD83D\uDD17";
+
+        const labelEl = document.createElement("span");
+        labelEl.className = "v2-share-btn__label";
+        labelEl.textContent = "Share view";
+
+        btn.appendChild(iconEl);
+        btn.appendChild(labelEl);
+
+        const tip = document.createElement("span");
+        tip.className = "v2-share-tip";
+        tip.setAttribute("role", "status");
+
+        wrap.appendChild(btn);
+        wrap.appendChild(tip);
+        parent.insertBefore(wrap, resetBtn);
+
+        btn.addEventListener("click", () => {
+            const url = (window.location && window.location.href) ? String(window.location.href) : "";
+            if (!url) return;
+            const nav = (typeof navigator !== "undefined" && navigator) ? navigator : (window.navigator || null);
+            if (nav && nav.clipboard && typeof nav.clipboard.writeText === "function") {
+                Promise.resolve(nav.clipboard.writeText(url)).then(
+                    () => reportShareResult(btn, tip, iconEl, true),
+                    () => reportShareResult(btn, tip, iconEl, legacyCopyText(url))
+                );
+            } else {
+                reportShareResult(btn, tip, iconEl, legacyCopyText(url));
+            }
+        });
+
+        let lastActive = false;
+        const sync = (hasActive) => {
+            if (typeof hasActive === "boolean") lastActive = hasActive;
+            const hasHash = Boolean(window.location && window.location.hash && window.location.hash.length > 1);
+            const show = lastActive || hasHash;
+            wrap.hidden = !show;
+            if (show) wrap.removeAttribute("hidden");
+            else wrap.setAttribute("hidden", "");
+        };
+        __nbShareSyncers.push(sync);
+
+        if (!window.__nbShareHashBound) {
+            window.__nbShareHashBound = true;
+            window.addEventListener("hashchange", () => {
+                __nbShareSyncers.forEach(fn => { try { fn(); } catch (_) {} });
+            });
+            document.addEventListener("click", (e) => {
+                const t = e && e.target && typeof e.target.closest === "function" ? e.target : null;
+                if (t && (t.closest("[data-page-toc-link]") || t.closest("[data-bp-toc-track]"))) {
+                    setTimeout(() => {
+                        __nbShareSyncers.forEach(fn => { try { fn(); } catch (_) {} });
+                    }, 0);
+                }
+            });
+        }
+
+        return { sync };
+    }
+
+    const NB_CAT_COUNTS_STORAGE_KEY = "nb_v2_cat_counts_v1";
+
+    function loadCategoryCountsMap() {
+        if (window.__nbCatCountsMap && typeof window.__nbCatCountsMap === "object") {
+            return Promise.resolve(window.__nbCatCountsMap);
+        }
+        try {
+            if (typeof sessionStorage !== "undefined" && sessionStorage && typeof sessionStorage.getItem === "function") {
+                const cached = sessionStorage.getItem(NB_CAT_COUNTS_STORAGE_KEY);
+                if (cached) {
+                    const parsed = JSON.parse(cached);
+                    if (parsed && typeof parsed === "object" && Object.keys(parsed).length > 0) {
+                        window.__nbCatCountsMap = parsed;
+                        return Promise.resolve(parsed);
+                    }
+                }
+            }
+        } catch (_) {}
+
+        const fetchFn = (typeof fetch === "function") ? fetch : (window && typeof window.fetch === "function" ? window.fetch.bind(window) : null);
+        if (!fetchFn) return Promise.resolve(null);
+
+        if (!window.__nbCatCountsPromise) {
+            window.__nbCatCountsPromise = Promise.resolve(fetchFn("/api/index.json"))
+                .then(res => (res && res.ok && typeof res.json === "function") ? res.json() : null)
+                .then(data => {
+                    if (!data || !Array.isArray(data.categories)) return null;
+                    const map = {};
+                    data.categories.forEach(cat => {
+                        if (cat && cat.slug && typeof cat.resource_count === "number" && cat.resource_count > 0) {
+                            map[String(cat.slug)] = cat.resource_count;
+                        }
+                    });
+                    if (Object.keys(map).length === 0) return null;
+                    window.__nbCatCountsMap = map;
+                    try {
+                        if (typeof sessionStorage !== "undefined" && sessionStorage && typeof sessionStorage.setItem === "function") {
+                            sessionStorage.setItem(NB_CAT_COUNTS_STORAGE_KEY, JSON.stringify(map));
+                        }
+                    } catch (_) {}
+                    return map;
+                })
+                .catch(() => null);
+        }
+        return window.__nbCatCountsPromise;
+    }
+
+    function resolveNavCategorySlug(href) {
+        if (!href) return "";
+        const raw = String(href).trim();
+        if (!raw || raw.startsWith("#") || /^https?:\/\//i.test(raw) || /^mailto:/i.test(raw)) return "";
+        try {
+            const origin = (window.location && window.location.origin) ? window.location.origin : "https://nubenetes.com";
+            const basePath = (window.location && window.location.pathname) ? window.location.pathname : "/";
+            const parsed = new URL(raw, origin + basePath);
+            if (parsed.origin !== origin) return "";
+            const trimmed = parsed.pathname.replace(/^\/+|\/+$/g, "");
+            if (!trimmed || trimmed.includes("/")) return "";
+            return trimmed;
+        } catch (_) {
+            return "";
+        }
+    }
+
+    function initPrimaryNavSidebar() {
+        const priSidebar = document.querySelector(".md-sidebar--primary");
+        if (!priSidebar) return;
+        const priNav = priSidebar.querySelector("nav.md-nav--primary") || priSidebar.querySelector(".md-nav--primary");
+        if (!priNav) return;
+        if (priNav.querySelector("#nb-pri-nav-tools")) return;
+
+        const rootList = Array.from(priNav.children).find(c => c.tagName === "UL");
+        if (!rootList) return;
+        const topItems = Array.from(rootList.children).filter(c => c.tagName === "LI");
+        if (topItems.length < 3) return;
+
+        const groups = [];
+        const entries = [];
+        topItems.forEach(li => {
+            const isNested = li.classList.contains("md-nav__item--nested");
+            const toggle = isNested
+                ? Array.from(li.children).find(c => c.tagName === "INPUT" && c.classList.contains("md-nav__toggle")) || null
+                : null;
+            const childNav = isNested
+                ? Array.from(li.children).find(c => c.tagName === "NAV" && !c.classList.contains("md-nav--secondary")) || null
+                : null;
+            const labelEl = Array.from(li.children).find(c => c.tagName === "LABEL" || c.tagName === "A") || null;
+            const labelText = labelEl ? (labelEl.textContent || "").trim() : "";
+            const labelHref = (labelEl && labelEl.tagName === "A") ? (labelEl.getAttribute("href") || "") : "";
+            const childrenMeta = [];
+            if (childNav) {
+                const subUl = Array.from(childNav.children).find(c => c.tagName === "UL");
+                if (subUl) {
+                    Array.from(subUl.children).forEach(subLi => {
+                        if (subLi.tagName !== "LI") return;
+                        const subA = Array.from(subLi.children).find(c => c.tagName === "A") || subLi.querySelector("a");
+                        const txt = subA ? (subA.textContent || "").trim() : (subLi.textContent || "").trim();
+                        const href = subA ? (subA.getAttribute("href") || "") : "";
+                        const slug = resolveNavCategorySlug(href);
+                        childrenMeta.push({
+                            li: subLi,
+                            link: subA || null,
+                            text: `${txt} ${slug.replace(/-/g, " ")}`.toLowerCase()
+                        });
+                    });
+                }
+            }
+            const entry = {
+                li,
+                isNested,
+                toggle,
+                childNav,
+                link: (!isNested && labelEl && labelEl.tagName === "A") ? labelEl : null,
+                text: `${labelText} ${resolveNavCategorySlug(labelHref).replace(/-/g, " ")}`.toLowerCase(),
+                children: childrenMeta
+            };
+            entries.push(entry);
+            if (isNested && toggle) groups.push(entry);
+        });
+        if (groups.length === 0) return;
+
+        // Mount sticky mini-search + Expand/Collapse toggle above rootList
+        const tools = document.createElement("div");
+        tools.id = "nb-pri-nav-tools";
+        tools.className = "nb-pri-nav-tools";
+
+        const searchWrap = document.createElement("div");
+        searchWrap.className = "nb-pri-nav-tools__search";
+
+        const filterInput = document.createElement("input");
+        filterInput.type = "search";
+        filterInput.id = "nb-pri-nav-filter";
+        filterInput.className = "nb-pri-nav-tools__input";
+        filterInput.setAttribute("placeholder", "Filter hubs\u2026");
+        filterInput.setAttribute("aria-label", "Filter category hubs");
+        filterInput.setAttribute("autocomplete", "off");
+
+        const clearBtn = document.createElement("button");
+        clearBtn.type = "button";
+        clearBtn.id = "nb-pri-nav-clear";
+        clearBtn.className = "nb-pri-nav-tools__clear";
+        clearBtn.setAttribute("aria-label", "Clear category filter");
+        clearBtn.textContent = "\u00d7";
+        clearBtn.hidden = true;
+        clearBtn.setAttribute("hidden", "");
+
+        searchWrap.appendChild(filterInput);
+        searchWrap.appendChild(clearBtn);
+        tools.appendChild(searchWrap);
+
+        const row = document.createElement("div");
+        row.className = "nb-pri-nav-tools__row";
+        const collapseBtn = document.createElement("button");
+        collapseBtn.type = "button";
+        collapseBtn.id = "nb-pri-nav-collapse";
+        collapseBtn.className = "nb-pri-nav-tools__btn";
+        row.appendChild(collapseBtn);
+        tools.appendChild(row);
+
+        priNav.insertBefore(tools, rootList);
+
+        const emptyNote = document.createElement("div");
+        emptyNote.id = "nb-pri-nav-empty";
+        emptyNote.className = "nb-pri-nav-empty";
+        emptyNote.textContent = "No matching category hubs.";
+        emptyNote.hidden = true;
+        emptyNote.setAttribute("hidden", "");
+        if (rootList.nextSibling) priNav.insertBefore(emptyNote, rootList.nextSibling);
+        else priNav.appendChild(emptyNote);
+
+        const syncCollapseBtn = () => {
+            const openCount = groups.filter(g => Boolean(g.toggle && g.toggle.checked)).length;
+            const shouldCollapse = openCount >= Math.min(2, groups.length);
+            collapseBtn.textContent = shouldCollapse ? "Collapse all" : "Expand all";
+            collapseBtn.setAttribute("aria-expanded", String(shouldCollapse));
+        };
+        syncCollapseBtn();
+
+        let wasFiltering = false;
+        let savedCheckedMap = new Map();
+
+        const snapshotToggles = () => {
+            savedCheckedMap = new Map();
+            groups.forEach(g => {
+                if (g.toggle) savedCheckedMap.set(g.toggle, Boolean(g.toggle.checked));
+            });
+        };
+
+        const restoreToggles = () => {
+            savedCheckedMap.forEach((checked, toggle) => {
+                toggle.checked = checked;
+            });
+            groups.forEach(g => {
+                if (g.childNav && g.toggle) {
+                    g.childNav.setAttribute("aria-expanded", String(Boolean(g.toggle.checked)));
+                }
+            });
+        };
+
+        const applyNavFilter = () => {
+            const q = (filterInput.value || "").trim().toLowerCase();
+            clearBtn.hidden = !q;
+            if (q) clearBtn.removeAttribute("hidden");
+            else clearBtn.setAttribute("hidden", "");
+
+            if (!q) {
+                priNav.classList.remove("is-pri-filtering");
+                entries.forEach(entry => {
+                    entry.li.classList.remove("is-pri-nav-hidden");
+                    entry.children.forEach(ch => ch.li.classList.remove("is-pri-nav-hidden"));
+                });
+                if (wasFiltering) {
+                    restoreToggles();
+                    wasFiltering = false;
+                }
+                emptyNote.hidden = true;
+                emptyNote.setAttribute("hidden", "");
+                syncCollapseBtn();
+                return;
+            }
+
+            if (!wasFiltering) {
+                snapshotToggles();
+                wasFiltering = true;
+            }
+            priNav.classList.add("is-pri-filtering");
+
+            let visibleAny = false;
+            entries.forEach(entry => {
+                if (!entry.isNested) {
+                    const hit = matchesSearchTokens(entry.text, q);
+                    entry.li.classList.toggle("is-pri-nav-hidden", !hit);
+                    if (hit) visibleAny = true;
+                    return;
+                }
+                const grpHit = matchesSearchTokens(entry.text, q);
+                let anyChildHit = false;
+                entry.children.forEach(ch => {
+                    const hit = grpHit || matchesSearchTokens(ch.text, q);
+                    ch.li.classList.toggle("is-pri-nav-hidden", !hit);
+                    if (hit) anyChildHit = true;
+                });
+                const showGrp = grpHit || anyChildHit;
+                entry.li.classList.toggle("is-pri-nav-hidden", !showGrp);
+                if (showGrp) {
+                    visibleAny = true;
+                    if (entry.toggle) {
+                        entry.toggle.checked = anyChildHit;
+                        if (entry.childNav) entry.childNav.setAttribute("aria-expanded", String(anyChildHit));
+                    }
+                }
+            });
+
+            emptyNote.hidden = visibleAny;
+            if (visibleAny) emptyNote.setAttribute("hidden", "");
+            else emptyNote.removeAttribute("hidden");
+            syncCollapseBtn();
+        };
+
+        filterInput.addEventListener("input", applyNavFilter);
+        filterInput.addEventListener("keydown", (ev) => {
+            if (ev.key === "Escape" && filterInput.value) {
+                ev.preventDefault();
+                filterInput.value = "";
+                applyNavFilter();
+            } else if (ev.key === "Enter") {
+                ev.preventDefault();
+                let targetLink = null;
+                for (let i = 0; i < entries.length; i++) {
+                    const en = entries[i];
+                    if (en.li.classList.contains("is-pri-nav-hidden")) continue;
+                    if (!en.isNested && en.link) {
+                        targetLink = en.link;
+                        break;
+                    }
+                    const ch = en.children.find(c => !c.li.classList.contains("is-pri-nav-hidden") && c.link);
+                    if (ch) {
+                        targetLink = ch.link;
+                        break;
+                    }
+                }
+                if (targetLink && typeof targetLink.click === "function") targetLink.click();
+            }
+        });
+        clearBtn.addEventListener("click", () => {
+            filterInput.value = "";
+            applyNavFilter();
+            if (typeof filterInput.focus === "function") filterInput.focus();
+        });
+        collapseBtn.addEventListener("click", () => {
+            const openCount = groups.filter(g => Boolean(g.toggle && g.toggle.checked)).length;
+            const targetOpen = openCount < Math.min(2, groups.length);
+            groups.forEach(g => {
+                if (g.toggle) {
+                    g.toggle.checked = targetOpen;
+                    if (g.childNav) g.childNav.setAttribute("aria-expanded", String(targetOpen));
+                }
+            });
+            syncCollapseBtn();
+        });
+        groups.forEach(g => {
+            if (g.toggle) g.toggle.addEventListener("change", syncCollapseBtn);
+        });
+
+        // Hydrate discrete category resource counts from /api/index.json (cached in sessionStorage)
+        loadCategoryCountsMap().then(countsMap => {
+            if (!countsMap) return;
+            const allLinks = rootList.querySelectorAll("a");
+            allLinks.forEach(a => {
+                if (a.querySelector(".nb-pri-nav-count")) return;
+                const slug = resolveNavCategorySlug(a.getAttribute("href") || "");
+                if (!slug || !Object.prototype.hasOwnProperty.call(countsMap, slug)) return;
+                const badge = document.createElement("span");
+                badge.className = "nb-pri-nav-count";
+                badge.textContent = String(countsMap[slug]);
+                a.appendChild(badge);
+            });
+        });
+    }
+
     function initFilterWidget() {
         const contentArea = document.querySelector(".md-content__inner");
         if (!contentArea) return;
@@ -716,6 +1266,7 @@
                     <button type="button" class="v2-reset-btn" hidden>Reset filters</button>
                 </div>
             </div>
+            <div class="nb-search-rescue-host"></div>
         `;
 
         // Insert directly after .v2-resources-start (if present), else after the main H1.
@@ -744,6 +1295,8 @@
         const noResultsSpan = filterContainer.querySelector(".v2-no-results");
         const flatToggle = filterContainer.querySelector(".v2-flat-toggle");
         const resetBtn = filterContainer.querySelector(".v2-reset-btn");
+        const rescueHost = filterContainer.querySelector(".nb-search-rescue-host");
+        const shareCtrl = mountShareViewControl(resetBtn);
 
         setupToolbarRovingTabindex(sortToolbar);
         setupToolbarRovingTabindex(pillToolbar);
@@ -1288,9 +1841,12 @@
             renderFlatView(matchedItems);
             renderVideoCardsView(matchedItems);
 
+            const hasActiveState = activeFilters.size > 0 || Boolean(searchText) || activeChapter !== "all" || activeSort !== "default" || flatView || videoView === "cards";
             if (resetBtn) {
-                resetBtn.hidden = !(activeFilters.size > 0 || Boolean(searchText) || activeChapter !== "all" || activeSort !== "default" || flatView || videoView === "cards");
+                resetBtn.hidden = !hasActiveState;
             }
+            shareCtrl.sync(hasActiveState);
+            syncSearchRescue(rescueHost, searchInput ? searchInput.value : searchText, visibleCount, "hub");
 
             // Debounce live-region count announcements to avoid screen-reader spam while typing.
             clearTimeout(liveDebounceTimer);
@@ -1767,6 +2323,7 @@
         const pillToolbar = gallery.querySelector(".nb-bp-pill-toolbar");
         const pills = Array.from(gallery.querySelectorAll(".nb-bp-pill"));
         const resetBtn = gallery.querySelector("#nb-bp-reset");
+        const shareCtrl = mountShareViewControl(resetBtn);
         const emptyEl = gallery.querySelector("#nb-bp-empty");
         const emptyResetBtn = gallery.querySelector("#nb-bp-empty-reset");
         const visibleEl = gallery.querySelector("#nb-bp-visible");
@@ -2122,7 +2679,9 @@
             if (visibleEl) visibleEl.textContent = String(visibleCount);
             const hasActiveFilter = Boolean(q || track !== "all" || cat !== "all" || activeTags.size > 0);
             if (resetBtn) resetBtn.hidden = !hasActiveFilter;
+            shareCtrl.sync(hasActiveFilter);
             if (emptyEl) emptyEl.hidden = visibleCount > 0;
+            syncSearchRescue(emptyEl, rawQ, visibleCount, "blueprints");
             syncBpSidebar(q, track, cat, groupMap, visibleCount, hasActiveFilter);
 
             if (pushUrl) {
@@ -2704,6 +3263,7 @@
         const cloudToolbar = controls.querySelector(".nb-vidhub-cloud-row");
         const cloudPills = Array.from(controls.querySelectorAll("[data-vh-cloud]"));
         const resetBtn = controls.querySelector("#nb-vidhub-reset");
+        const shareCtrl = mountShareViewControl(resetBtn);
         const visibleEl = controls.querySelector("#nb-vidhub-visible");
         const totalEl = controls.querySelector("#nb-vidhub-total");
         const emptyEl = contentArea.querySelector("#nb-vidhub-empty");
@@ -2952,8 +3512,11 @@
             });
 
             if (visibleEl) visibleEl.textContent = String(visibleCount);
-            if (resetBtn) resetBtn.hidden = !(q || activeFilter !== "all" || activeCloud !== "all" || activeDomain !== "all");
+            const hasActiveFilter = Boolean(q || activeFilter !== "all" || activeCloud !== "all" || activeDomain !== "all");
+            if (resetBtn) resetBtn.hidden = !hasActiveFilter;
+            shareCtrl.sync(hasActiveFilter);
             if (emptyEl) emptyEl.hidden = visibleCount !== 0;
+            syncSearchRescue(emptyEl, searchInput ? searchInput.value : "", visibleCount, "videos");
             if (typeof window.__nbSyncPageToc === "function") window.__nbSyncPageToc();
             if (pushUrl) syncUrl(q);
         };
@@ -3065,6 +3628,7 @@
         const visibleEl = controls.querySelector("#nb-tm-visible");
         const totalEl = controls.querySelector("#nb-tm-total");
         const resetBtn = controls.querySelector("#nb-tm-reset");
+        const shareCtrl = mountShareViewControl(resetBtn);
         const emptyEl = contentArea.querySelector("#nb-tm-empty");
         const emptyResetBtn = emptyEl ? emptyEl.querySelector("#nb-tm-empty-reset") : null;
 
@@ -3205,8 +3769,11 @@
             if (dirHeading) dirHeading.classList.toggle("v2-filtered-hidden", totalDirVis === 0);
 
             if (visibleEl) visibleEl.textContent = String(visibleCount);
-            if (resetBtn) resetBtn.hidden = !(q || activeDim !== "all");
+            const hasActiveFilter = Boolean(q || activeDim !== "all");
+            if (resetBtn) resetBtn.hidden = !hasActiveFilter;
+            shareCtrl.sync(hasActiveFilter);
             if (emptyEl) emptyEl.hidden = visibleCount !== 0;
+            syncSearchRescue(emptyEl, searchInput ? searchInput.value : "", visibleCount, "topic-map");
             if (typeof window.__nbSyncPageToc === "function") window.__nbSyncPageToc();
             if (pushUrl) syncUrl(q);
         };
@@ -3279,6 +3846,7 @@
         const visibleEl = controls.querySelector("#nb-digest-visible");
         const totalEl = controls.querySelector("#nb-digest-total");
         const resetBtn = controls.querySelector("#nb-digest-reset");
+        const shareCtrl = mountShareViewControl(resetBtn);
         const emptyEl = contentArea.querySelector("#nb-digest-empty");
         const emptyResetBtn = emptyEl ? emptyEl.querySelector("#nb-digest-empty-reset") : null;
 
@@ -3398,8 +3966,11 @@
             });
 
             if (visibleEl) visibleEl.textContent = String(visibleCount);
-            if (resetBtn) resetBtn.hidden = !(q || activeImpact !== "all");
+            const hasActiveFilter = Boolean(q || activeImpact !== "all");
+            if (resetBtn) resetBtn.hidden = !hasActiveFilter;
+            shareCtrl.sync(hasActiveFilter);
             if (emptyEl) emptyEl.hidden = visibleCount !== 0;
+            syncSearchRescue(emptyEl, searchInput ? searchInput.value : "", visibleCount, "digest");
             if (typeof window.__nbSyncPageToc === "function") window.__nbSyncPageToc();
             if (pushUrl) syncUrl(q);
         };
@@ -3472,6 +4043,7 @@
         const visibleEl = controls.querySelector("#nb-tags-visible");
         const totalEl = controls.querySelector("#nb-tags-total");
         const resetBtn = controls.querySelector("#nb-tags-reset");
+        const shareCtrl = mountShareViewControl(resetBtn);
         const emptyEl = contentArea.querySelector("#nb-tags-empty");
         const emptyResetBtn = emptyEl ? emptyEl.querySelector("#nb-tags-empty-reset") : null;
 
@@ -3600,7 +4172,9 @@
 
             if (visibleEl) visibleEl.textContent = String(visibleCount);
             if (resetBtn) resetBtn.hidden = !isFiltering;
+            shareCtrl.sync(isFiltering);
             if (emptyEl) emptyEl.hidden = visibleCount !== 0;
+            syncSearchRescue(emptyEl, searchInput ? searchInput.value : "", visibleCount, "tags");
             if (typeof window.__nbSyncPageToc === "function") window.__nbSyncPageToc();
             if (pushUrl) syncUrl(q);
         };
@@ -5267,6 +5841,7 @@
         initTopicMapFilter();
         initDigestFilter();
         initTagsIndexFilter();
+        initPrimaryNavSidebar();
         initUniversalRightSidebarToc();
         initMobileTocDrawer();
         initLazyVideos();

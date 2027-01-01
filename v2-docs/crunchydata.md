@@ -57,7 +57,7 @@ description: "Top Crunchy Data resources for 2026, AI-ranked: crunchy-pgadmin4, 
   - **(2021)** [blog.crunchydata.com: Kubernetes + Postgres Cluster From Scratch on Rocky 8](https://www.crunchydata.com/blog/kube-cluster-from-scratch-on-rocky-8) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A duplicate guide mapping out Rocky Linux 8 operating system optimization, package registration, Kubeadm installation, and operator provisioning. It emphasizes disk partition strategies and container runtime configurations that ensure stable I/O performance (IOPS) required for heavy, production-grade stateful workloads.
 ## Databases
 
-### Postgresql (1)
+### Postgresql
 
 #### Database Administration
 
@@ -79,7 +79,7 @@ description: "Top Crunchy Data resources for 2026, AI-ranked: crunchy-pgadmin4, 
 
 ## Cloud Native
 
-### Postgresql (2)
+### Postgresql
 
 #### Backup and Recovery
 
@@ -114,7 +114,7 @@ description: "Top Crunchy Data resources for 2026, AI-ranked: crunchy-pgadmin4, 
   - **(2021)** [info.crunchydata.com: Using the PostgreSQL Operator with Rook Ceph Storage](https://www.crunchydata.com/blog/crunchy-postgresql-operator-with-rook-ceph-storage) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Architectural integration review detailing the implementation of Rook Ceph storage solutions to back Crunchy PostgreSQL Operator deployments. Analyzes performance characteristics, scale configurations, and replication safety parameters.
 ## Observability
 
-### Postgresql (3)
+### Postgresql
 
 #### Database Monitoring
 

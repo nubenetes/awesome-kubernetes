@@ -353,7 +353,8 @@ function parseHtmlInto(html, root, doc) {
   }
 }
 
-function createEnv(urlStr, contentHtml) {
+function createEnv(urlStr, contentHtml, opts) {
+  const options = opts || {};
   let domReadyCb = null;
   const urlObj = new URL(urlStr);
   const doc = {
@@ -402,23 +403,65 @@ function createEnv(urlStr, contentHtml) {
     search: urlObj.search,
     hash: urlObj.hash
   };
+  const store = {};
+  const sessionStorageMock = {
+    getItem(k) { return Object.prototype.hasOwnProperty.call(store, k) ? store[k] : null; },
+    setItem(k, v) { store[k] = String(v); },
+    _raw: store
+  };
+  const copied = [];
+  const navigatorMock = options.disableClipboard ? {} : {
+    clipboard: {
+      writeText(txt) {
+        copied.push(String(txt));
+        return Promise.resolve();
+      }
+    }
+  };
+  const fetchCalls = [];
+  const fetchMock = options.apiIndex ? (url) => {
+    fetchCalls.push(String(url));
+    return Promise.resolve({
+      ok: true,
+      json() { return Promise.resolve(options.apiIndex); }
+    });
+  } : undefined;
   const win = {
     location: loc,
     history,
-    addEventListener() {},
+    navigator: navigatorMock,
+    addEventListener(type, fn) {
+      if (!win._listeners) win._listeners = {};
+      if (!win._listeners[type]) win._listeners[type] = [];
+      win._listeners[type].push(fn);
+    },
+    dispatchEvent(evt) {
+      const list = (win._listeners && win._listeners[evt.type]) || [];
+      for (const fn of list) fn.call(win, evt);
+    },
     getComputedStyle() { return { direction: "ltr" }; },
     requestAnimationFrame(fn) { fn(); }
   };
+  if (fetchMock) win.fetch = fetchMock;
   function MockHTMLElement() {}
   MockHTMLElement.prototype = {};
+  function MockEvent(type, init) {
+    this.type = type;
+    this.bubbles = Boolean(init && init.bubbles);
+  }
   const ctx = {
     window: win,
     document: doc,
     HTMLElement: MockHTMLElement,
+    Event: MockEvent,
+    navigator: navigatorMock,
+    sessionStorage: sessionStorageMock,
+    fetch: fetchMock,
     URL,
     URLSearchParams,
+    Promise,
     console,
-    setTimeout: (fn) => { fn(); return 1; },
+    setTimeout: options.deferTimers ? (() => 1) : ((fn) => { fn(); return 1; }),
     clearTimeout: () => {},
     requestAnimationFrame: (fn) => { fn(); return 1; }
   };
@@ -426,14 +469,21 @@ function createEnv(urlStr, contentHtml) {
   const src = fs.readFileSync(PROCESS_FILTER_JS, "utf8");
   vm.runInContext(src, ctx);
   if (domReadyCb) domReadyCb();
-  return { doc, win, history, content };
+  return { doc, win, history, content, copied, fetchCalls, sessionStorage: sessionStorageMock };
 }
 
 const PROCESS_FILTER_JS = """ + json.dumps(str(FILTER_JS)) + r""";
 const result = (function() {
 """ + script_body + r"""
 })();
-console.log(JSON.stringify(result));
+if (result && typeof result.then === "function") {
+  result.then(
+    r => console.log(JSON.stringify(r)),
+    err => { console.error(err); process.exit(1); }
+  );
+} else {
+  console.log(JSON.stringify(result));
+}
 """
         proc = subprocess.run(
             ["node", "-e", full_js],
@@ -2093,8 +2143,201 @@ console.log(JSON.stringify(result));
             "nb-page-toc",
             ".v2-resources-start",
             "focusgroup=\"toolbar wrap\"",
+            "initPrimaryNavSidebar",
+            "openGlobalPortalSearch",
+            "mountShareViewControl",
+            "nb_v2_cat_counts_v1",
         ):
             self.assertIn(token, js)
+        for css_tok in (
+            ".nb-pri-nav-tools",
+            ".nb-pri-nav-count",
+            ".nb-search-rescue",
+            ".v2-share-btn",
+            ".v2-share-tip",
+            "content-visibility: auto",
+            "contain-intrinsic-size: auto none auto",
+        ):
+            self.assertIn(css_tok, css)
+
+    def test_primary_nav_sidebar_filter_collapse_and_counts(self):
+        nav_html = """
+        <div class="md-sidebar md-sidebar--primary">
+          <nav class="md-nav md-nav--primary">
+            <ul class="md-nav__list">
+              <li class="md-nav__item"><a class="md-nav__link" href="/blueprints/">Blueprints</a></li>
+              <li class="md-nav__item md-nav__item--nested">
+                <input class="md-nav__toggle md-toggle" type="checkbox" id="__nav_1" />
+                <label class="md-nav__link" for="__nav_1">AI</label>
+                <nav class="md-nav" aria-expanded="false">
+                  <ul class="md-nav__list">
+                    <li class="md-nav__item"><a class="md-nav__link" href="/ai-agents-mcp/">AI Agents &amp; MCP</a></li>
+                    <li class="md-nav__item"><a class="md-nav__link" href="/mlops/">MLOps</a></li>
+                  </ul>
+                </nav>
+              </li>
+              <li class="md-nav__item md-nav__item--nested">
+                <input class="md-nav__toggle md-toggle" type="checkbox" id="__nav_2" />
+                <label class="md-nav__link" for="__nav_2">Cloud</label>
+                <nav class="md-nav" aria-expanded="false">
+                  <ul class="md-nav__list">
+                    <li class="md-nav__item"><a class="md-nav__link" href="/kubernetes/">Kubernetes</a></li>
+                  </ul>
+                </nav>
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <h1>Home</h1>
+        """
+        api_index = {
+            "categories": [
+                {"slug": "ai-agents-mcp", "resource_count": 142},
+                {"slug": "mlops", "resource_count": 88},
+                {"slug": "kubernetes", "resource_count": 668},
+            ]
+        }
+        res = self._run_node_harness(
+            """
+            return (async () => {
+              const { doc, fetchCalls, sessionStorage } = createEnv(
+                "https://nubenetes.com/",
+                """ + json.dumps(nav_html) + """,
+                { apiIndex: """ + json.dumps(api_index) + """ }
+              );
+              await new Promise(r => setImmediate(r));
+              await new Promise(r => setImmediate(r));
+              const tools = doc.getElementById("nb-pri-nav-tools");
+              const input = doc.getElementById("nb-pri-nav-filter");
+              const btn = doc.getElementById("nb-pri-nav-collapse");
+              const t1 = doc.getElementById("__nav_1");
+              const t2 = doc.getElementById("__nav_2");
+              const k8sLink = doc.querySelector("a[href='/kubernetes/']");
+              const k8sBadge = k8sLink ? k8sLink.querySelector(".nb-pri-nav-count") : null;
+              const initLabel = btn.textContent;
+
+              // Filter expands matching nested group and hides unrelated groups
+              input.value = "kube";
+              input.dispatchEvent({ type: "input" });
+              const t1AfterFilter = Boolean(t1.checked);
+              const t2AfterFilter = Boolean(t2.checked);
+              const t1Hidden = t1.parentElement.classList.contains("is-pri-nav-hidden");
+              const t2Hidden = t2.parentElement.classList.contains("is-pri-nav-hidden");
+
+              // Escape clears and restores original collapsed states
+              input.dispatchEvent({ type: "keydown", key: "Escape" });
+              const t2Restored = Boolean(t2.checked);
+              const emptyAfterClear = doc.getElementById("nb-pri-nav-empty").hidden;
+
+              // Expand all -> Collapse all
+              btn.click();
+              const expandedBoth = Boolean(t1.checked && t2.checked);
+              const expandedLabel = btn.textContent;
+              btn.click();
+              const collapsedBoth = Boolean(!t1.checked && !t2.checked);
+
+              // Nonsense query shows empty note
+              input.value = "zzznomatch";
+              input.dispatchEvent({ type: "input" });
+              const emptyVisible = !doc.getElementById("nb-pri-nav-empty").hidden;
+
+              return {
+                mounted: Boolean(tools),
+                fetchCount: fetchCalls.length,
+                cached: Boolean(sessionStorage.getItem("nb_v2_cat_counts_v1")),
+                k8sBadge: k8sBadge ? k8sBadge.textContent : "",
+                initLabel, t1AfterFilter, t2AfterFilter, t1Hidden, t2Hidden,
+                t2Restored, emptyAfterClear, expandedBoth, expandedLabel,
+                collapsedBoth, emptyVisible
+              };
+            })();
+            """
+        )
+        self.assertTrue(res["mounted"])
+        self.assertEqual(res["fetchCount"], 1)
+        self.assertTrue(res["cached"])
+        self.assertEqual(res["k8sBadge"], "668")
+        self.assertEqual(res["initLabel"], "Expand all")
+        self.assertFalse(res["t1AfterFilter"])
+        self.assertTrue(res["t2AfterFilter"])
+        self.assertTrue(res["t1Hidden"])
+        self.assertFalse(res["t2Hidden"])
+        self.assertFalse(res["t2Restored"])
+        self.assertTrue(res["emptyAfterClear"])
+        self.assertTrue(res["expandedBoth"])
+        self.assertEqual(res["expandedLabel"], "Collapse all")
+        self.assertTrue(res["collapsedBoth"])
+        self.assertTrue(res["emptyVisible"])
+
+    def test_cross_portal_search_rescue_and_share_view_button(self):
+        hub_html = """
+        <input type="checkbox" id="__search" />
+        <input type="text" class="md-search__input" />
+        <h1>Kubernetes</h1>
+        <h2>Core</h2>
+        <ul>
+          <li><a href="https://kubernetes.io/docs/">Kubernetes Docs</a> [ENTERPRISE-STABLE]</li>
+          <li><a href="https://helm.sh/">Helm Charts</a> [COMMUNITY-TOOL]</li>
+        </ul>
+        """
+        res = self._run_node_harness(
+            """
+            return (async () => {
+              const { doc, history, copied } = createEnv(
+                "https://nubenetes.com/kubernetes/",
+                """ + json.dumps(hub_html) + """,
+                { deferTimers: true }
+              );
+              const searchInput = doc.querySelector(".v2-search-input");
+              const shareWrap = doc.querySelector(".v2-share-wrap");
+              const shareBtn = doc.querySelector(".v2-share-btn");
+              const shareTip = doc.querySelector(".v2-share-tip");
+              const initiallyHidden = Boolean(shareWrap.hidden);
+              const rescueHiddenInit = !doc.querySelector(".nb-search-rescue");
+
+              // Query with 0 matches reveals both Share view and Search Rescue bar
+              searchInput.value = "envoy-gateway";
+              searchInput.dispatchEvent({ type: "input" });
+              const rescue = doc.querySelector(".nb-search-rescue");
+              const rescueShown = Boolean(rescue && !rescue.hidden);
+              const shareShown = !shareWrap.hidden;
+              const links = rescue.querySelectorAll("a").map(a => a.getAttribute("href"));
+
+              // Clicking "Search all 194 Hubs" opens Material global search pre-filled
+              const globalBtn = rescue.querySelector("[data-nb-rescue-global]");
+              globalBtn.click();
+              const searchChecked = Boolean(doc.getElementById("__search").checked);
+              const globalVal = doc.querySelector(".md-search__input").value;
+
+              // Share view copies exact URL & populates external role="status" bubble
+              shareBtn.click();
+              await new Promise(r => setImmediate(r));
+              const copiedUrl = copied[0] || "";
+              const tipRole = shareTip.getAttribute("role");
+              const tipText = shareTip.textContent;
+              const hasCopiedAttr = shareBtn.getAttribute("data-copied") !== null;
+
+              return {
+                initiallyHidden, rescueHiddenInit, rescueShown, shareShown,
+                links, searchChecked, globalVal, copiedUrl, tipRole, tipText,
+                hasCopiedAttr, historyUrl: history.lastUrl
+              };
+            })();
+            """
+        )
+        self.assertTrue(res["initiallyHidden"])
+        self.assertTrue(res["rescueHiddenInit"])
+        self.assertTrue(res["rescueShown"])
+        self.assertTrue(res["shareShown"])
+        self.assertIn("/topic-map/?q=envoy-gateway", res["links"])
+        self.assertIn("/blueprints/?q=envoy-gateway", res["links"])
+        self.assertIn("/videos/?q=envoy-gateway", res["links"])
+        self.assertTrue(res["searchChecked"])
+        self.assertEqual(res["globalVal"], "envoy-gateway")
+        self.assertIn("q=envoy-gateway", res["copiedUrl"])
+        self.assertEqual(res["tipRole"], "status")
+        self.assertEqual(res["tipText"].strip(), "Link copied")
+        self.assertTrue(res["hasCopiedAttr"])
 
 
 if __name__ == "__main__":

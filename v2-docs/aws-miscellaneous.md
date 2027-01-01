@@ -110,7 +110,7 @@ description: "Top AWS Miscellaneous resources for 2026, AI-ranked: Amazon EC2 Me
 ### Alternative IaC
 
   - **(2024)** [sst.dev: Moving away from CDK: CDK doesn’t create the infrastructure you define](https://sst.dev/blog/moving-away-from-cdk) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight captures the SST team's pivotal decision to transition from AWS CDK to Pulumi/Terraform engines (SST Ion) due to performance bottlenecks and CloudFormation limits. Live Grounding in 2026 highlights this article as a milestone in the serverless community, validating the growing adoption of highly optimized, engine-agnostic IaC tools.
-## AWS (1)
+## AWS
 
 ### AWS Elastic Beanstalk
 

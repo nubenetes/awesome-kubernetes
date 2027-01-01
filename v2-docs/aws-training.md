@@ -42,7 +42,7 @@ description: "Curated, AI-ranked AWS Training resources for the 2026 Cloud Nativ
 
   - **(2023)** [acloudguru.com](https://www.pluralsight.com/cloud-guru)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A premier e-learning platform (now part of Pluralsight) specializing in cloud computing, DevOps, and container certifications (AWS, Azure, GCP, Kubernetes). Provides hands-on sandbox environments and deep technical pathways designed to train enterprise-grade engineering organizations.
   - **(2022)** [twitch.tv/acloudguruofficial](https://www.twitch.tv/acloudguruofficial)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Interactive live streaming channel by A Cloud Guru. Features technical walkthroughs, Q&A sessions, real-time live-labs, and exam prep discussions, serving as a live community resource for DevOps engineers and cloud architects.
-## AWS (1)
+## AWS
 
   - [analyticsindiamag.com: Free Online Resources To Get Started On Cloud Computing](https://analyticsindiamag.com/ai-trends/free-online-resources-to-get-started-on-cloud-computing) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for analyticsindiamag.com: Free Online Resources To Get Started On Cloud Computing covering Introduction in AWS (analyticsindiamag.com).
 ## Cloud Infrastructure

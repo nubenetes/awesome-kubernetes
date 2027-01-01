@@ -80,7 +80,7 @@ description: "Top JavaScript resources for 2026, AI-ranked: Koa.js, dev.to: Java
 
 ### DOM
 
-#### Javascript (1)
+#### Javascript
 
   - **(2026)** [digitalocean.com: Understanding the DOM — Document Object Model eBook](https://www.digitalocean.com/community/books/understanding-the-dom-document-object-model-ebook) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive pedagogical resource exploring the Document Object Model (DOM) as a programming interface. It introduces how modern browsers parse HTML into tree-like object models and details programmatic mutation approaches using native JavaScript APIs.
   - **(2026)** [digitalocean.com: Understanding the DOM — Document Object Model eBook](https://www.digitalocean.com/community/books/understanding-the-dom-document-object-model-ebook) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive pedagogical resource exploring the Document Object Model (DOM) as a programming interface. It introduces how modern browsers parse HTML into tree-like object models and details programmatic mutation approaches using native JavaScript APIs.
@@ -116,7 +116,7 @@ description: "Top JavaScript resources for 2026, AI-ranked: Koa.js, dev.to: Java
   - **(2020)** [npkill.js.org](https://npkill.js.org)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Light and fast CLI utility to find and eliminate heavy `node_modules` folders, optimizing local disk space and build pipeline footprints during modern development.
 ## Software Engineering
 
-### Frontend Development (1)
+### Frontend Development
 
 #### React Ecosystem
 

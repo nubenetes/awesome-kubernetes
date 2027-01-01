@@ -2358,6 +2358,78 @@ class TestPipelineInvariants(unittest.TestCase):
             ent_txt = f.read()
         self.assertNotIn("1. [Architectural Paradigm Shift:", ent_txt)
 
+    def test_deduplicate_markdown_headings_siblings_only_eliminates_cross_section_suffixes(self):
+        from src.v2_optimizer import deduplicate_markdown_headings
+
+        raw = (
+            "# Kubernetes\n\n"
+            "## Chapter A\n\n"
+            "### Official Documentation and References\n\n"
+            "### Official Documentation and References\n\n"
+            "## Chapter B\n\n"
+            "### Official Documentation and References\n\n"
+            "#### Resources\n\n"
+            "## Chapter C\n\n"
+            "#### Resources\n"
+        )
+        out = deduplicate_markdown_headings(raw, siblings_only=True)
+        # Siblings under Chapter A still get disambiguated
+        self.assertIn("### Official Documentation and References (1)", out)
+        # Cross-chapter subheadings stay clean without (1)/(2) suffixes
+        self.assertEqual(out.count("### Official Documentation and References\n"), 2)
+        self.assertEqual(out.count("#### Resources\n"), 2)
+        self.assertNotIn("#### Resources (1)", out)
+
+        # Verify generated v2-docs/*.md pages no longer emit artificial cross-section suffixes
+        v2_dir = os.path.join(REPO_ROOT, "v2-docs")
+        offenders = []
+        bad_re = re.compile(r"^#{2,6}\s+(?:Official Documentation and References|Resources|Core Architecture and Control Loop)\s+\(\d+\)\s*$", re.M)
+        for root, _, files in os.walk(v2_dir):
+            for fn in files:
+                if not fn.endswith(".md"):
+                    continue
+                rel = os.path.relpath(os.path.join(root, fn), v2_dir)
+                with open(os.path.join(root, fn), "r", encoding="utf-8") as f:
+                    txt = f.read()
+                hits = bad_re.findall(txt)
+                if hits:
+                    offenders.append((rel, hits[:3]))
+        self.assertEqual(offenders, [], f"Found artificial heading suffixes in v2-docs: {offenders[:5]}")
+
+    def test_v2_mkdocs_has_no_duplicate_devops_tools_entry(self):
+        with open(os.path.join(REPO_ROOT, "v2-mkdocs.yml"), "r", encoding="utf-8") as f:
+            mkdocs_txt = f.read()
+        self.assertEqual(mkdocs_txt.count("devops-tools.md"), 1)
+
+    def test_mkdocs_hooks_post_build_minifies_static_assets_in_place(self):
+        import shutil
+        import subprocess
+        import tempfile
+        from scripts.mkdocs_hooks import on_post_build
+
+        targets = ("extra.css", "v2_elite.css", "v2_filter.js", "ai_atlas.js")
+        with tempfile.TemporaryDirectory() as tmpdir:
+            static_dst = os.path.join(tmpdir, "static")
+            os.makedirs(static_dst, exist_ok=True)
+            orig_sizes = {}
+            for fn in targets:
+                src = os.path.join(REPO_ROOT, "docs", "static", fn)
+                dst = os.path.join(static_dst, fn)
+                shutil.copy2(src, dst)
+                orig_sizes[fn] = os.path.getsize(dst)
+
+            on_post_build({"site_dir": tmpdir})
+
+            for fn in targets:
+                dst = os.path.join(static_dst, fn)
+                self.assertTrue(os.path.isfile(dst), f"Expected {fn} preserved in-place")
+                self.assertFalse(os.path.exists(dst.replace(".js", ".min.js").replace(".css", ".min.css")))
+                new_size = os.path.getsize(dst)
+                self.assertLess(new_size, orig_sizes[fn], f"Expected {fn} to shrink ({new_size} >= {orig_sizes[fn]})")
+                if fn.endswith(".js"):
+                    chk = subprocess.run(["node", "--check", dst], capture_output=True, text=True)
+                    self.assertEqual(chk.returncode, 0, f"Minified {fn} failed syntax check: {chk.stderr}")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -62,7 +62,7 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 ### Observability
 
   - **(2016)** [==Monitoring Distributed Systems - Google SRE Book==](https://sre.google/sre-book/monitoring-distributed-systems) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The foundational text establishing distributed systems monitoring fundamentals. Introduces the 'four golden signals' (latency, traffic, errors, and saturation) and addresses the core engineering trade-offs between white-box and black-box monitoring. Curator Insight: Seminal SRE literature defining core telemetry metrics. Live Grounding: Remains the architectural blueprint for modern production-grade telemetry frameworks globally.
-## Observability (1)
+## Observability
 
 ### Service Level Objectives
 
@@ -77,7 +77,7 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 ### Monitoring
 
   - **(2021)** [circonus.com: Monitoring for Success: What All SREs Need to Know](https://www.circonus.com/2021/04/monitoring-for-success-what-all-sres-need-to-know)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines monitoring frameworks focused on business outcomes rather than raw resource metrics. Guides SREs on setting up context-rich telemetry pipelines that prioritize application-level user experience over physical host utilization.
-### Site Reliability Engineering (1)
+### Site Reliability Engineering
 
   - **(2021)** [youtube: Platform9’s Madhura Maskasky says observability is also essential for diagnosing and debugging in order for SREs to "get to the root cause quickly enough so that you can feed that back to the development teams." 🌟](https://www.youtube.com/watch?v=tgRPlAQpHYk) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/tgRPlAQpHYk' data-yt-raw='https://www.youtube.com/watch?v=tgRPlAQpHYk' data-yt-short='0' data-yt-title='youtube: Platform9’s Madhura Maskasky says observability is also essential for diagnosing and debugging in order for SREs to &quot;get to the root cause quickly enough so that you can feed that back to the development teams.&quot; 🌟'>▶ Watch</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Video analysis featuring Platform9 discussing the strategic role of observability in debugging distributed cloud-native infrastructures. Emphasizes establishing tight engineering feedback loops between SREs and application developer teams to dramatically reduce Mean Time to Resolution (MTTR).
 ## Software Engineering
@@ -102,7 +102,7 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
   - [dzone: SRE vs. DevOps: SRE Is to DevOps What Scrum Is to Agile](https://dzone.com/articles/sre-vs-devopssre-is-to-devops-what-scrum-is-to-agi)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: SRE vs. DevOps: SRE Is to DevOps What Scrum Is to Agile in the SRE ecosystem (dzone.com).
 ## Operations
 
-### Site Reliability Engineering (2)
+### Site Reliability Engineering
 
 #### Tooling
 
@@ -143,7 +143,7 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
   - **(2024)** [**Iter8**](https://iter8.tools) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A Kubernetes-native release validation and progressive delivery tool. Iter8 enables automated canary testing, A/B testing, and SLO evaluation. It coordinates traffic shifting using Service Meshes or Gateways, evaluating metrics from Prometheus and metrics-server to automate rollbacks or promote stable microservice builds.
 ## Reliability Engineering
 
-### SRE Vs DevOps (1)
+### SRE Vs DevOps
 
   - **(2020)** [thenewstack.io: Where Site Reliability Engineering Overlaps with DevOps](https://thenewstack.io/where-the-site-reliability-engineer-role-overlaps-with-devops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines the functional overlaps between SREs and DevOps professionals. Highlights how monitoring, CI/CD automation, and shared configuration management unify these roles into a cohesive system reliability and deployment delivery vehicle.
   - **(2019)** [devops.com: SRE vs. DevOps — a False Distinction?](https://devops.com/sre-vs-devops-false-distinction)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Deconstructs the industry debate regarding SRE and DevOps, arguing that comparing them creates a false dichotomy. Suggests that successful engineering organizations merge the collaborative philosophy of DevOps with the analytical, code-driven rigor of SRE.
@@ -154,7 +154,7 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 ### Cloud Native Paradigms
 
   - **(2019)** [devops.com: SRE vs. DevOps vs. Cloud Native: The Server Cage Match](https://devops.com/sre-devops-cloud-native-server-cage-match)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A high-energy analysis contrasting SRE, DevOps, and Cloud Native architectures. Explores how container orchestration, microservices, and micro-deployments mandate both cultural DevOps adjustments and programmatic SRE automation to survive at scale.
-### SRE (1)
+### SRE
 
   - **(2016)** [Google: What is Site Reliability Engineering (SRE)?](https://sre.google) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Google's central hub for SRE methodologies, offering deep documentation on managing risk, service level objectives, monitoring, alerting, and elimination of toil. Essential reading for system architects establishing production-readiness checklists.
 ## Architectural Foundations
@@ -180,7 +180,7 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 ## Cloud Infrastructure
 
   - **(2021)** [openshift.com: From Ops to SRE - Evolution of the OpenShift Dedicated Team](https://www.redhat.com/en/blog/from-ops-to-sre-evolution-of-the-openshift-dedicated-team)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyses the operational and structural evolution of Red Hat's OpenShift Dedicated SRE team. Documents the shift from classic system administration to an automation-first SRE model to govern fleet-scale, multi-tenant Kubernetes platforms at high availability.
-## Platform Engineering (1)
+## Platform Engineering
 
   - **(2023)** [Platform Democracy: Rethinking Who Builds and Consumes Your Internal Platform](https://www.syntasso.io/post/platform-democracy-rethinking-who-builds-and-consumes-your-internal-platform) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores the shift from top-down platform imposition to a collaborative platform democracy model where users actively influence platform features. Focuses on Kratix-style platform design that co-creates platform capabilities to better align with actual developer workflows and organizational requirements.
 ## Service Level Objectives SLO

@@ -31,7 +31,7 @@ description: "Top AWS Data resources for 2026, AI-ranked: AWS Data Pipeline, Usi
 ### Event Streaming
 
   - **(2021)** [**whizlabs.com: AWS Kinesis vs Kafka Apache**](https://www.whizlabs.com/blog/kinesis-vs-kafka) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Comparative architectural review between AWS Kinesis and Apache Kafka. Analyzes data retention policies, throughput capabilities, scaling overheads, and total cost of ownership (TCO) profiles.
-## AWS (1)
+## AWS
 
 ### Amazon Dynamodb
 

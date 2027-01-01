@@ -83,8 +83,8 @@ search:
     <span class="awesome-card__name">Continuous Delivery</span>
     <span class="awesome-card__meta"><span class="awesome-card__count">4</span><span class="awesome-card__stars">lists</span></span>
   </a>
-  <a class="awesome-card" href="#curation-1">
-    <span class="awesome-card__name">Curation (1)</span>
+  <a class="awesome-card" href="#curation">
+    <span class="awesome-card__name">Curation</span>
     <span class="awesome-card__meta"><span class="awesome-card__count">19</span><span class="awesome-card__stars">lists</span></span>
   </a>
   <a class="awesome-card" href="#data-engineering">
@@ -95,8 +95,8 @@ search:
     <span class="awesome-card__name">Deployment and Delivery</span>
     <span class="awesome-card__meta"><span class="awesome-card__count">1</span><span class="awesome-card__stars">lists</span></span>
   </a>
-  <a class="awesome-card" href="#devops-1">
-    <span class="awesome-card__name">DevOps (1)</span>
+  <a class="awesome-card" href="#devops">
+    <span class="awesome-card__name">DevOps</span>
     <span class="awesome-card__meta"><span class="awesome-card__count">1</span><span class="awesome-card__stars">lists</span></span>
   </a>
   <a class="awesome-card" href="#devops-and-platform-engineering">
@@ -111,8 +111,8 @@ search:
     <span class="awesome-card__name">Development</span>
     <span class="awesome-card__meta"><span class="awesome-card__count">1</span><span class="awesome-card__stars">lists</span></span>
   </a>
-  <a class="awesome-card" href="#documentation-1">
-    <span class="awesome-card__name">Documentation (1)</span>
+  <a class="awesome-card" href="#documentation">
+    <span class="awesome-card__name">Documentation</span>
     <span class="awesome-card__meta"><span class="awesome-card__count">1</span><span class="awesome-card__stars">lists</span></span>
   </a>
   <a class="awesome-card" href="#infrastructure">
@@ -123,8 +123,8 @@ search:
     <span class="awesome-card__name">Infrastructure and Operations</span>
     <span class="awesome-card__meta"><span class="awesome-card__count">15</span><span class="awesome-card__stars">lists</span></span>
   </a>
-  <a class="awesome-card" href="#infrastructure-as-code-1">
-    <span class="awesome-card__name">Infrastructure As Code (1)</span>
+  <a class="awesome-card" href="#infrastructure-as-code">
+    <span class="awesome-card__name">Infrastructure As Code</span>
     <span class="awesome-card__meta"><span class="awesome-card__count">5</span><span class="awesome-card__stars">lists</span></span>
   </a>
   <a class="awesome-card" href="#kubernetes-and-openshift">
@@ -151,8 +151,8 @@ search:
     <span class="awesome-card__name">Programming Languages</span>
     <span class="awesome-card__meta"><span class="awesome-card__count">4</span><span class="awesome-card__stars">lists</span></span>
   </a>
-  <a class="awesome-card" href="#security-3">
-    <span class="awesome-card__name">Security (3)</span>
+  <a class="awesome-card" href="#security">
+    <span class="awesome-card__name">Security</span>
     <span class="awesome-card__meta"><span class="awesome-card__count">4</span><span class="awesome-card__stars">lists</span></span>
   </a>
   <a class="awesome-card" href="#software-engineering">
@@ -178,19 +178,19 @@ search:
 
 ### Model Context Protocol
 
-#### Awesome Lists (1)
+#### Awesome Lists
 
   - **(2025)** [==Awesome MCP Servers==](https://github.com/punkpeye/awesome-mcp-servers) <span class='md-tag md-tag--info'>⭐ 97k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-23'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Curator Insight: A community-curated collection of servers implementing the Model Context Protocol. Live Grounding: Aggregates verified integrations linking AI models to tools like relational databases, enterprise APIs, version control providers, and local execution runtimes.
 ## API Development
 
 ### API Gateway
 
-#### Resources (1)
+#### Resources
 
   - **(2026)** [Awesome API Gateway](https://github.com/yangtao309/awesome-api-gateway) <span class='md-tag md-tag--info'>⭐ 4</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-09-22'>🟢 2025-09</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An extensive catalog mapping API Gateway engines, ingress controllers, and edge proxy configurations (including Envoy, Kong, and APISIX). Essential for routing microservice traffic safely across network partitions. Serves as a great architectural guide for configuring traffic shaping, rate limiting, and authentication.
 ### API Management
 
-#### Resources (2)
+#### Resources
 
   - **(2026)** [==Awesome API Management Tools==](https://github.com/mailtoharshit/Awesome-Api-Management-Tools) <span class='md-tag md-tag--info'>⭐ 88</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A directory focused on API design portals, lifecycle management tools, and specification utilities (like OpenAPI/Swagger). This list aids enterprise architects in establishing API-first development strategies and internal developer platform registries. It supports transition pathways from monolithic configurations to service meshes.
 ## Application Integration
@@ -207,7 +207,7 @@ search:
 #### Curated Ecosystems
 
   - **(2023)** [github.com/tensorchord/Awesome-LLMOps: Awesome LLMOps](https://github.com/tensorchord/Awesome-LLMOps) <span class='md-tag md-tag--info'>⭐ 6k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-16'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — An expansive, curated catalog of leading open-source LLMOps tooling, libraries, and frameworks. Curator Insight and Live Grounding validate this repository as a comprehensive roadmap for configuring production vector databases, distributed training trackers, model testing beds, and low-latency inference gateways.
-### MLOps (1)
+### MLOps
 
 #### Kubernetes Machine Learning
 
@@ -230,7 +230,7 @@ search:
 
 ### AWS
 
-#### Resources (3)
+#### Resources
 
   - **(2026)** [==Awesome AWS 🌟==](https://github.com/donnemartin/awesome-aws) <span class='md-tag md-tag--info'>⭐ 14k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-03-12'>🕒 2024</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The premier reference catalog for Amazon Web Services (AWS), containing curated libraries, open-source utilities, and official whitepapers. It covers key compute, storage, networking, and serverless components. It is universally recognized as the gold standard resource for AWS-centric platform engineering teams seeking validated architectural patterns.
 ### Azure
@@ -238,7 +238,7 @@ search:
 #### Architecture
 
   - **(2026)** [==github.com/lukemurraynz/awesome-azure-architecture 🌟==](https://github.com/lukemurraynz/awesome-azure-architecture) <span class='md-tag md-tag--info'>⭐ 1.7k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-18'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An exhaustive mapping of architectural blueprints, enterprise landing zone templates, and reference designs for Microsoft Azure. Designed to bridge the gap between high-level architectural standards and actual resource configuration templates. Ideal for Principal Architects designing secure, scalable multi-region hybrid-cloud networks.
-#### Resources (4)
+#### Resources
 
   - **(2026)** [github.com/kristofferandreasen/awesome-azure: Awesome Azure](https://github.com/kristofferandreasen/awesome-azure) <span class='md-tag md-tag--info'>⭐ 457</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-02-02'>🕒 2023</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A structured directory detailing Azure-focused scripts, arm templates, and services. It provides functional entry points for systems engineers navigating Microsoft's cloud ecosystem. While some elements lean towards legacy ARM configurations, it provides solid structural patterns for hybrid-cloud architects.
   - **(2026)** [github.com/simhol/awesome-azure: Awesome Azure](https://github.com/simhol/awesome-azure) <span class='md-tag md-tag--info'>⭐ 93</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A community-maintained resource collection for Azure deployments, automation scripts, and management frameworks. This index aggregates specialized tools and networking resources that complement official Microsoft documentation. It functions as a valuable secondary reference for enterprise cloud-migration pipelines.
@@ -247,15 +247,15 @@ search:
   - **(2026)** [==github.com/iam-veeramalla/Azure-zero-to-hero: Azure Zero to Hero Course==](https://github.com/iam-veeramalla/Azure-zero-to-hero) <span class='md-tag md-tag--info'>⭐ 5.5k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-07-17'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A structured, hands-on learning roadmap tracking Azure Cloud Administration, DevOps architectures, and fundamental services. Focuses on practical engineering exercises, building CI/CD pipelines, and writing ARM/Bicep infrastructure templates. Serves as an exceptional onboarding tool for transition-phase cloud engineers.
 ### Digitalocean
 
-#### Resources (5)
+#### Resources
 
   - **(2026)** [==github.com/jonleibowitz/awesome-digitalocean: Awesome Digital Ocean==](https://github.com/jonleibowitz/awesome-digitalocean) <span class='md-tag md-tag--info'>⭐ 382</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A dedicated index of API clients, management tools, and deployment guides optimized for the DigitalOcean developer ecosystem. It focuses on simplifying VM provisionings, Droplet configurations, and managed Kubernetes setups (DOKS). It provides highly accessible options for startup-level and mid-scale staging environments.
 ### GCP
 
-#### Resources (6)
+#### Resources
 
   - **(2026)** [==github.com/GoogleCloudPlatform/awesome-google-cloud: Awesome GCP==](https://github.com/GoogleCloudPlatform/awesome-google-cloud) <span class='md-tag md-tag--info'>⭐ 915</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-05-30'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC-BY-4.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — The official Google Cloud Platform curated ecosystem list, documenting key open-source modules, migration frameworks, and developer tools. It helps cloud engineers bootstrap GCP landing zones and optimize GKE environments. It serves as an authoritative bridge between enterprise multi-cloud setups and native Google engineering guidelines.
-### Resources (7)
+### Resources
 
 #### Free Tiers
 
@@ -299,12 +299,12 @@ search:
   - **(2026)** [github.com/ran-isenberg: AWS Lambda Handler Cookbook (Python) 🌟](https://github.com/ran-isenberg/aws-lambda-handler-cookbook) <span class='md-tag md-tag--info'>⭐ 684</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-18'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — A production-grade Python template integrating modern serverless software development patterns. Outlines robust architectures for logs parsing, tracing using AWS X-Ray, input schemas validation, and fast deployment using AWS Lambda Powertools.
 ## Cloud Security
 
-### AWS (1)
+### AWS
 
 #### Secops
 
   - **(2026)** [==github.com/toniblyx/my-arsenal-of-aws-security-tools==](https://github.com/toniblyx/my-arsenal-of-aws-security-tools) <span class='md-tag md-tag--info'>⭐ 9.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-02'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An exceptional collection of open-source security tools, auditing frameworks, and penetration testing scripts specifically curated for AWS environments. It includes foundational systems for IAM scanning, network path analysis, and continuous compliance. This repository is widely recognized by security teams as a must-have resource for AWS vulnerability assessments.
-### Azure (1)
+### Azure
 
 #### Governance
 
@@ -342,25 +342,25 @@ search:
 #### Multi-cloud Continuous Delivery
 
   - **(2026)** [Awesome Spinnaker](https://github.com/robzienert/awesome-spinnaker) <span class='md-tag md-tag--info'>⭐ 13</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A developer resource library for Spinnaker continuous delivery engines. Details advanced declarative pipeline patterns, blue-green delivery topologies, and integration guidelines for multi-cloud deployments.
-### Security (1)
+### Security
 
 #### Jenkins Vulnerabilities
 
   - **(2026)** [Hacking jenkins](https://github.com/orangetw/awesome-jenkins-rce-2019) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A technical security write-up archiving exploit chains, threat indicators, and software mitigation structures for the historic 2019 Jenkins Remote Code Execution flaws. Essential archival case study for engineering modern supply chain mitigations.
-## Curation (1)
+## Curation
 
-### Awesome Lists (2)
+### Awesome Lists
 
-#### Cloud Native (1)
+#### Cloud Native
 
   - **(2023)** [==rootsongjc/awesome-cloud-native 🌟==](https://github.com/rootsongjc/awesome-cloud-native) <span class='md-tag md-tag--info'>⭐ 2.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-23'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An extensive library mapping the CNCF Cloud Native landscape, detailing Service Meshes, dynamic storages, logging setups, and database drivers. Provides platform architects with a systematic catalog to structure and maintain resilient, cloud-agnostic application footprints.
-#### Containers (1)
+#### Containers
 
   - **(2023)** [==Awesome Container==](https://github.com/tcnksm/awesome-container) <span class='md-tag md-tag--info'>⭐ 175</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A specialized index investigating low-level container building, runtimes (runc, containerd, CRI-O), image specification standards, and isolation platforms. Ideal for system engineers seeking to master virtualization fundamentals and security sandboxing at the kernel boundary.
 #### General
 
   - **(2023)** [==@sindresorhus' Awesome==](https://github.com/sindresorhus/awesome) <span class='md-tag md-tag--info'>⭐ 526k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-09-02'>🟢 2026-09</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The main index repository by Sindre Sorhus, tracking development resources and technologies globally. Highly useful for architects trying to cross-reference multiple tech stack capabilities.
-#### Kubernetes (1)
+#### Kubernetes
 
   - **(2023)** [==@ramitsurana' Awesome Kubernetes==](https://ramitsurana.github.io/awesome-kubernetes) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A thoroughly organized directory of tools, books, tutorials, and libraries designed for Kubernetes users. Serves as an invaluable learning roadmap for operations engineers and developers to discover and adopt production-grade tooling in their DevOps lifecycles.
   - **(2023)** [==tomhuang12: Awesome Kubernetes Resources==](https://github.com/tomhuang12/awesome-k8s-resources) <span class='md-tag md-tag--info'>⭐ 4.2k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-05-20'>🟢 2025-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An exceptional index featuring top-tier educational materials, reference setups, architectural slides, and video tutorials on Kubernetes operations. Designed to help SREs and cloud architects gain advanced master-level understanding of orchestration internals.
@@ -384,11 +384,11 @@ search:
 #### Scalability
 
   - **(2023)** [==Awesome Scalability==](https://github.com/binhnguyennus/awesome-scalability) <span class='md-tag md-tag--info'>⭐ 72k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-01-04'>🟢 2026-01</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A legendary repository outlining the structural design patterns for massive, highly available backend systems. Covering microservices coordination, message brokers, caching schemas, and consensus databases, this represents the gold standard for backend systems architects.
-#### Security (2)
+#### Security
 
   - **(2023)** [==magnologan/awesome-k8s-security: Awesome Kubernetes (K8s) Security 🌟==](https://github.com/magnologan/awesome-k8s-security) <span class='md-tag md-tag--info'>⭐ 2k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-07-31'>🟢 2026-07</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — A premier directory indexing specialized Kubernetes security packages, scanners, CVE logs, and hardening guides. It collects key scanning tools such as Falco, Trivy, and Polaris, helping cloud compliance officers map cluster defense strategies against known attack matrices.
   - **(2023)** [==ksoclabs/awesome-kubernetes-security 🌟==](https://github.com/ksoclabs/awesome-kubernetes-security) <span class='md-tag md-tag--info'>⭐ 970</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-12-15'>🕒 2023</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An expert-level compilation of Kubernetes security tools, vulnerability papers, threat simulations, and posture management (KSPM) frameworks. Ideal for penetration testers and cloud security engineers auditing the security posture of enterprise orchestrators.
-#### Training (1)
+#### Training
 
   - **(2023)** [==github.com/joseadanof: Awesome Cloud Native Trainings==](https://github.com/joseadanof/awesome-cloudnative-trainings) <span class='md-tag md-tag--info'>⭐ 2.4k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-02-23'>🟢 2025-02</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A thoroughly organized directory cataloging cloud-native certifications (CKA, CKAD, CKS), training centers, and open labs. Extremely useful for platform engineering managers designing structured learning and technical progression tracks for their teams.
 ### Cheat Sheets
@@ -403,14 +403,14 @@ search:
   - **(2023)** [fairwinds.com: Top 12 Kubernetes Resources: Learn and Stay Up-to-Date](https://www.fairwinds.com/blog/top-12-kubernetes-resources)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A curated collection of highly rated learning platforms, industry blogs, and technical channels designed to keep platform architects up to date. Excellent resource for maintaining engineering readiness amid rapid ecosystem changes and security patches.
 ### Guides
 
-#### Kubernetes (2)
+#### Kubernetes
 
   - **(2023)** [==mikeroyal/Kubernetes-Guide: Kubernetes Guide 🌟==](https://github.com/mikeroyal/Kubernetes-Guide) <span class='md-tag md-tag--info'>⭐ 218</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-01-04'>🕒 2024</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — A massive educational directory covering basic components, intermediate networking, storage, and advanced Kubernetes configurations. Offers structured developer pathways and hypervisor setup instructions, making it ideal for technical upskilling and training programs.
 ## Data Engineering
 
 ### Big Data
 
-#### Resources (8)
+#### Resources
 
   - **(2026)** [==onurakpolat/awesome-bigdata==](https://github.com/oxnr/awesome-bigdata) <span class='md-tag md-tag--info'>⭐ 14k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-05-19'>🟢 2026-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A comprehensive directory for the distributed data ecosystem. Highlights streaming platforms (Kafka, Flink), compute engines (Spark), and modern distributed object stores, outlining integration paths for container-orchestrated big data structures. Indispensable for Big Data platform architects.
 ### Data Curation
@@ -440,17 +440,17 @@ search:
   - **(2026)** [github.com/DataExpert-io/data-engineer-handbook 🌟](https://github.com/DataExpert-io/data-engineer-handbook) <span class='md-tag md-tag--info'>⭐ 45k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-08-03'>🟢 2026-08</span>  <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A structured playbook outlining state-of-the-art patterns in modern data architecture, lakehouse designs, data modeling, and performance optimization. Serves as a vital curriculum resource for systems designers managing petabyte-scale analysis jobs. Integrates software engineering best practices with database management.
 ### Stream Processing
 
-#### Meta-resources (1)
+#### Meta-resources
 
   - **(2026)** [Awesome Streaming](https://github.com/manuzhang/awesome-streaming) <span class='md-tag md-tag--info'>⭐ 3k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-05'>🟢 2026-11</span>  <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A massive, community-maintained compilation of stream processing resources. It catalogues major ingestion engines, streaming databases, connector standards, and operational tools, serving as an exhaustive reference manual for data and cloud architects.
 ## Deployment and Delivery
 
-### CICD (1)
+### CICD
 
 #### Resource Portals
 
   - **(2025)** [Awesome CI/CD 🌟](https://github.com/cicdops/awesome-ciandcd) <span class='md-tag md-tag--info'>⭐ 2k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-04-14'>🟢 2026-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — An extensive curated list capturing modern DevOps platforms, delivery engines, automated linting, security scanning, and container validation tools, acting as a foundational technical index for engineering teams.
-## DevOps (1)
+## DevOps
 
 ### Version Control
 
@@ -471,9 +471,9 @@ search:
 #### VS Code
 
   - **(2026)** [==Awesome Visual Studio Code==](https://github.com/viatsko/awesome-vscode) <span class='md-tag md-tag--info'>⭐ 29k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-21'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A massive directory of extensions, themes, and configuration recipes designed to turn VS Code into a productivity powerhouse. Highly relevant for cloud-native developers seeking extensions for Kubernetes, Terraform, Docker, and remote workspace development. Serves as a daily driver resource for developer enablement teams.
-### Methodology (1)
+### Methodology
 
-#### Resources (9)
+#### Resources
 
   - **(2026)** [==github.com/charlax/professional-programming: A collection of full-stack' resources for programmers 🌟==](https://github.com/charlax/professional-programming) <span class='md-tag md-tag--info'>⭐ 51k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-08'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A world-class resource collection addressing the operational, psychological, and architectural aspects of professional software engineering. Spans topics from system design and API robustness to career planning and team mechanics. An essential reading reference for engineering leads and staff architects.
 ### Open Source
@@ -492,16 +492,16 @@ search:
 ## Development
 
   - **(2026)** [golangrepo.com 🌟](https://pkg.go.dev) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — __Find The Best Go Repositories For Your Project. A curated list of awesome Go frameworks, libraries and software.__
-## Documentation (1)
+## Documentation
 
 ### Alternative Docs
 
-#### Kubernetes (3)
+#### Kubernetes
 
   - **(2023)** [unofficial-kubernetes.readthedocs.io](https://unofficial-kubernetes.readthedocs.io/en/latest) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — An alternative, community-driven resource hosting informal Kubernetes documentations and configurations. Extremely helpful for engineers digging into complex internal configurations, legacy parameters, or custom deployment pipelines that are no longer detailed in upstream docs.
 ## Infrastructure
 
-### DevOps (2)
+### DevOps
 
 #### Education
 
@@ -574,7 +574,7 @@ search:
 #### Tools And Infrastructure
 
   - **(2026)** [**Awesome SysAdmin**](https://github.com/kahun/awesome-sysadmin) <span class='md-tag md-tag--info'>⭐ 24k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-03-26'>🕒 2024</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The premier community-led index indexing system administration tools and software solutions. Essential for discovering stable, self-hosted services for network mapping, backups, monitoring, and automated system setups.
-## Infrastructure As Code (1)
+## Infrastructure As Code
 
 ### Ansible
 
@@ -582,12 +582,12 @@ search:
 
   - **(2026)** [**ansible-community/awesome-ansible: Awesome Ansible 🌟🌟🌟**](https://github.com/ansible-community/awesome-ansible) <span class='md-tag md-tag--info'>⭐ 1.9k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-02'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — The authoritative, community-managed repository of recommended Ansible tools, tutorials, extensions, and integration ecosystems. This acts as the premier catalog for discovery in modern automation workflows.
   - **(2022)** [**https://github.com/jdauphant/awesome-ansible**](https://github.com/jdauphant/awesome-ansible) <span class='md-tag md-tag--info'>⭐ 1k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-04-22'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A curated repository listing valuable Ansible tools, libraries, playbooks, roles, and learning materials. Ideal for discovering community extensions, monitoring integrations, and operational best-practices.
-### Azure (2)
+### Azure
 
 #### Bicep
 
   - **(2026)** [==ElYusubov/AWESOME-Azure-Bicep: AWESOME Azure Bicep==](https://github.com/ElYusubov/AWESOME-Azure-Bicep) <span class='md-tag md-tag--info'>⭐ 443</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-29'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An index of resource libraries, module registries, and extension directories tailored for Azure Bicep DSL. Bicep has largely superseded ARM JSON templates as Microsoft's first-party IaC solution. This resource serves as a crucial reference for cloud platform engineers aiming to write clean, declarative Azure infrastructure code.
-### Curation (2)
+### Curation
 
 #### Community Directories
 
@@ -599,9 +599,9 @@ search:
   - **(2026)** [==dawitnida/Awesome Packer==](https://github.com/dchonch/awesome-packer) <span class='md-tag md-tag--info'>⭐ 29</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-05-13'>🟢 2026-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A resource list containing Packer templates, multi-cloud builders, and post-processor scripts. It aids infrastructure engineers in compiling secure, automated gold images used across hybrid environments and Kubernetes worker pool nodes. Essential for automating the generation of immutable AMIs or VM templates.
 ## Kubernetes and Openshift
 
-### Resources (10)
+### Resources
 
-#### Awesome Lists (3)
+#### Awesome Lists
 
   - **(2020)** [Awesome Openshift 2](https://github.com/oscp/awesome-openshift3) <span class='md-tag md-tag--info'>⭐ 27</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC-BY-4.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A curated directory cataloging administration guides, tools, operators, and integration scripts specialized for Red Hat OpenShift 3.x cluster topologies.
 ## Kubernetes Management
@@ -620,9 +620,9 @@ search:
   - **(2021)** [github.com/antonarhipov/awesome-apm: Awesome APM](https://github.com/antonarhipov/awesome-apm)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A curated catalog of application performance monitoring (APM) tools, open-source agents, telemetry protocols, and platform engines. It indexes distributed tracing setups, heap profiling engines, and instrumentation libraries across mainstream programming frameworks.
 ## Operations
 
-### Best Practices (1)
+### Best Practices
 
-#### Resource Curation (1)
+#### Resource Curation
 
   - **(2023)** [==diegolnasc/kubernetes-best-practices 🌟==](https://github.com/diegolnasc/kubernetes-best-practices) <span class='md-tag md-tag--info'>⭐ 1.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-04-27'>🟢 2026-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A curated repository consolidating industry-vetted guidelines for cluster security, deployment configurations, cost management, and reliable resource scheduling in production environments.
 ### Command Line Tools
@@ -655,12 +655,12 @@ search:
   - **(2026)** [thangchung/awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core) <span class='md-tag md-tag--info'>⭐ 21k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-02-27'>🟢 2026-02</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A curated compilation of high-performance libraries, database connectors, and microservice architectures written for modern cross-platform .NET. This list is invaluable for engineering teams porting legacy Windows-based services into Linux containers and serverless platforms. Provides standard blueprints for enterprise API systems.
 ### Go
 
-#### Resources (11)
+#### Resources
 
   - **(2026)** [==Awesome Go 🌟==](https://github.com/avelino/awesome-go) <span class='md-tag md-tag--info'>⭐ 175k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-14'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The definitive curated repository of high-quality Go frameworks, libraries, and software. Unmatched resource for identifying vetted dependencies for enterprise service development. Ideal for building lightweight, hyper-fast microservices, Kubernetes operators, and cloud infrastructure CLI tools.
 ### Java
 
-#### Resources (12)
+#### Resources
 
   - **(2026)** [==Awesome Java 🌟==](https://github.com/akullpp/awesome-java) <span class='md-tag md-tag--info'>⭐ 48k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-04-12'>🟢 2026-04</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A premier directory of validated Java frameworks, high-performance serialization libraries, and microservices engines like Spring Boot, Quarkus, and Micronaut. Essential for legacy modernization projects and enterprise-grade distributed systems. Remains a foundational handbook for enterprise JVM optimization.
 ### Javascript
@@ -668,21 +668,21 @@ search:
 #### Angular
 
   - **(2026)** [==Awesome Angular==](https://github.com/PatrickJS/awesome-angular) <span class='md-tag md-tag--info'>⭐ 10k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-13'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ CC0-1.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A comprehensive curated collection of modules, state management patterns (NgRx), and testing pipelines for the Angular framework. Primarily useful for frontend web development teams constructing large-scale enterprise administration panels and dashboard portals. Includes dynamic blueprints for client-side single page applications (SPAs).
-## Security (3)
+## Security
 
-### Containers (2)
+### Containers
 
-#### Docker (1)
+#### Docker
 
   - **(2026)** [==myugan/awesome-docker-security: Awesome Docker Security==](https://github.com/myugan/awesome-docker-security) <span class='md-tag md-tag--info'>⭐ 717</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-02-28'>🟢 2026-02</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An excellent collection of scanning tools, security benchmarks, and hardening guidelines specifically designed for Docker environments. It catalogs utilities like Trivy, Anchore, and Docker Bench for Security, which prevent container escape exploits. Indispensable for DevSecOps pipelines managing image registries.
-### Development (1)
+### Development
 
 #### Defaults
 
   - **(2026)** [github.com/tldrsec/awesome-secure-defaults](https://github.com/tldrsec/awesome-secure-defaults) <span class='md-tag md-tag--info'>⭐ 722</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-12-06'>🟢 2025-12</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A targeted compilation of frameworks, libraries, and coding practices designed to enforce secure-by-default software architectures. It shifts the burden of security from user discipline to systemic platform design. Highly useful for architects trying to mitigate OWASP Top 10 vulnerabilities natively within application codebases.
-### General (1)
+### General
 
-#### Resources (13)
+#### Resources
 
   - **(2026)** [==sbilly/awesome-security: Awesome Security==](https://github.com/sbilly/awesome-security) <span class='md-tag md-tag--info'>⭐ 15k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-01-11'>🟢 2026-01</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A monumental collection of software security components, pen-testing tools, cryptography resources, and threat intelligence feeds. Essential for SecOps engineers establishing modern compliance standards across application and network boundaries. Highly versatile, spanning from host security to Kubernetes runtime defenses.
 ### Policy As Code
@@ -694,10 +694,10 @@ search:
 
 ### Career Development
 
-#### Interview Preparation (1)
+#### Interview Preparation
 
   - **(2026)** [==Tech Interview Handbook==](https://github.com/yangshun/tech-interview-handbook) <span class='md-tag md-tag--info'>⭐ 143k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-08-07'>🟢 2026-08</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The definitive prep suite for engineering roles, focusing on algorithms, practical system design topologies, behavioral matrices, and resume optimizations. Provides actionable code structures and design templates built to satisfy high-bar technical interview pipelines.
-### Education (1)
+### Education
 
 #### Foundations
 
@@ -714,7 +714,7 @@ search:
   - **(2026)** [**Awesome Software Quality**](https://github.com/ligurio/sqa-wiki) <span class='md-tag md-tag--info'>⭐ 2.3k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-02-01'>🕒 2023</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An elite repository tracking software quality assurance wikis, tools, and paradigms. Focuses on system profiling frameworks, regression suites, and static analysis platforms designed to secure microservice delivery channels.
 ### Resource Collections
 
-#### Developer Productivity (1)
+#### Developer Productivity
 
   - **(2022)** [dev.to: Great GitHub repositories that developers love](https://dev.to/swordheath/great-github-repositories-that-developers-love-1g97)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An analytical list highlighting top open-source projects on GitHub that developers leverage for high-yield productivity. Analyzes repositories from educational courses to enterprise tooling frameworks.
 ### Software Architecture
@@ -732,7 +732,7 @@ search:
   - **(2026)** [==Awesome Test Automation==](https://github.com/atinfo/awesome-test-automation) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An extensive curated directory compiling top-tier testing tools, frameworks, and continuous validation resources. Features directories for end-to-end web tests, load injection suites, API contract testers, and mobile automation libraries.
 ## Software Quality
 
-### Testing (1)
+### Testing
 
 #### Jmeter
 

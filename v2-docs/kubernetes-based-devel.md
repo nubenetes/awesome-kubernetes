@@ -201,7 +201,7 @@ description: "Top Kubernetes Local Dev resources for 2026, AI-ranked: Lens Kuber
 ### Lens And Openlens Kubernetes IDE
 
   - [blog.devgenius.io: Is it time to migrate from Lens to OpenLens to manage your Kubernetes clusters?](https://blog.devgenius.io/is-it-time-to-migrate-from-lens-to-openlens-75496e5758d8) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: Is it time to migrate from Lens to OpenLens to manage your Kubernetes clusters? covering Lens and OpenLens Kubernetes IDE in Kubernetes Based Devel (blog.devgenius.io).
-## Kubernetes Clients And Dashboards (1)
+## Kubernetes Clients And Dashboards
 
   - **(2026)** [hackerxone.com: How To Install Kubernetes Dashboard with NodePort in Linux](https://github.com/kubernetes-retired/dashboard) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — hackerxone.com: How To Install Kubernetes Dashboard with NodePort in Linux: Curated technical resource in Kubernetes Local Dev.
   - **(2026)** [Kubernetes Dashboard Is Archived: 9 Alternatives (2026)](https://alexandre-vazquez.com/kubernetes-dashboard-alternatives-2026) 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Why the legacy Kubernetes Dashboard was retired and how the replacements compare: Headlamp as the official successor, plus Portainer, Skooner, Devtron, KubeSphere, Rancher and Octant, with desktop and CLI options, guidance by team type and migration considerations.
@@ -219,7 +219,7 @@ description: "Top Kubernetes Local Dev resources for 2026, AI-ranked: Lens Kuber
 ## Kubernetes Observability
 
   - **(2024)** [kubevious 🌟🌟](https://github.com/kubevious/kubevious) <span class='md-tag md-tag--info'>⭐ 1.8k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-13'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Kubevious is an open-source visualizer and validation engine for Kubernetes. It constructs an application-centric graph database of resource hierarchies, allowing rapid detection of manifest anomalies, cross-namespace conflicts, and misconfigurations.
-## Lens And Openlens Kubernetes IDE (1)
+## Lens And Openlens Kubernetes IDE
 
   - **(2026)** [FreeLens vs OpenLens vs Lens (2026): What They Are and Which to Use](https://alexandre-vazquez.com/freelens-vs-openlens-vs-lens-kubernetes-ide) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — How the Lens ecosystem forked (Lens, then OpenLens, then FreeLens), which projects are still maintained, extension and kubeconfig compatibility when switching, licensing considerations for company use, and what to migrate to now that OpenLens is abandoned.
 ## Kubernetes
@@ -240,7 +240,7 @@ description: "Top Kubernetes Local Dev resources for 2026, AI-ranked: Lens Kuber
 ### CICD
 
   - **(2024)** [github.com/marketplace: Automating your Kubernetes dev environments with' the open source oktetohq Cloud got easier with GitHub Actions](https://github.com/marketplace?query=publisher%3Aokteto&type=actions) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official GitHub Marketplace configurations showing how to harness Okteto GitHub Actions to dynamically spin up on-demand preview environments. Streamlines deployment verification directly in active PR validation pipelines.
-### Local Development (1)
+### Local Development
 
   - **(2023)** [blog.palark.com: Okteto Cloud as another way for local development in Kubernetes](https://palark.com/blog/okteto-cloud-for-local-development-in-kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A deep-dive technical analysis evaluating Okteto Cloud as an alternative to traditional, resource-heavy local container setups like Minikube. Explores synchronization lag, network tunneling, and team collaboration setups.
 ## Bare-metal Deployments

@@ -242,7 +242,7 @@ terraform {
 2. **Treat Recovered State Artifacts as Plaintext Secrets:** `terrafound-out/.../terraform.tfstate` and `recovered.tfvars.json` hold sensitive credentials and recovered secrets; never commit them to Git, store remote state in encrypted versioned buckets (`S3 KMS`), or layer **[OpenTofu State Encryption](https://opentofu.org/docs/language/state/encryption/)**.
 3. **Preserve CI Plan Logs for Disaster Recovery:** Even truncated `Refreshing state... [id=...]` build logs let `terrafound --from` recover multi-provider resources outside AWS in seconds.
 
-### Official Documentation and References (1)
+### Official Documentation and References
 
 - **[`indent-com/terrafound`](https://github.com/indent-com/terrafound)** &amp; **[PyPI `terrafound`](https://pypi.org/project/terrafound/)** — Open-source Apache-2.0 CLI, architecture internals, and bundled `skills/terrafound/SKILL.md` agent skill.
 - **[Terraform Declarative `import {}` Blocks](https://developer.hashicorp.com/terraform/language/import)** &amp; **[OpenTofu `import` Documentation](https://opentofu.org/docs/language/import/)** — Native plan-previewed import syntax.
@@ -483,7 +483,7 @@ terraform {
 
 ### Visualization
 
-#### Tooling (1)
+#### Tooling
 
   - **(2026)** [==graphviz.org==](https://graphviz.org) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Open-source graph visualization software. Frequently paired with `terraform graph` to render DOT files into legible visual topologies, depicting complex network, instance, and workspace dependency graphs.
   - **(2023)** [**Rover - Terraform Visualizer 🌟**](https://github.com/im2nguyen/rover) <span class='md-tag md-tag--info'>⭐ 3.4k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-07-30'>🟢 2025-07</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An interactive Terraform visualizer that parses local plan files to construct interactive, searchable web topologies. Accelerates architectural validation and configuration review workflows.
@@ -513,7 +513,7 @@ terraform {
   - **(2024)** [**learn.hashicorp.com: Enforce Policy with Sentinel**](https://developer.hashicorp.com/terraform/tutorials/policy) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Official instructional tutorial on implementing Sentinel policy-as-code controls in Terraform Cloud and Enterprise. Ensures resource checks and cost guardrails are analyzed prior to scheduling active infrastructure executions.
   - **(2023)** [**devblogs.microsoft.com/devops: Introduction to Azure DevOps Workload identity federation (OIDC) with Terraform**](https://devblogs.microsoft.com/devops/introduction-to-azure-devops-workload-identity-federation-oidc-with-terraform) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A comprehensive guide on configuring passwordless, secure OIDC authentication between Azure DevOps pipelines and Azure using Terraform. Eliminates the need for managing long-lived secrets, enhancing enterprise-grade compliance and security posture.
   - **(2021)** [youtube: Using tfsec and Jenkins to Secure Your Terraform Code](https://www.youtube.com/watch?v=hbMVGEw0HpE) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/hbMVGEw0HpE' data-yt-raw='https://www.youtube.com/watch?v=hbMVGEw0HpE' data-yt-short='0' data-yt-title='youtube: Using tfsec and Jenkins to Secure Your Terraform Code'>▶ Watch</button> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A video guide detailing the orchestration of tfsec security verification steps inside classic Jenkins pipeline engines. Employs best practices to catch infrastructure vulnerabilities early in deployment.
-### AWS (1)
+### AWS
 
   - **(2025)** [==github.com/terraform-aws-modules==](https://github.com/terraform-aws-modules) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The foundational registry ecosystem comprising highly standardized, battle-tested community AWS modules. Essential for orchestrating EKS, VPC, RDS, and standard IAM setups with enterprise-level security.
   - **(2023)** [youtube: Terraform Tutorial for beginners | AWS Infrastructure as Code | Github Actions 🌟](https://www.youtube.com/playlist?list=PLlvAxgO7JdIXAzHx887zl-4no4X-CtiFu) 📚 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/videoseries?list=PLlvAxgO7JdIXAzHx887zl-4no4X-CtiFu' data-yt-raw='https://www.youtube.com/playlist?list=PLlvAxgO7JdIXAzHx887zl-4no4X-CtiFu' data-yt-short='0' data-yt-title='youtube: Terraform Tutorial for beginners | AWS Infrastructure as Code | Github Actions 🌟'>▶ Playlist</button> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An introductory training playlist that guides novice developers through AWS resources provisioning with Terraform. Focuses heavily on the mechanics of GitHub Actions pipelines as the automated execution engine.
@@ -530,7 +530,7 @@ terraform {
   - **(2024)** [github.com/cloudposse/atmos](https://github.com/cloudposse/atmos) <span class='md-tag md-tag--info'>⭐ 1.3k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-14'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Atmos is a production-grade orchestration framework developed to coordinate large-scale multi-account, multi-region cloud configurations. By utilizing a clean hierarchical YAML stack structure, it integrates Terraform, OpenTofu, and Helmfile into consolidated environment manifests. It streamlines modular patterns and enforces strict security and tagging architectures.
   - **(2024)** [Terraspace.cloud](https://terraspace.cloud) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Terraspace is an elegant, full-featured Ruby-based framework for provisioning cloud architectures. Providing structured directory structures, integrated testing harnesses, and native generators, it converts complex Terraform structures into clean projects. It supports large-scale deployments by isolating execution behaviors dynamically.
   - **(2024)** [gruntwork-io/terragrunt-infrastructure-live-example](https://github.com/gruntwork-io/terragrunt-infrastructure-live-example) <span class='md-tag md-tag--info'>⭐ 863</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-05-05'>🟢 2025-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — This repository provides a concrete reference implementation for structuring enterprise-grade multi-environment architectures using Terragrunt. It demonstrates production patterns for isolated environments, centralized lock management, global provider blocks, and modular code encapsulation.
-### CICD (1)
+### CICD
 
 #### Github Actions
 
@@ -597,7 +597,7 @@ terraform {
 
   - **(2025)** [**gruntwork.io**](https://www.gruntwork.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Gruntwork provides thoroughly tested, enterprise-grade Infrastructure-as-Code modules that establish robust standards for cloud platforms. Covering critical elements like secure networks, IAM, and orchestrators, it reduces custom development time. Gruntwork serves as a benchmark for platform architects designing reliable cloud strategies.
   - **(2023)** [blog.gruntwork.io: Introducing: The Gruntwork Module, Service, and Architecture Catalogs](https://www.gruntwork.io/blog/introducing-the-gruntwork-module-service-and-architecture-catalogs)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The Gruntwork Service Catalog provides structured templates to accelerate developer self-service workflows inside enterprise environments. By decoupling infrastructure blueprints from daily application releases, developers can safely deploy scalable databases or microservices. It balances developer velocity with rigorous platform engineering standards.
-### State Management (1)
+### State Management
 
   - **(2026)** [**indent-com/terrafound**](https://github.com/indent-com/terrafound) <span class='md-tag md-tag--info'>⭐ 15</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[AGENT-SKILLS]</span> <span class='md-tag md-tag--primary'>[AWS]</span> <span class='md-tag v2-tag-hidden' hidden>[IAC]</span> <span class='md-tag v2-tag-hidden' hidden>[TERRAFORM]</span> — Rebuilds lost Terraform, OpenTofu, and HCP Terraform state files strictly read-only from existing `.tf` code, CI plan logs, prior state snapshots, 90+ config rules, and AWS read-only API lookups without running `apply` or modifying HCL sources. Uses multi-pass `import {}` plan capture plus marker-value diffing to recover state-only `random_password` secrets and HCP workspace variables without forcing credential rotation. Includes `terrafound push` for safe migration to encrypted S3 state backends (`use_lockfile = true`) and a bundled `skills/terrafound/SKILL.md` workflow for AI coding agents.
   - **(2020)** [mitchellh/terraform-provider-multispace](https://github.com/mitchellh/terraform-provider-multispace) <span class='md-tag md-tag--info'>⭐ 147</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-07-24'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MPL-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A highly specialized custom provider allowing interaction with external workspaces within a single run. Solves state dependency sharing patterns dynamically, conceptualized by Mitchell Hashimoto.
@@ -632,7 +632,7 @@ terraform {
   - **(2024)** [github.com/microsoft/terraform-provider-azuredevops/releases/tag/v1.0.0](https://github.com/microsoft/terraform-provider-azuredevops/releases/tag/v1.0.0) <span class='md-tag md-tag--info'>⭐ 430</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-29'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official v1.0.0 release of the Microsoft Azure DevOps provider for Terraform. Marks production-readiness for orchestrating Azure DevOps projects, service connections, pipelines, and repository resources programmatically via HCL.
   - **(2023)** [registry.terraform.io/modules: azure-terraformer - azuredevops provider](https://registry.terraform.io/modules/markti/azure-terraformer/azuredevops) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An Azure DevOps Terraform module engineered to provision and orchestrate Azure DevOps platform resources. Simplifies pipeline initialization, workspace provisioning, and repository structures using standard provider bindings.
   - **(2022)** [thomasthornton.cloud: Error: spawn terraform ENOENT when running Terraform in Azure DevOps Pipeline](https://thomasthornton.cloud/error-spawn-terraform-enoent-when-running-terraform-in-azure-devops-pipeline) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An engineering runbook resolving the 'spawn terraform ENOENT' error encountered when invoking Terraform binaries within Azure DevOps pipeline agents. Focuses on proper system pathing, task runner configuration, and host agent optimization.
-### Best Practices (1)
+### Best Practices
 
   - **(2024)** [developer.hashicorp.com: Part 3: How to Evolve Your Provisioning Practices](https://developer.hashicorp.com/terraform/cloud-docs/recommended-practices/part3) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — HashiCorp's official recommendation guide detailing architectural transformations necessary for scaling IaC teams. Progresses from basic single-operator CLI execution to enterprise platform governance with automated, collaborative, run-directed GitOps pipelines.
   - **(2024)** [github.com/ozbillwang/terraform-best-practices](https://github.com/ozbillwang/terraform-best-practices)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A granular community directory presenting opinions, formatting templates, and state handling rules designed to maximize maintainability across large infrastructure teams working on complex IaC footprints.
@@ -697,7 +697,7 @@ terraform {
 ### AI Integrations
 
   - **(2024)** [AI Meets Terraform: Prompt Strategies for Test Generation](https://masterpoint.io/blog/ai-meets-tf-prompt-strategies-for-test-generation) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Explores LLM prompting strategies designed to automatically generate high-quality integration testing assertions for Terraform infrastructure codebases. Outlines systematic framework specifications to minimize manual testing overhead.
-### Azure Landing Zones (1)
+### Azure Landing Zones
 
   - **(2021)** [github.com/kuhlman-labs/terraform-azurerm-landing-zone](https://github.com/kuhlman-labs/terraform-azurerm-landing-zone) <span class='md-tag md-tag--info'>⭐ 10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A community-focused Terraform module aiming to lay down Azure Landing Zone (ALZ) foundations. Facilitates enterprise-level governance, subscription nesting, management groups, and base platform networking constructs.
 ### Data Validation
@@ -721,7 +721,7 @@ terraform {
 ### Software Development Kits
 
   - **(2020)** [infoq.com: cdk-terraform - Cloud Development Kit Can Now Generate Terraform Configurations Using TypeScript and Python](https://www.infoq.com/news/2020/07/cdk-terraform)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A core report highlighting the emergence of CDKTF and its benefits over traditional configuration declarative languages. Evaluates how generating Terraform config files via programming loops, objects, and unit-testing libraries addresses enterprise-scale pipeline scalability challenges.
-## Azure (1)
+## Azure
 
 ### IaC
 
@@ -736,7 +736,7 @@ terraform {
 
   - **(2023)** [build5nines.com: Get Started with Terraform on Azure](https://build5nines.com/get-started-with-terraform-on-microsoft-azure)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An introductory guide tailored for operations teams transitioning from graphical administration to Azure Infrastructure as Code. It systematically outlines provider configuration patterns, state engine initialization, and early-stage deployments using simple Azure environments.
   - **(2023)** [cloudbuild.co.uk: Part 1: Terraform with Azure - How to install Terraform](https://cloudbuild.co.uk/how-to-install-terraform)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An exhaustive, multi-part onboarding curriculum designed to fast-track engineers into Azure Terraform workflows. It details step-by-step configurations including tool installations (CLI, VS Code, Git), repository structures, and key variables administration.
-#### State Management (2)
+#### State Management
 
   - **(2023)** [build5nines.com: Terraform: Import Existing Azure Resources into State (.tfstate)](https://build5nines.com/terraform-import-existing-azure-resources-into-state-tfstate)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Details programmatic methods for importing existing unmanaged Azure assets into Terraform states. Outlines basic import techniques as well as native HCL import blocks to preserve environment stability.
   - **(2023)** [youtube: Using Azure Storage for Terraform State - Best Practices | Ned in the cloud](https://www.youtube.com/watch?v=iVyKvopGnrQ) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/iVyKvopGnrQ' data-yt-raw='https://www.youtube.com/watch?v=iVyKvopGnrQ' data-yt-short='0' data-yt-title='youtube: Using Azure Storage for Terraform State - Best Practices | Ned in the cloud'>▶ Watch</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A breakdown of state management strategies on Azure using blob storage backends. Explains setup details for secure access, container configuration, state-locking features via Azure Blob Store APIs, and backup recovery actions.
@@ -752,10 +752,10 @@ terraform {
   - **(2024)** [**registry.terraform.io/modules/Azure/avm-ptn-alz: ALZ Terraform Module**](https://registry.terraform.io/modules/Azure/avm-ptn-alz) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — The official ALZ pattern module within the Azure Verified Modules (AVM) framework. It combines core tenant configuration, management groups, routing, and access controls into a single package for reliable compliance management.
   - **(2024)** [**registry.terraform.io/modules/Azure/lz-vending**](https://registry.terraform.io/modules/Azure/lz-vending) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — The official Azure Landing Zone Subscription Vending module. It automates account lifecycle actions, network configurations, identity bindings, and security rules across enterprise multi-subscription landscapes.
   - **(2023)** [hlokensgard.no/knowledge-sharing: Miro Mind map over Azure Landing Zones element, Terraform modules, GitHub Code](https://hlokensgard.no/knowledge-sharing)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A detailed architectural visualization of Azure Landing Zone topologies. Maps core structural nodes directly to official Terraform modules and Git repository flows, serving as a reliable blueprint for multi-tenant setups.
-### Terraform Providers (1)
+### Terraform Providers
 
   - **(2024)** [==registry.terraform.io: Terraform Azure Resources 🌟==](https://registry.terraform.io/modules/azurerm/resources/azure/latest) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Official HashiCorp documentation registry detailing resource definitions and configuration syntax for the AzureRM provider. It acts as the definitive engineering blueprint for implementing cloud infrastructure, handling resource management, lifecycle controls, and API calls across the Azure cloud environment.
-### Networking (1)
+### Networking
 
   - **(2023)** [github.com/kaysalawu/azure-network-terraform: Azure Network Architecture' - Terraform Examples 🌟](https://github.com/kaysalawu/azure-network-terraform) <span class='md-tag md-tag--info'>⭐ 97</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-03-03'>🟢 2025-03</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An open-source showcase hosting realistic Azure network configurations in Terraform. Includes configurations for multi-region topologies, peering dynamics, routing tables, and private DNS zones.
   - **(2023)** [azureviking.com: Terraform module: Azure DNS Private Resolver](https://azureviking.com/post/terraform-module-azure-dns-private-resolver)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A targeted guide detailing how to construct and deploy an Azure DNS Private Resolver utilizing Terraform scripts. Solves naming lookup hurdles within hybrid cloud topologies, replacing heavy VM-based forwarders with a secure, managed cloud native endpoint.
@@ -764,13 +764,13 @@ terraform {
   - **(2023)** [blog.cloudtrooper.net: DRY Terraform code for Private Link and DNS](https://blog.cloudtrooper.net/2023/08/19/dry-terraform-code-for-private-link-and-dns) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explains advanced Terraform strategies to achieve highly reusable (DRY) code when managing Azure Private Link and private DNS assets. Demonstrates nested loops, dynamic map inputs, and structural decoupling to keep complex enterprise networking files clean and maintainable.
   - **(2023)** [build5nines.com: Deploying Hub-and-Spoke Network Topology in Microsoft Azure using Terraform](https://build5nines.com/deploying-hub-and-spoke-network-topology-in-microsoft-azure-using-terraform)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Walks through establishing a hub-and-spoke network topology on Azure using HashiCorp Terraform. Details configuration for VNets, virtual peerings, secure routing, and centralized firewalls.
   - **(2023)** [build5nines.com: What is Azure Private Link and How to Deploy with Terraform](https://build5nines.com/what-is-azure-private-link-and-how-to-deploy-with-terraform)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Provides a comprehensive tutorial on configuring Azure Private Links and private endpoints via Terraform. Details how to direct platform traffic across private cloud channels, securing resources from external exposure.
-### CICD (2)
+### CICD
 
 #### DevOps
 
   - **(2023)** [adamtheautomator.com: How to Build Infrastructure with Terraform in Azure DevOps 🌟](https://adamtheautomator.com/terraform-azure-devops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A detailed technical guide on building CI/CD deployment pipelines inside Azure DevOps. Covers agent security, secure token management, state validation, and running automated Terraform configurations.
   - **(2023)** [build5nines.com: Deploy Terraform using Azure DevOps YAML Pipelines](https://build5nines.com/deploy-terraform-using-azure-devops-yaml-pipelines)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Provides clean YAML patterns for constructing declarative multi-environment deployment pipelines. Outlines security gating, state persistence practices, validation checks, and rollback operations.
-### Security (1)
+### Security
 
   - **(2023)** [linkedin.com/pulse: Deploying Microsoft Sentinel via - ARM Template vs Terraform](https://www.linkedin.com/pulse/deploying-microsoft-sentinel-via-arm-template-vs-debac-manikandan-ychnc)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural comparison of deploying Microsoft Sentinel utilizing ARM Templates versus HashiCorp Terraform. Evaluates operational dynamics, configuration updates, and multi-tenant scaling requirements for security teams.
   - **(2023)** [techcommunity.microsoft.com: Simplifying Onboarding to Microsoft Defender for Cloud with Terraform](https://techcommunity.microsoft.com/blog/microsoftdefendercloudblog/simplifying-onboarding-to-microsoft-defender-for-cloud-with-terraform/3974789)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Guides security teams through automating cloud security posture management. Demonstrates how to write and execute Terraform modules to easily onboard Azure subscriptions to Microsoft Defender for Cloud and apply unified compliance matrices.
@@ -789,7 +789,7 @@ terraform {
   - [faun.pub: Azure DevOps: Deploying Azure Resources using Terraform](https://faun.pub/azure-devops-deploying-azure-resources-using-terraform-1f2fe46c6aa0) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Azure DevOps: Deploying Azure Resources using Terraform covering Terraform in Azure DevOps. Azure DevOps with terraform in Terraform (faun.pub).
 ## Cloud Infrastructure
 
-### Infrastructure As Code (1)
+### Infrastructure As Code
 
 #### Educational Resources
 
@@ -821,7 +821,7 @@ terraform {
     - **(2021)** [trek10.com: Beginner's Guide to Using Terraform with AWS 🌟](https://caylent.com/blog/beginners-guide-to-using-terraform-with-aws)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A practical, step-by-step introduction to establishing your first AWS configurations using Terraform. Covers authenticating to AWS providers, configuring remote S3 state backends, and provisioning modular VPCs.
     - **(2020)** [Terraform 0.13 Beta released!](https://discuss.hashicorp.com/t/terraform-0-13-beta-released/9555)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Historical release announcement for Terraform 0.13. Introduced paradigm-shifting features like count, for_each, and depends_on inside module blocks, as well as a standardized custom provider registry schema. Highly significant for understanding evolution of modern HCL.
 
-### AWS (2)
+### AWS
 
 #### EKS and Container Orchestration
 
@@ -883,17 +883,17 @@ terraform {
   - **(2022)** [hub.qovery.com: Terraform is Not the Golden Hammer](https://www.qovery.com/docs/getting-started/introduction)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> — An analytical critique from Qovery discussing the boundaries of Terraform. Argues that while it is exceptional for static cloud resource layout, it remains ill-suited for real-time application deployment layers and dynamic developer self-service tasks.
   - **(2022)** [k21academy.com: Why Terraform? Not Chef, Ansible, Puppet, CloudFormation? 🌟](https://k21academy.com/terraform/why-terraform-not-chef-ansible-puppet-cloudformation)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comparison-focused educational resource highlighting why Terraform's declarative approach, provider ecosystem, and stateful tracking mechanism offer significant advantages over traditional configuration management tools.
   - **(2021)** [Why we use Terraform and not Chef, Puppet, Ansible, SaltStack, or CloudFormation](https://www.gruntwork.io/blog/why-we-use-terraform-and-not-chef-puppet-ansible-saltstack-or-cloudformation)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> — Gruntwork's seminal architectural analysis comparing declarative provisioning against procedural configuration management tools. Highlights the benefits of immutable infrastructure and masterless architectures, establishing Terraform as the premier tool for resource orchestration.
-### Azure (2)
+### Azure
 
 #### AKS and Openshift Orchestration
 
   - **(2022)** [techcommunity.microsoft.com: Can I create an Azure Red Hat OpenShift cluster in Terraform? Yes, you can!](https://techcommunity.microsoft.com/blog/fasttrackforazureblog/can-i-create-an-azure-red-hat-openshift-cluster-in-terraform-yes-you-can/3670889) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An official Microsoft community blueprint discussing the declarative provisioning of Azure Red Hat OpenShift (ARO) using Terraform. It highlights networking prerequisites, service principal configuration, and automated cluster deployment architectures.
   - **(2021)** [gist.github.com/chadmcrowell: AKS w/Virtual Nodes (ACI)](https://gist.github.com/chadmcrowell/4d11b8a56aba3bdc32ea73c31104357b)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A practical Gist code blueprint illustrating how to integrate AKS with Virtual Nodes backed by Azure Container Instances (ACI). Provides a dynamic model for running containerized burst workloads serverlessly without additional VM node provisioning.
-### Terraform (1)
+### Terraform
 
   - **(2021)** [circleci.com: Infrastructure as Code, part 1: create a Kubernetes cluster with Terraform](https://circleci.com/blog/learn-iac-part1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A three-part structured technical guide exploring infrastructure-as-code deployment via CircleCI and Terraform. Focuses on orchestrating declarative Kubernetes clusters, building Docker artifacts, and coordinating continuous GitOps-driven deployment pipelines.
   - **(2020)** [infoq.com: Managing Infrastructure from Kubernetes with the HashiCorp Terraform Operator](https://www.infoq.com/news/2020/04/terraform-operator-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural exploration of the HashiCorp Terraform Operator for Kubernetes. Demonstrates how operators reconcile external infrastructure dependencies dynamically via Kubernetes Custom Resource Definitions (CRDs).
-### Azure Landing Zones (2)
+### Azure Landing Zones
 
   - **(2024)** [terraform.io: Cloud Adoption Framework for Azure - Terraform module](https://registry.terraform.io/modules/aztfmod/caf/azurerm/latest) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official Microsoft Cloud Adoption Framework (CAF) landing zones module for Terraform. Serves as a modular master blueprint for provisioning secure, compliant, and pre-configured multi-subscription enterprise topologies on Microsoft Azure.
 ### Bare Metal and Multi-cloud
@@ -905,7 +905,7 @@ terraform {
 ### Linode
 
   - **(2023)** [learnk8s.io/terraform-lke: Provisioning Kubernetes clusters on Linode with Terraform 🌟](https://learnkube.com/terraform-lke)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A step-by-step technical guide demonstrating the deployment of Linode Kubernetes Engine (LKE) clusters via Terraform. It outlines provider definitions, pool topology configuration, and secure extraction of kubeconfig parameters.
-### Networking (2)
+### Networking
 
   - **(2021)** [prcode.co.uk: Connect Azure MySQL to Private Endpoint with Terraform](https://prcode.co.uk/2021/04/29/connect-azure-mysql-to-private-endpoint-with-terraform)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A specific, hands-on architectural walkthrough detailing how to provision and link an Azure Database for MySQL instance to a virtual network using Private Endpoints and private DNS zones in Terraform.
 ### Platform Engineering
@@ -932,7 +932,7 @@ terraform {
   - **(2026)** [packer.io docs](https://developer.hashicorp.com/packer/docs) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official documentation hub for Packer, containing technical references for builders, provisioners, and post-processors. Details syntax configurations for HCL templates, dynamic plugins, and integrating container/VM deployment images directly into CI/CD pipelines.
   - **(2024)** [learn.hashicorp.com: Write Packer template for AWS](https://developer.hashicorp.com/packer/tutorials/aws-get-started/aws-get-started-build-image)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Official hands-on tutorial guiding users through writing their first HCL-based Packer template for Amazon Web Services (AWS). Guides developers through declaring VPC variables, ami_regions, provisioners, and security credentials needed to deploy Golden Images.
   - **(2023)** [computingforgeeks.com: Build AWS EC2 Machine Images (AMI) With Packer and Ansible](https://computingforgeeks.com/build-aws-ec2-machine-images-with-packer-and-ansible)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A step-by-step tutorial demonstrating how to build pre-configured AWS EC2 Amazon Machine Images (AMIs). Shows how to use HashiCorp Packer as the base image builder orchestrator and Ansible as the provisioner to configure software dependencies automatically.
-### Infrastructure As Code (2)
+### Infrastructure As Code
 
   - **(2025)** [learn.hashicorp.com: What is Infrastructure as Code with Terraform? 🌟](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/infrastructure-as-code)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — The official HashiCorp foundational tutorial explaining Infrastructure as Code (IaC) principles. Introduces Terraform's declarative syntax (HCL), resource execution graph generation, state locking, and best practices for configuring secure, reproducible multi-cloud components.
   - **(2025)** [weekly.tf: Terraform Weekly](https://www.weekly.tf)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — A widely read community newsletter focusing on Terraform, OpenTofu, and general IaC developments. Covers tool releases (Terramate, Pulumi, etc.), dynamic cloud configurations, LLM-based code generation, and production-tested pattern designs.
@@ -940,9 +940,9 @@ terraform {
 ### Cloud Computing
 
   - **(2026)** [build5nines.com](https://build5nines.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A technical portal offering architectural blueprints, deep-dives, and certification preparation resources focused on Microsoft Azure, hybrid cloud infrastructure, and enterprise DevOps patterns. Designed to help architects maintain highly-available systems.
-## DevOps (1)
+## DevOps
 
-### Infrastructure As Code (3)
+### Infrastructure As Code
 
 #### AI Integration
 
@@ -956,9 +956,9 @@ terraform {
   - **(2023)** [==AWS Lambda the Terraform Way==](https://github.com/nsriram/lambda-the-terraform-way) <span class='md-tag md-tag--info'>⭐ 1.3k</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A widely starred open-source template repository outlining best practices for packaging, versioning, and deploying AWS Lambda functions natively using Terraform. Eliminates dependencies on external serverless frameworks by leveraging HCL zip archiving capabilities.
   - **(2024)** [**serverless.tf: Doing serverless with Terraform**](https://serverless.tf) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — The serverless.tf project offers structured Terraform blueprints for designing robust, production-ready serverless applications on AWS. By standardizing execution patterns for AWS Lambda, API Gateway, and Step Functions, it eliminates raw boilerplate while preserving native HCL flexibility.
   - **(2024)** [learn.hashicorp.com: y Serverless Applications with AWS Lambda and API Gateway 🌟](https://developer.hashicorp.com/terraform/tutorials/aws/lambda-api-gateway)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Standard HashiCorp tutorial teaching developers how to architect, deploy, and configure high-performance serverless endpoints using AWS Lambda and API Gateway, entirely declared via modular HCL files.
-## Orchestration (1)
+## Orchestration
 
-### AKS (1)
+### AKS
 
 #### Tutorials
 
@@ -969,7 +969,7 @@ terraform {
   - **(2023)** [thomasthornton.cloud: Deploying Azure AKS GitOps Flux extension with Terraform](https://thomasthornton.cloud/deploying-azure-aks-gitops-flux-extension-with-terraform) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Illustrates how to leverage Terraform to programmatically install the managed Azure GitOps Flux v2 extension on an AKS cluster. Automates cluster synchronization with target configurations directly from repository state.
   - **(2022)** [thomasthornton.cloud: Building and deploying to an AKS cluster using Terraform and Azure DevOps with Kubernetes and Helm providers](https://thomasthornton.cloud/building-and-deploying-to-an-aks-cluster-using-terraform-and-azure-devops-with-kubernetes-and-helm-providers) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A tactical guide focused on end-to-end GitOps deployment. Integrates Terraform provisioning of AKS with the Helm and Kubernetes providers within Azure DevOps pipelines to automate application layer deployment.
   - **(2024)** [github.com/Azure/terraform-azurerm-aks](https://github.com/Azure/terraform-azurerm-aks) <span class='md-tag md-tag--info'>⭐ 389</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-05-18'>🟢 2026-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — The official, production-ready Microsoft Azure RM module to deploy and configure Azure Kubernetes Service (AKS) clusters. Implements best practices for network profiles, identity, node pools, and integration with Azure Monitor.
-## Terraform (2)
+## Terraform
 
   - **(2026)** [nilebits.com: Understanding Terraform Drift Detection and Remediation 🌟](https://www.nilebits.com/blog/terraform-drift-detection) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — nilebits.com: Understanding Terraform Drift Detection and Remediation 🌟: Curated technical resource in Terraform.
   - **(2026)** [scalefactory.com: Failing faster with terraform](https://scalefactory.com/failing-faster-with-terraform) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — **Terraform validation rules**. Terraform is an extremely powerful tool, but with great power comes great opportunity to break stuff, or whatever Uncle Ben said. With a single command a developer can deploy hundreds of resources in an instant, and when that developer inevitably configured the inputs wrong Terraform makes it easy to patch or rollback that mistake. But you know what’s better than recovering from mistakes? Never making the mistake in the first place.
@@ -985,18 +985,18 @@ terraform {
   - [dzone: Terraform Explained in Five Minutes](https://dzone.com/articles/terraform-explained-in-5-minutes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Terraform Explained in Five Minutes in the Terraform ecosystem (dzone.com).
 ## Cloud Providers hyperscalers
 
-### Azure (3)
+### Azure
 
-#### Azure Landing Zones (3)
+#### Azure Landing Zones
 
   - **(2026)** [Announcing General Availability of Terraform Azure Verified Modules for Platform Landing Zone (ALZ)](https://techcommunity.microsoft.com/blog/azure-deployments-blog/announcing-general-availability-of-terraform-azure-verified-modules-for-platform/4366027) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *(Related to terraform topic)*
   - **(2026)** [techcommunity.microsoft.com: Azure Landing Zones Accelerators for Bicep and Terraform. Announcing General Availability!](https://techcommunity.microsoft.com/blog/azure-deployments-blog/azure-landing-zones-accelerators-for-bicep-and-terraform-announcing-general-avai/4029866) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — techcommunity.microsoft.com: Azure Landing Zones Accelerators for Bicep and Terraform. Announcing General Availability!: Curated technical resource in Azure.
   - **(2026)** [Announcing Public Preview of Terraform Export from the Azure Portal](https://techcommunity.microsoft.com/blog/azure-deployments-blog/announcing-public-preview-of-terraform-export-from-the-azure-portal/4409889) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *(Related to terraform topic)*
 ## Cloud Native
 
-### Kubernetes (1)
+### Kubernetes
 
-#### Cluster Provisioning (1)
+#### Cluster Provisioning
 
   - **(2023)** [learnk8s.io/kubernetes-terraform: Creating Kubernetes clusters with Terraform](https://learnkube.com/kubernetes-terraform) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A detailed LearnK8s tutorial demonstrating cloud cluster provisioning with Terraform. Focuses on orchestrating clean IAM hierarchies, underlying storage provisions, network definitions, and secure worker node groups.
   - **(2023)** [thenewstack.io: A Better Way to Provision Kubernetes Using Terraform](https://thenewstack.io/a-better-way-to-provision-kubernetes-using-terraform)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Proposes decoupling patterns that separate underlying Kubernetes structural provisioning from inner-cluster configurations. Recommends utilizing GitOps agents (like ArgoCD or Flux) once the cluster plane is initialized by Terraform to handle target container manifests.
@@ -1011,9 +1011,9 @@ terraform {
     - **(2021)** [opensource.com: How I use Terraform and Helm to deploy the Kubernetes Dashboard 🌟](https://opensource.com/article/21/8/terraform-deploy-helm)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Illustrates deploy automation patterns combining Terraform with Helm. Demonstrates the mechanics of deploying cluster-level operational workloads like the Kubernetes Dashboard by using the Terraform Helm provider, aligning underlying platform provisioning with packaging patterns.
     - **(2020)** [kubernetes.io blog: Working with Terraform and Kubernetes](https://kubernetes.io/blog/2020/06/working-with-terraform-and-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An official Kubernetes blog review describing operational integration patterns using Terraform to configure cloud network spaces alongside bare-metal node sets. Explores deployment hand-offs to local scheduling operators.
 
-## CICD (3)
+## CICD
 
-### Terraform (3)
+### Terraform
 
   - **(2025)** [Azure DevOps Terraform Pipeline (Complete Guide + YAML Examples)](https://deniscooper.co.uk/azure-devops-terraform-pipeline)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive configuration guide showing how to set up robust, multi-stage YAML pipelines in Azure DevOps for Terraform configurations. Solves remote backend locking and authentication hurdles.
 ### Terraform Testing
@@ -1038,7 +1038,7 @@ terraform {
 
   - **(2026)** [techcommunity.microsoft.com: Terraform on Azure February 2024 Update](https://techcommunity.microsoft.com/blog/azure-deployments-blog/terraform-on-azure-february-2024-update/4070567) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — techcommunity.microsoft.com: Terraform on Azure February 2024 Update: Curated technical resource in Terraform.
   - [awstip.com: Deploying Azure Infrastructure with Terraform](https://awstip.com/deploying-azure-infrastructure-with-terraform-e34046c65d0f) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for awstip.com: Deploying Azure Infrastructure with Terraform covering Terraform with Azure in Terraform (awstip.com).
-## AWS (3)
+## AWS
 
 ### EKS
 
@@ -1053,7 +1053,7 @@ terraform {
 ### Container Registry
 
   - **(2023)** [porscheofficial/terraform-aws-ecr-watch](https://github.com/porscheofficial/terraform-aws-ecr-watch) <span class='md-tag md-tag--info'>⭐ 70</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-08-20'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An open-source Terraform automation module constructed to monitor AWS Elastic Container Registry (ECR) push actions. It facilitates automated security audits, vulnerability tracking, and dynamic alert dispatches to external systems during image push phases.
-### Terraform Providers (2)
+### Terraform Providers
 
   - **(2024)** [awscc](https://registry.terraform.io/providers/hashicorp/awscc/latest) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — The AWS Cloud Control (AWSCC) provider is co-engineered to interface directly with the AWS Cloud Control API, ensuring rapid updates for newly released services. By mapping directly to CloudFormation schemas, it eliminates typical developer waiting cycles associated with the standard legacy provider.
 ## Terraform EKS Boilerplates
@@ -1066,7 +1066,7 @@ terraform {
 
   - **(2023)** [tomwechsler/HashiCorp_Certified_Terraform_Associate](https://github.com/tomwechsler/HashiCorp_Certified_Terraform_Associate) <span class='md-tag md-tag--info'>⭐ 26</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-11-29'>🕒 2024</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This laboratory and practice repository contains practical resources for preparing for the HashiCorp Certified: Terraform Associate syllabus. It provides direct exposure to essential state management commands and variable configuration setups through reproducible workspace examples.
   - **(2024)** [Teaser: Chapter 2 of Terraform Authoring and Operations Professional Study Guide](https://mattias.engineer/blog/2024/terraform-professional-chapter-2) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An advanced study guide segment detailing the Terraform Authoring and Operations Professional Certification. Focuses on advanced deployment pipelines, complex state lock paradigms, deep provider configurations, and collaborative enterprise orchestration patterns.
-## Terraform Modules (1)
+## Terraform Modules
 
   - [blog.devops.dev: How to manage multiple environments with terraform with the use of modules?](https://blog.devops.dev/how-to-manage-multiple-environments-with-terraform-with-the-use-of-modules-d4ca512d7b4a) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: How to manage multiple environments with terraform with the use of modules? covering Terraform Modules in Terraform (blog.devops.dev).
   - [blog.devops.dev: Terraform Modules](https://blog.devops.dev/terraform-modules-db392bb7e950) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: Terraform Modules covering Terraform Modules in Terraform (blog.devops.dev).
