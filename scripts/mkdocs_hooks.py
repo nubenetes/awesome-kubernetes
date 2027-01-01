@@ -26,7 +26,7 @@ except ImportError:
 log = logging.getLogger("mkdocs.hooks")
 
 # Static assets whose URL should carry the release version as a cache-buster.
-_VERSIONED_ASSETS = ("extra.css", "v2_elite.css", "v2_filter.js", "ai_atlas.js")
+_VERSIONED_ASSETS = ("extra.css", "v2_elite.css", "v2_filter.js", "ai_atlas.js", "extra.js")
 
 
 def _resolve_version():
@@ -124,7 +124,7 @@ def on_post_build(config, **kwargs):
         return
 
     css_targets = ("static/extra.css", "static/v2_elite.css")
-    js_targets = ("static/v2_filter.js", "static/ai_atlas.js")
+    js_targets = ("static/v2_filter.js", "static/ai_atlas.js", "javascript/extra.js")
 
     try:
         import csscompressor

@@ -2339,6 +2339,206 @@ if (result && typeof result.then === "function") {
         self.assertEqual(res["tipText"].strip(), "Link copied")
         self.assertTrue(res["hasCopiedAttr"])
 
+    def test_wave4_omnisearch_cmd_k_hero_and_query_url(self):
+        home_html = """
+        <input type="checkbox" id="__search" />
+        <input type="text" class="md-search__input" />
+        <div class="nb-hero-omnisearch">
+          <button type="button" id="nb-hero-search-trigger">Search</button>
+          <button type="button" data-hero-q="eBPF">eBPF</button>
+        </div>
+        <h1>Nubenetes</h1>
+        """
+        res = self._run_node_harness(
+            """
+            const { doc } = createEnv(
+              "https://nubenetes.com/?q=cilium",
+              """ + json.dumps(home_html) + """
+            );
+            const toggle = doc.getElementById("__search");
+            const gInput = doc.querySelector(".md-search__input");
+            const autoOpened = Boolean(toggle.checked);
+            const autoQuery = gInput.value;
+
+            // Cmd+K toggles closed when open, then open again when closed
+            doc.dispatchEvent({ type: "keydown", key: "k", metaKey: true, ctrlKey: false, altKey: false, shiftKey: false });
+            const closedOnCmdK = !toggle.checked;
+            doc.dispatchEvent({ type: "keydown", key: "k", metaKey: false, ctrlKey: true, altKey: false, shiftKey: false });
+            const openedOnCtrlK = Boolean(toggle.checked);
+
+            // Slash fallback opens global search when page has no local filter
+            toggle.checked = false;
+            doc.activeElement = null;
+            doc.dispatchEvent({ type: "keydown", key: "/", metaKey: false, ctrlKey: false, altKey: false });
+            const openedOnSlash = Boolean(toggle.checked);
+
+            // Quick jump chip pre-fills global search
+            const chip = doc.querySelector("[data-hero-q='eBPF']");
+            chip.click();
+            const chipVal = gInput.value;
+
+            return { autoOpened, autoQuery, closedOnCmdK, openedOnCtrlK, openedOnSlash, chipVal };
+            """
+        )
+        self.assertTrue(res["autoOpened"])
+        self.assertEqual(res["autoQuery"], "cilium")
+        self.assertTrue(res["closedOnCmdK"])
+        self.assertTrue(res["openedOnCtrlK"])
+        self.assertTrue(res["openedOnSlash"])
+        self.assertEqual(res["chipVal"], "eBPF")
+
+    def test_wave4_awesome_grid_sync_v1_bridge_and_responsive_tables(self):
+        page_html = """
+        <div class="md-sidebar md-sidebar--primary">
+          <nav class="md-nav md-nav--primary">
+            <ul class="md-nav__list">
+              <li><a class="md-nav__link" href="https://nubenetes.com/v1/">Back to V1</a></li>
+            </ul>
+          </nav>
+        </div>
+        <a class="nb-quicknav__menu-muted" href="/v1/">V1 Archive</a>
+        <h1>Awesome Lists</h1>
+        <div class="v2-cat-intel"><a class="v2-intel-v1" href="/v1/other-awesome-lists/">V1</a></div>
+        <div class="awesome-grid">
+          <a class="awesome-card" href="#cloud-native">
+            <span class="awesome-card__name">Cloud Native</span>
+            <span class="awesome-card__count">2</span>
+          </a>
+          <a class="awesome-card" href="#security">
+            <span class="awesome-card__name">Security</span>
+            <span class="awesome-card__count">1</span>
+          </a>
+        </div>
+        <div id="curated-resources" class="v2-resources-start"></div>
+        <h2 id="cloud-native">Cloud Native</h2>
+        <ul>
+          <li><a href="https://github.com/a/k8s">Awesome Kubernetes</a> [DE FACTO STANDARD]</li>
+          <li><a href="https://github.com/b/helm">Awesome Helm</a> [COMMUNITY-TOOL]</li>
+        </ul>
+        <h2 id="security">Security</h2>
+        <ul>
+          <li><a href="https://github.com/c/sec">Awesome AppSec</a> [COMMUNITY-TOOL]</li>
+        </ul>
+        <div class="md-typeset__scrollwrap">
+          <table><thead><tr><th>Col 1</th><th>Col 2</th></tr></thead><tbody><tr><td>A</td><td>B</td></tr></tbody></table>
+        </div>
+        """
+        res = self._run_node_harness(
+            """
+            const { doc } = createEnv(
+              "https://nubenetes.com/other-awesome-lists/",
+              """ + json.dumps(page_html) + """
+            );
+            const priV1 = doc.querySelector(".md-sidebar--primary").querySelector("a").getAttribute("href");
+            const qnV1 = doc.querySelector(".nb-quicknav__menu-muted").getAttribute("href");
+
+            const searchInput = doc.querySelector(".v2-search-input");
+            searchInput.value = "helm";
+            searchInput.dispatchEvent({ type: "input" });
+
+            const cnCard = doc.querySelector("a[href='#cloud-native']");
+            const secCard = doc.querySelector("a[href='#security']");
+            const cnCount = cnCard.querySelector(".awesome-card__count").textContent;
+            const secZero = secCard.classList.contains("is-zero");
+            const secHidden = secCard.classList.contains("v2-filtered-hidden");
+
+            searchInput.value = "";
+            searchInput.dispatchEvent({ type: "input" });
+            const cnRestored = cnCard.querySelector(".awesome-card__count").textContent;
+            const secRestored = !secCard.classList.contains("is-zero") && !secCard.classList.contains("v2-filtered-hidden");
+
+            // Simulate overflowing table wrapper
+            const wrap = doc.querySelector(".md-typeset__scrollwrap");
+            wrap.scrollWidth = 900;
+            wrap.clientWidth = 400;
+            wrap.scrollLeft = 0;
+            // Re-run via scroll listener trigger after mocking dimensions
+            wrap.dispatchEvent({ type: "scroll" });
+            const tabIdx = wrap.getAttribute("tabindex");
+            const roleAttr = wrap.getAttribute("role");
+            const rightAtStart = wrap.classList.contains("nb-table-more-right");
+            const leftAtStart = wrap.classList.contains("nb-table-more-left");
+            wrap.scrollLeft = 100;
+            wrap.dispatchEvent({ type: "scroll" });
+            const bothMid = wrap.classList.contains("nb-table-more-left") && wrap.classList.contains("nb-table-more-right");
+
+            return { priV1, qnV1, cnCount, secZero, secHidden, cnRestored, secRestored, tabIdx, roleAttr, rightAtStart, leftAtStart, bothMid };
+            """
+        )
+        self.assertEqual(res["priV1"], "/v1/other-awesome-lists/")
+        self.assertEqual(res["qnV1"], "/v1/other-awesome-lists/")
+        self.assertEqual(res["cnCount"], "1")
+        self.assertTrue(res["secZero"])
+        self.assertTrue(res["secHidden"])
+        self.assertEqual(res["cnRestored"], "2")
+        self.assertTrue(res["secRestored"])
+        self.assertEqual(res["tabIdx"], "0")
+        self.assertEqual(res["roleAttr"], "region")
+        self.assertTrue(res["rightAtStart"])
+        self.assertFalse(res["leftAtStart"])
+        self.assertTrue(res["bothMid"])
+
+    def test_v1_extra_js_skips_youtube_without_player_and_bridges_to_v2(self):
+        extra_js = ROOT / "docs" / "javascript" / "extra.js"
+        chk = subprocess.run(["node", "--check", str(extra_js)], capture_output=True, text=True)
+        self.assertEqual(chk.returncode, 0, chk.stderr)
+
+        script = r"""
+const fs = require("fs");
+const vm = require("vm");
+function runV1(pathname) {
+  const appended = [];
+  const attrs = {};
+  const bridgeContainer = { children: [], insertBefore(n) { this.children.push(n); }, appendChild(n) { this.children.push(n); } };
+  const h1 = { nextSibling: null, parentNode: bridgeContainer };
+  const v2NavLink = {
+    attrs: { href: "https://nubenetes.com/" },
+    getAttribute(k) { return this.attrs[k] || null; },
+    setAttribute(k, v) { this.attrs[k] = String(v); }
+  };
+  let domCb = null;
+  const doc = {
+    getElementById() { return null; },
+    getElementsByTagName() { return [{ parentNode: { insertBefore(el) { appended.push(el.src); } } }]; },
+    querySelector(sel) {
+      if (sel === ".md-content__inner") return { querySelector(s) { return s === "h1" ? h1 : null; } };
+      return null;
+    },
+    querySelectorAll() { return [v2NavLink]; },
+    createElement(tag) {
+      return {
+        tagName: tag.toUpperCase(),
+        attrs: {},
+        children: [],
+        setAttribute(k, v) { this.attrs[k] = String(v); },
+        getAttribute(k) { return this.attrs[k] || null; },
+        appendChild(c) { this.children.push(c); }
+      };
+    },
+    createTextNode(t) { return { text: String(t) }; },
+    addEventListener(type, fn) { if (type === "DOMContentLoaded") domCb = fn; },
+    head: { appendChild(el) { appended.push(el.src); } }
+  };
+  const win = { location: { pathname } };
+  vm.createContext({ window: win, document: doc, setTimeout, clearTimeout });
+  vm.runInContext(fs.readFileSync(""" + json.dumps(str(extra_js)) + r""", "utf8"), vm.createContext({ window: win, document: doc, setTimeout, clearTimeout }));
+  if (domCb) domCb();
+  const bar = bridgeContainer.children[0] || null;
+  const btn = bar ? bar.children[1] : null;
+  return { ytLoaded: appended.length > 0, navHref: v2NavLink.getAttribute("href"), bridgeHref: btn ? btn.getAttribute("href") : null };
+}
+console.log(JSON.stringify({ k8s: runV1("/v1/kubernetes/"), chef: runV1("/v1/chef/"), home: runV1("/v1/") }));
+"""
+        proc = subprocess.run(["node", "-e", script], capture_output=True, text=True, check=False)
+        self.assertEqual(proc.returncode, 0, f"{proc.stdout}\n{proc.stderr}")
+        out = json.loads(proc.stdout.strip())
+        self.assertFalse(out["k8s"]["ytLoaded"])
+        self.assertEqual(out["k8s"]["navHref"], "https://nubenetes.com/kubernetes/")
+        self.assertEqual(out["k8s"]["bridgeHref"], "https://nubenetes.com/kubernetes/")
+        self.assertEqual(out["chef"]["bridgeHref"], "https://nubenetes.com/ansible/")
+        self.assertEqual(out["home"]["navHref"], "https://nubenetes.com/")
+        self.assertIsNone(out["home"]["bridgeHref"])
+
 
 if __name__ == "__main__":
     unittest.main()

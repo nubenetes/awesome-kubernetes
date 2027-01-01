@@ -380,5 +380,53 @@
     {%- endif %}
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Nubenetes",
+        "item": "https://nubenetes.com/"
+      }
+      {%- if page.meta and page.meta.dimension %},
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": {{ page.meta.dimension | tojson }},
+        "item": {{ ("https://nubenetes.com/topic-map/?dim=" ~ (page.meta.dimension | urlencode)) | tojson }}
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": {{ (page.meta.name or page.title or config.site_name) | tojson }},
+        "item": {{ page.canonical_url | tojson }}
+      }
+      {%- elif page.file and page.file.src_uri.startswith("videos/") and page.file.src_uri != "videos/index.md" %},
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Agentic Video Hub",
+        "item": "https://nubenetes.com/videos/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": {{ (page.title or config.site_name) | tojson }},
+        "item": {{ page.canonical_url | tojson }}
+      }
+      {%- else %},
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": {{ (page.title or config.site_name) | tojson }},
+        "item": {{ page.canonical_url | tojson }}
+      }
+      {%- endif %}
+    ]
+  }
+  </script>
   {% endif %}
 {% endblock %}

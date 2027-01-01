@@ -2412,21 +2412,29 @@ class TestPipelineInvariants(unittest.TestCase):
         has_js = importlib.util.find_spec("jsmin") is not None
         has_node = shutil.which("node") is not None
 
-        targets = ("extra.css", "v2_elite.css", "v2_filter.js", "ai_atlas.js")
+        targets = ("extra.css", "v2_elite.css", "v2_filter.js", "ai_atlas.js", "extra.js")
         with tempfile.TemporaryDirectory() as tmpdir:
             static_dst = os.path.join(tmpdir, "static")
+            js_dst = os.path.join(tmpdir, "javascript")
             os.makedirs(static_dst, exist_ok=True)
+            os.makedirs(js_dst, exist_ok=True)
             orig_sizes = {}
+            dst_map = {}
             for fn in targets:
-                src = os.path.join(REPO_ROOT, "docs", "static", fn)
-                dst = os.path.join(static_dst, fn)
+                if fn == "extra.js":
+                    src = os.path.join(REPO_ROOT, "docs", "javascript", fn)
+                    dst = os.path.join(js_dst, fn)
+                else:
+                    src = os.path.join(REPO_ROOT, "docs", "static", fn)
+                    dst = os.path.join(static_dst, fn)
                 shutil.copy2(src, dst)
                 orig_sizes[fn] = os.path.getsize(dst)
+                dst_map[fn] = dst
 
             on_post_build({"site_dir": tmpdir})
 
             for fn in targets:
-                dst = os.path.join(static_dst, fn)
+                dst = dst_map[fn]
                 self.assertTrue(os.path.isfile(dst), f"Expected {fn} preserved in-place")
                 self.assertFalse(os.path.exists(dst.replace(".js", ".min.js").replace(".css", ".min.css")))
                 new_size = os.path.getsize(dst)
@@ -2437,6 +2445,18 @@ class TestPipelineInvariants(unittest.TestCase):
                     if has_node:
                         chk = subprocess.run(["node", "--check", dst], capture_output=True, text=True)
                         self.assertEqual(chk.returncode, 0, f"Minified {fn} failed syntax check: {chk.stderr}")
+
+    def test_wave4_hero_omnisearch_and_breadcrumbs_present(self):
+        with open(os.path.join(REPO_ROOT, "v2-docs", "index.md"), "r", encoding="utf-8") as f:
+            idx_txt = f.read()
+        self.assertIn("nb-hero-omnisearch", idx_txt)
+        self.assertIn("nb-hero-search-trigger", idx_txt)
+        self.assertNotIn("{{BP_TOTAL}}", idx_txt)
+
+        with open(os.path.join(REPO_ROOT, "docs", "overrides", "main.html"), "r", encoding="utf-8") as f:
+            main_txt = f.read()
+        self.assertIn('"@type": "BreadcrumbList"', main_txt)
+        self.assertIn("page.meta.dimension", main_txt)
 
 
 if __name__ == "__main__":
