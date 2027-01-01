@@ -15,7 +15,7 @@ search:
 # Project Management
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>88</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>1</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 88 Links ↓</a><a class="v2-intel-v1" href="/v1/project-management-methodology/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>88</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>1</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams">📐 4 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 88 Links ↓</a><a class="v2-intel-v1" href="/v1/project-management-methodology/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLdo13p7J73n4">AI Software Factories (25-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLY9afYE9hx70">Employer of Record (EOR) &amp; Global Teams</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -366,6 +366,89 @@ spec:
 *Official and Research References (HTTP-200 Verified):* **[Anthropic — The AI-Native SDLC Playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)** · **[Anthropic — Scaling Agentic Coding Across Your Organization](https://resources.anthropic.com/scaling-agentic-coding)** · **[Anthropic — Building Effective Agents](https://www.anthropic.com/research/building-effective-agents)** · **[Claude Code Overview](https://code.claude.com/docs/en/overview)** · **[Claude Code Best Practices](https://code.claude.com/docs/en/best-practices)** · **[AWS DevOps — AI-Driven Development Lifecycle (`AI-DLC`)](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)** · **[AWS Labs `aidlc-workflows` (GitHub)](https://github.com/awslabs/aidlc-workflows)** · **[AWS Financial Services — AI-DLC for Regulated Workloads](https://aws.amazon.com/blogs/industries/ai-driven-development-lifecycle-for-financial-services/)** · **[GitHub Spec Kit (`github/spec-kit`)](https://github.com/github/spec-kit)** · **[GitHub Copilot on GitHub](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github)** · **[GitHub Repository Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)** · **[`AGENTS.md` Standard](https://agents.md/)** · **[Martin Fowler — Spec-Driven Development Tools](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)** · **[DORA 2025 Research Report](https://dora.dev/research/2025/)** · **[DORA Research](https://dora.dev/research/)** · **[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)** · **[European Commission — EU AI Act Framework](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)** · **[SLSA Framework](https://slsa.dev/)** · **[in-toto Attestations](https://in-toto.io/)** · **[OpenTelemetry GenAI Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** · **[Argo Rollouts Progressive Delivery](https://argo-rollouts.readthedocs.io/en/stable/)**.
 
 *Cross-Linked Hubs:* [Post-Scrum Methodologies and AI-Agent Teams](#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [Microsoft AI Engineering Productivity (8 SDLC Workflows)](devops.md#architectural-blueprint-microsoft-ai-engineering-productivity-ecosystem-8-sdlc-workflows-validation-gates-and-agent-governance) · [Human-in-the-Loop PR Review With GitHub Copilot CLI](git.md#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last) · [CI/CD Pipelines](cicd.md) · [AI Engineering](ai-engineering.md) · [AI Agents and MCP](ai-agents-mcp.md).
+
+## Architectural Blueprint: Spec-Driven Development (SDD) — Fixing the Missing Engineering Layer in AI-DLC
+
+!!! info "Stop Just Prompting AI to Code — Preserve Intent, Decisions and Constraints in Version-Controlled Specs Shared by Humans and Agents"
+    Models get better at generating code every quarter, yet engineering teams still lose days re-explaining business rules and architectural trade-offs whenever a new chat session opens. **Spec-Driven Development (`SDD`)** replaces the ephemeral chat loop (`Prompt → Generate → Review → Fix → Repeat`) with a durable, Git-versioned 7-stage engineering pipeline (**`Intent → Requirements → Specification → Design → Tasks → Implementation → Validation`**). Three leading open-source toolkits — **[GitHub Spec Kit](https://github.com/github/spec-kit)**, **[BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD)**, and **[OpenSpec](https://github.com/Fission-AI/OpenSpec)** — make specs the shared source of truth across Claude Code, Codex, Cursor, and GitHub Copilot.
+
+<center markdown="1">
+
+[![Spec-Driven Development (SDD): Fixing the Missing Engineering Layer in AI-DLC — GitHub Spec Kit, BMAD Method, OpenSpec and Anti-Drift Guardrails by Nubenetes](/images/nubenetes_spec_driven_development_sdd_aidlc_frameworks.svg){: width="1600" height="1120" }](/images/nubenetes_spec_driven_development_sdd_aidlc_frameworks.svg)
+
+</center>
+
+### 1. AI Assistant Development (Chat-Bound) vs. Spec-Driven Development (Repo-Bound)
+
+| Engineering Dimension | AI Assistant Development (Chat-Bound) | Spec-Driven Development (Repository-Bound) |
+| :--- | :--- | :--- |
+| **Context Persistence** | Trapped inside ephemeral chat windows; lost when a new session or teammate takes over | Persisted in version-controlled Git files alongside source code and tests |
+| **Architectural Decisions** | Buried in prompt history; next engineer or agent must reverse-engineer original intent | Explicitly recorded as specs, assumptions, trade-offs, and **[ADRs](https://adr.github.io/)** |
+| **Implementation Driver** | Ad-hoc natural-language prompts drive code generation directly | Structured, reviewable specifications guide both humans and AI coding agents |
+| **Team and Agent Reuse** | Repeated manual context sharing across every tool, session, and developer | Reusable engineering context portable across IDEs, CLI agents, and team members |
+| **Traceability and Verification** | Limited link between business rules and test assertions | Requirement IDs map directly to executable tests, schemas, and CI gates |
+
+### 2. Leading Open-Source SDD Frameworks Compared
+
+| Framework | Canonical Repository | Workflow / Core Model | Best-Fit Codebase | Key Trade-Off |
+| :--- | :--- | :--- | :--- | :--- |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** | `github.com/github/spec-kit` | `Constitution → Specify → Plan → Tasks → Implementation` | Structured multi-agent repos (greenfield or governed teams) | Strong principles &amp; reusable templates; adds upfront structure for tiny one-line edits |
+| **[BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD)** | `github.com/bmad-code-org/BMAD-METHOD` | Specialist AI roles (Product, Architecture, Dev, QA) + adaptive Agile facilitation | Complex, multi-role greenfield products and domain discovery | Rich role separation &amp; explicit decisions; heavier ceremony than minimal change specs |
+| **[OpenSpec](https://github.com/Fission-AI/OpenSpec)** | `github.com/Fission-AI/OpenSpec` | `Proposal → Specification → Design → Tasks → Implementation` | **Brownfield / existing codebases** and incremental feature changes | Lightweight `openspec/changes/<feature>/` folders; requires discipline to archive &amp; sync specs |
+| **[AWS Kiro / `EARS`](https://kiro.dev/)** | `kiro.dev` (context reference) | Requirements → Design → Tasks with structured `EARS` syntax | Teams standardizing inside an agentic IDE | Tightly integrated UX; less tool-agnostic than pure repo-based Markdown toolkits |
+
+### 3. Placeholder-Only Repository Layout and Executable Anti-Drift Contract
+
+```text
+repo-root/
+├── AGENTS.md                        # Repo-wide agent instructions & verification commands
+├── constitution.md                  # Non-negotiable architecture & security principles
+├── docs/adr/
+│   └── 0007-idempotent-refunds.md   # Architectural decision record & trade-offs
+└── openspec/
+    ├── specs/                       # Living source-of-truth specs (effective-dated if regulated)
+    └── changes/
+        └── refund-idempotency/
+            ├── proposal.md          # Intent, scope & non-goals
+            ├── specs/               # Delta requirements (REQ-REF-001, REQ-REF-002)
+            ├── design.md            # API/OpenAPI contracts, failure modes & migration notes
+            └── tasks.md             # Atomic, PR-sized implementation & validation tasks
+```
+
+```yaml
+# Example CI anti-drift contract: keep specs, schemas, and tests synchronized in the same PR
+sdd_gate:
+  require_spec_update_when_paths_change:
+    - "src/payments/**"
+    - "api/openapi.yaml"
+  # Hotfixes included: update delta spec or attach explicit waiver with follow-up ticket
+  verify_requirement_traceability:
+    spec_pattern: "REQ-[A-Z]+-[0-9]{3}"
+    test_pattern: "test_.*REQ_[A-Z]+_[0-9]{3}"
+    fail_on_uncovered_requirement: true
+  mechanical_contracts:
+    - "openapi-validator api/openapi.yaml"
+    - "pytest tests/invariants/"
+```
+
+*What to Notice (SDD Reality Check and Anti-Drift Guardrails):*
+
+1. **Poor Specifications Still Produce Poor Code:** SDD amplifies clarity, not wishful thinking. Vague business rules or missing failure-mode constraints produce fast, confidently wrong implementations.
+2. **Prose Alone Drifts Like a Stale Wiki:** Markdown specs rot the moment a hotfix ships without updating them. Bind requirement IDs to **executable checks** — types, OpenAPI/JSON schemas, invariant tests, and evals — and require spec updates in the **same PR** as code changes.
+3. **Avoid "Waterfall in a Hoodie":** More documentation does not equal better engineering. Do not design an entire year upfront; keep change specs concise and focused strictly on decisions that constrain implementation.
+4. **Add Temporal Versioning in Regulated Domains:** In banking, insurance, or compliance-heavy systems, business rules should be **effective-dated with explicit stakeholder sign-off** rather than silently overwritten in place.
+5. **Humans Remain Accountable:** SDD organizes intent for both humans and agents, yet AI-generated code still requires human review, automated testing, and security validation before merge.
+
+### Official Documentation and Reference Repositories
+
+- **[GitHub Spec Kit (`github/spec-kit`)](https://github.com/github/spec-kit)** — Open-source toolkit providing structured Spec-Driven Development processes, templates, and extensions across AI coding agents.
+- **[BMAD Method (`bmad-code-org/BMAD-METHOD`)](https://github.com/bmad-code-org/BMAD-METHOD)** — Agile AI-Driven Development framework coordinating specialist AI roles and adaptive workflows.
+- **[OpenSpec (`Fission-AI/OpenSpec`)](https://github.com/Fission-AI/OpenSpec)** — Lightweight, change-oriented SDD framework designed for incremental changes in brownfield codebases.
+- **[Martin Fowler — Exploring Gen AI: SDD 3 Tools](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)** · **[Thoughtworks Tech Radar — Spec-Driven Development](https://www.thoughtworks.com/radar/techniques/spec-driven-development)** — Independent architectural evaluation of SDD tools, strengths, and limits.
+- **[AWS DevOps — AI-Driven Development Lifecycle (`AI-DLC`)](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)** · **[Anthropic — The AI-Native SDLC Playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)** — Broader lifecycle blueprints pairing specifications with verification and governance.
+- **[AWS Kiro](https://kiro.dev/)** · **[`AGENTS.md` Standard](https://agents.md/)** · **[Architectural Decision Records (`adr.github.io`)](https://adr.github.io/)** · **[DORA 2025 Research Report](https://dora.dev/research/2025/)** — Companion conventions for IDE specs, agent instructions, ADRs, and empirical stability metrics.
+
+*Cross-Linked Hubs:* [From Agile SDLC to ADLC (5-Level Progression and Artifact Chain)](#architectural-blueprint-from-agile-sdlc-to-agentic-development-lifecycle-adlc-the-5-level-progression-closed-loop-artifact-chain-and-risk-tiered-autonomy) · [Post-Scrum Methodologies and AI Software Factories](#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [Self-Hosted AI Software Factory v1.1.0 on OpenShift and Kubernetes](openshift.md#architectural-blueprint-self-hosted-ai-software-factory-on-kubernetes-and-openshift-per-epic-agent-sandboxes-openshell-egress-policy-tekton-and-vllm) · [Human-in-the-Loop PR Review With GitHub Copilot CLI](git.md#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last).
 
 ## Essential Picks
 
