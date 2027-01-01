@@ -298,6 +298,32 @@
         }, 20);
     }
 
+    function isCoarseOrMobileViewport() {
+        try {
+            if (typeof window !== "undefined" && window.matchMedia) {
+                if (window.matchMedia("(pointer: coarse)").matches) return true;
+                if (window.matchMedia("(max-width: 48em)").matches) return true;
+            }
+        } catch (_) {}
+        return false;
+    }
+
+    function syncMobileVisualViewport() {
+        if (!state.dialog || !state.dialog.style) return;
+        try {
+            if (!state.dialog.open || typeof window === "undefined" || window.innerWidth > 768 || !window.visualViewport) {
+                state.dialog.style.removeProperty("--nb-advisor-vvh");
+                state.dialog.style.removeProperty("top");
+                return;
+            }
+            var vv = window.visualViewport;
+            if (vv.height > 120) {
+                state.dialog.style.setProperty("--nb-advisor-vvh", Math.round(vv.height) + "px");
+                state.dialog.style.top = Math.max(0, Math.round(vv.offsetTop || 0)) + "px";
+            }
+        } catch (_) {}
+    }
+
     function clampPanelWidth(px) {
         var vw = (typeof window !== "undefined" && window.innerWidth) ? window.innerWidth : 1280;
         var maxW = Math.max(480, Math.floor(vw * 0.92));
@@ -2194,11 +2220,10 @@
         var input = document.createElement("textarea");
         input.id = "nb-advisor-input";
         input.className = "nb-advisor-input";
-        input.rows = 2;
+        input.rows = 1;
         input.maxLength = 500;
         input.placeholder = "Describe your goal in English or any language… (Enter to ask · Shift+Enter newline)";
         input.setAttribute("aria-label", "Ask Nubenetes AI Architect Advisor");
-        input.setAttribute("autofocus", "");
         input.addEventListener("input", function () { autoSizeComposer(input); });
         input.addEventListener("keydown", function (e) {
             if (e.key === "Enter" && !e.shiftKey) {
@@ -2239,6 +2264,19 @@
 
         // Events
         closeBtn.addEventListener("click", function () { dialog.close(); });
+        dialog.addEventListener("close", function () {
+            if (dialog.style) {
+                dialog.style.removeProperty("--nb-advisor-vvh");
+                dialog.style.removeProperty("top");
+            }
+        });
+        if (typeof window !== "undefined") {
+            window.addEventListener("resize", syncMobileVisualViewport);
+            if (window.visualViewport && typeof window.visualViewport.addEventListener === "function") {
+                window.visualViewport.addEventListener("resize", syncMobileVisualViewport);
+                window.visualViewport.addEventListener("scroll", syncMobileVisualViewport);
+            }
+        }
         settingsBtn.addEventListener("click", function () {
             var nextHidden = !settingsPanel.hidden;
             settingsPanel.hidden = nextHidden;
@@ -2345,11 +2383,12 @@
         if (!dialog.open && typeof dialog.showModal === "function") {
             dialog.showModal();
         }
+        syncMobileVisualViewport();
         loadAdvisorIndex().catch(function () {});
         if (options.query) {
             if (state.els.input) state.els.input.value = options.query;
             if (options.autoSubmit) submitQuery(options.query);
-        } else if (state.els.input && typeof state.els.input.focus === "function") {
+        } else if (!isCoarseOrMobileViewport() && state.els.input && typeof state.els.input.focus === "function") {
             state.els.input.focus();
         }
     }

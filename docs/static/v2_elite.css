@@ -8176,7 +8176,9 @@ a.nb-start-track__chip:hover {
   width: min(var(--nb-advisor-w, 46rem), 100dvw);
   max-width: 100dvw;
   height: 100svh;
+  height: 100dvh;
   max-height: 100svh;
+  max-height: 100dvh;
   margin: 0 0 0 auto;
   padding: 0;
   border: 0;
@@ -8197,11 +8199,117 @@ a.nb-start-track__chip:hover {
 }
 
 @media screen and (max-width: 48em) {
+  .nb-advisor-dialog,
   .nb-advisor-dialog.is-expanded {
-    width: 100dvw;
+    inset: 0;
+    width: 100%;
+    max-width: 100%;
     height: 100svh;
+    height: var(--nb-advisor-vvh, 100dvh);
     max-height: 100svh;
+    max-height: var(--nb-advisor-vvh, 100dvh);
+    margin: 0;
+    border: 0;
     border-radius: 0;
+  }
+
+  .nb-advisor-header {
+    align-items: center;
+    padding: max(0.48rem, env(safe-area-inset-top, 0px)) 0.75rem 0.45rem;
+    gap: 0.4rem;
+  }
+
+  .nb-advisor-title {
+    font-size: 0.92rem;
+  }
+
+  .nb-advisor-subtitle {
+    display: none;
+  }
+
+  .nb-advisor-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding: 0.35rem 0.75rem;
+    gap: 0.32rem;
+  }
+
+  .nb-advisor-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nb-advisor-filter-btn {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    min-block-size: 32px;
+    padding: 0.14rem 0.52rem;
+    font-size: 0.66rem;
+  }
+
+  .nb-advisor-messages {
+    padding: 0.65rem 0.75rem;
+    gap: 0.65rem;
+  }
+
+  .nb-advisor-welcome {
+    font-size: 0.79rem;
+    line-height: 1.44;
+  }
+
+  .nb-advisor-welcome p {
+    margin: 0 0 0.35rem;
+  }
+
+  .nb-advisor-caps {
+    gap: 0.28rem;
+    margin: 0.35rem 0 0.45rem;
+  }
+
+  .nb-advisor-starters {
+    gap: 0.38rem;
+    margin-top: 0.45rem;
+  }
+
+  .nb-advisor-starter-btn {
+    padding: 0.48rem 0.65rem;
+    font-size: 0.75rem;
+  }
+
+  .nb-advisor-composer {
+    padding: 0.45rem 0.75rem max(0.45rem, env(safe-area-inset-bottom, 0px));
+    gap: 0.38rem;
+    align-items: flex-end;
+  }
+
+  textarea.nb-advisor-input,
+  .nb-advisor-settings input {
+    font-size: 16px;
+    min-block-size: 38px;
+    max-block-size: 88px;
+    padding: 0.44rem 0.65rem;
+  }
+
+  .nb-advisor-send-btn {
+    min-block-size: 38px;
+    padding: 0.44rem 0.85rem;
+  }
+
+  .nb-advisor-footer {
+    display: none;
+  }
+
+  .nb-advisor-bp-thumb {
+    width: 96px;
+    height: 66px;
+  }
+}
+
+@media screen and (max-width: 28em) {
+  .nb-advisor-status-pill {
+    display: none;
   }
 }
 
@@ -8274,6 +8382,10 @@ a.nb-start-track__chip:hover {
   flex-direction: column;
 }
 
+.nb-advisor-dialog [hidden] {
+  display: none !important;
+}
+
 .nb-advisor-dialog:modal {
   overscroll-behavior: contain;
 }
@@ -8304,6 +8416,7 @@ a.nb-start-track__chip:hover {
 
 .nb-advisor-header {
   display: flex;
+  flex-shrink: 0;
   align-items: flex-start;
   justify-content: space-between;
   gap: 0.65rem;
@@ -8378,6 +8491,7 @@ a.nb-start-track__chip:hover {
 }
 
 .nb-advisor-settings {
+  flex-shrink: 0;
   padding: 0.75rem 1rem;
   border-bottom: 1px solid rgba(148, 163, 184, 0.22);
   background: rgba(148, 163, 184, 0.08);
@@ -8410,6 +8524,7 @@ a.nb-start-track__chip:hover {
 
 .nb-advisor-filters {
   display: flex;
+  flex-shrink: 0;
   flex-wrap: wrap;
   gap: 0.35rem;
   padding: 0.55rem 1rem;
@@ -8434,7 +8549,8 @@ a.nb-start-track__chip:hover {
 }
 
 .nb-advisor-messages {
-  flex: 1 1 auto;
+  flex: 1 1 0%;
+  min-block-size: 0;
   overflow-y: auto;
   padding: 0.95rem 1.05rem;
   display: flex;
@@ -8892,6 +9008,7 @@ a.nb-start-track__chip:hover {
 
 .nb-advisor-composer {
   display: flex;
+  flex-shrink: 0;
   gap: 0.45rem;
   padding: 0.7rem 1rem 0.5rem;
   border-top: 1px solid rgba(148, 163, 184, 0.22);
@@ -8929,6 +9046,7 @@ a.nb-start-track__chip:hover {
 }
 
 .nb-advisor-footer {
+  flex-shrink: 0;
   padding: 0.35rem 1rem 0.65rem;
   font-size: 0.64rem;
   color: var(--md-default-fg-color--light);

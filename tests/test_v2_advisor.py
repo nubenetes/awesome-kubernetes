@@ -76,11 +76,17 @@ class TestV2Advisor(unittest.TestCase):
             "nb_advisor_session_v1",
             "copyAnswer",
             "toggleExpanded",
+            "isCoarseOrMobileViewport",
+            "syncMobileVisualViewport",
         ):
             self.assertIn(marker, adv_txt)
+        self.assertNotIn('setAttribute("autofocus"', adv_txt)
         css_txt = ELITE_CSS.read_text(encoding="utf-8")
         for css_marker in (
             ".nb-advisor-dialog.is-expanded",
+            ".nb-advisor-dialog [hidden]",
+            "100dvh",
+            "min-block-size: 0",
             "@container advisor-msg",
             ".nb-advisor-resize-handle",
             "-webkit-user-select: none",
