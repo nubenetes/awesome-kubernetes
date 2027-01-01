@@ -141,7 +141,6 @@
 
 ## Python Interview Questions
 
-- [Python mini-quiz](https://utsuwafd.com)
 - [learnsteps.com: DevOps Interview Questions: Important Python questions](https://www.learnsteps.com/devops-interview-questions-important-python-questions)
 
 ## System Design Interview

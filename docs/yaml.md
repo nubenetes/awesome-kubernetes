@@ -153,7 +153,7 @@
     - **Built-in checkers**: Tools in this category bundle opinionated checks for security, best practices, etc.
     - **Custom validators**: Tools in this category allow writing custom checks in several languages such as Rego and Javascript.
 - [Validating Kubernetes YAML for best practice and policies 🌟](https://learnkube.com/validating-kubernetes-yaml) and compare six different tools:
-    - [Kubeval](https://liveslot168-rtpp.cyou/ls168-fld)
+    - [Kubeval](https://github.com/instrumenta/kubeval)
     - [Kube-score 🌟](https://github.com/zegl/kube-score) **Kubernetes object analysis with recommendations for improved reliability and security. kube-score is a opensource tool that performs static code analysis of Kubernetes object definitions. The output is a list of recommendations where one can improve to make application more secure and resilient.**
     - [Config-lint](https://stelligent.github.io/config-lint)
     - [Copper](https://github.com/cloud66-oss/copper)

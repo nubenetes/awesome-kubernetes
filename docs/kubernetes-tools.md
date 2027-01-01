@@ -774,7 +774,7 @@ elastic quotas - Effortless optimization at its finest!
 
 ## Dekorate. Generate k8s manifests for java apps
 
-- [==dekorate.io== 🌟🌟🌟](https://gavang18.tv) - https://github.com/dekorateio/dekorate
+- [==dekorate.io== 🌟🌟🌟](https://github.com/dekorateio/dekorate)
 - Dekorate is a collection of Java compile-time generators and decorators for Kubernetes manifests. You can generate a manifest by adding a dependency to the classpath of your project. You can also customize it with an annotation or application property
 - One-stop jar to Kubernetes manifest generation that works for all jvm languages regardless of the build tool. It makes generating Kubernetes manifests as easy as adding a dependency to the classpath!
 - [developers.redhat.com: Using Dekorate to generate Kubernetes manifests for Java applications](https://developers.redhat.com/blog/2021/03/17/using-dekorate-to-generate-kubernetes-manifests-for-java-applications)

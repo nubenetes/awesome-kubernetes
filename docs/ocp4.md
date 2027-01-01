@@ -765,7 +765,7 @@ oc login
 
 ## Kubestone. Benchmarking Operator for K8s and OpenShift
 
-- [kubestone.io](https://xoilac11.me)
+- [kubestone.io](https://github.com/kubestone/kubestone)
 - [operatorhub.io: kubestone](https://operatorhub.io/operator/kubestone)
 
 ## OpenShift Cost Management

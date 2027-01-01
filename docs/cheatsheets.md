@@ -149,7 +149,7 @@
 
 ## Kubernetes Knowledge Hubs and Glossary
 
-- [k8sref.io](https://tintucbongda.biz) Kubernetes Reference - [dev-k8sref-io.web.app 🌟](https://kubernetes.io/docs/reference/kubernetes-api/) Imports paths are not always easy to find for a resource. Get some help from this doc.
+- [k8sref.io / Kubernetes API Reference 🌟](https://kubernetes.io/docs/reference/kubernetes-api/) Imports paths are not always easy to find for a resource. Get some help from this doc.
 - [Kubernetes Research. Research documents on node instance types, managed services, ingress controllers, CNIs, etc. 🌟](https://learnkube.com/research) A research hub to collect all knowledge around Kubernetes. Those are in-depth reports and comparisons designed to drive your decisions. Should you use GKE, AKS, EKS? How many nodes? What instance type?
 - [Kubernetes Glossary 🌟](https://www.bluematador.com/learn/kubernetes-glossary)
 - [mirantis.com: Kubernetes Cheat Sheet](https://www.mirantis.com/blog/kubernetes-cheat-sheet)
