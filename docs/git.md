@@ -67,6 +67,14 @@
 
 ## Git Distributed Version-Control System
 
+> **Visual Architecture Blueprint (Git Workflow Discipline):** Avoid the 5 most common Git mistakes in production teams: oversized monolithic commits (use `git add -p`), pushing directly to `main` (use short-lived PR branches + [GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)), rewriting shared history (use [`git revert`](https://git-scm.com/docs/git-revert) on shared branches, [`--force-with-lease`](https://git-scm.com/docs/git-push) on private branches, and [`git reflog`](https://git-scm.com/docs/git-reflog) for recovery), blind `git add .` (audit with `git status` and [`git diff --staged`](https://git-scm.com/docs/git-diff)), and committing conflict resolutions without building and testing. Official reference: **[Pro Git — Branching and Rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)**.
+
+<center markdown="1">
+
+[![Git Workflow Discipline: 5 Common Mistakes to Avoid and Production Recovery Guardrails by Nubenetes](/images/nubenetes_git_workflow_5_common_mistakes_guardrails.svg)](/images/nubenetes_git_workflow_5_common_mistakes_guardrails.svg)
+
+</center>
+
 - [Wikipedia: Git](https://en.wikipedia.org/wiki/Git)
 - [Git](https://git-scm.com)
     - [git-scm.com/book](https://git-scm.com/book)
