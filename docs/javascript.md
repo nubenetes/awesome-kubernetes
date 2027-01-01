@@ -46,7 +46,7 @@
 11. Other things good to know but don't need to necessarily master as a beginner: closures, Ajax requests, modules. To listen to the episode that inspired this thread: [The Fundamentals — JS](https://syntax.fm/show/162/the-fundamentals-js)
 
 ## Node.js
-  - [Koa.js](https://koa) - *(Related to web-servers topic)*
+  - [Koa.js](https://koajs.com) - *(Related to web-servers topic)*
 
 - [wikipedia: Node.js](https://en.wikipedia.org/wiki/Node.js)
 - [nodejs.org](https://nodejs.org/en)
@@ -57,12 +57,11 @@
 ## Npm
 
 - [Npm](https://www.npmjs.com)
-- [npm has joined GitHub](https://github.blog/news-insights/company-news/npm-has-joined-github)
+- [npm has joined GitHub](https://blog.github.com/news-insights/company-news/npm-has-joined-github)
 
 ## More Frontend JavaScript Frameworks
   - [Clean Architecture on Frontend](https://bespoyasov.me/blog/clean-architecture-on-frontend) - *(Related to aws-architecture topic)*
 
-- [cult.honeypot.io: Best Frontend JavaScript Frameworks To Learn 2021](https://cult.honeypot.io/reads/best-frontend-javascript-frameworks-learn-2021)
 - [react js: mithi/react-philosophies](https://github.com/mithi/react-philosophies)  Things I think about when I write React code
 
 ## Videos
