@@ -361,7 +361,11 @@ export async function loadCatalogData(fetchImpl = fetch) {
   }
 
   try {
-    const exp = await fetchJsonSafe(EXPLORE_URL, fetchImpl, 3600);
+    let exp = await fetchJsonSafe(EXPLORE_URL, fetchImpl, 3600);
+    // Bypass any stale edge-cached 404 entry from before explore-index.json was published
+    if (!exp.ok && exp.status === 404) {
+      exp = await fetchJsonSafe(`${EXPLORE_URL}?t=${Math.floor(now / 60_000)}`, fetchImpl, 60);
+    }
     if (exp.ok && exp.data && Array.isArray(exp.data.resources)) {
       const unpacked = unpackExplorePayload(exp.data);
       _catalogCache = { expiresAt: now + EXPLORE_MEM_TTL_MS, data: unpacked };
