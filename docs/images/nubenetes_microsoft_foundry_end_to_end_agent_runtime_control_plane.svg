@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0D1426"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0C4A6E"/>
+      <stop offset="48%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C084FC"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+
+  <!-- HEADER BANNER (y=24..126) -->
+  <rect x="36" y="24" width="1528" height="102" rx="14" fill="url(#hdr)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="36" y="24" width="1528" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="66" y="51" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" font-weight="700" letter-spacing="1.9" fill="#BAE6FD">NUBENETES ARCHITECTURE BLUEPRINT · MICROSOFT FOUNDRY · ENTERPRISE AGENTIC PLATFORM</text>
+  <text x="66" y="85" font-family="DejaVu Sans, Arial, sans-serif" font-size="29.5" font-weight="800" fill="#F8FAFC">How Enterprise AI Agents Run End-to-End on Microsoft Foundry</text>
+  <text x="66" y="110" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#CBD5E1">Azure AI Is More Than Azure OpenAI  —  Pick the Governed Platform First, Then Build Agents on Top</text>
+
+  <rect x="1220" y="42" width="314" height="27" rx="13.5" fill="#1E1B4B" stroke="#C084FC" stroke-width="1.2"/>
+  <text x="1377" y="60" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#F3E8FF">6-Tile Foundry Control Plane</text>
+  <rect x="1220" y="77" width="314" height="27" rx="13.5" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1377" y="95" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#A7F3D0">Entra · Purview · Defender · OTel</text>
+
+  <!-- TOP SECURITY & GOVERNANCE PERIMETER BAR (y=142..220) -->
+  <rect x="324" y="142" width="388" height="72" rx="11" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="346" y="170" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.8" font-weight="800" fill="#E0F2FE">Microsoft Entra — Agent ID</text>
+  <text x="346" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" fill="#93C5FD">✓ ID verified · dedicated per-agent identity</text>
+
+  <rect x="738" y="142" width="396" height="72" rx="11" fill="#1A1033" stroke="#A855F7" stroke-width="1.5"/>
+  <text x="760" y="170" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.8" font-weight="800" fill="#F3E8FF">Microsoft Purview — Data Security</text>
+  <text x="760" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" fill="#D8B4FE">DLP · sensitivity labels · audit events</text>
+
+  <rect x="1160" y="142" width="404" height="72" rx="11" fill="#052E24" stroke="#10B981" stroke-width="1.5"/>
+  <text x="1182" y="170" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.8" font-weight="800" fill="#ECFDF5">Defender for Cloud — AI Threat Protection</text>
+  <text x="1182" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" fill="#6EE7B7">✓ no threats · prompt-injection shield</text>
+
+  <!-- Dashed control connectors down into Foundry project -->
+  <line x1="518" y1="214" x2="518" y2="246" stroke="#C084FC" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrPurple)" marker-start="url(#arrPurple)"/>
+  <text x="530" y="234" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#D8B4FE">Agent identity</text>
+
+  <line x1="936" y1="214" x2="936" y2="246" stroke="#C084FC" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrPurple)" marker-start="url(#arrPurple)"/>
+  <text x="948" y="234" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#D8B4FE">Data events</text>
+
+  <line x1="1362" y1="214" x2="1362" y2="246" stroke="#C084FC" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrPurple)" marker-start="url(#arrPurple)"/>
+  <text x="1374" y="234" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#D8B4FE">Threat signals</text>
+
+  <!-- COL 1: CLIENTS & CHANNELS (x=36..298, y=246..842) -->
+  <rect x="36" y="246" width="262" height="596" rx="14" fill="#0F172A" stroke="#64748B" stroke-width="1.6"/>
+  <rect x="36" y="246" width="262" height="38" rx="14" fill="#1E293B"/>
+  <rect x="36" y="270" width="262" height="14" fill="#1E293B"/>
+  <text x="167" y="271" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" font-weight="800" fill="#F8FAFC">1. CLIENTS &amp; CHANNELS</text>
+
+  <rect x="56" y="308" width="222" height="74" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="167" y="340" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#E0F2FE">M365 Copilot</text>
+  <text x="167" y="362" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#93C5FD">Published enterprise agents</text>
+
+  <rect x="56" y="398" width="222" height="74" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="167" y="430" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#E0F2FE">Microsoft Teams</text>
+  <text x="167" y="452" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#93C5FD">Conversational channels</text>
+
+  <rect x="56" y="488" width="222" height="74" rx="10" fill="#172554" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="167" y="518" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#DBEAFE">MAF · LangGraph · CrewAI</text>
+  <text x="167" y="542" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#93C5FD">Multi-agent frameworks</text>
+
+  <rect x="56" y="578" width="222" height="74" rx="10" fill="#172554" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="167" y="608" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" font-weight="800" fill="#DBEAFE">Agent SDKs</text>
+  <text x="167" y="632" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#93C5FD">GitHub Copilot · Claude SDK</text>
+
+  <rect x="56" y="726" width="222" height="82" rx="10" fill="#451A03" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="167" y="758" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#FEF3C7">Human Reviewer</text>
+  <text x="167" y="780" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#FCD34D">In-the-loop feedback &amp; rating</text>
+  <text x="167" y="796" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#FDE68A">Feeds continuous quality evals</text>
+
+  <!-- MICROSOFT FOUNDRY PROJECT PERIMETER (x=324..1564, y=246..842) -->
+  <rect x="324" y="246" width="1240" height="596" rx="14" fill="#0B1222" stroke="#38BDF8" stroke-width="1.6" stroke-dasharray="8 5"/>
+  <text x="348" y="271" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.4" fill="#7DD3FC">MICROSOFT FOUNDRY PROJECT  (UNIFIED GOVERNED RUNTIME BOUNDARY)</text>
+
+  <!-- Arrows Clients -> Control Plane -->
+  <line x1="278" y1="345" x2="342" y2="396" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <line x1="278" y1="435" x2="342" y2="435" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <line x1="278" y1="525" x2="342" y2="500" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <line x1="278" y1="615" x2="342" y2="560" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <line x1="278" y1="767" x2="342" y2="767" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+  <!-- COL 2: FOUNDRY CONTROL PLANE (x=348..718) -->
+  <rect x="348" y="290" width="370" height="398" rx="12" fill="#0F172A" stroke="#A855F7" stroke-width="1.8"/>
+  <rect x="348" y="290" width="370" height="38" rx="12" fill="#3B0764"/>
+  <rect x="348" y="314" width="370" height="14" fill="#3B0764"/>
+  <text x="533" y="315" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.2" font-weight="800" fill="#F3E8FF">2. FOUNDRY CONTROL PLANE</text>
+
+  <!-- 2x3 Grid of 6 Control Plane Tiles -->
+  <rect x="366" y="346" width="160" height="96" rx="9" fill="#1E1B4B" stroke="#C084FC" stroke-width="1.2"/>
+  <text x="446" y="378" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#F3E8FF">Guardrails In/Out</text>
+  <text x="446" y="399" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#D8B4FE">+ tool call checks</text>
+  <text x="446" y="422" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#6EE7B7">✓ enforced</text>
+
+  <rect x="540" y="346" width="160" height="96" rx="9" fill="#1E1B4B" stroke="#C084FC" stroke-width="1.2"/>
+  <text x="620" y="378" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#F3E8FF">Azure Policy</text>
+  <text x="620" y="399" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#D8B4FE">agent controls</text>
+  <text x="620" y="422" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#6EE7B7">✓ enforced</text>
+
+  <rect x="366" y="458" width="160" height="96" rx="9" fill="#1E1B4B" stroke="#C084FC" stroke-width="1.2"/>
+  <text x="446" y="490" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#F3E8FF">Red-Team Evals</text>
+  <text x="446" y="511" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#D8B4FE">scheduled scans</text>
+  <text x="446" y="534" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#6EE7B7">✓ scheduled</text>
+
+  <rect x="540" y="458" width="160" height="96" rx="9" fill="#1E1B4B" stroke="#C084FC" stroke-width="1.2"/>
+  <text x="620" y="490" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#F3E8FF">Fleet &amp; Ops</text>
+  <text x="620" y="511" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#D8B4FE">agent inventory</text>
+  <text x="620" y="534" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#6EE7B7">✓ tracked</text>
+
+  <rect x="366" y="570" width="160" height="96" rx="9" fill="#1E1B4B" stroke="#C084FC" stroke-width="1.2"/>
+  <text x="446" y="602" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#F3E8FF">Agent Optimizer</text>
+  <text x="446" y="623" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#D8B4FE">tune &amp; improve</text>
+  <text x="446" y="646" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#6EE7B7">✓ active</text>
+
+  <rect x="540" y="570" width="160" height="96" rx="9" fill="#1E1B4B" stroke="#C084FC" stroke-width="1.2"/>
+  <text x="620" y="602" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#F3E8FF">FinOps Cost</text>
+  <text x="620" y="623" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#D8B4FE">views &amp; controls</text>
+  <text x="620" y="646" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#6EE7B7">✓ budgeted</text>
+
+  <!-- Below Control Plane: Human Eval & Tool Catalog -->
+  <rect x="348" y="714" width="176" height="106" rx="10" fill="#172554" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="436" y="750" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#DBEAFE">Human Eval</text>
+  <text x="436" y="772" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#93C5FD">In-the-loop scoring</text>
+  <text x="436" y="794" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#BAE6FD">Score ↔ Control Plane</text>
+
+  <rect x="542" y="714" width="176" height="106" rx="10" fill="#172554" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="630" y="750" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#DBEAFE">Tool Catalog</text>
+  <text x="630" y="772" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#93C5FD">Approved MCP &amp; APIs</text>
+  <text x="630" y="794" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#BAE6FD">Catalog → Control Plane</text>
+
+  <line x1="436" y1="688" x2="436" y2="710" stroke="#C084FC" stroke-width="1.7" stroke-dasharray="4 3" marker-end="url(#arrPurple)" marker-start="url(#arrPurple)"/>
+  <line x1="630" y1="688" x2="630" y2="710" stroke="#C084FC" stroke-width="1.7" stroke-dasharray="4 3" marker-end="url(#arrPurple)" marker-start="url(#arrPurple)"/>
+
+  <!-- COL 3: FOUNDRY SERVICES (x=756..1074) -->
+  <text x="915" y="308" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" font-weight="800" letter-spacing="0.8" fill="#7DD3FC">3. FOUNDRY SERVICES</text>
+
+  <rect x="756" y="324" width="318" height="78" rx="10" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="915" y="355" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F0F9FF">Models — Model Router</text>
+  <text x="915" y="378" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#BAE6FD">Picks best model for cost &amp; quality</text>
+
+  <rect x="756" y="418" width="318" height="78" rx="10" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="915" y="449" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F0F9FF">Agent Service</text>
+  <text x="915" y="472" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#BAE6FD">Managed execution &amp; thread state</text>
+
+  <rect x="756" y="512" width="318" height="78" rx="10" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="915" y="543" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F0F9FF">Foundry IQ — Knowledge</text>
+  <text x="915" y="566" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#BAE6FD">Permission-aware RAG grounding</text>
+
+  <rect x="756" y="606" width="318" height="78" rx="10" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="915" y="637" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F0F9FF">Toolboxes — MCP Endpoint</text>
+  <text x="915" y="660" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#BAE6FD">Governed tool invocation over MCP</text>
+
+  <!-- Below Services: OpenTelemetry -->
+  <rect x="756" y="714" width="318" height="106" rx="10" fill="#1A1033" stroke="#A855F7" stroke-width="1.6"/>
+  <text x="915" y="750" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F3E8FF">OpenTelemetry</text>
+  <text x="915" y="772" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#D8B4FE">Agent step &amp; tool-call tracing</text>
+  <text x="915" y="794" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="10.2" fill="#C4B5FD">OTLP spans → Insights evals</text>
+
+  <!-- Arrows Control Plane -> Foundry Services (Invoke) -->
+  <line x1="718" y1="363" x2="752" y2="363" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <line x1="718" y1="457" x2="752" y2="457" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <line x1="718" y1="551" x2="752" y2="551" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <line x1="718" y1="645" x2="752" y2="645" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <line x1="915" y1="684" x2="915" y2="710" stroke="#C084FC" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrPurple)"/>
+
+  <!-- COL 4: MODELS, SOURCES & OPS (x=1112..1544) -->
+  <text x="1328" y="308" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" font-weight="800" letter-spacing="0.8" fill="#6EE7B7">4. MODELS, SOURCES &amp; OPS</text>
+
+  <!-- Models & Runtime Group -->
+  <rect x="1112" y="324" width="432" height="172" rx="10" fill="#0D1E2D" stroke="#34D399" stroke-width="1.3"/>
+  <rect x="1128" y="336" width="400" height="66" rx="8" fill="#052E24" stroke="#10B981" stroke-width="1.2"/>
+  <text x="1328" y="364" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#ECFDF5">Model Catalog  (11,000+ Models)</text>
+  <text x="1328" y="385" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#A7F3D0">OpenAI · frontier · open-weight · SLMs</text>
+
+  <rect x="1128" y="416" width="400" height="66" rx="8" fill="#052E24" stroke="#10B981" stroke-width="1.2"/>
+  <text x="1328" y="444" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#ECFDF5">Managed Runtime</text>
+  <text x="1328" y="465" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#A7F3D0">Memory (thread saved) · VNet networking</text>
+
+  <!-- Knowledge & Tools Group -->
+  <rect x="1112" y="512" width="432" height="172" rx="10" fill="#0D1E2D" stroke="#34D399" stroke-width="1.3"/>
+  <rect x="1128" y="524" width="400" height="66" rx="8" fill="#052E24" stroke="#10B981" stroke-width="1.2"/>
+  <text x="1328" y="552" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#ECFDF5">IQ Knowledge Sources</text>
+  <text x="1328" y="573" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#A7F3D0">SharePoint · SQL · Fabric   (grounded ✓)</text>
+
+  <rect x="1128" y="604" width="400" height="66" rx="8" fill="#052E24" stroke="#10B981" stroke-width="1.2"/>
+  <text x="1328" y="632" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#ECFDF5">Built-In Tools</text>
+  <text x="1328" y="653" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#A7F3D0">Web Search · Browser Automation · A2A</text>
+
+  <!-- Ops Group -->
+  <rect x="1112" y="714" width="432" height="106" rx="10" fill="#1A1033" stroke="#A855F7" stroke-width="1.5"/>
+  <text x="1328" y="750" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F3E8FF">Insights  (Traces → Evaluations)</text>
+  <text x="1328" y="772" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#D8B4FE">Turns live OTLP spans into quality &amp;</text>
+  <text x="1328" y="791" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#C4B5FD">safety evals feeding Agent Optimizer</text>
+
+  <!-- Arrows Services -> Models/Sources/Ops -->
+  <line x1="1074" y1="363" x2="1124" y2="363" stroke="#34D399" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <line x1="1074" y1="457" x2="1124" y2="457" stroke="#34D399" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <line x1="1074" y1="551" x2="1124" y2="551" stroke="#34D399" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <line x1="1074" y1="645" x2="1124" y2="645" stroke="#34D399" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <line x1="1074" y1="767" x2="1108" y2="767" stroke="#C084FC" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrPurple)"/>
+
+  <!-- LEGEND STRIP (y=858..896) -->
+  <rect x="36" y="858" width="1528" height="38" rx="8" fill="#111C33" stroke="#334155" stroke-width="1.2"/>
+  <text x="64" y="881" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7DD3FC">━━► Request Path</text>
+  <text x="230" y="881" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#D8B4FE">┈┈► Control / Telemetry</text>
+  <text x="1536" y="881" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FDE68A">Anti-Pattern: Calling raw model APIs first and bolting on identity, guardrails &amp; FinOps later.</text>
+
+  <!-- 3 PRODUCTION HARDENING CARDS (y=910..1054) -->
+  <rect x="36" y="910" width="492" height="144" rx="12" fill="#2A0F14" stroke="#EF4444" stroke-width="1.4"/>
+  <text x="60" y="942" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.8" font-weight="800" fill="#FCA5A5">🔒  Close Direct Model-API Bypass Paths</text>
+  <text x="60" y="970" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#FEE2E2">Control-plane guardrails, OTel traces, and FinOps views</text>
+  <text x="60" y="991" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#FEE2E2">only govern requests routed through Foundry. Enforce</text>
+  <text x="60" y="1012" font-family="DejaVu Sans Mono, monospace" font-size="11.4" fill="#FCA5A5">disableLocalAuth: true</text>
+  <text x="242" y="1012" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#FEE2E2">+ Private Endpoints + Policy.</text>
+  <text x="60" y="1036" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#F87171">Eliminate unmanaged API-key shadow AI calls</text>
+
+  <rect x="554" y="910" width="492" height="144" rx="12" fill="#172554" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="578" y="942" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.8" font-weight="800" fill="#7DD3FC">🪪  Agent Identity Lifecycle &amp; Ownership</text>
+  <text x="578" y="970" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E0F2FE">Entra Agent ID solves identity issuance — enterprise</text>
+  <text x="578" y="991" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E0F2FE">governance also demands Day-1 accountable owners</text>
+  <text x="578" y="1012" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E0F2FE">and automated offboarding / deprovisioning triggers.</text>
+  <text x="578" y="1036" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#93C5FD">Prevent retired agents accumulating stale RBAC</text>
+
+  <rect x="1072" y="910" width="492" height="144" rx="12" fill="#052E24" stroke="#10B981" stroke-width="1.4"/>
+  <text x="1096" y="942" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.8" font-weight="800" fill="#6EE7B7">🛡  Downstream MCP Tool Authorization</text>
+  <text x="1096" y="970" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#D1FAE5">Do not stop auth checks at the agent boundary. Pass</text>
+  <text x="1096" y="991" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#D1FAE5">user OBO / RBAC context into MCP toolboxes so shared</text>
+  <text x="1096" y="1012" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#D1FAE5">SharePoint, SQL &amp; Fabric tools isolate data per user.</text>
+  <text x="1096" y="1036" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#A7F3D0">Enforce least privilege across every downstream hop</text>
+
+  <!-- FOOTER BAR (y=1068..1096) -->
+  <rect x="36" y="1068" width="1528" height="28" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1086" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8">Nubenetes Architecture Blueprint  ·  Microsoft Foundry End-to-End Agent Runtime  ·  Control Plane · Model Router · Foundry IQ · MCP · OTel</text>
+  <text x="1544" y="1086" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#38BDF8">nubenetes.com/blueprints/</text>
+</svg>

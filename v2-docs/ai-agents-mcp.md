@@ -15,7 +15,7 @@ search:
 # AI Agents and Model Context Protocol (MCP) for Kubernetes
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>544</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>542</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance">📐 10 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 544 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-agents-mcp/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>544</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>542</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance">📐 11 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 544 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-agents-mcp/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a href="https://www.youtube.com/playlist?list=PLa99gsQrC--U">MCP SRE Agents &amp; Security</a> · <a href="https://www.youtube.com/playlist?list=PLdo13p7J73n4">AI Software Factories (25-Part)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -682,6 +682,88 @@ spec:
 - **[Microsoft Foundry Overview](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry)**, **[Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)** &amp; **[Foundry Control Plane](https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview)** — Pro-code agent hosting, governance control plane, and evaluation capabilities.
 
 *Cross-Linked Hubs: [Self-Hosted Multi-Agent Azure Landing Zone Assistant](#architectural-blueprint-self-hosted-multi-agent-azure-landing-zone-assistant-supervisor-pattern-on-microsoft-agent-framework-container-apps-read-only-mcp-and-private-link) · [Microsoft Foundry Prompt vs. Hosted Agents](#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps) · [Permission-Aware Enterprise RAG (Foundry IQ)](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq) · [Azure AuthN vs. AuthZ and RBAC Triad](azure.md#architectural-blueprint-azure-authentication-vs-authorization-and-the-azure-rbac-triad-control-plane-vs-data-plane-scope-hierarchy-and-least-privilege) · [Azure Cloud Architecture and Landing Zones](azure.md) · [EU Sovereign AI Data Governance](eu-sovereign-cloud.md).*
+
+## Architectural Blueprint: How Enterprise AI Agents Run End-to-End on Microsoft Foundry (Control Plane, Services, Security and OpenTelemetry)
+
+!!! info "Azure AI Is More Than Azure OpenAI — Pick the Governed Platform First, Then Build Agents on Top"
+    The biggest mistake enterprise teams make is building agents directly against a raw model API and trying to retrofit identity, guardrails, observability, and cost controls after reaching production. **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry)** unifies **6 control-plane capabilities** (**Guardrails**, **Azure Policy**, **Red-Team Evals**, **Fleet Inventory**, **Agent Optimizer**, **FinOps Cost**), **4 core services** (**Model Router**, **[Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)**, **Foundry IQ**, **MCP Toolboxes**), perimeter security (**Entra Agent ID**, **Purview**, **Defender for Cloud**), and **[OpenTelemetry](https://opentelemetry.io/docs/specs/semconv/gen-ai/) → Insights** continuous evaluations.
+
+<center markdown="1">
+
+[![How Enterprise AI Agents Run End-to-End on Microsoft Foundry — Control Plane, Services, Security and OpenTelemetry by Nubenetes](/images/nubenetes_microsoft_foundry_end_to_end_agent_runtime_control_plane.svg){: width="1600" height="1120" }](/images/nubenetes_microsoft_foundry_end_to_end_agent_runtime_control_plane.svg)
+
+</center>
+
+### 1. The 6 Architectural Layers Behind Every Microsoft Foundry Agent Request
+
+| Layer | Microsoft Foundry Components | Role in Production |
+| :--- | :--- | :--- |
+| **1. Clients and Channels** | **M365 Copilot**, **Microsoft Teams**, **Microsoft Agent Framework**, **LangGraph**, **CrewAI**, **Copilot &amp; Claude Agent SDKs**, **Human Reviewers** | Where agents are built, published to end users, and rated in-the-loop by human reviewers |
+| **2. Foundry Control Plane** | **Guardrails (in/out + tool calls)**, **Azure Policy**, **Scheduled Red-Team Evals**, **Fleet Inventory**, **Agent Optimizer**, **FinOps Cost Views** | **[Centralized governance](https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview)** applied consistently across every routed request, plus Tool Catalog &amp; Human Eval scoring |
+| **3. Foundry Services** | **[Model Router](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-router)**, **[Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)**, **Foundry IQ**, **Toolboxes (MCP Endpoint)** | Core execution plane picking the right model, orchestrating threads, grounding knowledge, and exposing governed tools |
+| **4. Models, Runtime and Sources** | **Model Catalog (`11,000+` models)**, **Managed Runtime (memory · VNet)**, **IQ Sources (`SharePoint · SQL · Fabric`)**, **Built-In Tools (`Web · Browser · A2A`)** | Model breadth, stateful thread persistence, permission-aware enterprise data, and external action connectors |
+| **5. Security Perimeter** | **[Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities)**, **[Microsoft Purview](https://learn.microsoft.com/en-us/purview/ai-microsoft-purview)**, **[Defender for Cloud AI Threat Protection](https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-threat-protection)** | Dedicated per-agent identities, DLP/sensitivity/audit events, and runtime prompt-injection threat protection |
+| **6. Observability and Continuous Evals** | **[OpenTelemetry Tracing](https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/trace-agents-sdk)** (`OTLP`) → **Insights (Traces → [Evals](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-approach-gen-ai))** | Captures every agent step and tool call, feeding automated evaluations and the Agent Optimizer loop |
+
+### 2. Direct Model API vs. Platform-First Microsoft Foundry Execution
+
+| Operational Dimension | Direct Raw Model API (Ad-Hoc) | Platform-First Microsoft Foundry |
+| :--- | :--- | :--- |
+| **Agent Identity** | Shared static API keys or generic app secrets | Dedicated **[Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities)** per agent with RBAC &amp; conditional access |
+| **Guardrails and Tool Checks** | Hand-rolled regexes/wrappers duplicated across repos | Centralized input, output, and tool-call guardrails + Azure Policy |
+| **Model Routing and FinOps** | Hardcoded model IDs; surprise monthly invoices | **[Model Router](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-router)** across `11,000+` models with unified FinOps budgets |
+| **Knowledge and Tools** | Custom brittle RAG scripts &amp; unmanaged tool endpoints | **Foundry IQ** (`SharePoint · SQL · Fabric`) + governed **MCP Toolboxes** |
+| **Tracing and Red-Teaming** | Fragmented app logs; manual pre-launch checks only | Native **OpenTelemetry → Insights** + scheduled **[AI Red-Teaming](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/ai-red-teaming-agent)** |
+| **Lifecycle Ownership** | Orphaned scripts after pilot teams move on | Fleet inventory with explicit owners, risk tiers &amp; deprovisioning |
+
+### 3. Placeholder-Only Hardening Snippet (`bicep` and Agent Governance Metadata)
+
+```bicep
+// Close direct API-key bypass paths so every call traverses Foundry governance & OTel
+resource foundryAccount 'Microsoft.CognitiveServices/accounts@2025-04-01-preview' = {
+  name: 'ai-foundry-prod-example'
+  location: 'swedencentral'
+  kind: 'AIServices'
+  properties: {
+    disableLocalAuth: true              // Blocks static API-key bypass; Entra ID only
+    publicNetworkAccess: 'Disabled'     // Force traffic over Private Endpoint / VNet
+    allowProjectManagement: true
+  }
+}
+```
+
+```yaml
+# Illustrative Foundry agent registration metadata (Day-1 ownership & MCP auth boundary)
+agent_governance:
+  agent_id: "support-triage-agent-example"
+  owner_team: "platform-ai-ops@example.com"
+  risk_tier: "tier-2-internal"
+  deprovision_after_idle_days: 45
+  mcp_authorization:
+    mode: "on-behalf-of"              # Propagate user context into SharePoint / SQL / Fabric
+    require_tool_policy_check: true
+  telemetry:
+    otel_exporter: "otlp-insights"
+    scheduled_red_team: "weekly"
+```
+
+*What to Notice (Production Pitfalls and Hardening Rules):*
+
+1. **Bolting Governance Onto Raw Model APIs After Launch:** Retrofitting Entra identity, input/output/tool guardrails, and FinOps views onto production scripts triggers costly rewrites and shadow-AI drift. Pick the governed platform first.
+2. **Leaving Direct Model-API Bypass Paths Open:** Foundry's control plane only protects traffic routed through it. Disable local key auth (`disableLocalAuth: true`), isolate endpoints privately, and enforce **Azure Policy** denials so teams cannot bypass guardrails, tracing, or cost tracking.
+3. **Issuing Entra Agent IDs Without Day-1 Ownership and Offboarding:** Identity issuance is only half the job. Assign an accountable owner, review schedule, and automated deprovisioning trigger to every agent so retired prototypes never accumulate stale permissions.
+4. **Stopping Authorization at the Agent Perimeter:** Shared **MCP Toolboxes** become data-leak vectors if they run with broad service credentials. Propagate user context (`on-behalf-of` / scoped RBAC) into every downstream `SharePoint`, `SQL`, and `Fabric` tool call.
+5. **Measuring Agent Count Instead of Business ROI:** Track workflow cycle time, resolution accuracy from **Insights + human-in-the-loop ratings**, and cost per successful outcome — not how many agent prototypes are deployed.
+
+### Official Documentation and References (1)
+
+- **[What Is Microsoft Foundry?](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry)** · **[Foundry Control Plane Overview](https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview)** · **[Foundry Agent Service Overview](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)** — Core platform, unified governance control plane, and managed agent runtime.
+- **[Model Router Concepts](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-router)** · **[Evaluation Approach for Gen AI](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-approach-gen-ai)** · **[AI Red Teaming Agent](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/ai-red-teaming-agent)** — Dynamic model routing, quality/safety evals, and scheduled adversarial scans.
+- **[Tracing Agents With OpenTelemetry](https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/trace-agents-sdk)** · **[OpenTelemetry GenAI Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** — End-to-end span instrumentation feeding Insights continuous evaluations.
+- **[Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities)** · **[Microsoft Purview for AI](https://learn.microsoft.com/en-us/purview/ai-microsoft-purview)** · **[Defender for Cloud AI Threat Protection](https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-threat-protection)** — Identity, data governance, and runtime threat protection perimeter.
+- **[Microsoft CAF — AI Agents Architecture and Governance](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/architecture-governance)** — Enterprise Azure Landing Zone integration and risk-tiered governance model.
+
+*Cross-Linked Hubs: [Microsoft CAF for AI Agents (Azure Landing Zones and Governance)](#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance) · [Microsoft Foundry Prompt vs. Hosted Agents](#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps) · [Microsoft Foundry Hosted Agents on BYO AKS (Kata + Private MCP)](#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance) · [Permission-Aware Enterprise RAG (Foundry IQ)](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq).*
 
 ## Architectural Blueprint: Enterprise AI Agent Architecture on Google Cloud
 
