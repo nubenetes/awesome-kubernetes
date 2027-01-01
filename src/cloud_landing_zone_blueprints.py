@@ -2523,6 +2523,95 @@ resource "azurerm_role_assignment" "azure_mcp_reader" {
 
 *Cross-Linked Hubs:* [AI Agent Harness Architecture (`Model + Harness`)](#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks) · [Microsoft Foundry Hosted Agents on BYO AKS](#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance) · [Azure Architecture and Landing Zones](azure.md) · [Terraform and IaC Governance](terraform.md) · [Enterprise RAG and AI Search](ai-rag-okf.md) · [Observability and Monitoring](monitoring.md).
 
+## Architectural Blueprint: Microsoft Cloud Adoption Framework (CAF) for AI Agents — Azure Landing Zone Architecture and Enterprise Governance
+
+!!! info "Building AI Agents Is Getting Easier — Governing Them Means Extending Your Existing Azure Landing Zones, Not Reinventing Them"
+    Moving AI agents from sandbox pilots to enterprise production exposes identity, data, sovereignty, and autonomous-action risks. **[Microsoft's Cloud Adoption Framework (`CAF`) for AI Agents](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/architecture-governance)** recommends **extending your existing Azure Landing Zone foundations** instead of creating separate AI management groups or siloed platforms: layer **Microsoft Agent 365**, **Microsoft Defender**, **Microsoft Entra**, and **Microsoft Purview** across the **Platform** and **Workload Landing Zones**, and attach **Microsoft Foundry / Foundry IQ** selectively to workloads that need AI.
+
+<center markdown="1">
+
+[![Microsoft Cloud Adoption Framework (CAF) for AI Agents — Azure Landing Zone Architecture and Enterprise Governance by Nubenetes](/images/nubenetes_microsoft_caf_ai_agents_landing_zone_governance.svg)](/images/nubenetes_microsoft_caf_ai_agents_landing_zone_governance.svg)
+
+</center>
+
+### 1. Extending Existing Azure Landing Zones (Platform vs. Workload vs. Foundry)
+
+| Architecture Layer | Core Responsibility | Ownership Model | Architectural Rule |
+| :--- | :--- | :--- | :--- |
+| **Unified Control Plane** *(`Agent 365`, `Defender`, `Entra`, `Purview`)* | Agent Registry discovery &amp; lifecycle, AI threat protection, agent identities &amp; RBAC, and data classification / DLP | Central Security, IAM &amp; Data Governance | Apply unified tenant-wide controls across Microsoft and supported third-party agent platforms |
+| **Platform Landing Zone** | Existing Management Group hierarchy, hub networking, central logging &amp; **Azure Policy** definitions for AI / Foundry resources | Platform Engineering / Core Cloud Team | **Do not create separate AI Management Groups** — extend existing policy baselines across subscriptions |
+| **Workload Landing Zones** | Hosting application and AI agent resources under standard workload governance (private endpoints, RBAC, monitoring) | Product / Workload Engineering Teams | Every AI agent resides inside a **workload landing zone subscription** alongside the system it automates |
+| **Shared Agent Infrastructure** *(optional)* | Multi-team agent platform or shared runtime consumed by several business workloads | Dedicated Workload Team + Access Policies | **Remains a Workload Landing Zone** — do not promote shared agent runtimes into the Platform Landing Zone |
+| **Microsoft Foundry + Foundry IQ** | Pro-code agent service, control plane, model catalog, evaluations, and permission-aware grounding (`Foundry IQ`) | Attached per AI Workload Subscription | **Add Foundry selectively** only to the workload landing zones that actually require AI capabilities |
+
+### 2. CAF AI Agent Decision Tree (When to Use Agents, SaaS vs. Build, Single vs. Multi-Agent)
+
+| Decision Gate | Criteria | Recommended Path | Reference Stack |
+| :--- | :--- | :--- | :--- |
+| **1. Do you need an AI agent?** | Deterministic workflow or static Q&amp;A requiring no multi-step reasoning | **Use standard code or non-generative ML** | `GitHub`, `Microsoft Fabric`, direct Foundry models, `Azure ML` |
+| **2. Do SaaS agents fit?** | First-party Microsoft productivity, code, data, or security workflows | **Adopt SaaS agents first** (lowest ops burden) | `M365 Copilot Agents`, `GitHub Copilot`, `Fabric Data Agents`, `Azure Copilot`, `Dynamics 365`, `Security Copilot` |
+| **3. Custom agent build tier** | Unique domain tools, private data, or bespoke orchestration | **Pick lowest-ops build tier** | `Copilot Studio` *(no/low-code SaaS)* · `Microsoft Foundry` *(pro-code PaaS)* · `GPUs & Containers` *(AKS / IaaS)* |
+| **4. Single vs. Multi-Agent** | Default to **Single-Agent**; expand only on clear isolation triggers | **Multi-Agent** when crossing security/compliance boundaries, multiple teams, or multi-domain growth | Supervisor / domain-scoped specialists with isolated identities &amp; tool permissions |
+
+### 3. The 5 CAF Risk-Based Governance Pillars (Autonomy Level × Impact of Error)
+
+| CAF Pillar | Core Governance Question | Primary Microsoft Services | Concrete Production Guardrail |
+| :--- | :--- | :--- | :--- |
+| **2.1 Responsible AI** | How do we use agents responsibly? | **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry)** Evaluations &amp; Content Safety | Require human approval (`HITL`) before autonomous, consequential business decisions |
+| **2.2 Sovereignty** | How do we meet regulatory &amp; geographic rules? | Azure Policy regional locks + model residency controls | Verify where prompts, memory, models, and tools process data; replace non-compliant hosts |
+| **2.3 Centralized Control** | How do we maintain visibility without bottlenecks? | **[Microsoft Agent 365](https://learn.microsoft.com/en-us/microsoft-agent-365/overview)** Agent Registry | Register every agent with **accountable owner** &amp; **risk classification**; govern retirement |
+| **2.4 Data Governance** | Which data may agents access or share externally? | **[Microsoft Purview](https://learn.microsoft.com/en-us/purview/ai-microsoft-purview)** + source-system permissions | Enforce sensitivity labels, data classifications, and query-time ACLs (`Foundry IQ`) |
+| **2.5 Security Governance** | How do we secure agent identities &amp; threats? | **[Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities)** + **[Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-threat-protection)** | Task-scoped least-privilege identity (read-only for summarization) + prompt-injection defense |
+
+### 4. Conceptual CAF AI Agent Governance Baseline (Placeholder-Only YAML)
+
+```yaml
+# Placeholder baseline aligning an AI workload with Microsoft CAF for AI Agents
+apiVersion: governance.example.com/v1
+kind: AIAgentLandingZoneBaseline
+metadata:
+  name: wlz-claims-assistant-prod
+  managementGroup: "mg-landing-zones" # Reuse existing ALZ hierarchy (no parallel AI MG)
+spec:
+  platformGuardrails:
+    azurePolicyFoundryPrivateEndpoints: true
+    allowedRegions: ["swedencentral", "westeurope"]
+  agentRegistry:
+    platform: "microsoft-agent-365"
+    accountableOwner: "team-claims-platform@example.com"
+    riskTier: "high" # Autonomy level x impact of incorrect action
+    lifecycleReviewCadence: "quarterly"
+  identityAndSecurity:
+    identityType: "microsoft-entra-agent-id"
+    mode: "delegated-user-context" # Or task-scoped autonomous identity
+    permissions: ["tickets.read"]  # Never grant write unless approved
+    threatProtection: "defender-for-cloud-ai"
+  dataAndResponsibleAI:
+    purviewMaxLabel: "Confidential"
+    humanApprovalRequiredFor: ["external-commit", "financial-write", "data-deletion"]
+```
+
+### 5. What to Notice: 5 Production Governance Pitfalls
+
+1. **Creating Parallel "AI-Only" Management Groups:** Splitting AI workloads into a separate management group tree duplicates Azure Policy, networking, and RBAC baselines. Extend existing **Platform Landing Zone** policies instead.
+2. **Promoting Shared Agent Infrastructure Into the Platform Landing Zone:** Multi-team agent runtimes still belong in a dedicated **Workload Landing Zone** governed by explicit consumer access policies — keeping Platform teams focused on core foundations.
+3. **Confusing Centralized Visibility With Central Approval Bottlenecks:** Record every agent (including third-party platforms outside automatic discovery) with its owner and risk tier in the **Agent 365 Agent Registry**, while letting workload teams ship within risk-tiered guardrails.
+4. **Granting Maximum Platform Permissions Instead of Task-Scoped Identities:** An agent that summarizes support tickets needs read-only access, never write access. Use **Entra Agent ID** delegated/autonomous least privilege and periodic access reviews.
+5. **Overlooking Sovereignty and Indirect Threat Paths:** Regulatory exposure includes connected tools and model endpoints — not just primary storage. Pair regional/sovereignty policies with **Defender for Cloud AI Threat Protection** and `HITL` gates on consequential actions.
+
+### Official Documentation and References
+
+- **[Architecture and Governance for AI Agents — Microsoft Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/architecture-governance)** *(Primary Reference)* — Canonical conceptual architecture, decision tree, Azure Landing Zone integration, and all 5 risk-based governance pillars (`2.1`–`2.5`).
+- **[CAF AI Agents Executive Strategy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/executive-strategy)**, **[Organizational Readiness](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/organizational-readiness)** &amp; **[Operational Standards](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/operational-standards)** — Companion end-to-end CAF lifecycle guidance for enterprise AI agent adoption.
+- **[Azure Landing Zone Architecture (CAF)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)** &amp; **[CAF AI Adoption Strategy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy)** — Foundational Platform vs. Workload Landing Zone topology and enterprise AI planning.
+- **[Microsoft Agent 365 Overview](https://learn.microsoft.com/en-us/microsoft-agent-365/overview)** — Centralized Agent Registry discovery, governance, and lifecycle management across platforms.
+- **[Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities)** — Dedicated identity, delegated/autonomous access, and least-privilege governance for AI agents.
+- **[Microsoft Defender for Cloud AI Threat Protection](https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-threat-protection)** — Threat detection, prompt-injection alerts, and incident response for Azure AI workloads.
+- **[Microsoft Purview for AI](https://learn.microsoft.com/en-us/purview/ai-microsoft-purview)** — Data classification, sensitivity labels, DLP, and compliance controls for AI agent data.
+- **[Microsoft Foundry Overview](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry)**, **[Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)** &amp; **[Foundry Control Plane](https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview)** — Pro-code agent hosting, governance control plane, and evaluation capabilities.
+
+*Cross-Linked Hubs: [Self-Hosted Multi-Agent Azure Landing Zone Assistant](#architectural-blueprint-self-hosted-multi-agent-azure-landing-zone-assistant-supervisor-pattern-on-microsoft-agent-framework-container-apps-read-only-mcp-and-private-link) · [Microsoft Foundry Prompt vs. Hosted Agents](#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps) · [Permission-Aware Enterprise RAG (Foundry IQ)](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq) · [Azure AuthN vs. AuthZ and RBAC Triad](azure.md#architectural-blueprint-azure-authentication-vs-authorization-and-the-azure-rbac-triad-control-plane-vs-data-plane-scope-hierarchy-and-least-privilege) · [Azure Cloud Architecture and Landing Zones](azure.md) · [EU Sovereign AI Data Governance](eu-sovereign-cloud.md).*
+
 ## Architectural Blueprint: Enterprise AI Agent Architecture on Google Cloud
 
 !!! info "The Model Was the Easy Part — The 8 Production Layers Behind Enterprise Agents (Gemini Enterprise Agent Platform, Dec 2026)"

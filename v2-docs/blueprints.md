@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 118 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
+description: "Interactive visual catalog of all 119 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "118 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
-    Browse and filter all **118 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "119 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
+    Browse and filter all **119 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -27,7 +27,7 @@ search:
 <label for="nb-bp-track" class="v2-sort-label">Track</label>
 <select id="nb-bp-track" class="v2-sort-select">
 <option value="all" selected>All 8 Tracks</option>
-<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (14)</option>
+<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (15)</option>
 <option value="2">2. Autoscaling, Cloud Container Platforms and Kubernetes Networking (11)</option>
 <option value="3">3. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (16)</option>
 <option value="4">4. AI Engineering, Agentic Architectures and RAG (20)</option>
@@ -41,7 +41,7 @@ search:
 <label for="nb-bp-category" class="v2-sort-label">Category</label>
 <select id="nb-bp-category" class="v2-sort-select">
 <option value="all" selected>All 51 Category Hubs</option>
-<option value="ai-agents-mcp">AI Agents &amp; MCP (9)</option>
+<option value="ai-agents-mcp">AI Agents &amp; MCP (10)</option>
 <option value="azure">Azure (9)</option>
 <option value="monitoring">Monitoring (7)</option>
 <option value="message-queue">Message Queue (5)</option>
@@ -101,10 +101,10 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">118</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">119</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">86</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">53</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">54</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">27</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">27</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">17</span></button>
@@ -114,8 +114,8 @@ search:
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">88</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">75</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">67</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">52</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">68</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">53</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">31</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">
@@ -130,7 +130,7 @@ search:
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">118</strong> of <strong>118</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">119</strong> of <strong>119</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -141,7 +141,7 @@ search:
 </div>
 <div id="nb-bp-toc" class="nb-bp-toc" hidden>
 <div class="nb-bp-toc__header">
-<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">118</span></span>
+<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">119</span></span>
 <div class="nb-bp-toc__tools">
 <button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>
 <button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>
@@ -151,13 +151,14 @@ search:
 <div class="nb-bp-toc__group is-open" data-toc-track-group="1">
 <div class="nb-bp-toc__track-row">
 <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="1" aria-expanded="true" aria-controls="nb-bp-toc-cats-1" aria-label="Toggle Track 1 category hubs">&#9656;</button>
-<a href="#track-1" class="nb-bp-toc__track-link" data-bp-toc-track="1"><span class="nb-bp-toc__num">1.</span><span class="nb-bp-toc__label">Foundations, Kubernetes and Multi-Cloud Security</span><span class="nb-bp-toc__count" data-toc-track-count="1">14</span></a>
+<a href="#track-1" class="nb-bp-toc__track-link" data-bp-toc-track="1"><span class="nb-bp-toc__num">1.</span><span class="nb-bp-toc__label">Foundations, Kubernetes and Multi-Cloud Security</span><span class="nb-bp-toc__count" data-toc-track-count="1">15</span></a>
 </div>
 <ul id="nb-bp-toc-cats-1" class="nb-bp-toc__cats" data-toc-cats="1">
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="azure" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Azure (4)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-cat-count="1:azure">4</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="kubernetes-releases" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Kubernetes Releases (3)"><span class="nb-bp-toc__cat-label">Kubernetes Releases</span><span class="nb-bp-toc__count" data-toc-cat-count="1:kubernetes-releases">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="kubernetes" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Kubernetes (2)"><span class="nb-bp-toc__cat-label">Kubernetes</span><span class="nb-bp-toc__count" data-toc-cat-count="1:kubernetes">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="kubernetes-security" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Kubernetes Security (2)"><span class="nb-bp-toc__cat-label">Kubernetes Security</span><span class="nb-bp-toc__count" data-toc-cat-count="1:kubernetes-security">2</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="ai-agents-mcp" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by AI Agents &amp; MCP (1)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-cat-count="1:ai-agents-mcp">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="aws" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by AWS (1)"><span class="nb-bp-toc__cat-label">AWS</span><span class="nb-bp-toc__count" data-toc-cat-count="1:aws">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="devops" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by DevOps (1)"><span class="nb-bp-toc__cat-label">DevOps</span><span class="nb-bp-toc__count" data-toc-cat-count="1:devops">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="docker" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Docker (1)"><span class="nb-bp-toc__cat-label">Docker</span><span class="nb-bp-toc__count" data-toc-cat-count="1:docker">1</span></button></li>
@@ -276,7 +277,7 @@ search:
 <details class="nb-bp-toc__all-hubs">
 <summary class="nb-bp-toc__all-summary">All 51 Category Hubs</summary>
 <ul class="nb-bp-toc__cats nb-bp-toc__cats--global">
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-agents-mcp" aria-pressed="false" title="Filter all tracks by AI Agents &amp; MCP (9)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-agents-mcp">9</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-agents-mcp" aria-pressed="false" title="Filter all tracks by AI Agents &amp; MCP (10)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-agents-mcp">10</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="azure" aria-pressed="false" title="Filter all tracks by Azure (9)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-global-cat-count="azure">9</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="monitoring" aria-pressed="false" title="Filter all tracks by Monitoring (7)"><span class="nb-bp-toc__cat-label">Monitoring</span><span class="nb-bp-toc__count" data-toc-global-cat-count="monitoring">7</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="message-queue" aria-pressed="false" title="Filter all tracks by Message Queue (5)"><span class="nb-bp-toc__cat-label">Message Queue</span><span class="nb-bp-toc__count" data-toc-global-cat-count="message-queue">5</span></button></li>
@@ -331,7 +332,7 @@ search:
 </details>
 </div>
 <section id="track-1" class="nb-bp-track-section" data-track-section="1" tabindex="-1">
-<h2>Track 1: Foundations, Kubernetes and Multi-Cloud Security <span class="nb-bp-track-count">14</span></h2>
+<h2>Track 1: Foundations, Kubernetes and Multi-Cloud Security <span class="nb-bp-track-count">15</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="the-devops-big-picture-from-ls-to-kubectl" data-track="1" data-cat="devops" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|Security &amp; Governance|Flagship Open|Homepage Showcase" data-svgs="/images/devops-big-picture.svg" data-bp-title="The DevOps Big Picture: From ls to kubectl" data-deep-url="/devops/" data-home-url="/#the-devops-big-picture-from-ls-to-kubectl" data-search="The DevOps Big Picture: From ls to kubectl Provider-Agnostic · 5 Production Layers Every DevOps journey starts with ls — and before you know it, you are debugging pod events with kubectl at scale. Most engineers jump straight into Kubernetes without mastering the layers underneath, yet in production every layer builds on the one before... Foundations, Kubernetes and Multi-Cloud Security DevOps devops Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE Security &amp; Governance Flagship Open Homepage Showcase ">
 <a class="nb-bp-card__visual" href="/images/devops-big-picture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: The DevOps Big Picture: From ls to kubectl"><img class="nb-bp-card__img" src="/images/devops-big-picture.svg" alt="The DevOps Big Picture: From ls to kubectl" width="1164" height="1216" /></a>
@@ -622,6 +623,26 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/azure/#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_azure_defense_in_depth_security_checklist.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zones-agent-365-defender-entra-purview-and-foundry-iq" data-track="1" data-cat="ai-agents-mcp" data-tags="Azure|AI &amp; MLOps|Security &amp; Governance" data-svgs="/images/nubenetes_microsoft_caf_ai_agents_landing_zone_governance.svg" data-bp-title="Microsoft Cloud Adoption Framework (CAF) for AI Agents: Azure Landing Zones, Agent 365, Defender, Entra, Purview and Foundry IQ" data-deep-url="/ai-agents-mcp/#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance" data-home-url="/#foundations-kubernetes-and-multi-cloud-security" data-search="Microsoft Cloud Adoption Framework (CAF) for AI Agents: Azure Landing Zones, Agent 365, Defender, Entra, Purview and Foundry IQ Microsoft CAF · Azure Landing Zones · Microsoft Agent 365 · Defender · Entra Agent ID · Purview · Microsoft Foundry &amp; Foundry IQ · AI Governance Microsoft&#x27;s Cloud Adoption Framework (CAF) for AI Agents lays out the enterprise pattern for moving agents safely into production: unify Microsoft Agent 365, Microsoft Defender, Microsoft Entra Agent ID, and Microsoft Purview across existing Platform and... Foundations, Kubernetes and Multi-Cloud Security AI Agents &amp; MCP ai-agents-mcp Azure AI &amp; MLOps Security &amp; Governance ">
+<a class="nb-bp-card__visual" href="/images/nubenetes_microsoft_caf_ai_agents_landing_zone_governance.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Microsoft Cloud Adoption Framework (CAF) for AI Agents: Azure Landing Zones, Agent 365, Defender, Entra, Purview and Foundry IQ"><img class="nb-bp-card__img" src="/images/nubenetes_microsoft_caf_ai_agents_landing_zone_governance.svg" alt="Microsoft Cloud Adoption Framework (CAF) for AI Agents: Azure Landing Zones, Agent 365, Defender, Entra, Purview and Foundry IQ" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="ai-agents-mcp" title="Filter blueprints in AI Agents &amp; MCP">📂 AI Agents &amp; MCP</button>
+<span class="nb-bp-card__badge">Microsoft CAF · Azure Landing Zones · Microsoft Agent 365 · Defender · Entra Agent ID · Purview · Microsoft Foundry &amp; Foundry IQ · AI Governance</span>
+</div>
+<h3 class="nb-bp-card__title">Microsoft Cloud Adoption Framework (CAF) for AI Agents: Azure Landing Zones, Agent 365, Defender, Entra, Purview and Foundry IQ</h3>
+<p class="nb-bp-card__summary">Microsoft&#x27;s Cloud Adoption Framework (CAF) for AI Agents lays out the enterprise pattern for moving agents safely into production: unify Microsoft Agent 365, Microsoft Defender, Microsoft Entra Agent ID, and Microsoft Purview across existing Platform and...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Azure" title="Toggle filter: Azure">Azure</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AI &amp; MLOps" title="Toggle filter: AI &amp; MLOps">AI &amp; MLOps</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Security &amp; Governance" title="Toggle filter: Security &amp; Governance">Security &amp; Governance</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_microsoft_caf_ai_agents_landing_zone_governance.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>
