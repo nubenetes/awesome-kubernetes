@@ -2,7 +2,7 @@
   "okf_version": "0.3",
   "portal": "Nubenetes V2 Visual Architecture Blueprints",
   "gallery_url": "https://nubenetes.com/blueprints/",
-  "count": 130,
+  "count": 131,
   "blueprints": [
     {
       "id": "bp-01",
@@ -4322,6 +4322,47 @@
     },
     {
       "id": "bp-129",
+      "title": "9 Essential MCP Servers Every Engineer Should Know: Browser, Code, Docs, Design, Production and Zero-Trust Guardrails",
+      "anchor": "9-essential-mcp-servers-every-engineer-should-know-browser-code-docs-design-production-and-zero-trust-guardrails",
+      "home_url": "https://nubenetes.com/blueprints/#9-essential-mcp-servers-every-engineer-should-know-browser-code-docs-design-production-and-zero-trust-guardrails",
+      "track_number": 8,
+      "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
+      "is_flagship_open": false,
+      "on_homepage": false,
+      "badge": "MCP · Playwright · Chrome DevTools · GitHub · Filesystem · Notion · Context7 · Figma · Sentry · Supabase · Zero-Trust Guardrails",
+      "category_slug": "ai-agents-mcp",
+      "category_title": "AI Agents & MCP",
+      "primary_svg": "/images/nubenetes_9_essential_mcp_servers_for_engineers.svg",
+      "svg_urls": [
+        "/images/nubenetes_9_essential_mcp_servers_for_engineers.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/ai-agents-mcp/#architectural-blueprint-9-essential-mcp-servers-every-engineer-should-know-browser-code-docs-design-and-production",
+      "repo_urls": [
+        "https://github.com/microsoft/playwright-mcp",
+        "https://github.com/github/github-mcp-server",
+        "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "https://github.com/modelcontextprotocol/servers",
+        "https://github.com/upstash/context7"
+      ],
+      "personal_repo_urls": [
+        "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "https://github.com/modelcontextprotocol/servers",
+        "https://github.com/upstash/context7"
+      ],
+      "medium_article_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "Multi-Cloud & Agnostic"
+      ],
+      "roles": [
+        "AI & MLOps",
+        "Security & Governance"
+      ],
+      "summary": "The Model Context Protocol (MCP) bridges AI agents to daily tools across 4 engineering categories: Browser/Web (Playwright, Chrome DevTools), Code/Files (GitHub, Filesystem), Docs/Design (Notion, Context7, Figma), and Production/Data (Sentry, Supabase)...."
+    },
+    {
+      "id": "bp-130",
       "title": "Engineering Culture and Hiring Blueprint: Beyond Culture Fit — Avoiding Yes-Men Teams and the Dead Sea Effect",
       "anchor": "engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect",
       "home_url": "https://nubenetes.com/blueprints/#engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect",
@@ -4351,7 +4392,7 @@
       "summary": "Hiring someone just because they feel familiar breeds echo chambers — especially in IT consulting and enterprise engineering, where \"culture fit\" often quietly translates to \"don't challenge leadership or client SOWs.\" Grounded in Lauren Rivera's Kellogg..."
     },
     {
-      "id": "bp-130",
+      "id": "bp-131",
       "title": "Engineering Leadership Blueprint: Silent Talent Attrition — Protecting Maker Flow, Autonomy and Authentic Recognition",
       "anchor": "engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition",
       "home_url": "https://nubenetes.com/blueprints/#engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition",

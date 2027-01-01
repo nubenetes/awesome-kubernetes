@@ -15,7 +15,7 @@ search:
 # AI Agents and Model Context Protocol (MCP) for Kubernetes
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>544</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>542</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance">📐 12 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 544 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-agents-mcp/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>544</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>542</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance">📐 13 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 544 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-agents-mcp/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a href="https://www.youtube.com/playlist?list=PLa99gsQrC--U">MCP SRE Agents &amp; Security</a> · <a href="https://www.youtube.com/playlist?list=PLdo13p7J73n4">AI Software Factories (25-Part)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -875,6 +875,90 @@ foundry_workload:
 - **Projects, Connections, Observability and Governance:** **[Create Projects](https://learn.microsoft.com/en-us/azure/foundry/how-to/create-projects)** · **[Add Connections](https://learn.microsoft.com/en-us/azure/foundry/how-to/connections-add)** · **[Observability Concepts](https://learn.microsoft.com/en-us/azure/foundry/concepts/observability)** · **[Trace Agents SDK](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/develop/trace-agents-sdk)** · **[Monitor Applications](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/monitor-applications)** · **[Guardrails Overview](https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview)** · **[Azure AI Content Safety](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview)** · **[AI Red Teaming Agent](https://learn.microsoft.com/en-us/azure/foundry/concepts/ai-red-teaming-agent)** · **[Foundry Control Plane](https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview)** · **[Foundry RBAC](https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry)**.
 
 *Cross-Linked Hubs: [Microsoft Foundry End-to-End Agent Runtime](#architectural-blueprint-how-enterprise-ai-agents-run-end-to-end-on-microsoft-foundry-control-plane-services-security-and-opentelemetry) · [Microsoft CAF for AI Agents (Azure Landing Zones and Governance)](#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance) · [Microsoft Foundry Prompt vs. Hosted Agents](#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps) · [Microsoft Foundry Hosted Agents on BYO AKS (Kata + Private MCP)](#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance) · [Permission-Aware Enterprise RAG (Foundry IQ)](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq) · [Google Cloud Enterprise AI Agent Architecture](#architectural-blueprint-enterprise-ai-agent-architecture-on-google-cloud).*
+
+## Architectural Blueprint: 9 Essential MCP Servers Every Engineer Should Know (Browser, Code, Docs, Design and Production)
+
+!!! info "More Tools Do Not Automatically Mean Better Agents — Standardize With MCP, Harden With Zero-Trust Guardrails"
+    The **[Model Context Protocol (MCP)](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)** ([Specification](https://modelcontextprotocol.io/specification/2026-07-28)) gives AI agents one standardized bridge into daily engineering tools across **4 practical categories**: **Browser and Web**, **Code and Files**, **Docs and Design**, and **Production and Data**. Pair these **9 widely adopted MCP servers** with **read-only production defaults**, **per-user OAuth**, **pinned filesystem roots**, **indirect prompt-injection defense**, and **human-in-the-loop (HITL)** approval gates before sensitive writes.
+
+<center markdown="1">
+
+[![9 Essential MCP Servers Every Engineer Should Know — Browser, Code, Docs, Design and Production by Nubenetes](/images/nubenetes_9_essential_mcp_servers_for_engineers.svg){: width="1600" height="1120" }](/images/nubenetes_9_essential_mcp_servers_for_engineers.svg)
+
+</center>
+
+### 1. Complete 4-Category, 9-Server Engineering Matrix
+
+| Category | `#` | MCP Server | Primary Capability and Use Cases | Transport / Auth | Default Permission Posture |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Browser and Web** | `01` | **[Playwright MCP](https://github.com/microsoft/playwright-mcp)** *(Microsoft)* | Drives real browsers via accessibility snapshots for E2E testing, forms &amp; UI automation | `stdio` (local) / isolated container | Allowlisted test origins only; no prod creds |
+| **Browser and Web** | `02` | **[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp)** *(Google)* | Inspects live network requests, console errors, DOM &amp; Core Web Vitals / LCP traces | `stdio` (local DevTools session) | Read-only inspection; sanitize session cookies |
+| **Code and Files** | `03` | **[GitHub MCP](https://github.com/github/github-mcp-server)** *(GitHub)* | Repositories, issues, PRs, code reviews &amp; GitHub Actions diagnostics | Remote HTTP (OAuth) / `stdio` | Read-only / PR-comment scope; HITL for merge |
+| **Code and Files** | `04` | **[Filesystem MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** *(MCP Ref)* | Scoped local read, write, edit &amp; search across project source trees | `stdio` (local process) | Pin strictly to repo directory (never `$HOME`) |
+| **Production and Data** | `05` | **[Sentry MCP](https://mcp.sentry.dev/)** *(Sentry)* | Queries production exceptions, stack traces, regressions &amp; AI root-cause signals | Remote Streamable HTTP (OAuth) | Read-only issue triage; treat payloads untrusted |
+| **Production and Data** | `06` | **[Supabase MCP](https://supabase.com/docs/guides/ai-tools/mcp)** *(Supabase)* | SQL queries, PostgreSQL schema inspection, logs &amp; migration drafting | Remote HTTP (OAuth) / `stdio` | **`--read-only`** on prod; staging for DDL tests |
+| **Docs and Design** | `07` | **[Notion MCP](https://developers.notion.com/guides/mcp/overview)** *(Notion)* | Reads &amp; updates team wikis, runbooks, architecture docs &amp; structured databases | Remote Streamable HTTP (OAuth) | Scoped workspace pages; HITL before bulk edits |
+| **Docs and Design** | `08` | **[Context7 MCP](https://github.com/upstash/context7)** *(Upstash)* | Fetches live, version-specific library &amp; framework docs to stop stale-API code | Remote HTTP / `stdio` | Read-only public docs lookup |
+| **Docs and Design** | `09` | **[Figma MCP](https://developers.figma.com/docs/figma-mcp-server/)** *(Figma · [Catalog](https://www.figma.com/mcp-catalog/))* | Streams Dev Mode tokens, component hierarchy &amp; layout specs straight into the IDE | Remote HTTP (OAuth) / local desktop | Read-only design context |
+
+### 2. End-to-End Agentic Workflow Across All 4 Categories
+
+| Workflow Stage | MCP Server Used | Engineering Outcome |
+| :--- | :--- | :--- |
+| **1. Triage Incident** | **Sentry MCP** + **GitHub MCP** | Pull failing stack trace, isolate regression commit &amp; correlate recent PR/Actions run |
+| **2. Verify Data State** | **Supabase MCP** *(read-only)* | Inspect affected PostgreSQL table schema, indexes &amp; logs without write exposure |
+| **3. Fetch Exact Docs and Design** | **Context7 MCP** + **Figma MCP** | Load exact installed framework version docs &amp; UI design tokens into context |
+| **4. Implement Minimal Patch** | **Filesystem MCP** *(pinned root)* | Edit strictly scoped repo files and unit tests inside `/workspace/repo` |
+| **5. Verify Live UI and Performance** | **Playwright MCP** + **Chrome DevTools MCP** | Reproduce flow end-to-end in a real browser and confirm zero console/network/LCP regressions |
+| **6. Document Postmortem** | **Notion MCP** | Draft incident timeline and prevention checklist into team runbook space for human sign-off |
+
+### 3. Placeholder-Only Zero-Trust MCP Client Config (`mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/workspace/my-service-repo"]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest", "--isolated"]
+    },
+    "github-ro": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "-e", "GITHUB_PERSONAL_ACCESS_TOKEN", "ghcr.io/github/github-mcp-server"],
+      "env": { "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_READONLY_TOKEN}" }
+    },
+    "supabase-prod-ro": {
+      "command": "npx",
+      "args": ["-y", "@supabase/mcp-server-supabase@latest", "--read-only", "--project-ref=${SUPABASE_PROJECT_REF}"],
+      "env": { "SUPABASE_ACCESS_TOKEN": "${SUPABASE_READONLY_TOKEN}" }
+    },
+    "context7": {
+      "url": "https://mcp.context7.com/mcp"
+    }
+  }
+}
+```
+
+*What to Notice (5 Production Pitfalls and Security Guardrails):*
+
+1. **Tool Sprawl Degrades Agent Accuracy and Token Budgets:** Attaching all 9+ MCP servers simultaneously floods the context window with hundreds of tool definitions. Group servers into **task-scoped profiles** (`frontend`, `incident-triage`, `docs`) or route through governed tool catalogs (`Toolboxes`).
+2. **Granting Production Write Access to Supabase or GitHub MCP:** Default production profiles to **`--read-only`** flags and read-scoped tokens. Keep SQL migrations, PR merges, and destructive mutations behind **human-in-the-loop (HITL)** approval gates.
+3. **Indirect Prompt Injection via Untrusted Web, Issue or Trace Text:** External web pages (`Playwright` / `Chrome DevTools`), public `GitHub` issues, `Notion` pages, and `Sentry` exception payloads can smuggle instructions — treat all tool output as untrusted data and require confirmation before chaining side-effect calls.
+4. **Unpinned Filesystem MCP Roots:** Never allowlist `$HOME`, `/`, or credential folders. Pin `Filesystem MCP` strictly to the active repository directory so prompt mistakes cannot read `~/.ssh`, `~/.aws`, or `.env` files.
+5. **Shared Static Admin PATs Instead of Per-User OAuth / OIDC:** Prefer official remote OAuth endpoints (`Notion`, `Figma`, `Sentry`, `Supabase`, `GitHub`) or short-lived scoped tokens so every tool invocation preserves individual audit attribution.
+
+### Official Documentation and References (3)
+
+- **MCP Protocol Core:** **[MCP Official Introduction](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)** · **[MCP Specification](https://modelcontextprotocol.io/specification/2026-07-28)**.
+- **Browser and Web:** **[Playwright MCP (`microsoft/playwright-mcp`)](https://github.com/microsoft/playwright-mcp)** · **[Chrome DevTools MCP (`ChromeDevTools/chrome-devtools-mcp`)](https://github.com/ChromeDevTools/chrome-devtools-mcp)**.
+- **Code and Files:** **[GitHub MCP Server (`github/github-mcp-server`)](https://github.com/github/github-mcp-server)** · **[MCP Reference Servers (`Filesystem`)](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** · **[Servers Repository](https://github.com/modelcontextprotocol/servers)**.
+- **Docs and Design:** **[Notion MCP Overview](https://developers.notion.com/guides/mcp/overview)** · **[Context7 MCP (`upstash/context7`)](https://github.com/upstash/context7)** · **[Figma MCP Server Docs](https://developers.figma.com/docs/figma-mcp-server/)** · **[Figma MCP Catalog](https://www.figma.com/mcp-catalog/)**.
+- **Production and Data:** **[Sentry MCP](https://mcp.sentry.dev/)** · **[Supabase MCP Guide](https://supabase.com/docs/guides/ai-tools/mcp)**.
+
+*Cross-Linked Hubs: [Top 20 Microsoft Foundry Components](#architectural-blueprint-top-20-microsoft-foundry-components-complete-enterprise-ai-stack-capability-map) · [Microsoft Foundry End-to-End Agent Runtime](#architectural-blueprint-how-enterprise-ai-agents-run-end-to-end-on-microsoft-foundry-control-plane-services-security-and-opentelemetry) · [Microsoft Foundry Hosted Agents on BYO AKS (Kata + Private MCP)](#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance) · [Local-First and P2P Agentic Reliability (Trac AgentHub)](#architectural-blueprint-cloud-managed-vs-local-first-and-peer-to-peer-agentic-reliability-control-plane-independence-owner-held-fail-closed-boundaries-and-signed-peer-transport) · [Microsoft AI Engineering Productivity Ecosystem](devops.md#architectural-blueprint-microsoft-ai-engineering-productivity-ecosystem-8-sdlc-workflows-validation-gates-and-agent-governance).*
 
 ## Architectural Blueprint: Enterprise AI Agent Architecture on Google Cloud
 
