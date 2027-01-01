@@ -8372,7 +8372,10 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
 
     def _generate_llms_txt(self, v2_structure: Dict[str, Dict]):
         """Generate v2-docs/llms.txt, v2-docs/llms-full.txt, and v2-docs/api/index.json (OKF v0.3)."""
+        from src.explore_generator import resolve_remote_mcp_url
+
         cur_year = current_portal_year()
+        remote_mcp_url = resolve_remote_mcp_url()
         blueprints_catalog = getattr(self, "_blueprints_catalog", []) or []
         bp_count = len(blueprints_catalog)
         bp_all_label = f"all {bp_count} original" if bp_count else "all original"
@@ -8386,7 +8389,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             "",
             f"- [The {cur_year} Vision (Home)](https://nubenetes.com/): High-density entry point with Trending Now, Label Heatmap, and ecosystem overview.",
             "- [Global Resource Explorer (/explore/)](https://nubenetes.com/explore/): Cross-portal multi-dimensional filtering, query DSL (`year:`, `pushed:`, `stars:`, `license:`, `cncf:`), Smart Lenses, and Markdown/CSV/JSON export.",
-            "- [Public Remote MCP Server (Streamable HTTP, €0.00)](https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp): Zero-auth, read-only MCP endpoint exposing 5 tools (`search_resources`, `search_blueprints`, `get_category_hub`, `audit_stack_governance`, `list_categories`), 3 resources, and 2 prompts (discovery: https://nubenetes.com/.well-known/mcp.json, setup guide: https://nubenetes.com/explore/#connect-mcp).",
+            f"- [Public Remote MCP Server (Streamable HTTP, €0.00)]({remote_mcp_url}): Zero-auth, read-only MCP endpoint exposing 5 tools (`search_resources`, `search_blueprints`, `get_category_hub`, `audit_stack_governance`, `list_categories`), 3 resources, and 2 prompts (discovery: https://nubenetes.com/.well-known/mcp.json, setup guide: https://nubenetes.com/explore/#connect-mcp).",
             f"- [Visual Architecture Blueprints Gallery (/blueprints/)](https://nubenetes.com/blueprints/): Filterable visual gallery of {bp_all_label} Cloud Native, AI, Sovereign Cloud, and Platform Engineering vector SVG diagrams.",
             f"- [Agentic Video Hub (/videos/)](https://nubenetes.com/videos/): {len(PLAYLIST_DATES)} curated `@nubenetes` NotebookLM video/podcast playlists across AI Agents, Kubernetes, eBPF, DevSecOps, and IaC + Official Cloud Vendor Video Courses (including Microsoft Learn's 36-episode AKS for IT Admins hands-on series).",
             f"- [Full Curated Corpus (llms-full.txt)](https://nubenetes.com/llms-full.txt): Single-file extended markdown digest of {bp_the_label} plus top 300 flagship resources.",
@@ -8705,7 +8708,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 "api_explore_index": "https://nubenetes.com/api/explore-index.json",
                 "api_mcp_manifest": "https://nubenetes.com/api/mcp.json",
                 "mcp_well_known": "https://nubenetes.com/.well-known/mcp.json",
-                "mcp_remote_server": "https://nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp",
+                "mcp_remote_server": remote_mcp_url,
                 "api_category_template": "https://nubenetes.com/api/categories/{slug}.json",
                 "v1_archive": "https://nubenetes.com/v1/",
             },

@@ -34,6 +34,11 @@ DEFAULT_PROTOCOL = "2025-03-26"
 SERVER_NAME = "nubenetes-mcp"
 SERVER_VERSION = "2.0.0"
 
+MAX_QUERY_LEN = 400
+MAX_DSL_TOKENS = 16
+MAX_AUDIT_TOOLS = 25
+MAX_TOOL_NAME_LEN = 120
+
 _RESTRICTIVE_LIC_RE = re.compile(
     r"\b(bsl|busl|sspl|agpl|elastic|elv2|fsl|commons clause|polyform|source[- ]available|proprietary|commercial|custom)\b",
     re.I,
@@ -284,16 +289,21 @@ def _parse_simple_dsl(raw_query: str) -> Tuple[List[str], List[str], List[Tuple[
     terms: List[str] = []
     excluded: List[str] = []
     ops: List[Tuple[str, str, bool]] = []
-    for m in re.finditer(r'(-)?(?:([a-z]+):(?:"([^"]+)"|(\S+))|"([^"]+)"|(\S+))', str(raw_query or ""), re.I):
+    clipped = str(raw_query or "")[:MAX_QUERY_LEN]
+    for m in re.finditer(r'(-)?(?:([a-z]+):(?:"([^"]+)"|(\S+))|"([^"]+)"|(\S+))', clipped, re.I):
         neg = bool(m.group(1))
         ok, ov = m.group(2), m.group(3) or m.group(4)
         ph, wd = m.group(5), m.group(6)
         if ok and ov and ok.lower() in ("year", "y", "last", "pub", "published", "license", "lic", "cncf", "pushed", "stars", "impact", "archived"):
-            ops.append((ok.lower(), ov.lower(), neg))
+            if len(ops) < MAX_DSL_TOKENS:
+                ops.append((ok.lower(), ov.lower(), neg))
         else:
             tok = (ph or wd or "").strip().lower()
             if tok:
-                (excluded if neg else terms).append(tok)
+                if neg and len(excluded) < MAX_DSL_TOKENS:
+                    excluded.append(tok)
+                elif not neg and len(terms) < MAX_DSL_TOKENS:
+                    terms.append(tok)
     return terms, excluded, ops
 
 
@@ -592,8 +602,11 @@ def audit_stack_governance(tools: List[str], api_base: str = DEFAULT_API_BASE) -
     gh_root_re = re.compile(r"^https?://(?:www\.)?github\.com/([^/]+)/([^/#?]+)(?:/(.*))?$", re.I)
     report: List[Dict[str, Any]] = []
 
+    if len(tools) > MAX_AUDIT_TOOLS:
+        raise ValueError(f"Maximum {MAX_AUDIT_TOOLS} tools per audit_stack_governance call")
+
     for raw_tool in tools:
-        needle = str(raw_tool or "").strip().lower()
+        needle = str(raw_tool or "")[:MAX_TOOL_NAME_LEN].strip().lower()
         if not needle:
             continue
 
@@ -689,7 +702,7 @@ MCP_TOOLS = [
         "inputSchema": {
             "type": "object",
             "properties": {
-                "query": {"type": "string", "description": "Free text and/or DSL operators (e.g. 'cilium last:3y license:permissive -bsl', 'year:2021-2024', 'pub:2020-2022')"},
+                "query": {"type": "string", "maxLength": 400, "description": "Free text and/or DSL operators (e.g. 'cilium last:3y license:permissive -bsl', 'year:2021-2024', 'pub:2020-2022')"},
                 "min_year": {"type": "integer"},
                 "max_year": {"type": "integer"},
                 "last_years": {"type": "integer", "description": "Shortcut rolling horizon in years (e.g. 1, 2, 3, 4)"},
@@ -715,7 +728,7 @@ MCP_TOOLS = [
         "inputSchema": {
             "type": "object",
             "properties": {
-                "query": {"type": "string"},
+                "query": {"type": "string", "maxLength": 400},
                 "track": {"type": "integer", "minimum": 1, "maximum": 8},
                 "category": {"type": "string"},
                 "cloud": {"type": "string"},
@@ -744,7 +757,7 @@ MCP_TOOLS = [
         "inputSchema": {
             "type": "object",
             "properties": {
-                "tools": {"type": "array", "items": {"type": "string"}},
+                "tools": {"type": "array", "maxItems": 25, "items": {"type": "string", "maxLength": 120}},
             },
             "required": ["tools"],
         },
@@ -756,8 +769,8 @@ MCP_TOOLS = [
         "inputSchema": {
             "type": "object",
             "properties": {
-                "dimension": {"type": "string"},
-                "query": {"type": "string"},
+                "dimension": {"type": "string", "maxLength": 120},
+                "query": {"type": "string", "maxLength": 400},
                 "limit": {"type": "integer", "default": 200, "maximum": 300},
             },
         },
