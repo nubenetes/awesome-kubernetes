@@ -344,7 +344,12 @@ function synthesizeFallbackCatalog(indexData, blueprintsData) {
 }
 
 async function fetchJsonSafe(url, fetchImpl, cacheTtl = 3600) {
-  const resp = await fetchImpl(url, { cf: { cacheTtl, cacheEverything: true } });
+  const resp = await fetchImpl(url, {
+    cf: {
+      cacheTtlByStatus: { "200-299": cacheTtl, "404": 15, "500-599": 0 },
+      cacheEverything: true,
+    },
+  });
   if (!resp || !resp.ok) return { ok: false, status: resp ? resp.status : 0, data: null };
   return { ok: true, status: resp.status, data: await resp.json() };
 }
