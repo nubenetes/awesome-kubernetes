@@ -320,6 +320,8 @@
     }
 
     function initExploreApp() {
+        bindGlobalCopyHandlers();
+        registerWebMcpTools();
         var root = document.getElementById("nb-explore-app");
         if (!root || root.dataset.bound === "1") return;
         root.dataset.bound = "1";

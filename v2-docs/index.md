@@ -68,6 +68,16 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     <span class="nb-hero-omnisearch__ai-badge">✨ New · AI Architect</span>
     <span>Overwhelmed by 18,296 links? Describe your stack, team size or compliance needs in <strong>any language</strong> for ranked picks, trade-offs &amp; SVG blueprints.</span>
   </div>
+  <div class="nb-hero-mcp-strip">
+    <span class="nb-hero-mcp-strip__badge">🔌 Free Public MCP</span>
+    <code id="nb-hero-mcp-url" class="nb-hero-mcp-strip__url">https://mcp.nubenetes.com/mcp</code>
+    <span class="nb-copy-wrap">
+      <button type="button" class="nb-copy-btn nb-hero-mcp-strip__btn" command="--copy" commandfor="nb-hero-mcp-url">Copy URL</button>
+      <span class="nb-copy-tip" role="status"></span>
+    </span>
+    <span class="nb-hero-mcp-strip__hint">Zero auth · Filter by year (1–5y or range), audit BSL/AGPL licenses &amp; query 133 SVG blueprints</span>
+    <a href="/explore/#connect-mcp" class="nb-hero-mcp-strip__cta">Connect Claude / Cursor / VS Code →</a>
+  </div>
 </div>
 
 ## Explore the Ecosystem
@@ -158,6 +168,27 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     </div>
   </a>
 </div>
+
+<aside class="nb-home-mcp-card" aria-labelledby="nb-home-mcp-heading" markdown="0">
+  <div class="nb-home-mcp-card__top">
+    <div>
+      <span class="nb-home-mcp-card__kicker">🔌 Agent-Native &amp; Zero-Cost · Streamable HTTP MCP (2025-06-18)</span>
+      <h3 id="nb-home-mcp-heading" class="nb-home-mcp-card__title">Use Nubenetes Inside Your AI Coding Agent or IDE</h3>
+    </div>
+    <div class="nb-home-mcp-card__actions">
+      <a href="/explore/#connect-mcp" class="nb-home-mcp-card__cta">🔌 Setup Guide &amp; Live Ping Test →</a>
+      <a href="/.well-known/mcp.json" class="nb-home-mcp-card__manifest">/.well-known/mcp.json</a>
+    </div>
+  </div>
+  <p class="nb-home-mcp-card__desc">Connect <strong>Claude Code, Claude Desktop, Cursor, VS Code Copilot, Windsurf, or Gemini CLI</strong> directly to <code>https://mcp.nubenetes.com/mcp</code> (<code>€0.00</code>, zero API keys, read-only): filter <strong>12,160+ resources</strong> by recency (last 1–5 years or any custom <code>[Y1–Y2]</code> range), audit stack SPDX licenses (<code>BSL/SSPL/AGPL</code> vs. permissive FOSS) &amp; archived repos via <code>audit_stack_governance</code>, and pull all <strong>133 vector SVG Architecture Blueprints</strong>.</p>
+  <div class="nb-home-mcp-card__cli-row">
+    <code id="nb-home-mcp-cli" class="nb-home-mcp-card__cli">claude mcp add --transport http nubenetes https://mcp.nubenetes.com/mcp</code>
+    <span class="nb-copy-wrap">
+      <button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-home-mcp-cli">Copy Claude CLI</button>
+      <span class="nb-copy-tip" role="status"></span>
+    </span>
+  </div>
+</aside>
 
 !!! abstract "The High-Density Vision"
     The V2 Edition is a curated, high-density version of the Nubenetes archive. Using **Agentic AI Orchestration**, the system selects only the most relevant, stable, and impactful resources for the modern Cloud Native ecosystem (2026 and beyond).
@@ -3155,7 +3186,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ci-cd" title="11 resources">Ci-Cd<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="89 resources">CLOUD-AI<span class="v2-heat-n">89</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="7911 resources">Community-Tool<span class="v2-heat-n">7911</span></a>
+<a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="7912 resources">Community-Tool<span class="v2-heat-n">7912</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#compliance" title="12 resources">Compliance<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
@@ -3176,7 +3207,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1148 resources">Emerging<span class="v2-heat-n">1148</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1147 resources">Emerging<span class="v2-heat-n">1147</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1391 resources">Enterprise-Stable<span class="v2-heat-n">1391</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
@@ -3285,4 +3316,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 133 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 133 Architecture Blueprints](blueprints.md) · [🔎 Global Resource Explorer](explore.md) · [🔌 Public MCP Server](/explore/#connect-mcp) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)

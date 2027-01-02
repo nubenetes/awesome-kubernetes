@@ -22,6 +22,12 @@ search:
 !!! abstract "Deep-Dive Topic Pages"
     [Open-Source Agentic AI Stack](agentic-ai-stack.md) · [Cloud Data Platforms & Open Lakehouse](lakehouse-data-platforms.md) · [Databricks & Lakehouse Platform](databricks.md) · [Snowflake AI Data Cloud](snowflake.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [Core AI & LLMs](ai.md) · [MLOps & GPU Scheduling](mlops.md) · [AI Courses & E-Learning](elearning.md) · [LLMs & Assistants](chatgpt.md)
 
+!!! tip "Live Public Nubenetes MCP Server — `https://mcp.nubenetes.com/mcp` (`€0.00`, Zero Auth)"
+    Nubenetes exposes its entire curated knowledge graph via a free, read-only **Streamable HTTP MCP server** (`2025-06-18`) at **`https://mcp.nubenetes.com/mcp`** (discovery manifest: [`/.well-known/mcp.json`](https://nubenetes.com/.well-known/mcp.json)). Filter **12,160+ Cloud Native &amp; AI resources** by year horizon (`last_years: 1..5` or custom `[min_year..max_year]`), audit stack SPDX licenses (`BSL`/`SSPL`/`AGPL` vs. permissive FOSS) via `audit_stack_governance`, and query all **133 original SVG Architecture Blueprints** directly from your IDE.
+
+    - **1-Line Setup (Claude Code):** `claude mcp add --transport http nubenetes https://mcp.nubenetes.com/mcp`
+    - **Cursor, VS Code, Windsurf, Gemini CLI &amp; Live Ping Test:** [**Open Interactive MCP Setup (`/explore/#connect-mcp`) &rarr;**](/explore/#connect-mcp)
+
 ## The AI Engineering Big Picture: From Prompts to MCP Agents
 
 !!! info "Serverless, Managed Cloud, Hybrid Cloud-plus-K8s and Sovereign AI Stack"
