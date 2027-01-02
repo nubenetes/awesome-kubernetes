@@ -103,15 +103,16 @@ Nubenetes is organized into a dual-edition knowledge engine (V1 Exhaustive Archi
 
 ```text
 awesome-kubernetes/
-├── 📁 v2-docs/                          # ⭐️ V2 AGENTIC ELITE PORTAL: High-impact, AI-curated reference guides (182 pages)
+├── 📁 v2-docs/                          # ⭐️ V2 AGENTIC ELITE PORTAL: High-impact, AI-curated reference guides (196 pages)
 │   ├── 📄 index.md                      # V2 Home Portal with search, category cards, and learning pathways
 │   ├── 📄 explore.md                    # Cross-portal multi-dimensional explorer (query DSL, Smart Lenses, CSV/JSON/MD export)
+│   ├── 📄 mcp.md                        # Public Remote MCP Server guide (6 app/IDE UIs, CLI configs, live examples)
 │   ├── 📄 blueprints.md                 # Visual Architecture Blueprints gallery (133 dark-slate SVG diagrams)
 │   ├── 📄 topic-map.md                  # Full category directory heatmap with per-category resource counts
 │   ├── 📁 videos/                       # Curated Cloud Native video hub (64 playlists at nubenetes.com/videos/)
 │   └── 📄 *.md                          # Specialized V2 technical guides (Kubernetes, SRE, GitOps, AI/LLMs, Sovereign Cloud)
 │
-├── 📁 docs/                             # 📚 V1 EXHAUSTIVE ARCHIVE: 193 specialized category files (>21,800 links)
+├── 📁 docs/                             # 📚 V1 EXHAUSTIVE ARCHIVE: 200 specialized category files (>22,400 links)
 │   ├── 📄 introduction.md               # Foundational cloud-native architecture & ecosystem concepts
 │   ├── 📄 kubernetes-*.md               # Deep-dive Kubernetes administration, security, networking, storage
 │   ├── 📄 eu-cloud-*.md                 # European Sovereign Cloud & private data center field guides
@@ -122,11 +123,17 @@ awesome-kubernetes/
 │   ├── 📄 main.py                       # Master orchestration core for ingestion, discovery, and evaluation
 │   ├── 📄 agentic_curator.py            # AI-driven link classification, scoring, and metadata extraction
 │   ├── 📄 v2_optimizer.py               # Fast-track V2 portal generation & maturity scoring
+│   ├── 📄 explore_generator.py          # Global Resource Explorer, explore-index.json & /mcp/ guide generator
+│   ├── 📄 nubenetes_mcp.py              # Pure-stdlib local stdio/CLI MCP server & governance auditor
 │   ├── 📄 autonomous_discovery.py       # Autonomous multi-source scanner for emerging cloud-native tech
 │   ├── 📄 intelligent_health_checker.py # Link rot detection, redirect resolution, and dead URL cleanup
 │   ├── 📄 enrichment.py                 # GitHub API social proof, CNCF landscape data, and license guardrails
 │   ├── 📄 safety_readme.py              # Automated Hard Safety Gate enforcing 15-section README integrity
 │   └── 📄 gemini_utils.py               # Google Gemini API integration, token rate limiting, and session tracking
+│
+├── 📁 workers/                          # ☁️ ZERO-SECRET MCP & FINOPS-GUARDED CLOUDFLARE WORKERS
+│   ├── 📁 mcp/                          # Dedicated public Streamable HTTP MCP Worker (https://mcp.nubenetes.com/mcp)
+│   └── 📁 advisor-proxy/                # Hybrid AI Architect Advisor Worker + <= €3.00/mo FinOpsBudgetLedger DO
 │
 ├── 📁 data/                             # 💾 CENTRALIZED KNOWLEDGE GRAPH & SYSTEM MEMORY
 │   ├── 📄 inventory.sql                 # Flat SQLite text dump (Git source of truth, 1 line per resource)
@@ -135,7 +142,7 @@ awesome-kubernetes/
 │   ├── 📄 special_assets.yaml           # Preserved foundational assets protected against automated deletion
 │   └── 📄 link_rules.yaml               # Curation policies, URL exclusions, and categorization rules
 │
-├── 📁 .github/workflows/                # ⚙️ AUTONOMOUS GITHUB ACTIONS WORKFLOWS (17 Autonomous Workflows)
+├── 📁 .github/workflows/                # ⚙️ AUTONOMOUS GITHUB ACTIONS WORKFLOWS (19 Autonomous Workflows)
 │   ├── 📄 01.1.agentic_cron.yml         # Scheduled autonomous discovery & AI curation cron
 │   ├── 📄 02.2.agentic_v2_health.yml    # Continuous archive health & network validation
 │   ├── 📄 03.1.agentic_v2_metadata.yml  # Bi-weekly GitHub metrics & social proof synchronization
@@ -158,9 +165,11 @@ awesome-kubernetes/
 
 | Need / Use Case | Recommended Edition | Path | Key Highlights |
 | :--- | :--- | :--- | :--- |
-| **Comprehensive Research & Deep Dives** | **V1: Exhaustive Archive** | [`docs/`](docs/) | 21,800+ links across 193 specialized categories, historical lineage, niche tools |
+| **Comprehensive Research & Deep Dives** | **V1: Exhaustive Archive** | [`docs/`](docs/) | 22,400+ links across 200 specialized categories, historical lineage, niche tools |
 | **Production Decisions & Rapid Curation** | **V2: Agentic Elite Portal** | [`v2-docs/`](v2-docs/) | AI-scored (Impact ≥ 3.5), deduplicated, maturity badges, zero abandonware |
-| **Visual Architecture Blueprints** | **Blueprints Gallery** | [`v2-docs/blueprints.md`](v2-docs/blueprints.md) | 76 original dark-slate SVG architecture blueprints and decision matrices across 7 tracks |
+| **Visual Architecture Blueprints** | **Blueprints Gallery** | [`v2-docs/blueprints.md`](v2-docs/blueprints.md) | 133 original dark-slate SVG architecture blueprints and decision matrices across 8 tracks |
+| **Multi-Horizon Filtering & Export** | **Global Resource Explorer** | [`v2-docs/explore.md`](v2-docs/explore.md) | 1y/2y/3y/4y and custom year ranges, 7 Smart Lenses, Power Query DSL, CSV/JSON/MD export |
+| **IDE, CLI & Web AI Integration** | **Public Remote MCP Server** | [`v2-docs/mcp.md`](v2-docs/mcp.md) | Zero-auth Streamable HTTP (`https://mcp.nubenetes.com/mcp`), 5 read-only tools, €0.00 cost |
 | **Video Learning & Guided Visual Tours** | **V2 Video Hub** | [`v2-docs/videos/index.md`](v2-docs/videos/index.md) | 64 curated playlists, O'Reilly-style learning paths, yt-dlp enriched metadata |
 | **Automated Knowledge Pipeline** | **Agentic Source Code** | [`src/`](src/) | Python 3.11+ agentic engine leveraging Google Gemini and Model Context Protocol (MCP) |
 
@@ -232,14 +241,14 @@ Additionally, as of May 2026, Nubenetes has reached the **Platinum Operational T
 ## 2. Repository Metrics and Evolution
 
 ### 2.1. The "Heart" of Nubenetes
-(Stats as of 2027-01-01)
+(Stats as of 2027-01-02)
 
 <!-- HEART_STATS_START -->
 | Metric | Value |
 | :--- | :--- |
 | **Total Technical Resources (Links)** | **22490+** |
 | **Specialized MD Pages** | **200** |
-| **Total Commits** | **8497+** |
+| **Total Commits** | **8520+** |
 | **Primary AI Engine** | **Google Gemini (Agentic)** |
 <!-- HEART_STATS_END -->
 
@@ -278,7 +287,7 @@ The growth of Nubenetes reflects the acceleration of the Cloud Native ecosystem.
 | 7 | 2024 | 53 | 218 | Curation Strategy Pivot |
 | 8 | 2025 | 5 | 20 | Stability & Research Phase |
 | 9 | 2026 | 4698 | 19,402 | **Agentic AI Surge** (May 2026 Inception) |
-| 10 | 2027 | 240 | 991 | Continuing Evolution |
+| 10 | 2027 | 263 | 1,086 | **Public Remote MCP Server, Global Explorer and 133+ Blueprints** |
 <!-- ANNUAL_GROWTH_END -->
 
 <!-- ANNUAL_CHART_START -->
@@ -291,11 +300,11 @@ config:
   theme: mc
 ---
 xychart-beta
-    title "Nubenetes Annual Growth Metrics (2018–2026)"
+    title "Nubenetes Annual Growth Metrics (2018–2027)"
     x-axis ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     y-axis "Volume (Commits / Estimated New Refs)" 0 --> 20000
-    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 19402, 991]
-    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4698, 240]
+    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 19402, 1086]
+    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4698, 263]
 ```
 <!-- ANNUAL_CHART_END -->
 
@@ -1078,7 +1087,7 @@ Following a December 2026 cost-spike incident, Nubenetes underwent a full FinOps
 The Nubenetes V2 portal ships a **Progressive Hybrid AI Architect Advisor** (`docs/static/v2_advisor.js` lazy-loaded on demand via `Cmd/Ctrl+J`, sticky header `Ask AI`, Portal Guide menu leaf, Hero Omnisearch, and zero-match Search Rescue):
 - **Layer 1 (€0.00 Static Retrieval + Option C Handoff)**: Deterministic client-side hybrid retrieval over `v2-docs/api/advisor-index.json` and partitioned `/api/categories/{slug}.json` files, with Architect Guardrail filters (`Production-Ready`, `Permissive FOSS`, `CNCF Only`, `2025-2026 Fresh`), English-default multilingual detection, consultative synthesis, optional BYOK / Chrome Prompt API support, and 1-click grounded prompt handoff.
 - **Layer 2 (Optional Cloudflare Worker + Atomic Durable Object — `workers/advisor-proxy/`)**: Free-First cascade using an isolated unbilled Google AI Studio project (`GEMINI_FREE_API_KEY`, `€0.00/month` real spend) falling back only if configured to `GEMINI_API_KEY` guarded by a serialized SQLite-backed `FinOpsBudgetLedger` Durable Object enforcing integer micro-euro accounting (`ABSOLUTE_MAX_MONTHLY_MICROS = 3_000_000`, hard-clamped `<= €3.00/month`), two-phase worst-case pre-call reservations, crash-fail-closed settlement (`> 90s` or missing `usageMetadata` bills 100% of `worstCaseMicros`), daily smooth-pacing sub-cap (`€0.15/day`), dynamic `/v1beta/models` Lite/Flash auto-discovery (`MODEL_FORBIDDEN` on all Pro/Frontier models, `0` grounding tools), 24h Edge Cache, zero-secret / zero-identity guided deploy script (`workers/advisor-proxy/deploy_case_b.sh`), and graceful degradation back to Layer 1 (`€0.00`) whenever capped or offline.
-- **Layer 3 (€0.00 Dedicated Public Remote Streamable HTTP MCP Server & Local CLI)**: Isolated zero-secret, zero-Durable-Object Cloudflare Worker (`workers/mcp/`) at `https://mcp.nubenetes.com/mcp` (backward-compatible fallback aliases at `mcp.nubenetes.workers.dev/mcp` and `nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp`, discovery manifest at `/.well-known/mcp.json` and `/api/mcp.json`, 1-click config snippets at `/explore/#connect-mcp`), paired with the pure-stdlib local server/CLI (`python3 -m src.nubenetes_mcp --mcp`). Exposes 5 read-only tools (`search_resources`, `search_blueprints`, `get_category_hub`, `audit_stack_governance`, `list_categories`), 3 resources, and 2 prompts at zero LLM token cost.
+- **Layer 3 (€0.00 Dedicated Public Remote Streamable HTTP MCP Server & Local CLI)**: Isolated zero-secret, zero-Durable-Object Cloudflare Worker (`workers/mcp/`) at `https://mcp.nubenetes.com/mcp` (backward-compatible fallback aliases at `mcp.nubenetes.workers.dev/mcp` and `nubenetes-v2-advisor-proxy.nubenetes.workers.dev/mcp`, discovery manifest at `/.well-known/mcp.json` and `/api/mcp.json`, 1-click config snippets at `/explore/#connect-mcp`, and dedicated English setup and usage guide at [`v2-docs/mcp.md`](v2-docs/mcp.md) / `https://nubenetes.com/mcp/` with 6 App/Editor UI cards including Claude, ChatGPT, Google Antigravity, Cursor, VS Code, and Perplexity/Mistral Le Chat, 6 CLI/JSON snippets, and 6 collapsible live tool-call examples), paired with the pure-stdlib local server/CLI (`python3 -m src.nubenetes_mcp --mcp`). Exposes 5 read-only tools (`search_resources`, `search_blueprints`, `get_category_hub`, `audit_stack_governance` with a 36-alias `KNOWN_PROJECT_GOVERNANCE` license/CNCF overlay, `list_categories`), 3 resources, and 2 prompts at zero LLM token cost.
 
 ---
 
@@ -1538,6 +1547,8 @@ To maintain transparency and ease of navigation, all key configuration, database
 ### 13.3. Autonomous Workflows
 - **01.1. Discovery & Curation:** [**Automated Agentic Curation**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/01.1.agentic_cron.yml)
 - **01.2. Backup Data Processor:** [**Backup-based Curation**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/01.2.agentic_backup.yml) — Manual JSON/MD ingestion.
+- **01.3. Agentic AI Stack Sync:** [**Open-Source Agentic AI Stack Updater**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/01.3.agentic_stack_sync.yml) — Monthly living index of verified OSS agentic repositories.
+- **01.4. Lakehouse Stack Sync:** [**Open Lakehouse Data Stack Updater**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/01.4.lakehouse_stack_sync.yml) — Monthly living index for Cloud Data Platforms and Open Lakehouse.
 - **02.1. Link Health Check:** [**Intelligent Link Cleaner & Dedup**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/02.1.intelligent_link_cleaner.yml) — Perpetual archive integrity engine.
 - **02.2. V2 Health Monitor:** [**V2 Health Monitor**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/02.2.agentic_v2_health.yml) — Weekly archive network validation.
 - **03.1. V2 Metadata Engine:** [**V2 Metadata Engine**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/03.1.agentic_v2_metadata.yml) — Bi-weekly GitHub social proof extraction.
@@ -1558,6 +1569,9 @@ To maintain transparency and ease of navigation, all key configuration, database
 - **Orchestration Core:** [`src/main.py`](src/main.py) - Master coordinator for discovery and evaluation.
 - **Curator Logic:** [`src/agentic_curator.py`](src/agentic_curator.py) - Primary classification and description engine.
 - **V2 Vision Engine:** [`src/v2_optimizer.py`](src/v2_optimizer.py) - Elite portal generation and maturity scoring.
+- **Global Resource Explorer & MCP Guide Generator:** [`src/explore_generator.py`](src/explore_generator.py) - Dictionary-encoded `explore-index.json`, `/explore/` multi-horizon UI, `/.well-known/mcp.json`, and `/mcp/` English setup guide.
+- **Public Remote & Local MCP Server:** [`src/nubenetes_mcp.py`](src/nubenetes_mcp.py) | [`workers/mcp/`](workers/mcp/) | [`workers/advisor-proxy/`](workers/advisor-proxy/) - Zero-auth Streamable HTTP Cloudflare Worker (`https://mcp.nubenetes.com/mcp`), pure-stdlib local stdio/CLI server, and `KNOWN_PROJECT_GOVERNANCE` license auditor.
+- **V2 AI Architect Advisor Indexer:** [`src/v2_advisor_index.py`](src/v2_advisor_index.py) - Deterministic compact retrieval index builder for Layer 1/Layer 2 hybrid AI Advisor.
 - **V2 Architecture Showcases & Blueprints:** [`src/blueprints_gallery.py`](src/blueprints_gallery.py) | [`src/cloud_landing_zone_blueprints.py`](src/cloud_landing_zone_blueprints.py) | [`src/eu_sovereign_blueprints.py`](src/eu_sovereign_blueprints.py) | [`src/neoclouds_blueprints.py`](src/neoclouds_blueprints.py) | [`src/ai_engineering_blueprint.py`](src/ai_engineering_blueprint.py) | [`src/devops_big_picture_generator.py`](src/devops_big_picture_generator.py) | [`src/ai_big_picture_generator.py`](src/ai_big_picture_generator.py) - Deterministic dark-slate SVG architecture diagrams, blueprints gallery, Sovereign Cloud, GPU Neoclouds, and AI Engineering blueprints.
 - **README Metrics Updater:** [`src/readme_updater.py`](src/readme_updater.py) - Dynamic database-driven updater for Heart Stats, Top Categories, Growth Charts, and Major Ecosystem Pillars.
 - **Video Hub Enrichment:** [`src/enrich_videos.py`](src/enrich_videos.py) - High-fidelity synthesis using **yt-dlp** and transcripts.
@@ -1589,7 +1603,7 @@ Nubenetes prioritizes high-value technical documents through a specialized prese
 ### 14.1. Special Assets Management
 Certain files (Introduction, YAML, Awesome repos) are designated as **Special Assets** ([`data/special_assets.yaml`](data/special_assets.yaml)) due to their foundational importance. These include:
 - **Introduction and Fundamentals**: High-impact fundamental selection for V2, with 100% preservation in V1.
-- **Visual Architecture Blueprints:** Curated dark-slate SVG gallery and decision matrices in [`v2-docs/blueprints.md`](v2-docs/blueprints.md) (76 blueprints across 7 tracks) paired with [`v2-docs/introduction.md`](v2-docs/introduction.md) and [`docs/introduction.md`](docs/introduction.md).
+- **Visual Architecture Blueprints:** Curated dark-slate SVG gallery and decision matrices in [`v2-docs/blueprints.md`](v2-docs/blueprints.md) (133 blueprints across 8 tracks) paired with [`v2-docs/introduction.md`](v2-docs/introduction.md) and [`docs/introduction.md`](docs/introduction.md).
 - **YAML and JSON Ecosystem**: Exhaustive technical references for configuration languages.
 - **Awesome Repositories**: Preserved curation lists that act as gateways to specialized sub-ecosystems.
 
