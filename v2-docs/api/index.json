@@ -12,7 +12,7 @@
     "api_explore_index": "https://nubenetes.com/api/explore-index.json",
     "api_mcp_manifest": "https://nubenetes.com/api/mcp.json",
     "mcp_well_known": "https://nubenetes.com/.well-known/mcp.json",
-    "mcp_remote_server": "https://mcp.nubenetes.workers.dev/mcp",
+    "mcp_remote_server": "https://mcp.nubenetes.com/mcp",
     "api_category_template": "https://nubenetes.com/api/categories/{slug}.json",
     "v1_archive": "https://nubenetes.com/v1/"
   },

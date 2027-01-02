@@ -244,6 +244,8 @@ class TestExploreAndMcp(unittest.TestCase):
         ):
             chk = subprocess.run(["git", "check-ignore", "-q", rel], cwd=str(ROOT), check=False)
             self.assertNotEqual(chk.returncode, 0, f"{rel} must NOT be gitignored")
+        well_known = json.loads((ROOT / "v2-docs" / ".well-known" / "mcp.json").read_text(encoding="utf-8"))
+        self.assertEqual(well_known.get("url"), "https://mcp.nubenetes.com/mcp")
 
     def test_worker_streamable_http_mcp_server_and_fallback(self):
         script = r"""
@@ -446,12 +448,17 @@ console.log("WORKER_MCP_OK");
 import assert from "node:assert/strict";
 import worker from "./workers/mcp/src/index.mjs";
 
-const rootGet = await worker.fetch(new Request("https://mcp.nubenetes.workers.dev/", { method: "GET" }));
+const rootGet = await worker.fetch(new Request("https://mcp.nubenetes.com/", { method: "GET" }));
 assert.equal(rootGet.status, 200);
 const rootJson = await rootGet.json();
-assert.equal(rootJson.url, "https://mcp.nubenetes.workers.dev/mcp");
+assert.equal(rootJson.url, "https://mcp.nubenetes.com/mcp");
 
-const rootInit = await worker.fetch(new Request("https://mcp.nubenetes.workers.dev/", {
+const healthRes = await worker.fetch(new Request("https://mcp.nubenetes.com/healthz", { method: "GET" }));
+assert.equal(healthRes.status, 200);
+const healthJson = await healthRes.json();
+assert.equal(healthJson.status, "ok");
+
+const rootInit = await worker.fetch(new Request("https://mcp.nubenetes.com/", {
   method: "POST",
   headers: { "Content-Type": "application/json" },
   body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18" } }),
@@ -459,7 +466,7 @@ const rootInit = await worker.fetch(new Request("https://mcp.nubenetes.workers.d
 assert.equal(rootInit.status, 200);
 assert.equal((await rootInit.json()).result.serverInfo.name, "nubenetes-mcp");
 
-const mcpInit = await worker.fetch(new Request("https://mcp.nubenetes.workers.dev/mcp", {
+const mcpInit = await worker.fetch(new Request("https://mcp.nubenetes.com/mcp", {
   method: "POST",
   headers: { "Content-Type": "application/json" },
   body: JSON.stringify({ jsonrpc: "2.0", id: 2, method: "ping" }),
@@ -467,7 +474,14 @@ const mcpInit = await worker.fetch(new Request("https://mcp.nubenetes.workers.de
 assert.equal(mcpInit.status, 200);
 assert.equal(mcpInit.headers.get("X-Content-Type-Options"), "nosniff");
 
-const unk = await worker.fetch(new Request("https://mcp.nubenetes.workers.dev/unknown", { method: "GET" }));
+const fallbackInit = await worker.fetch(new Request("https://mcp.nubenetes.workers.dev/mcp", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ jsonrpc: "2.0", id: 3, method: "ping" }),
+}));
+assert.equal(fallbackInit.status, 200);
+
+const unk = await worker.fetch(new Request("https://mcp.nubenetes.com/unknown", { method: "GET" }));
 assert.equal(unk.status, 404);
 console.log("DEDICATED_MCP_WORKER_OK");
 """
@@ -537,7 +551,7 @@ byId["nb-exp-dim"].value = "all";
 byId["nb-exp-cat"].value = "all";
 
 const root = new MockEl("div", "nb-explore-app");
-const mcpDialog = new MockEl("dialog", "nb-mcp-dialog", { "data-mcp-url": "https://mcp.nubenetes.workers.dev/mcp", closedby: "any" });
+const mcpDialog = new MockEl("dialog", "nb-mcp-dialog", { "data-mcp-url": "https://mcp.nubenetes.com/mcp", closedby: "any" });
 mcpDialog.open = false;
 mcpDialog.showModal = function () { this.open = true; this.setAttribute("open", ""); };
 mcpDialog.close = function () { this.open = false; };

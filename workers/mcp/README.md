@@ -2,15 +2,15 @@
 
 Standalone, zero-secret, zero-Durable-Object Cloudflare Worker serving the read-only Nubenetes V2 **Streamable HTTP MCP server** at:
 
-- **Primary MCP Endpoint:** `https://mcp.nubenetes.workers.dev/mcp` (also responds on `/`)
-- **Discovery Manifest:** `https://mcp.nubenetes.workers.dev/.well-known/mcp.json` (mirrored on `https://nubenetes.com/.well-known/mcp.json`)
+- **Primary MCP Endpoint:** `https://mcp.nubenetes.com/mcp` (also responds on `/`, health check at `/healthz`, and `workers.dev` fallback at `https://mcp.nubenetes.workers.dev/mcp`)
+- **Discovery Manifest:** `https://mcp.nubenetes.com/.well-known/mcp.json` (mirrored on `https://nubenetes.com/.well-known/mcp.json`)
 
 ## Isolation and Security Guarantees
 
 1. **Zero Secrets:** No API keys or environment secrets exist in this Worker.
 2. **Zero Durable Objects:** Completely decoupled from `nubenetes-v2-advisor-proxy` and its `FinOpsBudgetLedger` (`<= €3.00/month`).
 3. **Dedicated Runtime:** Separate `128 MB` V8 isolate and independent Cloudflare Workers metrics/logs.
-4. **Zero DNS Changes:** Uses Cloudflare's free `*.nubenetes.workers.dev` subdomain without touching `nubenetes.com` DNS or DNSSEC.
+4. **Isolated Custom Domain:** `nubenetes.com` and `www.nubenetes.com` stay in `DNS only` mode straight to GitHub Pages, while `mcp.nubenetes.com` binds exclusively to this isolated Worker via Cloudflare Custom Domains.
 5. **Anti-DoS Hardening (shared engine `workers/advisor-proxy/src/mcp_server.mjs`):**
    - `Content-Type: application/json` required on `POST` (`HTTP 415`).
    - Max `32 KB` request payload (`HTTP 413`).

@@ -31,7 +31,7 @@ from src.temporal_utils import (
     is_archived_entry,
 )
 
-DEFAULT_REMOTE_MCP_URL = "https://mcp.nubenetes.workers.dev/mcp"
+DEFAULT_REMOTE_MCP_URL = "https://mcp.nubenetes.com/mcp"
 
 
 def resolve_remote_mcp_url(mkdocs_path: str = "v2-mkdocs.yml") -> str:
