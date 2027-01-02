@@ -537,6 +537,14 @@ def render_explore_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> st
         json.dumps({"servers": {"nubenetes": {"type": "http", "url": remote_mcp}}}, indent=2),
         quote=False,
     )
+    snippet_agy_cli = html.escape(
+        f"agy mcp add nubenetes {remote_mcp}",
+        quote=False,
+    )
+    snippet_agy_json = html.escape(
+        json.dumps({"mcpServers": {"nubenetes": {"serverUrl": remote_mcp}}}, indent=2),
+        quote=False,
+    )
     snippet_gemini = html.escape(
         json.dumps({"mcpServers": {"nubenetes": {"httpUrl": remote_mcp}}}, indent=2),
         quote=False,
@@ -758,8 +766,18 @@ def render_explore_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> st
         '      <div role="tabpanel" aria-labelledby="nb-mcp-tab-agy" hidden="until-found">\n'
         '        <div class="nb-mcp-panel-inner">\n'
         '          <div class="nb-mcp-snippet-row">\n'
-        '            <span class="nb-mcp-snippet-label">Antigravity mcp_config.json / ~/.gemini/settings.json</span>\n'
-        '            <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-gemini" aria-label="Copy Antigravity and Gemini CLI config">Copy</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '            <span class="nb-mcp-snippet-label">Google Antigravity CLI (1 command)</span>\n'
+        '            <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-agy-cli" aria-label="Copy Antigravity CLI command">Copy</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '          </div>\n'
+        f'          <pre class="nb-mcp-pre"><code id="nb-mcp-snip-agy-cli">{snippet_agy_cli}</code></pre>\n'
+        '          <div class="nb-mcp-snippet-row">\n'
+        '            <span class="nb-mcp-snippet-label">Antigravity ~/.gemini/config/mcp_config.json</span>\n'
+        '            <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-agy-json" aria-label="Copy Antigravity JSON config">Copy</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '          </div>\n'
+        f'          <pre class="nb-mcp-pre"><code id="nb-mcp-snip-agy-json">{snippet_agy_json}</code></pre>\n'
+        '          <div class="nb-mcp-snippet-row">\n'
+        '            <span class="nb-mcp-snippet-label">Gemini CLI ~/.gemini/settings.json</span>\n'
+        '            <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-gemini" aria-label="Copy Gemini CLI JSON config">Copy</button><span class="nb-copy-tip" role="status"></span></span>\n'
         '          </div>\n'
         f'          <pre class="nb-mcp-pre"><code id="nb-mcp-snip-gemini">{snippet_gemini}</code></pre>\n'
         '        </div>\n'
@@ -819,13 +837,20 @@ def render_mcp_guide_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> 
         "- Name: nubenetes\n"
         f"- URL: {remote_mcp}\n"
         "- Type: HTTP (Streamable HTTP), read-only, no account, API key, or password\n\n"
-        "If you can add MCP servers yourself, configure it across my projects and tell me whether I need to restart anything. "
-        "If you cannot, walk me step by step through adding it in this app (full instructions: https://nubenetes.com/mcp/).\n\n"
+        "If you can add MCP servers yourself (Google Antigravity, Claude Code, OpenAI Codex, Cursor, VS Code Copilot, Gemini CLI), "
+        "configure it across my projects (note: Antigravity uses 'serverUrl' in mcp_config.json; Gemini CLI uses 'httpUrl' in settings.json) "
+        "and tell me whether I need to restart anything. If you cannot (Claude, ChatGPT, Perplexity, Mistral Le Chat), "
+        "walk me step by step through adding it in this app (full guide: https://nubenetes.com/mcp/).\n\n"
         "Whenever you answer using Nubenetes data, cite the direct resource URLs, publication or push years, SPDX licenses, "
-        "and Nubenetes Architecture Blueprint links.",
+        "permissive alternatives when flagged, and Nubenetes Architecture Blueprint links.",
         quote=False,
     ).replace("\n\n", "&#10;&#10;")
 
+    sn_agy_cli = html.escape(f"agy mcp add nubenetes {remote_mcp}", quote=False)
+    sn_agy_json = html.escape(
+        json.dumps({"mcpServers": {"nubenetes": {"serverUrl": remote_mcp}}}, indent=2),
+        quote=False,
+    )
     sn_claude_cli = html.escape(f"claude mcp add --transport http nubenetes {remote_mcp}", quote=False)
     sn_codex_cli = html.escape(f"codex mcp add nubenetes --url {remote_mcp}", quote=False)
     sn_cursor = html.escape(
@@ -851,28 +876,133 @@ def render_mcp_guide_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> 
     ).replace("\n\n", "&#10;&#10;")
 
     q1 = html.escape(
-        "Using Nubenetes, recommend CNCF Graduated or Incubating Kubernetes networking and eBPF tools "
-        "updated in the last 2 years under Apache-2.0 or MIT, plus matching SVG architecture blueprints.",
+        "Run audit_stack_governance on terraform, vault, redis, grafana, cilium, argocd, and prometheus. "
+        "Flag any BSL, SSPL, or AGPL licenses or archived repositories and list permissive FOSS alternatives.",
         quote=False,
     )
+    q1_call = html.escape(
+        json.dumps({"tool": "audit_stack_governance", "arguments": {"tools": ["terraform", "vault", "redis", "grafana", "cilium", "argocd", "prometheus"]}}, indent=2),
+        quote=False,
+    )
+    q1_out = html.escape(
+        json.dumps({
+            "source": "explore-index",
+            "audited": 7,
+            "results": [
+                {"query": "terraform", "status": "flagged", "risks": ["restrictive_license"], "license": "BSL-1.1", "url": "https://github.com/hashicorp/terraform", "permissive_alternatives": ["OpenTofu", "Pulumi", "Crossplane"]},
+                {"query": "vault", "status": "flagged", "risks": ["restrictive_license"], "license": "BSL-1.1", "url": "https://github.com/hashicorp/vault", "permissive_alternatives": ["OpenBao", "External Secrets Operator"]},
+                {"query": "redis", "status": "flagged", "risks": ["restrictive_license"], "license": "AGPL-3.0 / RSALv2 / SSPLv1", "url": "https://github.com/redis/redis", "permissive_alternatives": ["Valkey", "Dragonfly"]},
+                {"query": "grafana", "status": "flagged", "risks": ["restrictive_license"], "license": "AGPL-3.0", "url": "https://github.com/grafana/grafana", "permissive_alternatives": ["Perses"]},
+                {"query": "cilium", "status": "ok", "risks": [], "license": "Apache-2.0", "cncf_status": "graduated", "url": "https://github.com/cilium/cilium", "pushed_at": "2026-12"},
+                {"query": "argocd", "status": "ok", "risks": [], "license": "Apache-2.0", "cncf_status": "graduated", "url": "https://github.com/argoproj/argo-cd", "pushed_at": "2026-12"},
+                {"query": "prometheus", "status": "ok", "risks": [], "license": "Apache-2.0", "cncf_status": "graduated", "url": "https://github.com/prometheus/prometheus", "pushed_at": "2026-10"},
+            ],
+        }, indent=2),
+        quote=False,
+    )
+
     q2 = html.escape(
+        "Using Nubenetes, list CNCF Graduated Kubernetes tools updated in the last 2 years under Apache-2.0 or MIT, "
+        "sorted by GitHub stars, plus links to their category hubs.",
+        quote=False,
+    )
+    q2_call = html.escape(
+        json.dumps({"tool": "search_resources", "arguments": {"last_years": 2, "license_kind": "permissive", "cncf_status": "graduated", "sort_by": "stars", "limit": 4}}, indent=2),
+        quote=False,
+    )
+    q2_out = html.escape(
+        json.dumps({
+            "source": "explore-index",
+            "total_matches": 10,
+            "returned": 4,
+            "sort_by": "stars",
+            "year_mode": "effective",
+            "results": [
+                {"title": "Kubernetes", "url": "https://github.com/kubernetes/kubernetes", "category": "kubernetes", "license": "Apache-2.0", "cncf_status": "graduated", "pushed_at": "2026-11", "gh_stars": 129107},
+                {"title": "Prometheus", "url": "https://github.com/prometheus/prometheus", "category": "prometheus", "license": "Apache-2.0", "cncf_status": "graduated", "pushed_at": "2026-10", "gh_stars": 66763},
+                {"title": "Istio", "url": "https://github.com/istio/istio", "category": "istio", "license": "Apache-2.0", "cncf_status": "graduated", "pushed_at": "2026-11", "gh_stars": 38478},
+                {"title": "Helm", "url": "https://github.com/helm/helm", "category": "helm", "license": "Apache-2.0", "cncf_status": "graduated", "pushed_at": "2026-10", "gh_stars": 30385},
+            ],
+        }, indent=2),
+        quote=False,
+    )
+
+    q3 = html.escape(
         "Compare Kubernetes autoscaling tools published between 2021-2023 against 2025-2027 releases in Nubenetes, "
         "and link the HPA, KEDA, and Karpenter architecture blueprints.",
         quote=False,
     )
-    q3 = html.escape(
-        "Run audit_stack_governance on terraform, vault, redis, cilium, argocd, prometheus, grafana, opentelemetry. "
-        "Flag any BSL, SSPL, or AGPL licenses or archived repositories and suggest permissive FOSS alternatives.",
+    q3_call = html.escape(
+        json.dumps([
+            {"tool": "search_resources", "arguments": {"query": "autoscaling pub:2021-2023", "limit": 5}},
+            {"tool": "search_resources", "arguments": {"query": "autoscaling", "last_years": 2, "year_mode": "published", "limit": 5}},
+            {"tool": "search_blueprints", "arguments": {"query": "autoscaling", "limit": 3}},
+        ], indent=2),
         quote=False,
     )
+    q3_out = html.escape(
+        json.dumps({
+            "window_a": "pub:2021-2023 (year_mode=published — original publication date)",
+            "window_b": "last_years=2 (2025-2027 fresh releases)",
+            "note": "Use year_mode='effective' (default) to include mature repos still actively pushed in 2026.",
+        }, indent=2),
+        quote=False,
+    )
+
     q4 = html.escape(
         "We are a European SRE team exiting VMware under DORA. Find sovereign-ready virtualization resources, "
-        "KubeVirt and OpenShift Virtualization blueprints, and EU cloud providers in Nubenetes.",
+        "KubeVirt and OpenShift Virtualization blueprints, and direct SVG URLs in Nubenetes.",
         quote=False,
     )
+    q4_call = html.escape(
+        json.dumps({"tool": "search_blueprints", "arguments": {"query": "vmware exit", "limit": 2}}, indent=2),
+        quote=False,
+    )
+    q4_out = html.escape(
+        json.dumps({
+            "source": "explore-index",
+            "total_matches": 3,
+            "returned": 2,
+            "results": [
+                {
+                    "title": "Architecture Comparison: KubeVirt vs. KubeSwift for Enterprise VMs, Kubernetes-on-Kubernetes and AI Agent Sandboxes",
+                    "url": "https://nubenetes.com/kubernetes-on-premise/#architectural-blueprint-kubevirt-vs-kubeswift-enterprise-virtualization-and-ai-agent-microvm-comparison",
+                    "svg_url": "https://nubenetes.com/images/nubenetes_kubevirt_vs_kubeswift_comparison.svg",
+                    "clouds": ["EU Sovereign & On-Prem", "Kubernetes & CNCF"],
+                },
+                {
+                    "title": "Enterprise Kubernetes Virtualization and VMware Exit Platforms: OpenShift Virtualization 5 vs. SUSE Harvester (RKE2)",
+                    "category_slug": "vmware-exit-virtualization",
+                    "clouds": ["EU Sovereign & On-Prem", "Kubernetes & CNCF"],
+                },
+            ],
+        }, indent=2),
+        quote=False,
+    )
+
     q5 = html.escape(
         "List fresh enterprise AI agent, MCP security, and hybrid RAG tools from the last 1 year in Nubenetes, "
         "along with the key AI Engineering SVG blueprints to review first.",
+        quote=False,
+    )
+    q5_call = html.escape(
+        json.dumps([
+            {"tool": "get_category_hub", "arguments": {"slug": "ai-agents-mcp"}},
+            {"tool": "search_resources", "arguments": {"query": "mcp security", "last_years": 1, "limit": 5}},
+        ], indent=2),
+        quote=False,
+    )
+
+    q6 = html.escape(
+        "Find Nubenetes architecture blueprints covering Kubernetes v1.38 GPU DRA partitioning, Dynamic Pods for AI agents, "
+        "and eBPF observability with OpenTelemetry.",
+        quote=False,
+    )
+    q6_call = html.escape(
+        json.dumps([
+            {"tool": "search_blueprints", "arguments": {"query": "1.38", "limit": 5}},
+            {"tool": "search_blueprints", "arguments": {"query": "ebpf opentelemetry", "limit": 5}},
+        ], indent=2),
         quote=False,
     )
 
@@ -883,14 +1013,20 @@ def render_mcp_guide_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> 
         'name: "Connect Your AI to Nubenetes (Public MCP Server)"\n'
         "trust: verified\n"
         "freshness: active\n"
-        f'description: "Step-by-step English guide to connect Claude, ChatGPT, Claude Code, OpenAI Codex, Cursor, VS Code, and Gemini CLI to Nubenetes\'s free public Streamable HTTP MCP server ({remote_mcp})."\n'
+        f'description: "Step-by-step English guide to connect Google Antigravity, Claude, ChatGPT, Cursor, VS Code Copilot, OpenAI Codex, Perplexity, Mistral Le Chat, and Gemini CLI to Nubenetes\'s free public Streamable HTTP MCP server ({remote_mcp})."\n'
         "search:\n"
         "  boost: 3\n"
         "---\n\n"
         "# Connect Your AI to Nubenetes\n\n"
         '<div id="nb-mcp-guide-page" class="nb-mcp-guide" markdown="0">\n'
         '  <div class="nb-mcp-guide__hero">\n'
-        f'    <p class="nb-mcp-guide__lead">Connect <strong>Claude, ChatGPT, Claude Code, OpenAI Codex, Cursor, VS Code, Gemini CLI</strong>, or any MCP-compatible assistant and ask in your own words (in English, Spanish, or any language). It is <strong>100% free (€0.00)</strong>, requires <strong>no Nubenetes account or API key</strong>, and is <strong>strictly read-only</strong> across <strong>{r_cnt:,}+ curated resources</strong>, <strong>{bp_cnt} original vector SVG Architecture Blueprints</strong>, and <strong>{c_cnt} Category Hubs</strong>.</p>\n'
+        f'    <p class="nb-mcp-guide__lead">Connect <strong>Google Antigravity, Claude, ChatGPT, Cursor, VS Code Copilot, OpenAI Codex, Perplexity, Mistral Le Chat, Gemini CLI</strong>, or any MCP-compatible assistant and ask in your own words (in English, Spanish, or any language). It is <strong>100% free (€0.00)</strong>, requires <strong>no Nubenetes account or API key</strong>, and is <strong>strictly read-only</strong> across <strong>{r_cnt:,}+ curated resources</strong>, <strong>{bp_cnt} original vector SVG Architecture Blueprints</strong>, and <strong>{c_cnt} Category Hubs</strong>.</p>\n'
+        '    <div class="nb-mcp-guide__caps">\n'
+        '      <span class="nb-mcp-guide__cap-pill">⏱️ Time Windows: 1–5y or Any [Y1–Y2] Range</span>\n'
+        '      <span class="nb-mcp-guide__cap-pill">⚖️ SPDX License &amp; BSL/SSPL/AGPL Audit</span>\n'
+        f'      <span class="nb-mcp-guide__cap-pill">📐 {bp_cnt} Vector SVG Blueprints</span>\n'
+        '      <span class="nb-mcp-guide__cap-pill">🔒 €0.00 · Zero Auth · Zero Prompt Logging</span>\n'
+        '    </div>\n'
         '    <div class="nb-mcp-guide__facts">\n'
         '      <div class="nb-mcp-guide__fact">\n'
         '        <span class="nb-mcp-guide__fact-label">Server Name</span>\n'
@@ -918,7 +1054,7 @@ def render_mcp_guide_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> 
         '  </div>\n'
         '</div>\n\n'
         "## Copy, Paste, and You Are Done\n\n"
-        "Paste this prompt directly into your AI assistant. Coding agents (**Claude Code**, **Codex**, **Cursor**, **Gemini CLI**, **Antigravity**) can configure the server themselves; chat apps (**Claude**, **ChatGPT**) will tell you the exact buttons to click. Prefer to do it manually? Follow the step-by-step cards below.\n\n"
+        "Paste this prompt directly into your AI assistant. Coding agents (**Google Antigravity**, **Claude Code**, **OpenAI Codex**, **Cursor**, **VS Code Copilot**, **Gemini CLI**) can configure the server themselves; chat apps (**Claude**, **ChatGPT**, **Perplexity**, **Mistral Le Chat**) will tell you the exact buttons to click. Prefer to do it manually? Follow the step-by-step UI cards below.\n\n"
         '<div class="nb-mcp-guide__card" markdown="0">\n'
         '  <div class="nb-mcp-snippet-row">\n'
         '    <span class="nb-mcp-snippet-label">Self-connecting setup prompt</span>\n'
@@ -926,29 +1062,79 @@ def render_mcp_guide_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> 
         '  </div>\n'
         f'  <pre class="nb-mcp-pre nb-mcp-guide__prompt"><code id="nb-mcp-magic-prompt">{magic_prompt}</code></pre>\n'
         '</div>\n\n'
-        "## Connect in Web AI Assistants\n\n"
+        "## Connect via App and Editor UI\n\n"
         '<div class="nb-mcp-guide__grid" markdown="0">\n'
         '  <article class="nb-mcp-guide__card">\n'
-        '    <h3>In Claude (Claude Web and Desktop)</h3>\n'
+        '    <h3>Claude (Claude Web and Desktop)</h3>\n'
         '    <ol class="nb-mcp-guide__steps">\n'
         '      <li>Open <a href="https://claude.ai/customize/connectors" target="_blank" rel="noopener noreferrer">claude.ai/customize/connectors</a> (or <strong>Settings → Connectors</strong> in Claude Desktop), click <strong>+ Add</strong>, and select <strong>Add custom connector</strong>.</li>\n'
-        f'      <li>Paste the server URL:<div class="nb-mcp-guide__inline-url"><code id="nb-mcp-claude-web-url">{esc_mcp}</code><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-claude-web-url" aria-label="Copy URL for Claude">Copy</button><span class="nb-copy-tip" role="status"></span></span></div>Then click <strong>Continue</strong>, select <strong>No sign-in</strong>, and finish with <strong>Add</strong>.</li>\n'
+        f'      <li>Paste the server URL:<div class="nb-mcp-guide__inline-url"><code id="nb-mcp-ui-url-claude">{esc_mcp}</code><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-ui-url-claude" aria-label="Copy URL for Claude">Copy</button><span class="nb-copy-tip" role="status"></span></span></div>Click <strong>Continue</strong>, select <strong>No sign-in</strong>, and finish with <strong>Add</strong>.</li>\n'
         '      <li>In any chat, click <strong>+</strong>, open <strong>Connectors</strong>, and switch <strong>nubenetes</strong> on.</li>\n'
         '    </ol>\n'
-        '    <p class="nb-mcp-guide__note">Free Claude accounts allow one custom connector. On Team or Enterprise plans, your workspace administrator enables custom connectors.</p>\n'
+        '    <p class="nb-mcp-guide__note">Free Claude accounts allow one custom connector. On Team or Enterprise plans, your workspace admin enables custom connectors.</p>\n'
         '  </article>\n'
         '  <article class="nb-mcp-guide__card">\n'
-        '    <h3>In ChatGPT (Web and Desktop)</h3>\n'
+        '    <h3>ChatGPT (Web and Desktop)</h3>\n'
         '    <ol class="nb-mcp-guide__steps">\n'
         '      <li>Open <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">chatgpt.com</a>, go to <strong>Settings → Connectors</strong> (or custom MCP server / Developer Mode plugin creation), and click <strong>+</strong> / <strong>Create</strong>.</li>\n'
-        f'      <li>Name it <code>nubenetes</code>, paste the Server URL:<div class="nb-mcp-guide__inline-url"><code id="nb-mcp-chatgpt-url">{esc_mcp}</code><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-chatgpt-url" aria-label="Copy URL for ChatGPT">Copy</button><span class="nb-copy-tip" role="status"></span></span></div>Choose <strong>No authentication</strong>, accept the confirmation prompt, and save.</li>\n'
+        f'      <li>Name it <code>nubenetes</code>, paste the Server URL:<div class="nb-mcp-guide__inline-url"><code id="nb-mcp-ui-url-chatgpt">{esc_mcp}</code><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-ui-url-chatgpt" aria-label="Copy URL for ChatGPT">Copy</button><span class="nb-copy-tip" role="status"></span></span></div>Choose <strong>No authentication</strong>, accept the confirmation prompt, and save.</li>\n'
         '      <li>Enable <strong>nubenetes</strong> from the chat tools menu (or mention <code>@nubenetes</code>) and ask your question.</li>\n'
         '    </ol>\n'
         '    <p class="nb-mcp-guide__note">Availability of custom MCP servers depends on your OpenAI plan and workspace policy.</p>\n'
         '  </article>\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>Google Antigravity (App and IDE)</h3>\n'
+        '    <ol class="nb-mcp-guide__steps">\n'
+        '      <li><strong>Antigravity App:</strong> open <strong>Plugins → Installed</strong>, scroll to <strong>MCP Servers</strong>, click <strong>Add MCP Server (+)</strong>, and choose <strong>+ Custom</strong>. (In <strong>Antigravity IDE</strong>: click <strong>…</strong> in the agent panel → <strong>MCP Servers → Manage MCP Servers</strong>.)</li>\n'
+        f'      <li>Enter the Server URL:<div class="nb-mcp-guide__inline-url"><code id="nb-mcp-ui-url-agy">{esc_mcp}</code><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-ui-url-agy" aria-label="Copy URL for Google Antigravity">Copy</button><span class="nb-copy-tip" role="status"></span></span></div>Click <strong>Continue</strong>, confirm name <code>nubenetes</code> (leave OAuth on <strong>Automatic</strong>, no extra headers needed), and click <strong>Add</strong>.</li>\n'
+        '      <li>Inspect or restart it anytime under <strong>MCP Servers</strong> or with <code>/mcp</code> in <code>agy</code> CLI.</li>\n'
+        '    </ol>\n'
+        '    <p class="nb-mcp-guide__note">If <strong>MCP Servers</strong> is hidden in the App, switch <strong>Settings → General → Interface Layout</strong> to <strong>Software Engineering</strong>.</p>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>Cursor (Settings UI)</h3>\n'
+        '    <ol class="nb-mcp-guide__steps">\n'
+        '      <li>Open <strong>Cursor Settings</strong> (<code>Ctrl/Cmd + Shift + J</code>) and navigate to <strong>Tools and Integrations → MCP</strong>.</li>\n'
+        f'      <li>Click <strong>Add new MCP server</strong> and register the remote URL in <code>mcp.json</code>:<div class="nb-mcp-guide__inline-url"><code id="nb-mcp-ui-url-cursor">{esc_mcp}</code><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-ui-url-cursor" aria-label="Copy URL for Cursor">Copy</button><span class="nb-copy-tip" role="status"></span></span></div></li>\n'
+        '      <li>Save the file and confirm <strong>nubenetes</strong> shows a green dot with <strong>5 tools</strong> enabled.</li>\n'
+        '    </ol>\n'
+        '    <p class="nb-mcp-guide__note">Cursor supports both global (<code>~/.cursor/mcp.json</code>) and per-repository (<code>.cursor/mcp.json</code>) configs.</p>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>VS Code and GitHub Copilot (Command Palette UI)</h3>\n'
+        '    <ol class="nb-mcp-guide__steps">\n'
+        '      <li>Press <code>Ctrl/Cmd + Shift + P</code> to open the Command Palette and run <strong>MCP: Add Server</strong>.</li>\n'
+        f'      <li>Select <strong>HTTP</strong> (Streamable HTTP) and paste the URL:<div class="nb-mcp-guide__inline-url"><code id="nb-mcp-ui-url-vscode">{esc_mcp}</code><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-ui-url-vscode" aria-label="Copy URL for VS Code">Copy</button><span class="nb-copy-tip" role="status"></span></span></div>Enter Server ID <code>nubenetes</code> and choose User or Workspace scope.</li>\n'
+        '      <li>Verify active tools with <strong>MCP: List Servers</strong> and query directly inside Copilot Agent mode.</li>\n'
+        '    </ol>\n'
+        '    <p class="nb-mcp-guide__note">No OAuth or API key prompt appears because the Nubenetes MCP server is public and read-only.</p>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>Perplexity and Mistral Le Chat</h3>\n'
+        '    <ol class="nb-mcp-guide__steps">\n'
+        '      <li><strong>Perplexity:</strong> open <strong>Plugins → Add custom → Add MCP connector → Remote</strong>. <strong>Mistral Le Chat:</strong> open <strong>Settings → Connectors → Add custom MCP server</strong>.</li>\n'
+        f'      <li>Enter name <code>nubenetes</code>, select <strong>Streamable HTTP</strong> / <strong>No authentication</strong>, and paste:<div class="nb-mcp-guide__inline-url"><code id="nb-mcp-ui-url-perp">{esc_mcp}</code><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-ui-url-perp" aria-label="Copy URL for Perplexity and Le Chat">Copy</button><span class="nb-copy-tip" role="status"></span></span></div></li>\n'
+        '      <li>Save and toggle <strong>nubenetes</strong> on inside your chat to pull verified links and blueprints.</li>\n'
+        '    </ol>\n'
+        '    <p class="nb-mcp-guide__note">Works identically in any other client supporting remote Streamable HTTP MCP with zero authentication.</p>\n'
+        '  </article>\n'
         '</div>\n\n'
-        "## Connect in Coding Agents and IDEs\n\n"
+        "## One-Line Terminal Commands and JSON Configs\n\n"
         '<div class="nb-mcp-guide__grid" markdown="0">\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>Google Antigravity (agy CLI and mcp_config.json)</h3>\n'
+        '    <div class="nb-mcp-snippet-row">\n'
+        '      <span class="nb-mcp-snippet-label">Run once in terminal (<code>agy</code> CLI)</span>\n'
+        '      <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-g-agy-cli">Copy Command</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '    </div>\n'
+        f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-agy-cli">{sn_agy_cli}</code></pre>\n'
+        '    <div class="nb-mcp-snippet-row">\n'
+        '      <span class="nb-mcp-snippet-label"><code>~/.gemini/config/mcp_config.json</code> (uses <code>serverUrl</code>)</span>\n'
+        '      <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-g-agy-json">Copy JSON</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '    </div>\n'
+        f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-agy-json">{sn_agy_json}</code></pre>\n'
+        '    <p class="nb-mcp-guide__note">Antigravity expects <code>serverUrl</code> (or <code>url</code>) — it does not support Gemini CLI\'s <code>httpUrl</code> key. Repo-scoped path: <code>.agents/mcp_config.json</code>.</p>\n'
+        '  </article>\n'
         '  <article class="nb-mcp-guide__card">\n'
         '    <h3>Claude Code</h3>\n'
         '    <div class="nb-mcp-snippet-row">\n'
@@ -966,9 +1152,9 @@ def render_mcp_guide_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> 
         f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-codex-cli">{sn_codex_cli}</code></pre>\n'
         '  </article>\n'
         '  <article class="nb-mcp-guide__card">\n'
-        '    <h3>Cursor</h3>\n'
+        '    <h3>Cursor and Windsurf</h3>\n'
         '    <div class="nb-mcp-snippet-row">\n'
-        '      <span class="nb-mcp-snippet-label"><code>~/.cursor/mcp.json</code> or <code>.cursor/mcp.json</code></span>\n'
+        '      <span class="nb-mcp-snippet-label"><code>~/.cursor/mcp.json</code> or Windsurf <code>mcp_config.json</code></span>\n'
         '      <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-g-cursor">Copy JSON</button><span class="nb-copy-tip" role="status"></span></span>\n'
         '    </div>\n'
         f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-cursor">{sn_cursor}</code></pre>\n'
@@ -982,58 +1168,110 @@ def render_mcp_guide_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> 
         f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-vscode">{sn_vscode}</code></pre>\n'
         '  </article>\n'
         '  <article class="nb-mcp-guide__card">\n'
-        '    <h3>Gemini CLI and Antigravity</h3>\n'
+        '    <h3>Gemini CLI, cURL, and Offline Python Stdio</h3>\n'
         '    <div class="nb-mcp-snippet-row">\n'
-        '      <span class="nb-mcp-snippet-label"><code>~/.gemini/settings.json</code> / <code>mcp_config.json</code></span>\n'
+        '      <span class="nb-mcp-snippet-label">Gemini CLI <code>~/.gemini/settings.json</code> (uses <code>httpUrl</code>)</span>\n'
         '      <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-g-gemini">Copy JSON</button><span class="nb-copy-tip" role="status"></span></span>\n'
         '    </div>\n'
         f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-gemini">{sn_gemini}</code></pre>\n'
-        '  </article>\n'
-        '  <article class="nb-mcp-guide__card">\n'
-        '    <h3>Other Clients, cURL, and Offline Mode</h3>\n'
-        f'    <p class="nb-mcp-guide__note">In Windsurf, Zed, Cline, Goose, LibreChat, or Open WebUI, add a remote <strong>HTTP (Streamable HTTP)</strong> MCP server with <strong>No Auth</strong> pointing to <code>{esc_mcp}</code>. Discovery manifest: <a href="/.well-known/mcp.json" target="_blank" rel="noopener noreferrer"><code>/.well-known/mcp.json</code></a>.</p>\n'
         '    <div class="nb-mcp-snippet-row">\n'
-        '      <span class="nb-mcp-snippet-label">Direct JSON-RPC or local Python stdio</span>\n'
+        '      <span class="nb-mcp-snippet-label">Direct JSON-RPC or offline Python <code>stdio</code></span>\n'
         '      <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-g-curl">Copy Snippet</button><span class="nb-copy-tip" role="status"></span></span>\n'
         '    </div>\n'
         f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-curl">{sn_curl}</code></pre>\n'
         '  </article>\n'
         '</div>\n\n'
-        "## What You Can Ask Nubenetes\n\n"
+        "## Real-World Usage Examples and Sample Outputs\n\n"
+        "Copy any question into your connected AI assistant, or expand **View sample tool call & output** to see the exact structured JSON returned by `https://mcp.nubenetes.com/mcp`.\n\n"
         '<div class="nb-mcp-guide__qlist" markdown="0">\n'
         '  <article class="nb-mcp-guide__qcard">\n'
-        '    <span class="nb-mcp-guide__qtag">Last 2 Years · Permissive FOSS</span>\n'
+        '    <span class="nb-mcp-guide__qtag">Example 1 · Stack License and Abandonment Audit</span>\n'
         f'    <p id="nb-mcp-q1" class="nb-mcp-guide__qtext">{q1}</p>\n'
         '    <div class="nb-mcp-snippet-row"><span></span><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-q1">Copy Question</button><span class="nb-copy-tip" role="status"></span></span></div>\n'
+        '    <details class="nb-mcp-example-details">\n'
+        '      <summary>View sample tool call &amp; live JSON output</summary>\n'
+        '      <span class="nb-mcp-example-label">Tool call</span>\n'
+        f'      <pre class="nb-mcp-pre"><code>{q1_call}</code></pre>\n'
+        '      <span class="nb-mcp-example-label">Sample response (enriched with governance overlay)</span>\n'
+        f'      <pre class="nb-mcp-pre"><code>{q1_out}</code></pre>\n'
+        '    </details>\n'
         '  </article>\n'
         '  <article class="nb-mcp-guide__qcard">\n'
-        '    <span class="nb-mcp-guide__qtag">Custom Year Range (2021–2023 vs 2025–2027)</span>\n'
+        '    <span class="nb-mcp-guide__qtag">Example 2 · Last 2 Years and Permissive CNCF</span>\n'
         f'    <p id="nb-mcp-q2" class="nb-mcp-guide__qtext">{q2}</p>\n'
         '    <div class="nb-mcp-snippet-row"><span></span><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-q2">Copy Question</button><span class="nb-copy-tip" role="status"></span></span></div>\n'
+        '    <details class="nb-mcp-example-details">\n'
+        '      <summary>View sample tool call &amp; live JSON output</summary>\n'
+        '      <span class="nb-mcp-example-label">Tool call</span>\n'
+        f'      <pre class="nb-mcp-pre"><code>{q2_call}</code></pre>\n'
+        '      <span class="nb-mcp-example-label">Sample response (live catalog data)</span>\n'
+        f'      <pre class="nb-mcp-pre"><code>{q2_out}</code></pre>\n'
+        '    </details>\n'
         '  </article>\n'
         '  <article class="nb-mcp-guide__qcard">\n'
-        '    <span class="nb-mcp-guide__qtag">License and Abandonment Audit</span>\n'
+        '    <span class="nb-mcp-guide__qtag">Example 3 · Custom Year Range (2021–2023 vs 2025–2027)</span>\n'
         f'    <p id="nb-mcp-q3" class="nb-mcp-guide__qtext">{q3}</p>\n'
         '    <div class="nb-mcp-snippet-row"><span></span><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-q3">Copy Question</button><span class="nb-copy-tip" role="status"></span></span></div>\n'
+        '    <details class="nb-mcp-example-details">\n'
+        '      <summary>View multi-call workflow</summary>\n'
+        '      <span class="nb-mcp-example-label">Tool calls</span>\n'
+        f'      <pre class="nb-mcp-pre"><code>{q3_call}</code></pre>\n'
+        '      <span class="nb-mcp-example-label">Date basis tip</span>\n'
+        f'      <pre class="nb-mcp-pre"><code>{q3_out}</code></pre>\n'
+        '    </details>\n'
         '  </article>\n'
         '  <article class="nb-mcp-guide__qcard">\n'
-        '    <span class="nb-mcp-guide__qtag">EU Sovereign Cloud and VMware Exit</span>\n'
+        '    <span class="nb-mcp-guide__qtag">Example 4 · EU Sovereign Cloud and VMware Exit</span>\n'
         f'    <p id="nb-mcp-q4" class="nb-mcp-guide__qtext">{q4}</p>\n'
         '    <div class="nb-mcp-snippet-row"><span></span><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-q4">Copy Question</button><span class="nb-copy-tip" role="status"></span></span></div>\n'
+        '    <details class="nb-mcp-example-details">\n'
+        '      <summary>View sample tool call &amp; live JSON output</summary>\n'
+        '      <span class="nb-mcp-example-label">Tool call</span>\n'
+        f'      <pre class="nb-mcp-pre"><code>{q4_call}</code></pre>\n'
+        '      <span class="nb-mcp-example-label">Sample response (direct SVG URLs included)</span>\n'
+        f'      <pre class="nb-mcp-pre"><code>{q4_out}</code></pre>\n'
+        '    </details>\n'
         '  </article>\n'
         '  <article class="nb-mcp-guide__qcard">\n'
-        '    <span class="nb-mcp-guide__qtag">Enterprise AI Agents and Hybrid RAG</span>\n'
+        '    <span class="nb-mcp-guide__qtag">Example 5 · Enterprise AI Agents and Hybrid RAG</span>\n'
         f'    <p id="nb-mcp-q5" class="nb-mcp-guide__qtext">{q5}</p>\n'
         '    <div class="nb-mcp-snippet-row"><span></span><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-q5">Copy Question</button><span class="nb-copy-tip" role="status"></span></span></div>\n'
+        '    <details class="nb-mcp-example-details">\n'
+        '      <summary>View tool call preview</summary>\n'
+        f'      <pre class="nb-mcp-pre"><code>{q5_call}</code></pre>\n'
+        '    </details>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__qcard">\n'
+        '    <span class="nb-mcp-guide__qtag">Example 6 · Kubernetes v1.38 GPU DRA and eBPF</span>\n'
+        f'    <p id="nb-mcp-q6" class="nb-mcp-guide__qtext">{q6}</p>\n'
+        '    <div class="nb-mcp-snippet-row"><span></span><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-q6">Copy Question</button><span class="nb-copy-tip" role="status"></span></span></div>\n'
+        '    <details class="nb-mcp-example-details">\n'
+        '      <summary>View tool call preview</summary>\n'
+        f'      <pre class="nb-mcp-pre"><code>{q6_call}</code></pre>\n'
+        '    </details>\n'
         '  </article>\n'
         '</div>\n\n'
+        "## Power Query DSL Cheat Sheet\n\n"
+        "The exact same operator grammar works inside MCP `search_resources`, the [Global Resource Explorer (`/explore/`)](/explore/), and all 171 Category Hubs:\n\n"
+        "| Operator | Example | Effect |\n"
+        "| :--- | :--- | :--- |\n"
+        "| `last:Ny` | `last:1y`, `last:2y`, `last:4y` | Rolling horizon back `N` years from the current portal year. |\n"
+        "| `year:A-B` / `year:A..B` | `year:2021-2024` | Effective year range (max of published or GitHub push year). |\n"
+        "| `pub:A-B` | `pub:2020-2022` | Strictly original publication year range. |\n"
+        "| `pushed:Nm` | `pushed:12m` | GitHub repositories pushed within the last `N` months. |\n"
+        "| `stars:>=N` | `stars:>=10k` | Minimum GitHub star count (`k` suffix supported). |\n"
+        "| `impact:N` | `impact:5` | Minimum Nubenetes architectural impact rating (`1..5`). |\n"
+        "| `license:...` | `license:permissive`, `license:restrictive` | Filter SPDX license class (`-bsl` excludes terms). |\n"
+        "| `cncf:...` | `cncf:graduated`, `cncf:incubating` | Filter CNCF maturity status. |\n"
+        "| `archived:false` | `archived:false` | Hide archived upstream GitHub repositories. |\n"
+        "| `type:docs` / `lang:es` | `type:docs`, `lang:es` | Official vendor/project docs or Spanish-language resources. |\n\n"
         "## Tools, Resources, and Prompts Reference\n\n"
         "| Kind | Name | What It Returns |\n"
         "| :--- | :--- | :--- |\n"
-        "| Tool | `search_resources` | Searches curated resources using `last_years` (`1..5`), `min_year`/`max_year`, `year_mode` (`effective`, `published`, `pushed`), `license_kind`, `cncf_status`, `min_gh_stars`, and Query DSL (`last:3y year:2021-2024 license:permissive -bsl`). |\n"
+        "| Tool | `search_resources` | Searches curated resources using `last_years` (`1..5`), `min_year`/`max_year`, `year_mode` (`effective`, `published`, `pushed`), `license_kind`, `cncf_status`, `min_gh_stars`, and Query DSL. |\n"
         "| Tool | `search_blueprints` | Searches original Nubenetes vector SVG Architecture Blueprints by topic, track, cloud, or role. |\n"
         "| Tool | `get_category_hub` | Loads a full category hub (metadata, top tags, and curated entries) by slug such as `kubernetes` or `ai-agents-mcp`. |\n"
-        "| Tool | `audit_stack_governance` | Audits up to 25 tools at once for `BSL`/`SSPL`/`AGPL` restrictive licenses, archived GitHub repos, and CNCF maturity. |\n"
+        "| Tool | `audit_stack_governance` | Audits up to 25 tools at once for `BSL`/`SSPL`/`AGPL`/`ELv2` restrictive licenses (with authoritative governance overlay &amp; permissive alternatives), archived GitHub repos, and CNCF maturity. |\n"
         "| Tool | `list_categories` | Lists Nubenetes dimensions and Category Hubs with resource counts and slugs. |\n"
         "| Resource | `nubenetes://portal/overview` | High-level portal summary and counts. |\n"
         "| Resource | `nubenetes://portal/blueprints` | Structured SVG Architecture Blueprints catalog JSON. |\n"

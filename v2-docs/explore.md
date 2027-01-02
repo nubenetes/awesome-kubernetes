@@ -235,8 +235,24 @@ search:
       <div role="tabpanel" aria-labelledby="nb-mcp-tab-agy" hidden="until-found">
         <div class="nb-mcp-panel-inner">
           <div class="nb-mcp-snippet-row">
-            <span class="nb-mcp-snippet-label">Antigravity mcp_config.json / ~/.gemini/settings.json</span>
-            <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-gemini" aria-label="Copy Antigravity and Gemini CLI config">Copy</button><span class="nb-copy-tip" role="status"></span></span>
+            <span class="nb-mcp-snippet-label">Google Antigravity CLI (1 command)</span>
+            <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-agy-cli" aria-label="Copy Antigravity CLI command">Copy</button><span class="nb-copy-tip" role="status"></span></span>
+          </div>
+          <pre class="nb-mcp-pre"><code id="nb-mcp-snip-agy-cli">agy mcp add nubenetes https://mcp.nubenetes.com/mcp</code></pre>
+          <div class="nb-mcp-snippet-row">
+            <span class="nb-mcp-snippet-label">Antigravity ~/.gemini/config/mcp_config.json</span>
+            <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-agy-json" aria-label="Copy Antigravity JSON config">Copy</button><span class="nb-copy-tip" role="status"></span></span>
+          </div>
+          <pre class="nb-mcp-pre"><code id="nb-mcp-snip-agy-json">{
+  "mcpServers": {
+    "nubenetes": {
+      "serverUrl": "https://mcp.nubenetes.com/mcp"
+    }
+  }
+}</code></pre>
+          <div class="nb-mcp-snippet-row">
+            <span class="nb-mcp-snippet-label">Gemini CLI ~/.gemini/settings.json</span>
+            <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-gemini" aria-label="Copy Gemini CLI JSON config">Copy</button><span class="nb-copy-tip" role="status"></span></span>
           </div>
           <pre class="nb-mcp-pre"><code id="nb-mcp-snip-gemini">{
   "mcpServers": {

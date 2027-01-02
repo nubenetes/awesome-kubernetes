@@ -739,6 +739,52 @@ function compareTuples(a, b) {
   return 0;
 }
 
+const KNOWN_GOV_PROJECTS = [
+  { aliases: ["terraform", "hashicorp/terraform"], title: "Terraform", canonical_url: "https://github.com/hashicorp/terraform", category: "terraform", license: "BSL-1.1", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["OpenTofu", "Pulumi", "Crossplane"] },
+  { aliases: ["vault", "hashicorp/vault"], title: "HashiCorp Vault", canonical_url: "https://github.com/hashicorp/vault", category: "securityascode", license: "BSL-1.1", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["OpenBao", "External Secrets Operator"] },
+  { aliases: ["consul", "hashicorp/consul"], title: "HashiCorp Consul", canonical_url: "https://github.com/hashicorp/consul", category: "servicemesh", license: "BSL-1.1", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["Cilium", "Istio", "etcd"] },
+  { aliases: ["nomad", "hashicorp/nomad"], title: "HashiCorp Nomad", canonical_url: "https://github.com/hashicorp/nomad", category: "kubernetes-alternatives", license: "BSL-1.1", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["Kubernetes", "k3s"] },
+  { aliases: ["packer", "hashicorp/packer"], title: "HashiCorp Packer", canonical_url: "https://github.com/hashicorp/packer", category: "iac", license: "BSL-1.1", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["mkosi", "bootc"] },
+  { aliases: ["boundary", "hashicorp/boundary"], title: "HashiCorp Boundary", canonical_url: "https://github.com/hashicorp/boundary", category: "securityascode", license: "BSL-1.1", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["NetBird", "Tailscale"] },
+  { aliases: ["redis", "redis/redis"], title: "Redis", canonical_url: "https://github.com/redis/redis", category: "caching", license: "AGPL-3.0 / RSALv2 / SSPLv1", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["Valkey", "Dragonfly"] },
+  { aliases: ["mongodb", "mongo", "mongodb/mongo"], title: "MongoDB", canonical_url: "https://github.com/mongodb/mongo", category: "nosql", license: "SSPL-1.0", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["FerretDB", "PostgreSQL"] },
+  { aliases: ["elasticsearch", "elastic/elasticsearch"], title: "Elasticsearch", canonical_url: "https://github.com/elastic/elasticsearch", category: "monitoring", license: "ELv2 / SSPL-1.0 / AGPL-3.0", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["OpenSearch", "VictoriaLogs"] },
+  { aliases: ["kibana", "elastic/kibana"], title: "Kibana", canonical_url: "https://github.com/elastic/kibana", category: "monitoring", license: "ELv2 / SSPL-1.0 / AGPL-3.0", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["OpenSearch Dashboards", "Perses"] },
+  { aliases: ["minio", "minio/minio"], title: "MinIO", canonical_url: "https://github.com/minio/minio", category: "kubernetes-storage", license: "AGPL-3.0", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["Rook-Ceph", "SeaweedFS", "Garage"] },
+  { aliases: ["grafana", "grafana/grafana"], title: "Grafana", canonical_url: "https://github.com/grafana/grafana", category: "grafana", license: "AGPL-3.0", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["Perses"] },
+  { aliases: ["loki", "grafana/loki"], title: "Grafana Loki", canonical_url: "https://github.com/grafana/loki", category: "grafana", license: "AGPL-3.0", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["VictoriaLogs", "OpenSearch"] },
+  { aliases: ["tempo", "grafana/tempo"], title: "Grafana Tempo", canonical_url: "https://github.com/grafana/tempo", category: "grafana", license: "AGPL-3.0", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["Jaeger", "OpenTelemetry"] },
+  { aliases: ["mimir", "grafana/mimir"], title: "Grafana Mimir", canonical_url: "https://github.com/grafana/mimir", category: "grafana", license: "AGPL-3.0", license_kind: "restrictive", cncf_status: null, permissive_alternatives: ["Thanos", "VictoriaMetrics"] },
+  { aliases: ["cilium", "cilium/cilium"], title: "Cilium", canonical_url: "https://github.com/cilium/cilium", category: "kubernetes-networking", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["argocd", "argo-cd", "argoproj/argo-cd"], title: "Argo CD", canonical_url: "https://github.com/argoproj/argo-cd", category: "argo", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["prometheus", "prometheus/prometheus"], title: "Prometheus", canonical_url: "https://github.com/prometheus/prometheus", category: "prometheus", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["kubernetes", "k8s", "kubernetes/kubernetes"], title: "Kubernetes", canonical_url: "https://github.com/kubernetes/kubernetes", category: "kubernetes", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["istio", "istio/istio"], title: "Istio", canonical_url: "https://github.com/istio/istio", category: "istio", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["envoy", "envoyproxy/envoy"], title: "Envoy", canonical_url: "https://github.com/envoyproxy/envoy", category: "servicemesh", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["helm", "helm/helm"], title: "Helm", canonical_url: "https://github.com/helm/helm", category: "helm", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["flux", "flux2", "fluxcd/flux2"], title: "Flux", canonical_url: "https://github.com/fluxcd/flux2", category: "flux", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["kubevirt", "kubevirt/kubevirt"], title: "KubeVirt", canonical_url: "https://github.com/kubevirt/kubevirt", category: "vmware-exit-virtualization", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["opentelemetry", "otel"], title: "OpenTelemetry", canonical_url: "https://github.com/open-telemetry", category: "monitoring", license: "Apache-2.0", license_kind: "permissive", cncf_status: "incubating", permissive_alternatives: [] },
+  { aliases: ["opentofu", "opentofu/opentofu"], title: "OpenTofu", canonical_url: "https://github.com/opentofu/opentofu", category: "iac", license: "MPL-2.0", license_kind: "permissive", cncf_status: "sandbox", permissive_alternatives: [] },
+  { aliases: ["valkey", "valkey-io/valkey"], title: "Valkey", canonical_url: "https://github.com/valkey-io/valkey", category: "caching", license: "BSD-3-Clause", license_kind: "permissive", cncf_status: null, permissive_alternatives: [] },
+  { aliases: ["openbao", "openbao/openbao"], title: "OpenBao", canonical_url: "https://github.com/openbao/openbao", category: "securityascode", license: "MPL-2.0", license_kind: "permissive", cncf_status: null, permissive_alternatives: [] },
+  { aliases: ["crossplane", "crossplane/crossplane"], title: "Crossplane", canonical_url: "https://github.com/crossplane/crossplane", category: "crossplane", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["kyverno", "kyverno/kyverno"], title: "Kyverno", canonical_url: "https://github.com/kyverno/kyverno", category: "securityascode", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["falco", "falcosecurity/falco"], title: "Falco", canonical_url: "https://github.com/falcosecurity/falco", category: "kubernetes-security", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["keda", "kedacore/keda"], title: "KEDA", canonical_url: "https://github.com/kedacore/keda", category: "kubernetes-autoscaling", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["cert-manager", "cert-manager/cert-manager"], title: "cert-manager", canonical_url: "https://github.com/cert-manager/cert-manager", category: "kubernetes-security", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["harbor", "goharbor/harbor"], title: "Harbor", canonical_url: "https://github.com/goharbor/harbor", category: "registries", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+  { aliases: ["backstage", "backstage/backstage"], title: "Backstage", canonical_url: "https://github.com/backstage/backstage", category: "developerportals", license: "Apache-2.0", license_kind: "permissive", cncf_status: "incubating", permissive_alternatives: [] },
+  { aliases: ["dapr", "dapr/dapr"], title: "Dapr", canonical_url: "https://github.com/dapr/dapr", category: "servicemesh", license: "Apache-2.0", license_kind: "permissive", cncf_status: "graduated", permissive_alternatives: [] },
+];
+
+const KNOWN_PROJECT_GOVERNANCE = Object.create(null);
+for (const entry of KNOWN_GOV_PROJECTS) {
+  for (const alias of entry.aliases) {
+    KNOWN_PROJECT_GOVERNANCE[alias] = entry;
+  }
+}
+
 export async function auditStackGovernance(args = {}, fetchImpl = fetch) {
   const tools = Array.isArray(args.tools) ? args.tools : [];
   if (tools.length > MAX_AUDIT_TOOLS) {
@@ -753,14 +799,23 @@ export async function auditStackGovernance(args = {}, fetchImpl = fetch) {
   for (const rawTool of tools) {
     const needle = String(rawTool || "").slice(0, MAX_TOOL_NAME_LEN).trim().toLowerCase();
     if (!needle) continue;
+    const gov = KNOWN_PROJECT_GOVERNANCE[needle] || KNOWN_PROJECT_GOVERNANCE[needle.replace(/_/g, "-")] || null;
+    const govPrefix = gov ? gov.canonical_url.toLowerCase() : "";
     const isPathQuery = needle.includes("/");
     const wbRe = isPathQuery ? null : new RegExp(`\\b${escapeRegExp(needle)}\\b`, "i");
     const prefixRe = isPathQuery ? null : new RegExp(`^${escapeRegExp(needle)}(?:\\s*[:\\-–—(]|$)`, "i");
     const prepRe = isPathQuery ? null : new RegExp(`\\b(?:for|with|on|in|using)\\s+${escapeRegExp(needle)}\\b`, "i");
 
     const scored = [];
+    const matchesGovUrl = (u) => Boolean(govPrefix && (u === govPrefix || u.startsWith(`${govPrefix}/`) || u.startsWith(`${govPrefix}?`) || u.startsWith(`${govPrefix}#`)));
     for (const it of items) {
-      const urlLow = it.url.toLowerCase();
+      const urlLow = it.url.toLowerCase().replace(/\/+$/, "");
+      if (matchesGovUrl(urlLow)) {
+        const m = urlLow.match(GH_ROOT_RE);
+        const isRoot = Boolean(m && !(m[3] || "").replace(/^\/+|\/+$/g, ""));
+        scored.push({ key: [-1, isRoot ? -1 : 0, -it.impact_stars, -(it.gh_stars ?? -1)], it });
+        continue;
+      }
       if (isPathQuery) {
         if (!urlLow.includes(needle)) continue;
         const m = urlLow.match(GH_ROOT_RE);
@@ -790,31 +845,84 @@ export async function auditStackGovernance(args = {}, fetchImpl = fetch) {
       scored.push({ key: [tier, isRoot ? -1 : 0, -it.impact_stars, -(it.gh_stars ?? -1)], it });
     }
 
-    if (!scored.length) {
+    if (!scored.length && !gov) {
       report.push({ query: rawTool, status: "not_found" });
       continue;
     }
 
     scored.sort((a, b) => compareTuples(a.key, b.key));
-    const best = scored[0].it;
+    const best = scored.length ? scored[0].it : null;
+    const bestUrlClean = best ? best.url.toLowerCase().replace(/\/+$/, "") : "";
+    const matchedCanonical = Boolean(best && matchesGovUrl(bestUrlClean));
+
+    let matchedTitle;
+    let url;
+    let category;
+    let license;
+    let licenseKind;
+    let cncfStatus;
+    let archived;
+    let legacy;
+    let pushedAt;
+    let ghStars;
+
+    if (gov && !matchedCanonical) {
+      matchedTitle = gov.title;
+      url = gov.canonical_url;
+      category = gov.category;
+      license = gov.license;
+      licenseKind = gov.license_kind;
+      cncfStatus = gov.cncf_status;
+      archived = false;
+      legacy = false;
+      pushedAt = null;
+      ghStars = null;
+    } else if (gov && matchedCanonical) {
+      matchedTitle = best.title;
+      url = /\/(releases|pull|issues|discussions)\//i.test(best.url) ? gov.canonical_url : best.url;
+      category = best.category;
+      license = best.license || gov.license;
+      licenseKind = best.license_kind || gov.license_kind;
+      cncfStatus = best.cncf_status || gov.cncf_status;
+      archived = best.archived;
+      legacy = best.legacy;
+      pushedAt = best.pushed_at;
+      ghStars = best.gh_stars;
+    } else {
+      matchedTitle = best.title;
+      url = best.url;
+      category = best.category;
+      license = best.license;
+      licenseKind = best.license_kind;
+      cncfStatus = best.cncf_status;
+      archived = best.archived;
+      legacy = best.legacy;
+      pushedAt = best.pushed_at;
+      ghStars = best.gh_stars;
+    }
+
     const risks = [];
-    if (best.archived) risks.push("archived_upstream");
-    if (best.license_kind === "restrictive") risks.push("restrictive_license");
-    if (best.legacy) risks.push("legacy_or_stale");
-    report.push({
+    if (archived) risks.push("archived_upstream");
+    if (licenseKind === "restrictive") risks.push("restrictive_license");
+    if (legacy) risks.push("legacy_or_stale");
+    const entry = {
       query: rawTool,
       status: risks.length ? "flagged" : "ok",
       risks,
-      matched_title: best.title,
-      url: best.url,
-      category: best.category,
-      license: best.license,
-      license_kind: best.license_kind,
-      cncf_status: best.cncf_status,
-      archived: best.archived,
-      pushed_at: best.pushed_at,
-      gh_stars: best.gh_stars,
-    });
+      matched_title: matchedTitle,
+      url,
+      category,
+      license,
+      license_kind: licenseKind,
+      cncf_status: cncfStatus,
+      archived,
+      pushed_at: pushedAt,
+      gh_stars: ghStars,
+    };
+    if (gov && gov.permissive_alternatives && gov.permissive_alternatives.length) {
+      entry.permissive_alternatives = gov.permissive_alternatives;
+    }
+    report.push(entry);
   }
 
   return { source: data.source, audited: report.length, results: report };

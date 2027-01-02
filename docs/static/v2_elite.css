@@ -10231,6 +10231,57 @@ textarea.nb-advisor-input {
   flex: 1 1 auto;
 }
 
+.nb-mcp-guide__caps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.nb-mcp-guide__cap-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.56rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  background: rgba(14, 165, 233, 0.12);
+}
+
+.nb-mcp-example-details {
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 8px;
+  background: rgba(2, 6, 23, 0.26);
+  padding: 0.4rem 0.62rem;
+}
+
+.nb-mcp-example-details summary {
+  cursor: pointer;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--md-accent-fg-color);
+  user-select: none;
+}
+
+.nb-mcp-example-details[open] summary {
+  margin-bottom: 0.48rem;
+}
+
+.nb-mcp-example-label {
+  display: block;
+  margin: 0.42rem 0 0.2rem;
+  font-size: 0.66rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.75;
+}
+
+.nb-mcp-example-details .nb-mcp-pre > code {
+  font-size: 0.69rem !important;
+  line-height: 1.42 !important;
+}
+
 @media (pointer: coarse) {
   .nb-mcp-guide .nb-copy-btn,
   .nb-mcp-guide .nb-mcp-ping-btn {
