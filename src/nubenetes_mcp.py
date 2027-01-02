@@ -596,10 +596,55 @@ def get_category_hub(slug: str, api_base: str = DEFAULT_API_BASE) -> Dict[str, A
     }
 
 
+_KNOWN_GOV_PROJECTS: List[Dict[str, Any]] = [
+    {"aliases": ("terraform", "hashicorp/terraform"), "title": "Terraform", "canonical_url": "https://github.com/hashicorp/terraform", "category": "terraform", "license": "BSL-1.1", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["OpenTofu", "Pulumi", "Crossplane"]},
+    {"aliases": ("vault", "hashicorp/vault"), "title": "HashiCorp Vault", "canonical_url": "https://github.com/hashicorp/vault", "category": "securityascode", "license": "BSL-1.1", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["OpenBao", "External Secrets Operator"]},
+    {"aliases": ("consul", "hashicorp/consul"), "title": "HashiCorp Consul", "canonical_url": "https://github.com/hashicorp/consul", "category": "servicemesh", "license": "BSL-1.1", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["Cilium", "Istio", "etcd"]},
+    {"aliases": ("nomad", "hashicorp/nomad"), "title": "HashiCorp Nomad", "canonical_url": "https://github.com/hashicorp/nomad", "category": "kubernetes-alternatives", "license": "BSL-1.1", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["Kubernetes", "k3s"]},
+    {"aliases": ("packer", "hashicorp/packer"), "title": "HashiCorp Packer", "canonical_url": "https://github.com/hashicorp/packer", "category": "iac", "license": "BSL-1.1", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["mkosi", "bootc"]},
+    {"aliases": ("boundary", "hashicorp/boundary"), "title": "HashiCorp Boundary", "canonical_url": "https://github.com/hashicorp/boundary", "category": "securityascode", "license": "BSL-1.1", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["NetBird", "Tailscale"]},
+    {"aliases": ("redis", "redis/redis"), "title": "Redis", "canonical_url": "https://github.com/redis/redis", "category": "caching", "license": "AGPL-3.0 / RSALv2 / SSPLv1", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["Valkey", "Dragonfly"]},
+    {"aliases": ("mongodb", "mongo", "mongodb/mongo"), "title": "MongoDB", "canonical_url": "https://github.com/mongodb/mongo", "category": "nosql", "license": "SSPL-1.0", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["FerretDB", "PostgreSQL"]},
+    {"aliases": ("elasticsearch", "elastic/elasticsearch"), "title": "Elasticsearch", "canonical_url": "https://github.com/elastic/elasticsearch", "category": "monitoring", "license": "ELv2 / SSPL-1.0 / AGPL-3.0", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["OpenSearch", "VictoriaLogs"]},
+    {"aliases": ("kibana", "elastic/kibana"), "title": "Kibana", "canonical_url": "https://github.com/elastic/kibana", "category": "monitoring", "license": "ELv2 / SSPL-1.0 / AGPL-3.0", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["OpenSearch Dashboards", "Perses"]},
+    {"aliases": ("minio", "minio/minio"), "title": "MinIO", "canonical_url": "https://github.com/minio/minio", "category": "kubernetes-storage", "license": "AGPL-3.0", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["Rook-Ceph", "SeaweedFS", "Garage"]},
+    {"aliases": ("grafana", "grafana/grafana"), "title": "Grafana", "canonical_url": "https://github.com/grafana/grafana", "category": "grafana", "license": "AGPL-3.0", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["Perses"]},
+    {"aliases": ("loki", "grafana/loki"), "title": "Grafana Loki", "canonical_url": "https://github.com/grafana/loki", "category": "grafana", "license": "AGPL-3.0", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["VictoriaLogs", "OpenSearch"]},
+    {"aliases": ("tempo", "grafana/tempo"), "title": "Grafana Tempo", "canonical_url": "https://github.com/grafana/tempo", "category": "grafana", "license": "AGPL-3.0", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["Jaeger", "OpenTelemetry"]},
+    {"aliases": ("mimir", "grafana/mimir"), "title": "Grafana Mimir", "canonical_url": "https://github.com/grafana/mimir", "category": "grafana", "license": "AGPL-3.0", "license_kind": "restrictive", "cncf_status": None, "permissive_alternatives": ["Thanos", "VictoriaMetrics"]},
+    {"aliases": ("cilium", "cilium/cilium"), "title": "Cilium", "canonical_url": "https://github.com/cilium/cilium", "category": "kubernetes-networking", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("argocd", "argo-cd", "argoproj/argo-cd"), "title": "Argo CD", "canonical_url": "https://github.com/argoproj/argo-cd", "category": "argo", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("prometheus", "prometheus/prometheus"), "title": "Prometheus", "canonical_url": "https://github.com/prometheus/prometheus", "category": "prometheus", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("kubernetes", "k8s", "kubernetes/kubernetes"), "title": "Kubernetes", "canonical_url": "https://github.com/kubernetes/kubernetes", "category": "kubernetes", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("istio", "istio/istio"), "title": "Istio", "canonical_url": "https://github.com/istio/istio", "category": "istio", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("envoy", "envoyproxy/envoy"), "title": "Envoy", "canonical_url": "https://github.com/envoyproxy/envoy", "category": "servicemesh", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("helm", "helm/helm"), "title": "Helm", "canonical_url": "https://github.com/helm/helm", "category": "helm", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("flux", "flux2", "fluxcd/flux2"), "title": "Flux", "canonical_url": "https://github.com/fluxcd/flux2", "category": "flux", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("kubevirt", "kubevirt/kubevirt"), "title": "KubeVirt", "canonical_url": "https://github.com/kubevirt/kubevirt", "category": "vmware-exit-virtualization", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("opentelemetry", "otel"), "title": "OpenTelemetry", "canonical_url": "https://github.com/open-telemetry", "category": "monitoring", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "incubating", "permissive_alternatives": []},
+    {"aliases": ("opentofu", "opentofu/opentofu"), "title": "OpenTofu", "canonical_url": "https://github.com/opentofu/opentofu", "category": "iac", "license": "MPL-2.0", "license_kind": "permissive", "cncf_status": "sandbox", "permissive_alternatives": []},
+    {"aliases": ("valkey", "valkey-io/valkey"), "title": "Valkey", "canonical_url": "https://github.com/valkey-io/valkey", "category": "caching", "license": "BSD-3-Clause", "license_kind": "permissive", "cncf_status": None, "permissive_alternatives": []},
+    {"aliases": ("openbao", "openbao/openbao"), "title": "OpenBao", "canonical_url": "https://github.com/openbao/openbao", "category": "securityascode", "license": "MPL-2.0", "license_kind": "permissive", "cncf_status": None, "permissive_alternatives": []},
+    {"aliases": ("crossplane", "crossplane/crossplane"), "title": "Crossplane", "canonical_url": "https://github.com/crossplane/crossplane", "category": "crossplane", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("kyverno", "kyverno/kyverno"), "title": "Kyverno", "canonical_url": "https://github.com/kyverno/kyverno", "category": "securityascode", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("falco", "falcosecurity/falco"), "title": "Falco", "canonical_url": "https://github.com/falcosecurity/falco", "category": "kubernetes-security", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("keda", "kedacore/keda"), "title": "KEDA", "canonical_url": "https://github.com/kedacore/keda", "category": "kubernetes-autoscaling", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("cert-manager", "cert-manager/cert-manager"), "title": "cert-manager", "canonical_url": "https://github.com/cert-manager/cert-manager", "category": "kubernetes-security", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("harbor", "goharbor/harbor"), "title": "Harbor", "canonical_url": "https://github.com/goharbor/harbor", "category": "registries", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+    {"aliases": ("backstage", "backstage/backstage"), "title": "Backstage", "canonical_url": "https://github.com/backstage/backstage", "category": "developerportals", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "incubating", "permissive_alternatives": []},
+    {"aliases": ("dapr", "dapr/dapr"), "title": "Dapr", "canonical_url": "https://github.com/dapr/dapr", "category": "servicemesh", "license": "Apache-2.0", "license_kind": "permissive", "cncf_status": "graduated", "permissive_alternatives": []},
+]
+
+KNOWN_PROJECT_GOVERNANCE: Dict[str, Dict[str, Any]] = {
+    alias: entry for entry in _KNOWN_GOV_PROJECTS for alias in entry["aliases"]
+}
+
+
 def audit_stack_governance(tools: List[str], api_base: str = DEFAULT_API_BASE) -> Dict[str, Any]:
     """Audit a list of tools for SPDX license risk, archival status, push recency, and CNCF tier."""
     _, items, _ = _load_catalog(api_base=api_base)
     gh_root_re = re.compile(r"^https?://(?:www\.)?github\.com/([^/]+)/([^/#?]+)(?:/(.*))?$", re.I)
+    deep_gh_re = re.compile(r"/(?:releases|pull|issues|discussions)/", re.I)
     report: List[Dict[str, Any]] = []
 
     if len(tools) > MAX_AUDIT_TOOLS:
@@ -610,14 +655,25 @@ def audit_stack_governance(tools: List[str], api_base: str = DEFAULT_API_BASE) -
         if not needle:
             continue
 
+        gov = KNOWN_PROJECT_GOVERNANCE.get(needle) or KNOWN_PROJECT_GOVERNANCE.get(needle.replace("_", "-"))
+        gov_prefix = str(gov["canonical_url"]).lower() if gov else ""
+
         scored: List[Tuple[Tuple[int, int, int, int], Dict[str, Any]]] = []
         is_path_query = "/" in needle
         wb_re = re.compile(rf"\b{re.escape(needle)}\b", re.I) if not is_path_query else None
         prefix_re = re.compile(rf"^{re.escape(needle)}(?:\s*[:\-–—(]|$)", re.I) if not is_path_query else None
         prep_re = re.compile(rf"\b(?:for|with|on|in|using)\s+{re.escape(needle)}\b", re.I) if not is_path_query else None
 
+        def _matches_gov_url(u: str) -> bool:
+            return bool(gov_prefix and (u == gov_prefix or u.startswith(f"{gov_prefix}/") or u.startswith(f"{gov_prefix}?") or u.startswith(f"{gov_prefix}#")))
+
         for it in items:
-            url_low = it["url"].lower()
+            url_low = it["url"].lower().rstrip("/")
+            if _matches_gov_url(url_low):
+                m = gh_root_re.match(url_low)
+                is_root = bool(m and not (m.group(3) or "").strip("/"))
+                scored.append(((-1, -1 if is_root else 0, -it["impact_stars"], -(it["gh_stars"] or -1)), it))
+                continue
             if is_path_query:
                 if needle not in url_low:
                     continue
@@ -653,33 +709,74 @@ def audit_stack_governance(tools: List[str], api_base: str = DEFAULT_API_BASE) -
 
             scored.append(((tier, -1 if is_root else 0, -it["impact_stars"], -(it["gh_stars"] or -1)), it))
 
-        if not scored:
+        if not scored and not gov:
             report.append({"query": raw_tool, "status": "not_found"})
             continue
 
         scored.sort(key=lambda pair: pair[0])
-        best = scored[0][1]
+        best = scored[0][1] if scored else None
+        matched_canonical = bool(best and _matches_gov_url(best["url"].lower().rstrip("/")))
+
+        if gov and not matched_canonical:
+            matched_title = gov["title"]
+            url = gov["canonical_url"]
+            category = gov["category"]
+            lic = gov["license"]
+            lic_kind = gov["license_kind"]
+            cncf = gov["cncf_status"]
+            archived = False
+            legacy = False
+            pushed_at = None
+            gh_stars = None
+        elif gov and matched_canonical:
+            assert best is not None
+            matched_title = best["title"]
+            url = gov["canonical_url"] if deep_gh_re.search(best["url"]) else best["url"]
+            category = best["category"]
+            lic = best["license"] or gov["license"]
+            lic_kind = best["license_kind"] or gov["license_kind"]
+            cncf = best["cncf_status"] or gov["cncf_status"]
+            archived = best["archived"]
+            legacy = best["legacy"]
+            pushed_at = best["pushed_at"]
+            gh_stars = best["gh_stars"]
+        else:
+            assert best is not None
+            matched_title = best["title"]
+            url = best["url"]
+            category = best["category"]
+            lic = best["license"]
+            lic_kind = best["license_kind"]
+            cncf = best["cncf_status"]
+            archived = best["archived"]
+            legacy = best["legacy"]
+            pushed_at = best["pushed_at"]
+            gh_stars = best["gh_stars"]
+
         risks: List[str] = []
-        if best["archived"]:
+        if archived:
             risks.append("archived_upstream")
-        if best["license_kind"] == "restrictive":
+        if lic_kind == "restrictive":
             risks.append("restrictive_license")
-        if best["legacy"]:
+        if legacy:
             risks.append("legacy_or_stale")
-        report.append({
+        entry: Dict[str, Any] = {
             "query": raw_tool,
             "status": "flagged" if risks else "ok",
             "risks": risks,
-            "matched_title": best["title"],
-            "url": best["url"],
-            "category": best["category"],
-            "license": best["license"],
-            "license_kind": best["license_kind"],
-            "cncf_status": best["cncf_status"],
-            "archived": best["archived"],
-            "pushed_at": best["pushed_at"],
-            "gh_stars": best["gh_stars"],
-        })
+            "matched_title": matched_title,
+            "url": url,
+            "category": category,
+            "license": lic,
+            "license_kind": lic_kind,
+            "cncf_status": cncf,
+            "archived": archived,
+            "pushed_at": pushed_at,
+            "gh_stars": gh_stars,
+        }
+        if gov and gov.get("permissive_alternatives"):
+            entry["permissive_alternatives"] = list(gov["permissive_alternatives"])
+        report.append(entry)
 
     return {"audited": len(report), "results": report}
 

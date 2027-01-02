@@ -201,14 +201,23 @@ class TestExploreAndMcp(unittest.TestCase):
                 "jsonrpc": "2.0",
                 "id": 6,
                 "method": "tools/call",
-                "params": {"name": "audit_stack_governance", "arguments": {"tools": ["cilium", "terraform"]}},
+                "params": {"name": "audit_stack_governance", "arguments": {"tools": ["cilium", "terraform", "vault", "redis", "argocd"]}},
             })
             self.assertFalse(aud_resp["result"]["isError"])
             aud_data = json.loads(aud_resp["result"]["content"][0]["text"])
-            self.assertEqual(aud_data["audited"], 2)
+            self.assertEqual(aud_data["audited"], 5)
             by_q = {r["query"]: r for r in aud_data["results"]}
             self.assertIn("github.com/cilium/cilium", by_q["cilium"]["url"].lower())
-            self.assertIn("terraform", by_q["terraform"]["url"].lower())
+            self.assertEqual(by_q["cilium"]["cncf_status"], "graduated")
+            self.assertEqual(by_q["terraform"]["status"], "flagged")
+            self.assertEqual(by_q["terraform"]["license"], "BSL-1.1")
+            self.assertIn("OpenTofu", by_q["terraform"]["permissive_alternatives"])
+            self.assertEqual(by_q["vault"]["status"], "flagged")
+            self.assertIn("OpenBao", by_q["vault"]["permissive_alternatives"])
+            self.assertEqual(by_q["redis"]["status"], "flagged")
+            self.assertIn("Valkey", by_q["redis"]["permissive_alternatives"])
+            self.assertEqual(by_q["argocd"]["url"], "https://github.com/argoproj/argo-cd")
+            self.assertEqual(by_q["argocd"]["cncf_status"], "graduated")
 
             cats_resp = handle_mcp_request({
                 "jsonrpc": "2.0",
@@ -362,11 +371,21 @@ const sData = JSON.parse(sRes.result.content[0].text);
 assert.equal(sData.total_matches, 1);
 assert.equal(sData.results[0].title, "Terraform");
 
-const audRes = await (await post({ jsonrpc: "2.0", id: 5, method: "tools/call", params: { name: "audit_stack_governance", arguments: { tools: ["cilium", "terraform"] } } })).json();
+const audRes = await (await post({ jsonrpc: "2.0", id: 5, method: "tools/call", params: { name: "audit_stack_governance", arguments: { tools: ["cilium", "terraform", "vault", "redis", "argocd"] } } })).json();
 const audData = JSON.parse(audRes.result.content[0].text);
 assert.equal(audData.results[0].status, "ok");
+assert.equal(audData.results[0].cncf_status, "graduated");
 assert.equal(audData.results[1].status, "flagged");
 assert.ok(audData.results[1].risks.includes("restrictive_license"));
+assert.ok(audData.results[1].permissive_alternatives.includes("OpenTofu"));
+assert.equal(audData.results[2].status, "flagged");
+assert.equal(audData.results[2].license, "BSL-1.1");
+assert.ok(audData.results[2].permissive_alternatives.includes("OpenBao"));
+assert.equal(audData.results[3].status, "flagged");
+assert.ok(audData.results[3].permissive_alternatives.includes("Valkey"));
+assert.equal(audData.results[4].status, "ok");
+assert.equal(audData.results[4].url, "https://github.com/argoproj/argo-cd");
+assert.equal(audData.results[4].cncf_status, "graduated");
 
 const catRes = await (await post({ jsonrpc: "2.0", id: 6, method: "tools/call", params: { name: "list_categories", arguments: { query: "kube" } } })).json();
 assert.equal(JSON.parse(catRes.result.content[0].text).total_categories, 1);
@@ -802,18 +821,25 @@ console.log("ADV_NL_OK");
             self.assertTrue(all(ord(ch) < 128 or ch in "–—·’‘" for ch in heading), f"Emoji/symbol forbidden in heading: {heading}")
         for tok in (
             "nb-mcp-magic-prompt",
+            "Connect via App and Editor UI",
+            "Google Antigravity (App and IDE)",
+            "Cursor (Settings UI)",
+            "VS Code and GitHub Copilot (Command Palette UI)",
+            "Perplexity and Mistral Le Chat",
             "claude.ai/customize/connectors",
             "ChatGPT",
+            "agy mcp add nubenetes https://mcp.nubenetes.com/mcp",
+            "serverUrl",
             "codex mcp add nubenetes --url https://mcp.nubenetes.com/mcp",
             "claude mcp add --transport http nubenetes https://mcp.nubenetes.com/mcp",
-            "Cursor",
-            "VS Code and GitHub Copilot",
-            "Gemini CLI and Antigravity",
+            "nb-mcp-example-details",
+            "Power Query DSL Cheat Sheet",
             "nb-mcp-q1",
             "nb-mcp-q2",
             "nb-mcp-q3",
             "nb-mcp-q4",
             "nb-mcp-q5",
+            "nb-mcp-q6",
             "Before You Rely on an Answer",
             "nb-mcp-guide-ping-btn",
         ):
