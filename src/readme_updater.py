@@ -308,7 +308,8 @@ def get_stats():
         "2023": "Maintenance & Refinement",
         "2024": "Curation Strategy Pivot",
         "2025": "Stability & Research Phase",
-        "2026": "**Agentic AI Surge** (May 2026 Inception)"
+        "2026": "**Agentic AI Surge** (May 2026 Inception)",
+        "2027": "**Public Remote MCP Server, Global Explorer and 133+ Blueprints**"
     }
     
     # Parse and sort chronologically (ascending)
@@ -325,7 +326,8 @@ def get_stats():
     max_val = max([int(int(item["count"]) * 4.13) for item in growth_data] + [int(item["count"]) for item in growth_data])
     y_max = ((max_val // 1000) + 1) * 1000
     
-    annual_chart = "```mermaid\n---\nconfig:\n  themeVariables:\n    xyChart:\n      plotColorPalette: '#3b82f6, #fb923c'\n  theme: mc\n---\nxychart-beta\n    title \"Nubenetes Annual Growth Metrics (2018–2026)\"\n"
+    max_year = growth_data[-1]["year"] if growth_data else "2027"
+    annual_chart = f"```mermaid\n---\nconfig:\n  themeVariables:\n    xyChart:\n      plotColorPalette: '#3b82f6, #fb923c'\n  theme: mc\n---\nxychart-beta\n    title \"Nubenetes Annual Growth Metrics (2018–{max_year})\"\n"
     years = [f'"{item["year"]}"' for item in growth_data]
     commits = [item["count"] for item in growth_data]
     refs = [str(int(int(item["count"]) * 4.13)) for item in growth_data]
@@ -433,6 +435,16 @@ def update_readme(stats):
         content = re.sub(
             r"\(\d+ dark-slate SVG diagrams\)",
             f"({stats['bp_count']} dark-slate SVG diagrams)",
+            content,
+        )
+        content = re.sub(
+            r"\d+ original dark-slate SVG architecture blueprints and decision matrices across \d+ tracks",
+            f"{stats['bp_count']} original dark-slate SVG architecture blueprints and decision matrices across 8 tracks",
+            content,
+        )
+        content = re.sub(
+            r"\(\d+ blueprints across \d+ tracks\)",
+            f"({stats['bp_count']} blueprints across 8 tracks)",
             content,
         )
 
