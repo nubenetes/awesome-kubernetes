@@ -1,5 +1,5 @@
 // Nubenetes V2 — Dedicated Zero-Secret Public Streamable HTTP MCP Worker
-// Live endpoint: https://mcp.nubenetes.workers.dev/mcp (and root /)
+// Live endpoint: https://mcp.nubenetes.com/mcp (also /, /healthz, fallback https://mcp.nubenetes.workers.dev/mcp)
 // Isolation guarantees:
 //   - Zero Cloudflare Secrets (no API keys exist in this Worker's environment)
 //   - Zero Durable Objects (cannot affect the AI Advisor FinOps ledger)
@@ -15,6 +15,12 @@ import {
 export default {
   async fetch(request) {
     const url = new URL(request.url);
+    if (url.pathname === "/healthz") {
+      return Response.json(
+        { status: "ok", service: "nubenetes-mcp", url: `${url.origin}/mcp` },
+        { headers: mcpCorsHeaders() }
+      );
+    }
     if (url.pathname === "/" || isMcpPathname(url.pathname)) {
       return handleMcpHttpRequest(request);
     }
