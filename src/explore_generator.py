@@ -676,7 +676,7 @@ def render_explore_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> st
         '  </div>\n\n'
         '  <div class="nb-exp-status-bar">\n'
         '    <p id="nb-exp-status" class="v2-stats-summary" role="status" aria-live="polite">Loading global index…</p>\n'
-        '    <div class="nb-exp-actions">\n'
+        '    <div id="connect-mcp" class="nb-exp-actions">\n'
         '      <button type="button" id="nb-exp-mcp-btn" class="v2-reset-btn nb-exp-mcp-trigger" command="show-modal" commandfor="nb-mcp-dialog">🔌 Connect MCP</button>\n'
         '      <button type="button" id="nb-exp-share" class="v2-reset-btn">Share View</button>\n'
         '      <button type="button" id="nb-exp-copy-md" class="v2-reset-btn">Copy Markdown</button>\n'

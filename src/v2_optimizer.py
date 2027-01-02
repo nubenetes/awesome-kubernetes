@@ -2916,6 +2916,9 @@ class V2VisionEngine:
             ),
         )
 
+        from src.explore_generator import resolve_remote_mcp_url
+        remote_mcp_url = resolve_remote_mcp_url()
+
         index_md = (
             "---\n"
             "type: portal-index\n"
@@ -2982,6 +2985,16 @@ class V2VisionEngine:
             f"  <div class=\"nb-hero-omnisearch__ai-pitch\">\n"
             f"    <span class=\"nb-hero-omnisearch__ai-badge\">✨ New · AI Architect</span>\n"
             f"    <span>Overwhelmed by {total_v2:,} links? Describe your stack, team size or compliance needs in <strong>any language</strong> for ranked picks, trade-offs &amp; SVG blueprints.</span>\n"
+            f"  </div>\n"
+            f"  <div class=\"nb-hero-mcp-strip\">\n"
+            f"    <span class=\"nb-hero-mcp-strip__badge\">🔌 Free Public MCP</span>\n"
+            f"    <code id=\"nb-hero-mcp-url\" class=\"nb-hero-mcp-strip__url\">{remote_mcp_url}</code>\n"
+            f"    <span class=\"nb-copy-wrap\">\n"
+            f"      <button type=\"button\" class=\"nb-copy-btn nb-hero-mcp-strip__btn\" command=\"--copy\" commandfor=\"nb-hero-mcp-url\">Copy URL</button>\n"
+            f"      <span class=\"nb-copy-tip\" role=\"status\"></span>\n"
+            f"    </span>\n"
+            f"    <span class=\"nb-hero-mcp-strip__hint\">Zero auth · Filter by year (1–5y or range), audit BSL/AGPL licenses &amp; query {{{{BP_TOTAL}}}} SVG blueprints</span>\n"
+            f"    <a href=\"/explore/#connect-mcp\" class=\"nb-hero-mcp-strip__cta\">Connect Claude / Cursor / VS Code →</a>\n"
             f"  </div>\n"
             f"</div>\n\n"
             "## Explore the Ecosystem\n\n"
@@ -3071,6 +3084,26 @@ class V2VisionEngine:
             "    </div>\n"
             "  </a>\n"
             "</div>\n\n"
+            f"<aside class=\"nb-home-mcp-card\" aria-labelledby=\"nb-home-mcp-heading\" markdown=\"0\">\n"
+            f"  <div class=\"nb-home-mcp-card__top\">\n"
+            f"    <div>\n"
+            f"      <span class=\"nb-home-mcp-card__kicker\">🔌 Agent-Native &amp; Zero-Cost · Streamable HTTP MCP (2025-06-18)</span>\n"
+            f"      <h3 id=\"nb-home-mcp-heading\" class=\"nb-home-mcp-card__title\">Use Nubenetes Inside Your AI Coding Agent or IDE</h3>\n"
+            f"    </div>\n"
+            f"    <div class=\"nb-home-mcp-card__actions\">\n"
+            f"      <a href=\"/explore/#connect-mcp\" class=\"nb-home-mcp-card__cta\">🔌 Setup Guide &amp; Live Ping Test →</a>\n"
+            f"      <a href=\"/.well-known/mcp.json\" class=\"nb-home-mcp-card__manifest\">/.well-known/mcp.json</a>\n"
+            f"    </div>\n"
+            f"  </div>\n"
+            f"  <p class=\"nb-home-mcp-card__desc\">Connect <strong>Claude Code, Claude Desktop, Cursor, VS Code Copilot, Windsurf, or Gemini CLI</strong> directly to <code>{remote_mcp_url}</code> (<code>€0.00</code>, zero API keys, read-only): filter <strong>12,160+ resources</strong> by recency (last 1–5 years or any custom <code>[Y1–Y2]</code> range), audit stack SPDX licenses (<code>BSL/SSPL/AGPL</code> vs. permissive FOSS) &amp; archived repos via <code>audit_stack_governance</code>, and pull all <strong>{{{{BP_TOTAL}}}} vector SVG Architecture Blueprints</strong>.</p>\n"
+            f"  <div class=\"nb-home-mcp-card__cli-row\">\n"
+            f"    <code id=\"nb-home-mcp-cli\" class=\"nb-home-mcp-card__cli\">claude mcp add --transport http nubenetes {remote_mcp_url}</code>\n"
+            f"    <span class=\"nb-copy-wrap\">\n"
+            f"      <button type=\"button\" class=\"nb-copy-btn\" command=\"--copy\" commandfor=\"nb-home-mcp-cli\">Copy Claude CLI</button>\n"
+            f"      <span class=\"nb-copy-tip\" role=\"status\"></span>\n"
+            f"    </span>\n"
+            f"  </div>\n"
+            f"</aside>\n\n"
             "!!! abstract \"The High-Density Vision\"\n"
             "    The V2 Edition is a curated, high-density version of the Nubenetes archive. Using **Agentic AI Orchestration**, "
             "the system selects only the most relevant, stable, and impactful resources for the modern Cloud Native ecosystem (2026 and beyond).\n\n"
@@ -6719,6 +6752,8 @@ class V2VisionEngine:
             f"{index_heatmap}"
             "---\n\n"
             "**Reference:** [📐 {{BP_TOTAL}} Architecture Blueprints](blueprints.md) · "
+            "[🔎 Global Resource Explorer](explore.md) · "
+            "[🔌 Public MCP Server](/explore/#connect-mcp) · "
             "[🗺️ Full Topic Map](topic-map.md) · "
             "[📐 Methodology &amp; Maturity Taxonomy](methodology.md) · "
             "[🎥 Agentic Video Hub](videos/index.md) · "
@@ -6753,6 +6788,7 @@ class V2VisionEngine:
         if "Quick Decision Matrix:" in index_md:
             dm_slice = index_md.split("Quick Decision Matrix:", 1)[1].split("</details>", 1)[0]
             dm_count = len(re.findall(r"(?m)^\| \*\*", dm_slice))
+
         index_md = (
             index_md
             .replace("{{BP_TOTAL}}", str(bp_total))
@@ -7936,6 +7972,19 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 )
                 _body = f"{ai_blueprint}\n" + _body
                 assert "The AI Engineering Big Picture: From Prompts to MCP Agents" in _body, f"Safety assertion failed: AI Big Picture blueprint injection skipped for {f_name}!"
+                if f_name == "ai-agents-mcp.md":
+                    from src.explore_generator import resolve_remote_mcp_url
+                    _hub_mcp_url = resolve_remote_mcp_url()
+                    mcp_hub_callout = (
+                        f'!!! tip "Live Public Nubenetes MCP Server — `{_hub_mcp_url}` (`€0.00`, Zero Auth)"\n'
+                        f'    Nubenetes exposes its entire curated knowledge graph via a free, read-only **Streamable HTTP MCP server** (`2025-06-18`) at **`{_hub_mcp_url}`** '
+                        f'(discovery manifest: [`/.well-known/mcp.json`](https://nubenetes.com/.well-known/mcp.json)). '
+                        f'Filter **12,160+ Cloud Native &amp; AI resources** by year horizon (`last_years: 1..5` or custom `[min_year..max_year]`), '
+                        f'audit stack SPDX licenses (`BSL`/`SSPL`/`AGPL` vs. permissive FOSS) via `audit_stack_governance`, and query all **133 original SVG Architecture Blueprints** directly from your IDE.\n\n'
+                        f'    - **1-Line Setup (Claude Code):** `claude mcp add --transport http nubenetes {_hub_mcp_url}`\n'
+                        f'    - **Cursor, VS Code, Windsurf, Gemini CLI &amp; Live Ping Test:** [**Open Interactive MCP Setup (`/explore/#connect-mcp`) &rarr;**](/explore/#connect-mcp)\n\n'
+                    )
+                    _body = mcp_hub_callout + _body
 
             if f_name == "api.md":
                 ai_gw_blueprint = build_ai_gateways_section(

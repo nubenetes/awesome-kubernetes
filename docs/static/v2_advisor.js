@@ -2300,7 +2300,14 @@
         // Footer FinOps note
         var footer = document.createElement("footer");
         footer.className = "nb-advisor-footer";
-        footer.textContent = "Zero hallucinations · Zero ads · Grounded exclusively in Nubenetes V2 verified links, CNCF statuses & SVG blueprints.";
+        var footNote = document.createElement("span");
+        footNote.textContent = "Zero hallucinations · Zero ads · Grounded exclusively in Nubenetes V2 verified links, CNCF statuses & SVG blueprints. ";
+        var mcpLink = document.createElement("a");
+        mcpLink.className = "nb-advisor-mcp-link";
+        mcpLink.href = "/explore/#connect-mcp";
+        mcpLink.textContent = "🔌 Free IDE MCP Server →";
+        footer.appendChild(footNote);
+        footer.appendChild(mcpLink);
         dialog.appendChild(footer);
 
         // Events

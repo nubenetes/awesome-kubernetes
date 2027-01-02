@@ -135,7 +135,7 @@ search:
 
   <div class="nb-exp-status-bar">
     <p id="nb-exp-status" class="v2-stats-summary" role="status" aria-live="polite">Loading global index…</p>
-    <div class="nb-exp-actions">
+    <div id="connect-mcp" class="nb-exp-actions">
       <button type="button" id="nb-exp-mcp-btn" class="v2-reset-btn nb-exp-mcp-trigger" command="show-modal" commandfor="nb-mcp-dialog">🔌 Connect MCP</button>
       <button type="button" id="nb-exp-share" class="v2-reset-btn">Share View</button>
       <button type="button" id="nb-exp-copy-md" class="v2-reset-btn">Copy Markdown</button>

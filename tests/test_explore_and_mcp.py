@@ -779,6 +779,71 @@ console.log("ADV_NL_OK");
         self.assertEqual(proc.returncode, 0, proc.stderr + proc.stdout)
         self.assertIn("ADV_NL_OK", proc.stdout)
 
+    def test_mcp_ux_visibility_across_homepage_nav_hub_and_advisor(self):
+        idx_txt = (ROOT / "v2-docs" / "index.md").read_text(encoding="utf-8")
+        for token in (
+            "nb-hero-mcp-strip",
+            'id="nb-hero-mcp-url"',
+            "https://mcp.nubenetes.com/mcp",
+            'command="--copy" commandfor="nb-hero-mcp-url"',
+            "nb-home-mcp-card",
+            'id="nb-home-mcp-cli"',
+            "[🔌 Public MCP Server](/explore/#connect-mcp)",
+        ):
+            self.assertIn(token, idx_txt, f"Missing {token!r} in v2-docs/index.md")
+
+        main_html = (ROOT / "docs" / "overrides" / "main.html").read_text(encoding="utf-8")
+        self.assertGreaterEqual(main_html.count("/explore/#connect-mcp"), 4)
+        for block_id in ("nb-pop-guide", "nb-pop-aidata", "nb-pop-dev"):
+            self.assertIn(block_id, main_html)
+            seg = main_html.split(f'id="{block_id}"', 1)[1].split('<span class="nb-quicknav__group">', 1)[0]
+            self.assertIn("/explore/#connect-mcp", seg, f"Missing MCP link in #{block_id}")
+
+        ai_hub = (ROOT / "v2-docs" / "ai-agents-mcp.md").read_text(encoding="utf-8")
+        self.assertIn("Live Public Nubenetes MCP Server", ai_hub)
+        self.assertIn("https://mcp.nubenetes.com/mcp", ai_hub)
+
+        adv_js = (ROOT / "docs" / "static" / "v2_advisor.js").read_text(encoding="utf-8")
+        self.assertIn("nb-advisor-mcp-link", adv_js)
+        self.assertIn("/explore/#connect-mcp", adv_js)
+
+        # Verify v2_explore.js registers global --copy handler even without #nb-explore-app (e.g. homepage)
+        script = r"""
+const fs = require("fs");
+const vm = require("vm");
+const assert = require("assert");
+let domReadyCb = null;
+const docListeners = {};
+const win = {
+  location: { href: "https://nubenetes.com/", pathname: "/", search: "", hash: "" },
+  CommandEvent: function CommandEvent() {},
+  navigator: {},
+  addEventListener: () => {},
+  removeEventListener: () => {},
+  document: {
+    getElementById: () => null,
+    addEventListener: (ev, fn) => {
+      if (ev === "DOMContentLoaded") domReadyCb = fn;
+      (docListeners[ev] = docListeners[ev] || []).push(fn);
+    }
+  }
+};
+win.window = win;
+const ctx = vm.createContext(Object.assign({}, win, {
+  document: win.document,
+  navigator: win.navigator,
+  console
+}));
+vm.runInContext(fs.readFileSync("docs/static/v2_explore.js", "utf8"), ctx);
+assert(typeof domReadyCb === "function", "DOMContentLoaded listener missing");
+domReadyCb();
+assert((docListeners.command || []).length >= 1, "Global command listener must be registered without #nb-explore-app");
+console.log("GLOBAL_COPY_HOME_OK");
+"""
+        proc = subprocess.run(["node", "-e", script], cwd=str(ROOT), capture_output=True, text=True, check=False)
+        self.assertEqual(proc.returncode, 0, proc.stderr + proc.stdout)
+        self.assertIn("GLOBAL_COPY_HOME_OK", proc.stdout)
+
 
 if __name__ == "__main__":
     unittest.main()
