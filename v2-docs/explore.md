@@ -183,6 +183,11 @@ search:
           </div>
           <pre class="nb-mcp-pre"><code id="nb-mcp-snip-claude-cli">claude mcp add --transport http nubenetes https://mcp.nubenetes.com/mcp</code></pre>
           <div class="nb-mcp-snippet-row">
+            <span class="nb-mcp-snippet-label">OpenAI Codex CLI (1 command)</span>
+            <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-codex-cli" aria-label="Copy OpenAI Codex command">Copy</button><span class="nb-copy-tip" role="status"></span></span>
+          </div>
+          <pre class="nb-mcp-pre"><code id="nb-mcp-snip-codex-cli">codex mcp add nubenetes --url https://mcp.nubenetes.com/mcp</code></pre>
+          <div class="nb-mcp-snippet-row">
             <span class="nb-mcp-snippet-label">claude_desktop_config.json / .mcp.json</span>
             <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-claude-json" aria-label="Copy Claude JSON config">Copy</button><span class="nb-copy-tip" role="status"></span></span>
           </div>
@@ -256,7 +261,7 @@ python3 -m src.nubenetes_mcp --mcp</code></pre>
         </div>
       </div>
     </div>
-    <p class="nb-mcp-dialog__foot">Discovery manifest: <a href="/.well-known/mcp.json" target="_blank" rel="noopener noreferrer"><code>/.well-known/mcp.json</code></a> · Tools: <code>search_resources</code>, <code>search_blueprints</code>, <code>get_category_hub</code>, <code>audit_stack_governance</code>, <code>list_categories</code>.</p>
+    <p class="nb-mcp-dialog__foot"><a href="/mcp/"><strong>📖 Full English Setup &amp; Prompt Guide (/mcp/) &rarr;</strong></a> · Manifest: <a href="/.well-known/mcp.json" target="_blank" rel="noopener noreferrer"><code>/.well-known/mcp.json</code></a> · 5 read-only tools.</p>
   </dialog>
 </div>
 

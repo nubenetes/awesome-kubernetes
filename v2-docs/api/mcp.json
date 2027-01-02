@@ -3,7 +3,7 @@
   "name": "nubenetes-mcp",
   "version": "2.0.0",
   "description": "Public, zero-auth, read-only Nubenetes V2 Streamable HTTP MCP server (€0.00 runtime cost) for Cloud Native, Kubernetes, AI/MCP, Sovereign Cloud, SPDX license auditing, and original SVG Architecture Blueprints.",
-  "homepage": "https://nubenetes.com/explore/#connect-mcp",
+  "homepage": "https://nubenetes.com/mcp/",
   "documentation": "https://nubenetes.com/llms.txt",
   "transport": "streamable-http",
   "url": "https://mcp.nubenetes.com/mcp",

@@ -907,7 +907,7 @@ class V2VisionEngine:
         
         # --- SURGICAL GARBAGE COLLECTION ---
         # Track every file we generate
-        generated_files = {"index.md", "audit-log.md", "videos.md", "tags.md", "tech-digest.md", "industry-digest.md", "topic-map.md", "methodology.md", "blueprints.md", "explore.md"}
+        generated_files = {"index.md", "audit-log.md", "videos.md", "tags.md", "tech-digest.md", "industry-digest.md", "topic-map.md", "methodology.md", "blueprints.md", "explore.md", "mcp.md"}
         for f_name in v2_data.keys():
             generated_files.add(f_name)
 
@@ -2994,7 +2994,7 @@ class V2VisionEngine:
             f"      <span class=\"nb-copy-tip\" role=\"status\"></span>\n"
             f"    </span>\n"
             f"    <span class=\"nb-hero-mcp-strip__hint\">Zero auth · Filter by year (1–5y or range), audit BSL/AGPL licenses &amp; query {{{{BP_TOTAL}}}} SVG blueprints</span>\n"
-            f"    <a href=\"/explore/#connect-mcp\" class=\"nb-hero-mcp-strip__cta\">Connect Claude / Cursor / VS Code →</a>\n"
+            f"    <a href=\"/mcp/\" class=\"nb-hero-mcp-strip__cta\">Connect Claude / ChatGPT / Cursor →</a>\n"
             f"  </div>\n"
             f"</div>\n\n"
             "## Explore the Ecosystem\n\n"
@@ -3091,7 +3091,7 @@ class V2VisionEngine:
             f"      <h3 id=\"nb-home-mcp-heading\" class=\"nb-home-mcp-card__title\">Use Nubenetes Inside Your AI Coding Agent or IDE</h3>\n"
             f"    </div>\n"
             f"    <div class=\"nb-home-mcp-card__actions\">\n"
-            f"      <a href=\"/explore/#connect-mcp\" class=\"nb-home-mcp-card__cta\">🔌 Setup Guide &amp; Live Ping Test →</a>\n"
+            f"      <a href=\"/mcp/\" class=\"nb-home-mcp-card__cta\">🔌 Setup Guide &amp; Live Ping Test →</a>\n"
             f"      <a href=\"/.well-known/mcp.json\" class=\"nb-home-mcp-card__manifest\">/.well-known/mcp.json</a>\n"
             f"    </div>\n"
             f"  </div>\n"
@@ -6753,7 +6753,7 @@ class V2VisionEngine:
             "---\n\n"
             "**Reference:** [📐 {{BP_TOTAL}} Architecture Blueprints](blueprints.md) · "
             "[🔎 Global Resource Explorer](explore.md) · "
-            "[🔌 Public MCP Server](/explore/#connect-mcp) · "
+            "[🔌 Public MCP Server](mcp.md) · "
             "[🗺️ Full Topic Map](topic-map.md) · "
             "[📐 Methodology &amp; Maturity Taxonomy](methodology.md) · "
             "[🎥 Agentic Video Hub](videos/index.md) · "
@@ -7982,7 +7982,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                         f'Filter **12,160+ Cloud Native &amp; AI resources** by year horizon (`last_years: 1..5` or custom `[min_year..max_year]`), '
                         f'audit stack SPDX licenses (`BSL`/`SSPL`/`AGPL` vs. permissive FOSS) via `audit_stack_governance`, and query all **133 original SVG Architecture Blueprints** directly from your IDE.\n\n'
                         f'    - **1-Line Setup (Claude Code):** `claude mcp add --transport http nubenetes {_hub_mcp_url}`\n'
-                        f'    - **Cursor, VS Code, Windsurf, Gemini CLI &amp; Live Ping Test:** [**Open Interactive MCP Setup (`/explore/#connect-mcp`) &rarr;**](/explore/#connect-mcp)\n\n'
+                        f'    - **Claude, ChatGPT, Codex, Cursor, VS Code &amp; Live Ping Test:** [**Open Step-by-Step MCP Setup Guide (`/mcp/`) &rarr;**](mcp.md)\n\n'
                     )
                     _body = mcp_hub_callout + _body
 
@@ -8438,7 +8438,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             "",
             f"- [The {cur_year} Vision (Home)](https://nubenetes.com/): High-density entry point with Trending Now, Label Heatmap, and ecosystem overview.",
             "- [Global Resource Explorer (/explore/)](https://nubenetes.com/explore/): Cross-portal multi-dimensional filtering, query DSL (`year:`, `pushed:`, `stars:`, `license:`, `cncf:`), Smart Lenses, and Markdown/CSV/JSON export.",
-            f"- [Public Remote MCP Server (Streamable HTTP, €0.00)]({remote_mcp_url}): Zero-auth, read-only MCP endpoint exposing 5 tools (`search_resources`, `search_blueprints`, `get_category_hub`, `audit_stack_governance`, `list_categories`), 3 resources, and 2 prompts (discovery: https://nubenetes.com/.well-known/mcp.json, setup guide: https://nubenetes.com/explore/#connect-mcp).",
+            f"- [Public Remote MCP Server (Streamable HTTP, €0.00)]({remote_mcp_url}): Zero-auth, read-only MCP endpoint exposing 5 tools (`search_resources`, `search_blueprints`, `get_category_hub`, `audit_stack_governance`, `list_categories`), 3 resources, and 2 prompts (discovery: https://nubenetes.com/.well-known/mcp.json, setup guide: https://nubenetes.com/mcp/).",
             f"- [Visual Architecture Blueprints Gallery (/blueprints/)](https://nubenetes.com/blueprints/): Filterable visual gallery of {bp_all_label} Cloud Native, AI, Sovereign Cloud, and Platform Engineering vector SVG diagrams.",
             f"- [Agentic Video Hub (/videos/)](https://nubenetes.com/videos/): {len(PLAYLIST_DATES)} curated `@nubenetes` NotebookLM video/podcast playlists across AI Agents, Kubernetes, eBPF, DevSecOps, and IaC + Official Cloud Vendor Video Courses (including Microsoft Learn's 36-episode AKS for IT Admins hands-on series).",
             f"- [Full Curated Corpus (llms-full.txt)](https://nubenetes.com/llms-full.txt): Single-file extended markdown digest of {bp_the_label} plus top 300 flagship resources.",
@@ -8797,12 +8797,14 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 "  - \"⭐ Awesome Lists\": other-awesome-lists.md",
                 "  - \"📐 Architecture Blueprints\": blueprints.md",
                 "  - \"🔎 Explore All Resources\": explore.md",
+                "  - \"🔌 Connect Your AI (MCP)\": mcp.md",
                 # Portal Guide: collapsible hub for the site-orientation / meta
                 # pages — the explorer, blueprint gallery, topic directory, how the portal is curated, the tag
                 # index and the project About. about.md and other-awesome-lists.md
                 # are pulled out of their dimension here (see _FIXED_PAGES below).
                 "  - \"Portal Guide\":",
                 "    - \"Global Resource Explorer\": explore.md",
+                "    - \"Connect Your AI (MCP)\": mcp.md",
                 "    - \"Architecture Blueprints\": blueprints.md",
                 "    - \"Topic Map\": topic-map.md",
                 "    - \"Awesome Lists\": other-awesome-lists.md",

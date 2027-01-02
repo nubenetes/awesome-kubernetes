@@ -959,7 +959,7 @@ export function buildDiscoveryManifest(mcpUrl = DEFAULT_MCP_PUBLIC_URL) {
     version: SERVER_VERSION,
     description:
       "Public, zero-auth, read-only Nubenetes V2 Streamable HTTP MCP server (€0.00 runtime cost) for Cloud Native, Kubernetes, AI/MCP, Sovereign Cloud, SPDX license auditing, and original SVG Architecture Blueprints.",
-    homepage: `${SITE_BASE}/explore/#connect-mcp`,
+    homepage: `${SITE_BASE}/mcp/`,
     documentation: `${SITE_BASE}/llms.txt`,
     transport: "streamable-http",
     url: mcpUrl,

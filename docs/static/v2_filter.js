@@ -1695,7 +1695,8 @@
             h1.textContent.includes("Topic Map") ||
             h1.textContent.includes("Methodology") ||
             h1.textContent.includes("Visual Architecture Blueprints") ||
-            h1.textContent.includes("Global Resource Explorer")
+            h1.textContent.includes("Global Resource Explorer") ||
+            h1.textContent.includes("Connect Your AI to Nubenetes")
         )) {
             return;
         }

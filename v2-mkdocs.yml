@@ -180,8 +180,10 @@ nav:
   - "⭐ Awesome Lists": other-awesome-lists.md
   - "📐 Architecture Blueprints": blueprints.md
   - "🔎 Explore All Resources": explore.md
+  - "🔌 Connect Your AI (MCP)": mcp.md
   - "Portal Guide":
     - "Global Resource Explorer": explore.md
+    - "Connect Your AI (MCP)": mcp.md
     - "Architecture Blueprints": blueprints.md
     - "Topic Map": topic-map.md
     - "Awesome Lists": other-awesome-lists.md

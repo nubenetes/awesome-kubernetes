@@ -788,40 +788,90 @@ console.log("ADV_NL_OK");
             'command="--copy" commandfor="nb-hero-mcp-url"',
             "nb-home-mcp-card",
             'id="nb-home-mcp-cli"',
-            "[🔌 Public MCP Server](/explore/#connect-mcp)",
+            "[🔌 Public MCP Server](mcp.md)",
+            'href="/mcp/"',
         ):
             self.assertIn(token, idx_txt, f"Missing {token!r} in v2-docs/index.md")
 
+        # Dedicated English /mcp/ setup & usage guide checks (modeled on brechas.es/conectar/)
+        mcp_md = (ROOT / "v2-docs" / "mcp.md").read_text(encoding="utf-8")
+        self.assertIn("# Connect Your AI to Nubenetes", mcp_md)
+        self.assertNotIn("\n\n\n", mcp_md, "Excessive blank lines found in v2-docs/mcp.md")
+        for heading in [ln for ln in mcp_md.splitlines() if ln.startswith(("## ", "### "))]:
+            self.assertNotIn("&", heading, f"Ampersand forbidden in heading (Mandate 32): {heading}")
+            self.assertTrue(all(ord(ch) < 128 or ch in "–—·’‘" for ch in heading), f"Emoji/symbol forbidden in heading: {heading}")
+        for tok in (
+            "nb-mcp-magic-prompt",
+            "claude.ai/customize/connectors",
+            "ChatGPT",
+            "codex mcp add nubenetes --url https://mcp.nubenetes.com/mcp",
+            "claude mcp add --transport http nubenetes https://mcp.nubenetes.com/mcp",
+            "Cursor",
+            "VS Code and GitHub Copilot",
+            "Gemini CLI and Antigravity",
+            "nb-mcp-q1",
+            "nb-mcp-q2",
+            "nb-mcp-q3",
+            "nb-mcp-q4",
+            "nb-mcp-q5",
+            "Before You Rely on an Answer",
+            "nb-mcp-guide-ping-btn",
+        ):
+            self.assertIn(tok, mcp_md, f"Missing {tok!r} in v2-docs/mcp.md")
+
+        v2_mkdocs = (ROOT / "v2-mkdocs.yml").read_text(encoding="utf-8")
+        self.assertIn("mcp.md", v2_mkdocs)
+
+        well_known = json.loads((ROOT / "v2-docs" / ".well-known" / "mcp.json").read_text(encoding="utf-8"))
+        self.assertEqual(well_known.get("homepage"), "https://nubenetes.com/mcp/")
+
         main_html = (ROOT / "docs" / "overrides" / "main.html").read_text(encoding="utf-8")
-        self.assertGreaterEqual(main_html.count("/explore/#connect-mcp"), 4)
+        self.assertGreaterEqual(main_html.count('href="/mcp/"'), 4)
         for block_id in ("nb-pop-guide", "nb-pop-aidata", "nb-pop-dev"):
             self.assertIn(block_id, main_html)
             seg = main_html.split(f'id="{block_id}"', 1)[1].split('<span class="nb-quicknav__group">', 1)[0]
-            self.assertIn("/explore/#connect-mcp", seg, f"Missing MCP link in #{block_id}")
+            self.assertIn('href="/mcp/"', seg, f"Missing /mcp/ link in #{block_id}")
 
         ai_hub = (ROOT / "v2-docs" / "ai-agents-mcp.md").read_text(encoding="utf-8")
         self.assertIn("Live Public Nubenetes MCP Server", ai_hub)
         self.assertIn("https://mcp.nubenetes.com/mcp", ai_hub)
+        self.assertIn("(mcp.md)", ai_hub)
 
         adv_js = (ROOT / "docs" / "static" / "v2_advisor.js").read_text(encoding="utf-8")
         self.assertIn("nb-advisor-mcp-link", adv_js)
-        self.assertIn("/explore/#connect-mcp", adv_js)
+        self.assertIn('"/mcp/"', adv_js)
 
-        # Verify v2_explore.js registers global --copy handler even without #nb-explore-app (e.g. homepage)
+        css_txt = (ROOT / "docs" / "static" / "v2_elite.css").read_text(encoding="utf-8")
+        self.assertIn(".md-code__button", css_txt)
+        self.assertIn("white-space: pre-wrap !important", css_txt)
+        self.assertIn("flex: 0 0 auto", css_txt)
+
+        # Verify v2_explore.js registers global --copy handler & /mcp/ live ping button without #nb-explore-app
         script = r"""
 const fs = require("fs");
 const vm = require("vm");
 const assert = require("assert");
 let domReadyCb = null;
 const docListeners = {};
+const pingListeners = {};
+const pingBtn = {
+  dataset: {},
+  getAttribute: (k) => (k === "data-mcp-url" ? "https://mcp.nubenetes.com/mcp" : null),
+  addEventListener: (ev, fn) => { (pingListeners[ev] = pingListeners[ev] || []).push(fn); }
+};
+const pingOut = { textContent: "", className: "" };
 const win = {
-  location: { href: "https://nubenetes.com/", pathname: "/", search: "", hash: "" },
+  location: { href: "https://nubenetes.com/mcp/", pathname: "/mcp/", search: "", hash: "" },
   CommandEvent: function CommandEvent() {},
   navigator: {},
+  fetch: () => Promise.resolve({
+    ok: true,
+    json: () => Promise.resolve({ result: { tools: [{ name: "search_resources" }, { name: "list_categories" }] } })
+  }),
   addEventListener: () => {},
   removeEventListener: () => {},
   document: {
-    getElementById: () => null,
+    getElementById: (id) => id === "nb-mcp-guide-ping-btn" ? pingBtn : (id === "nb-mcp-guide-ping-out" ? pingOut : null),
     addEventListener: (ev, fn) => {
       if (ev === "DOMContentLoaded") domReadyCb = fn;
       (docListeners[ev] = docListeners[ev] || []).push(fn);
@@ -832,17 +882,25 @@ win.window = win;
 const ctx = vm.createContext(Object.assign({}, win, {
   document: win.document,
   navigator: win.navigator,
+  fetch: win.fetch,
   console
 }));
 vm.runInContext(fs.readFileSync("docs/static/v2_explore.js", "utf8"), ctx);
 assert(typeof domReadyCb === "function", "DOMContentLoaded listener missing");
 domReadyCb();
 assert((docListeners.command || []).length >= 1, "Global command listener must be registered without #nb-explore-app");
-console.log("GLOBAL_COPY_HOME_OK");
+assert((pingListeners.click || []).length === 1, "Guide ping button must bind without #nb-explore-app");
+(async () => {
+  pingListeners.click[0]();
+  await new Promise(r => setImmediate(r));
+  await new Promise(r => setImmediate(r));
+  assert(pingOut.textContent.includes("2 tools ready"), "Unexpected guide ping output: " + pingOut.textContent);
+  console.log("GLOBAL_COPY_AND_GUIDE_PING_OK");
+})().catch(e => { console.error(e); process.exit(1); });
 """
         proc = subprocess.run(["node", "-e", script], cwd=str(ROOT), capture_output=True, text=True, check=False)
         self.assertEqual(proc.returncode, 0, proc.stderr + proc.stdout)
-        self.assertIn("GLOBAL_COPY_HOME_OK", proc.stdout)
+        self.assertIn("GLOBAL_COPY_AND_GUIDE_PING_OK", proc.stdout)
 
 
 if __name__ == "__main__":
