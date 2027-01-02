@@ -2304,7 +2304,7 @@
         footNote.textContent = "Zero hallucinations · Zero ads · Grounded exclusively in Nubenetes V2 verified links, CNCF statuses & SVG blueprints. ";
         var mcpLink = document.createElement("a");
         mcpLink.className = "nb-advisor-mcp-link";
-        mcpLink.href = "/explore/#connect-mcp";
+        mcpLink.href = "/mcp/";
         mcpLink.textContent = "🔌 Free IDE MCP Server →";
         footer.appendChild(footNote);
         footer.appendChild(mcpLink);

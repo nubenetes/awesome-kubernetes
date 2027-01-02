@@ -319,9 +319,42 @@
             + '</article>';
     }
 
+    function bindMcpPingButton(pingBtn, pingOut, endpointOverride) {
+        if (!pingBtn || !pingOut || pingBtn.dataset.pingBound === "1") return;
+        pingBtn.dataset.pingBound = "1";
+        pingBtn.addEventListener("click", function () {
+            var endpoint = endpointOverride || pingBtn.getAttribute("data-mcp-url") || "";
+            if (!endpoint) return;
+            pingOut.textContent = "Testing live MCP endpoint…";
+            pingOut.className = "nb-mcp-ping-out";
+            var started = Date.now();
+            fetch(endpoint, {
+                method: "POST",
+                headers: { "Content-Type": "application/json", "Accept": "application/json" },
+                body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/list" })
+            }).then(function (resp) {
+                if (!resp.ok) throw new Error("HTTP " + resp.status);
+                return resp.json();
+            }).then(function (payload) {
+                var ms = Math.max(1, Date.now() - started);
+                var tools = (payload && payload.result && Array.isArray(payload.result.tools)) ? payload.result.tools : [];
+                pingOut.className = "nb-mcp-ping-out is-ok";
+                pingOut.textContent = "Online (" + ms + " ms) · " + tools.length + " tools ready: " + tools.map(function (x) { return x.name; }).join(", ");
+            }).catch(function (err) {
+                pingOut.className = "nb-mcp-ping-out is-err";
+                pingOut.textContent = "Check failed: " + (err && err.message ? err.message : "network error");
+            });
+        });
+    }
+
     function initExploreApp() {
         bindGlobalCopyHandlers();
         registerWebMcpTools();
+        var guidePingBtn = document.getElementById("nb-mcp-guide-ping-btn");
+        var guidePingOut = document.getElementById("nb-mcp-guide-ping-out");
+        if (guidePingBtn && guidePingOut) {
+            bindMcpPingButton(guidePingBtn, guidePingOut, "");
+        }
         var root = document.getElementById("nb-explore-app");
         if (!root || root.dataset.bound === "1") return;
         root.dataset.bound = "1";
@@ -1104,29 +1137,7 @@
         var pingBtn = dialog.querySelector("#nb-mcp-ping-btn");
         var pingOut = dialog.querySelector("#nb-mcp-ping-out");
         if (pingBtn && pingOut) {
-            pingBtn.addEventListener("click", function () {
-                var endpoint = dialog.getAttribute("data-mcp-url") || "";
-                if (!endpoint) return;
-                pingOut.textContent = "Testing live MCP endpoint…";
-                pingOut.className = "nb-mcp-ping-out";
-                var started = Date.now();
-                fetch(endpoint, {
-                    method: "POST",
-                    headers: { "Content-Type": "application/json", "Accept": "application/json" },
-                    body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/list" })
-                }).then(function (resp) {
-                    if (!resp.ok) throw new Error("HTTP " + resp.status);
-                    return resp.json();
-                }).then(function (payload) {
-                    var ms = Math.max(1, Date.now() - started);
-                    var tools = (payload && payload.result && Array.isArray(payload.result.tools)) ? payload.result.tools : [];
-                    pingOut.className = "nb-mcp-ping-out is-ok";
-                    pingOut.textContent = "Online (" + ms + " ms) · " + tools.length + " tools ready: " + tools.map(function (x) { return x.name; }).join(", ");
-                }).catch(function (err) {
-                    pingOut.className = "nb-mcp-ping-out is-err";
-                    pingOut.textContent = "Check failed: " + (err && err.message ? err.message : "network error");
-                });
-            });
+            bindMcpPingButton(pingBtn, pingOut, dialog.getAttribute("data-mcp-url") || "");
         }
 
         // Auto-open via #connect-mcp hash or ?mcp=1 query parameter

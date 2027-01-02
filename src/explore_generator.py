@@ -59,7 +59,7 @@ def build_mcp_discovery_manifest(meta: Dict[str, Any], mcp_url: str = DEFAULT_RE
             "Public, zero-auth, read-only Nubenetes V2 Streamable HTTP MCP server (€0.00 runtime cost) "
             "for Cloud Native, Kubernetes, AI/MCP, Sovereign Cloud, SPDX license auditing, and original SVG Architecture Blueprints."
         ),
-        "homepage": "https://nubenetes.com/explore/#connect-mcp",
+        "homepage": "https://nubenetes.com/mcp/",
         "documentation": "https://nubenetes.com/llms.txt",
         "transport": "streamable-http",
         "url": mcp_url,
@@ -521,6 +521,10 @@ def render_explore_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> st
         f"claude mcp add --transport http nubenetes {remote_mcp}",
         quote=False,
     )
+    snippet_codex = html.escape(
+        f"codex mcp add nubenetes --url {remote_mcp}",
+        quote=False,
+    )
     snippet_claude_json = html.escape(
         json.dumps({"mcpServers": {"nubenetes": {"type": "http", "url": remote_mcp}}}, indent=2),
         quote=False,
@@ -722,6 +726,11 @@ def render_explore_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> st
         '          </div>\n'
         f'          <pre class="nb-mcp-pre"><code id="nb-mcp-snip-claude-cli">{snippet_claude}</code></pre>\n'
         '          <div class="nb-mcp-snippet-row">\n'
+        '            <span class="nb-mcp-snippet-label">OpenAI Codex CLI (1 command)</span>\n'
+        '            <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-codex-cli" aria-label="Copy OpenAI Codex command">Copy</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '          </div>\n'
+        f'          <pre class="nb-mcp-pre"><code id="nb-mcp-snip-codex-cli">{snippet_codex}</code></pre>\n'
+        '          <div class="nb-mcp-snippet-row">\n'
         '            <span class="nb-mcp-snippet-label">claude_desktop_config.json / .mcp.json</span>\n'
         '            <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-snip-claude-json" aria-label="Copy Claude JSON config">Copy</button><span class="nb-copy-tip" role="status"></span></span>\n'
         '          </div>\n'
@@ -765,7 +774,7 @@ def render_explore_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> st
         '        </div>\n'
         '      </div>\n'
         '    </div>\n'
-        '    <p class="nb-mcp-dialog__foot">Discovery manifest: <a href="/.well-known/mcp.json" target="_blank" rel="noopener noreferrer"><code>/.well-known/mcp.json</code></a> · Tools: <code>search_resources</code>, <code>search_blueprints</code>, <code>get_category_hub</code>, <code>audit_stack_governance</code>, <code>list_categories</code>.</p>\n'
+        '    <p class="nb-mcp-dialog__foot"><a href="/mcp/"><strong>📖 Full English Setup &amp; Prompt Guide (/mcp/) &rarr;</strong></a> · Manifest: <a href="/.well-known/mcp.json" target="_blank" rel="noopener noreferrer"><code>/.well-known/mcp.json</code></a> · 5 read-only tools.</p>\n'
         '  </dialog>\n'
         '</div>\n\n'
         '??? info "Query Nubenetes From Your IDE or AI Agent (Public Remote MCP & Local CLI)"\n'
@@ -793,6 +802,252 @@ def _smart_write(path: str, content: str) -> bool:
     return True
 
 
+def render_mcp_guide_md(meta: Dict[str, Any], mcp_url: Optional[str] = None) -> str:
+    """Render the dedicated English ``v2-docs/mcp.md`` (``/mcp/``) setup and usage guide."""
+    cur_year = int(meta.get("current_year") or current_portal_year())
+    fresh_min_y = int(meta.get("fresh_min_year") or cur_year - 2)
+    r_cnt = int(meta.get("resource_count") or 0)
+    bp_cnt = int(meta.get("blueprint_count") or 0)
+    c_cnt = int(meta.get("category_count") or 0)
+    remote_mcp = str(mcp_url or resolve_remote_mcp_url()).strip()
+    esc_mcp = html.escape(remote_mcp, quote=True)
+
+    magic_prompt = html.escape(
+        "Connect to Nubenetes, the curated Cloud Native, Kubernetes, and Enterprise AI architecture portal, "
+        "so I can ask you about its verified tools, SPDX licenses, and SVG architecture blueprints.\n\n"
+        "It is a public remote MCP server:\n"
+        "- Name: nubenetes\n"
+        f"- URL: {remote_mcp}\n"
+        "- Type: HTTP (Streamable HTTP), read-only, no account, API key, or password\n\n"
+        "If you can add MCP servers yourself, configure it across my projects and tell me whether I need to restart anything. "
+        "If you cannot, walk me step by step through adding it in this app (full instructions: https://nubenetes.com/mcp/).\n\n"
+        "Whenever you answer using Nubenetes data, cite the direct resource URLs, publication or push years, SPDX licenses, "
+        "and Nubenetes Architecture Blueprint links.",
+        quote=False,
+    ).replace("\n\n", "&#10;&#10;")
+
+    sn_claude_cli = html.escape(f"claude mcp add --transport http nubenetes {remote_mcp}", quote=False)
+    sn_codex_cli = html.escape(f"codex mcp add nubenetes --url {remote_mcp}", quote=False)
+    sn_cursor = html.escape(
+        json.dumps({"mcpServers": {"nubenetes": {"url": remote_mcp}}}, indent=2),
+        quote=False,
+    )
+    sn_vscode = html.escape(
+        json.dumps({"servers": {"nubenetes": {"type": "http", "url": remote_mcp}}}, indent=2),
+        quote=False,
+    )
+    sn_gemini = html.escape(
+        json.dumps({"mcpServers": {"nubenetes": {"httpUrl": remote_mcp}}}, indent=2),
+        quote=False,
+    )
+    sn_curl = html.escape(
+        f'curl -sS -X POST "{remote_mcp}" \\\n'
+        '  -H "Content-Type: application/json" \\\n'
+        '  -d \'{"jsonrpc":"2.0","id":1,"method":"tools/list"}\'\n\n'
+        "# Optional offline local Python stdlib MCP stdio server\n"
+        f'python3 -m src.nubenetes_mcp search --query "cilium ebpf" --min-year {fresh_min_y} --license permissive --limit 10\n'
+        "python3 -m src.nubenetes_mcp --mcp",
+        quote=False,
+    ).replace("\n\n", "&#10;&#10;")
+
+    q1 = html.escape(
+        "Using Nubenetes, recommend CNCF Graduated or Incubating Kubernetes networking and eBPF tools "
+        "updated in the last 2 years under Apache-2.0 or MIT, plus matching SVG architecture blueprints.",
+        quote=False,
+    )
+    q2 = html.escape(
+        "Compare Kubernetes autoscaling tools published between 2021-2023 against 2025-2027 releases in Nubenetes, "
+        "and link the HPA, KEDA, and Karpenter architecture blueprints.",
+        quote=False,
+    )
+    q3 = html.escape(
+        "Run audit_stack_governance on terraform, vault, redis, cilium, argocd, prometheus, grafana, opentelemetry. "
+        "Flag any BSL, SSPL, or AGPL licenses or archived repositories and suggest permissive FOSS alternatives.",
+        quote=False,
+    )
+    q4 = html.escape(
+        "We are a European SRE team exiting VMware under DORA. Find sovereign-ready virtualization resources, "
+        "KubeVirt and OpenShift Virtualization blueprints, and EU cloud providers in Nubenetes.",
+        quote=False,
+    )
+    q5 = html.escape(
+        "List fresh enterprise AI agent, MCP security, and hybrid RAG tools from the last 1 year in Nubenetes, "
+        "along with the key AI Engineering SVG blueprints to review first.",
+        quote=False,
+    )
+
+    return (
+        "---\n"
+        "type: portal-guide\n"
+        'okf_version: "0.3"\n'
+        'name: "Connect Your AI to Nubenetes (Public MCP Server)"\n'
+        "trust: verified\n"
+        "freshness: active\n"
+        f'description: "Step-by-step English guide to connect Claude, ChatGPT, Claude Code, OpenAI Codex, Cursor, VS Code, and Gemini CLI to Nubenetes\'s free public Streamable HTTP MCP server ({remote_mcp})."\n'
+        "search:\n"
+        "  boost: 3\n"
+        "---\n\n"
+        "# Connect Your AI to Nubenetes\n\n"
+        '<div id="nb-mcp-guide-page" class="nb-mcp-guide" markdown="0">\n'
+        '  <div class="nb-mcp-guide__hero">\n'
+        f'    <p class="nb-mcp-guide__lead">Connect <strong>Claude, ChatGPT, Claude Code, OpenAI Codex, Cursor, VS Code, Gemini CLI</strong>, or any MCP-compatible assistant and ask in your own words (in English, Spanish, or any language). It is <strong>100% free (€0.00)</strong>, requires <strong>no Nubenetes account or API key</strong>, and is <strong>strictly read-only</strong> across <strong>{r_cnt:,}+ curated resources</strong>, <strong>{bp_cnt} original vector SVG Architecture Blueprints</strong>, and <strong>{c_cnt} Category Hubs</strong>.</p>\n'
+        '    <div class="nb-mcp-guide__facts">\n'
+        '      <div class="nb-mcp-guide__fact">\n'
+        '        <span class="nb-mcp-guide__fact-label">Server Name</span>\n'
+        '        <code class="nb-mcp-guide__fact-val">nubenetes</code>\n'
+        '      </div>\n'
+        '      <div class="nb-mcp-guide__fact">\n'
+        '        <span class="nb-mcp-guide__fact-label">Server URL</span>\n'
+        f'        <div class="nb-mcp-guide__inline-url"><code id="nb-mcp-page-url" class="nb-mcp-guide__fact-val">{esc_mcp}</code><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-page-url" aria-label="Copy Nubenetes MCP server URL">Copy</button><span class="nb-copy-tip" role="status"></span></span></div>\n'
+        '      </div>\n'
+        '      <div class="nb-mcp-guide__fact">\n'
+        '        <span class="nb-mcp-guide__fact-label">Protocol</span>\n'
+        '        <span class="nb-mcp-guide__fact-val">HTTP (Streamable HTTP · 2025-06-18)</span>\n'
+        '      </div>\n'
+        '      <div class="nb-mcp-guide__fact">\n'
+        '        <span class="nb-mcp-guide__fact-label">Authentication</span>\n'
+        '        <span class="nb-mcp-guide__fact-val">None (No sign-in or API key)</span>\n'
+        '      </div>\n'
+        '    </div>\n'
+        '    <div class="nb-mcp-guide__actions">\n'
+        f'      <button type="button" id="nb-mcp-guide-ping-btn" class="nb-mcp-ping-btn" data-mcp-url="{esc_mcp}">⚡ Test Live MCP Server</button>\n'
+        '      <a href="/.well-known/mcp.json" class="nb-home-mcp-card__manifest" target="_blank" rel="noopener noreferrer">/.well-known/mcp.json</a>\n'
+        '      <a href="/explore/" class="nb-home-mcp-card__manifest">🔎 Open Local Explorer</a>\n'
+        '      <p id="nb-mcp-guide-ping-out" class="nb-mcp-ping-out" role="status" aria-live="polite"></p>\n'
+        '    </div>\n'
+        '  </div>\n'
+        '</div>\n\n'
+        "## Copy, Paste, and You Are Done\n\n"
+        "Paste this prompt directly into your AI assistant. Coding agents (**Claude Code**, **Codex**, **Cursor**, **Gemini CLI**, **Antigravity**) can configure the server themselves; chat apps (**Claude**, **ChatGPT**) will tell you the exact buttons to click. Prefer to do it manually? Follow the step-by-step cards below.\n\n"
+        '<div class="nb-mcp-guide__card" markdown="0">\n'
+        '  <div class="nb-mcp-snippet-row">\n'
+        '    <span class="nb-mcp-snippet-label">Self-connecting setup prompt</span>\n'
+        '    <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-magic-prompt">Copy Prompt</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '  </div>\n'
+        f'  <pre class="nb-mcp-pre nb-mcp-guide__prompt"><code id="nb-mcp-magic-prompt">{magic_prompt}</code></pre>\n'
+        '</div>\n\n'
+        "## Connect in Web AI Assistants\n\n"
+        '<div class="nb-mcp-guide__grid" markdown="0">\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>In Claude (Claude Web and Desktop)</h3>\n'
+        '    <ol class="nb-mcp-guide__steps">\n'
+        '      <li>Open <a href="https://claude.ai/customize/connectors" target="_blank" rel="noopener noreferrer">claude.ai/customize/connectors</a> (or <strong>Settings → Connectors</strong> in Claude Desktop), click <strong>+ Add</strong>, and select <strong>Add custom connector</strong>.</li>\n'
+        f'      <li>Paste the server URL:<div class="nb-mcp-guide__inline-url"><code id="nb-mcp-claude-web-url">{esc_mcp}</code><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-claude-web-url" aria-label="Copy URL for Claude">Copy</button><span class="nb-copy-tip" role="status"></span></span></div>Then click <strong>Continue</strong>, select <strong>No sign-in</strong>, and finish with <strong>Add</strong>.</li>\n'
+        '      <li>In any chat, click <strong>+</strong>, open <strong>Connectors</strong>, and switch <strong>nubenetes</strong> on.</li>\n'
+        '    </ol>\n'
+        '    <p class="nb-mcp-guide__note">Free Claude accounts allow one custom connector. On Team or Enterprise plans, your workspace administrator enables custom connectors.</p>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>In ChatGPT (Web and Desktop)</h3>\n'
+        '    <ol class="nb-mcp-guide__steps">\n'
+        '      <li>Open <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">chatgpt.com</a>, go to <strong>Settings → Connectors</strong> (or custom MCP server / Developer Mode plugin creation), and click <strong>+</strong> / <strong>Create</strong>.</li>\n'
+        f'      <li>Name it <code>nubenetes</code>, paste the Server URL:<div class="nb-mcp-guide__inline-url"><code id="nb-mcp-chatgpt-url">{esc_mcp}</code><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-chatgpt-url" aria-label="Copy URL for ChatGPT">Copy</button><span class="nb-copy-tip" role="status"></span></span></div>Choose <strong>No authentication</strong>, accept the confirmation prompt, and save.</li>\n'
+        '      <li>Enable <strong>nubenetes</strong> from the chat tools menu (or mention <code>@nubenetes</code>) and ask your question.</li>\n'
+        '    </ol>\n'
+        '    <p class="nb-mcp-guide__note">Availability of custom MCP servers depends on your OpenAI plan and workspace policy.</p>\n'
+        '  </article>\n'
+        '</div>\n\n'
+        "## Connect in Coding Agents and IDEs\n\n"
+        '<div class="nb-mcp-guide__grid" markdown="0">\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>Claude Code</h3>\n'
+        '    <div class="nb-mcp-snippet-row">\n'
+        '      <span class="nb-mcp-snippet-label">Run once in your terminal</span>\n'
+        '      <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-g-claude-cli">Copy Command</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '    </div>\n'
+        f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-claude-cli">{sn_claude_cli}</code></pre>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>OpenAI Codex CLI</h3>\n'
+        '    <div class="nb-mcp-snippet-row">\n'
+        '      <span class="nb-mcp-snippet-label">Run once in your terminal</span>\n'
+        '      <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-g-codex-cli">Copy Command</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '    </div>\n'
+        f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-codex-cli">{sn_codex_cli}</code></pre>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>Cursor</h3>\n'
+        '    <div class="nb-mcp-snippet-row">\n'
+        '      <span class="nb-mcp-snippet-label"><code>~/.cursor/mcp.json</code> or <code>.cursor/mcp.json</code></span>\n'
+        '      <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-g-cursor">Copy JSON</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '    </div>\n'
+        f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-cursor">{sn_cursor}</code></pre>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>VS Code and GitHub Copilot</h3>\n'
+        '    <div class="nb-mcp-snippet-row">\n'
+        '      <span class="nb-mcp-snippet-label"><code>.vscode/mcp.json</code></span>\n'
+        '      <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-g-vscode">Copy JSON</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '    </div>\n'
+        f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-vscode">{sn_vscode}</code></pre>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>Gemini CLI and Antigravity</h3>\n'
+        '    <div class="nb-mcp-snippet-row">\n'
+        '      <span class="nb-mcp-snippet-label"><code>~/.gemini/settings.json</code> / <code>mcp_config.json</code></span>\n'
+        '      <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-g-gemini">Copy JSON</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '    </div>\n'
+        f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-gemini">{sn_gemini}</code></pre>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__card">\n'
+        '    <h3>Other Clients, cURL, and Offline Mode</h3>\n'
+        f'    <p class="nb-mcp-guide__note">In Windsurf, Zed, Cline, Goose, LibreChat, or Open WebUI, add a remote <strong>HTTP (Streamable HTTP)</strong> MCP server with <strong>No Auth</strong> pointing to <code>{esc_mcp}</code>. Discovery manifest: <a href="/.well-known/mcp.json" target="_blank" rel="noopener noreferrer"><code>/.well-known/mcp.json</code></a>.</p>\n'
+        '    <div class="nb-mcp-snippet-row">\n'
+        '      <span class="nb-mcp-snippet-label">Direct JSON-RPC or local Python stdio</span>\n'
+        '      <span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-g-curl">Copy Snippet</button><span class="nb-copy-tip" role="status"></span></span>\n'
+        '    </div>\n'
+        f'    <pre class="nb-mcp-pre"><code id="nb-mcp-g-curl">{sn_curl}</code></pre>\n'
+        '  </article>\n'
+        '</div>\n\n'
+        "## What You Can Ask Nubenetes\n\n"
+        '<div class="nb-mcp-guide__qlist" markdown="0">\n'
+        '  <article class="nb-mcp-guide__qcard">\n'
+        '    <span class="nb-mcp-guide__qtag">Last 2 Years · Permissive FOSS</span>\n'
+        f'    <p id="nb-mcp-q1" class="nb-mcp-guide__qtext">{q1}</p>\n'
+        '    <div class="nb-mcp-snippet-row"><span></span><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-q1">Copy Question</button><span class="nb-copy-tip" role="status"></span></span></div>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__qcard">\n'
+        '    <span class="nb-mcp-guide__qtag">Custom Year Range (2021–2023 vs 2025–2027)</span>\n'
+        f'    <p id="nb-mcp-q2" class="nb-mcp-guide__qtext">{q2}</p>\n'
+        '    <div class="nb-mcp-snippet-row"><span></span><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-q2">Copy Question</button><span class="nb-copy-tip" role="status"></span></span></div>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__qcard">\n'
+        '    <span class="nb-mcp-guide__qtag">License and Abandonment Audit</span>\n'
+        f'    <p id="nb-mcp-q3" class="nb-mcp-guide__qtext">{q3}</p>\n'
+        '    <div class="nb-mcp-snippet-row"><span></span><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-q3">Copy Question</button><span class="nb-copy-tip" role="status"></span></span></div>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__qcard">\n'
+        '    <span class="nb-mcp-guide__qtag">EU Sovereign Cloud and VMware Exit</span>\n'
+        f'    <p id="nb-mcp-q4" class="nb-mcp-guide__qtext">{q4}</p>\n'
+        '    <div class="nb-mcp-snippet-row"><span></span><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-q4">Copy Question</button><span class="nb-copy-tip" role="status"></span></span></div>\n'
+        '  </article>\n'
+        '  <article class="nb-mcp-guide__qcard">\n'
+        '    <span class="nb-mcp-guide__qtag">Enterprise AI Agents and Hybrid RAG</span>\n'
+        f'    <p id="nb-mcp-q5" class="nb-mcp-guide__qtext">{q5}</p>\n'
+        '    <div class="nb-mcp-snippet-row"><span></span><span class="nb-copy-wrap"><button type="button" class="nb-copy-btn" command="--copy" commandfor="nb-mcp-q5">Copy Question</button><span class="nb-copy-tip" role="status"></span></span></div>\n'
+        '  </article>\n'
+        '</div>\n\n'
+        "## Tools, Resources, and Prompts Reference\n\n"
+        "| Kind | Name | What It Returns |\n"
+        "| :--- | :--- | :--- |\n"
+        "| Tool | `search_resources` | Searches curated resources using `last_years` (`1..5`), `min_year`/`max_year`, `year_mode` (`effective`, `published`, `pushed`), `license_kind`, `cncf_status`, `min_gh_stars`, and Query DSL (`last:3y year:2021-2024 license:permissive -bsl`). |\n"
+        "| Tool | `search_blueprints` | Searches original Nubenetes vector SVG Architecture Blueprints by topic, track, cloud, or role. |\n"
+        "| Tool | `get_category_hub` | Loads a full category hub (metadata, top tags, and curated entries) by slug such as `kubernetes` or `ai-agents-mcp`. |\n"
+        "| Tool | `audit_stack_governance` | Audits up to 25 tools at once for `BSL`/`SSPL`/`AGPL` restrictive licenses, archived GitHub repos, and CNCF maturity. |\n"
+        "| Tool | `list_categories` | Lists Nubenetes dimensions and Category Hubs with resource counts and slugs. |\n"
+        "| Resource | `nubenetes://portal/overview` | High-level portal summary and counts. |\n"
+        "| Resource | `nubenetes://portal/blueprints` | Structured SVG Architecture Blueprints catalog JSON. |\n"
+        "| Resource | `nubenetes://portal/llms.txt` | Concise `llms.txt` portal orientation guide. |\n"
+        "| Prompt | `recommend-cloud-native-stack` | Guided architecture recommendation prompt template. |\n"
+        "| Prompt | `audit-bill-of-materials` | Guided SPDX license and lifecycle audit prompt template. |\n\n"
+        "## Before You Rely on an Answer\n\n"
+        "- **Open the cited link and SVG blueprint:** AI assistants can oversimplify details or miss trade-offs. Always check the linked upstream repository, SPDX license, and Nubenetes blueprint before making production decisions.\n"
+        "- **Mind what you share in your chat:** Conversations are processed by your AI assistant provider under their own privacy terms. Never paste secrets, tokens, or internal credentials. Nubenetes's isolated zero-secret `mcp` Worker receives only the read-only search parameters and stores zero user accounts, cookies, or chat logs.\n"
+        "- **Designed for interactive queries, not bulk scraping:** Fair-use protection limits clients to `120 requests/minute per IP` at `€0.00`. If you need the full dataset offline, download [`/api/explore-index.json`](/api/explore-index.json), [`/api/index.json`](/api/index.json), or [`/llms-full.txt`](/llms-full.txt).\n"
+        "- **Prefer zero external AI?** Filter, inspect, and export everything 100% locally in your browser with the [**Global Resource Explorer (`/explore/`)**](/explore/).\n"
+    )
+
+
 def write_explore_portal(
     v2_dir: str,
     v2_structure: Dict[str, Dict[str, Any]],
@@ -816,6 +1071,8 @@ def write_explore_portal(
     serialized = json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
     _smart_write(api_path, serialized)
     _smart_write(md_path, render_explore_md(payload["meta"], mcp_url=mcp_url))
+    mcp_md_path = os.path.join(v2_dir, "mcp.md")
+    _smart_write(mcp_md_path, render_mcp_guide_md(payload["meta"], mcp_url=mcp_url))
 
     manifest_str = json.dumps(build_mcp_discovery_manifest(payload["meta"], mcp_url=mcp_url), indent=2, ensure_ascii=False) + "\n"
     _smart_write(os.path.join(v2_dir, ".well-known", "mcp.json"), manifest_str)

@@ -76,7 +76,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
       <span class="nb-copy-tip" role="status"></span>
     </span>
     <span class="nb-hero-mcp-strip__hint">Zero auth · Filter by year (1–5y or range), audit BSL/AGPL licenses &amp; query 133 SVG blueprints</span>
-    <a href="/explore/#connect-mcp" class="nb-hero-mcp-strip__cta">Connect Claude / Cursor / VS Code →</a>
+    <a href="/mcp/" class="nb-hero-mcp-strip__cta">Connect Claude / ChatGPT / Cursor →</a>
   </div>
 </div>
 
@@ -176,7 +176,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
       <h3 id="nb-home-mcp-heading" class="nb-home-mcp-card__title">Use Nubenetes Inside Your AI Coding Agent or IDE</h3>
     </div>
     <div class="nb-home-mcp-card__actions">
-      <a href="/explore/#connect-mcp" class="nb-home-mcp-card__cta">🔌 Setup Guide &amp; Live Ping Test →</a>
+      <a href="/mcp/" class="nb-home-mcp-card__cta">🔌 Setup Guide &amp; Live Ping Test →</a>
       <a href="/.well-known/mcp.json" class="nb-home-mcp-card__manifest">/.well-known/mcp.json</a>
     </div>
   </div>
@@ -3316,4 +3316,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 133 Architecture Blueprints](blueprints.md) · [🔎 Global Resource Explorer](explore.md) · [🔌 Public MCP Server](/explore/#connect-mcp) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 133 Architecture Blueprints](blueprints.md) · [🔎 Global Resource Explorer](explore.md) · [🔌 Public MCP Server](mcp.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
